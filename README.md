@@ -57,3 +57,13 @@ npm run build    # dist/ 에 사이트 생성
 '합류' 페이지는 지금 숨겨져 있습니다. `content/site/site.yaml`의 `show_join`을 `true`로 바꾸면 메뉴와 페이지가 다시 나타납니다.
 
 `scripts/review/openalex-candidates.yaml`에는 OpenAlex에 정대홍 교수로 연결되었지만 기존 목록에 없던 논문 후보가 있었습니다. 그중 본인 논문으로 확인된 것은 2026-12-03에 목록에 옮겼고, 동명이인으로 확인되어 제외한 논문은 이 파일에 기록해 두었습니다.
+
+## 분기별 자동 점검
+
+3·6·9·12월 1일 오전 9시(한국 시간)에 GitHub Actions의 `Quarterly paper update`가 실행됩니다.
+
+1. `scripts/update-citations.mjs`: 목록에 있는 논문의 OpenAlex 피인용 수를 새로 받아옵니다.
+2. `scripts/find-new-papers.mjs`: OpenAlex에서 사이트에 없는 새 논문을 찾아 `scripts/review/new-candidates.yaml`에 적고, 후보가 있으면 GitHub 이슈를 엽니다. 사이트에는 자동으로 넣지 않습니다.
+3. 같은 날 오전 Claude 예약 작업이 후보를 검토해 확실한 논문은 추가하고, 동명이인이 의심되는 논문은 확인을 요청합니다. Google Scholar 숫자(`content/site/site.yaml`의 `scholar:`)도 이때 Chrome 확장으로 다시 읽습니다. 컴퓨터가 꺼져 있으면 Scholar 갱신만 건너뜁니다.
+
+Actions 탭에서 `Quarterly paper update`를 골라 **Run workflow**를 누르면 언제든 바로 실행할 수 있습니다.

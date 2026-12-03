@@ -4,6 +4,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Pushes made by the quarterly job do not trigger 'push', so deploy after it.
+  workflow_run:
+    workflows: [Quarterly paper update]
+    types: [completed]
 
 permissions:
   contents: read

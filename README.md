@@ -64,9 +64,10 @@ npm run build    # dist/ 에 사이트 생성
 
 1. `scripts/update-citations.mjs`: 목록에 있는 논문의 OpenAlex 피인용 수를 새로 받아옵니다.
 2. `scripts/find-new-papers.mjs`: OpenAlex에서 사이트에 없는 새 논문을 찾아 `scripts/review/new-candidates.yaml`에 적고, 후보가 있으면 GitHub 이슈를 엽니다. 사이트에는 자동으로 넣지 않습니다.
-3. 같은 날 오전 Claude 예약 작업이 후보를 검토해 확실한 논문은 추가하고, 동명이인이 의심되는 논문은 확인을 요청합니다. Google Scholar 숫자(`content/site/site.yaml`의 `scholar:`)도 이때 Chrome 확장으로 다시 읽습니다. 컴퓨터가 꺼져 있으면 Scholar 갱신만 건너뜁니다.
+3. `scripts/check-graduation.mjs`: 현재 박사·석사과정 구성원의 학위논문이 S-Space(지도교수 정대홍)에 올라왔는지 확인합니다. 있으면 동문으로 옮기고(`role: alumni`, `alumni_role`, `outcome: graduated`, `end`, 학력에 논문 주소) 이슈로 알립니다. 석사 후 박사과정에 진학했다면 `role: phd`로 직접 고쳐 주세요. S-Space에 접속하지 못하면 아무것도 바꾸지 않고 이슈만 엽니다.
+4. 같은 날 오전 Claude 예약 작업이 후보를 검토해 확실한 논문은 추가하고, 동명이인이 의심되는 논문은 확인을 요청합니다. Google Scholar 숫자(`content/site/site.yaml`의 `scholar:`)도 이때 Chrome 확장으로 다시 읽습니다. 컴퓨터가 꺼져 있으면 Scholar 갱신만 건너뜁니다.
 
-국내 논문: DOI가 있는 국내 학술지(현장과학교육, 한국과학교육학회지, 대한화학회지 등)는 OpenAlex로 1·2단계에서 함께 처리됩니다. DOI가 없는 KCI 전용 논문과 KCI 피인용 수는 3단계의 Claude 예약 작업이 KCI 사이트를 직접 확인합니다. (KCI 상세검색에서 저자 `AU:정대홍`, 최신순. 송대빈·임기현 공저의 농업기계 논문, 식품영양 논문은 동명이인입니다.)
+국내 논문: DOI가 있는 국내 학술지(현장과학교육, 한국과학교육학회지, 대한화학회지 등)는 OpenAlex로 1·2단계에서 함께 처리됩니다. DOI가 없는 KCI 전용 논문과 KCI 피인용 수는 4단계의 Claude 예약 작업이 KCI 사이트를 직접 확인합니다. (KCI 상세검색에서 저자 `AU:정대홍`, 최신순. 송대빈·임기현 공저의 농업기계 논문, 식품영양 논문은 동명이인입니다.)
 
 Actions 탭에서 `Quarterly paper update`를 골라 **Run workflow**를 누르면 언제든 바로 실행할 수 있습니다.
 
@@ -77,3 +78,10 @@ Actions 탭에서 `Quarterly paper update`를 골라 **Run workflow**를 누르�
 1. 저자(`authors`)는 꼭 적습니다. 정말 찾을 수 없을 때만 `authors_pending: true`를 적습니다(경고로 표시).
 2. 같은 논문은 한 번만 둡니다. DOI, 같은 해의 같은 제목, 또는 연도·권·시작 쪽이 같으면 중복입니다. 국문 논문은 한글 기록 하나만 두고, 영문 기록의 DOI·피인용은 그 항목에 합칩니다.
 3. 저자 목록에 있는 연구실 구성원은 `lab_authors`에 모두 들어가야 합니다. 이름은 영문, 별칭(`aliases`), 성-이름 순서, 한글 이름으로 맞춥니다. `npm run check:fix`가 자동으로 채웁니다.
+
+## 구성원 규칙 (자동 검사)
+
+- 현재 역할(`role`): `professor`, `postdoc`, `phd`, `ms`, `visiting`(방문연구원), `teacher`(파견교사), `intern`, `staff`, `undergrad`. 떠난 사람은 `alumni`.
+- 동문은 있을 때의 역할 `alumni_role`(`phd`, `ms`, `postdoc`, `visiting`, `teacher`, `intern`, `staff`, `undergrad`, `other`)을 꼭 적습니다. 구성원 페이지의 "동문 (Alumni)"은 이 값으로 섹션이 나뉩니다.
+- `outcome`: `graduated`(학위 취득, S-Space 학위논문으로 확인), `completed`(수료), `left`(학위 없이 떠남). 졸업이면 학력(`degrees`)에 학위가 있어야 합니다.
+- `alumni_role`·`outcome`·`end`는 동문에게만 씁니다. `node scripts/check-people.mjs`가 빌드 전에 검사합니다.

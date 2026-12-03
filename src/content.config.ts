@@ -53,6 +53,7 @@ const publications = defineCollection({
     selected: z.boolean().default(false),
     source: z.string().optional(),
     // 피인용 수. scripts/update-citations.mjs 가 OpenAlex에서 갱신합니다.
+    authors_pending: z.boolean().default(false),
     citations: z.number().int().min(0).optional(),
     citations_source: z.enum(['openalex', 'kci', 'scholar', 'manual']).optional(),
     citations_checked: z.string().optional(),

@@ -5,3 +5,4 @@ biblio: "8, 4-6"
 area: raman
 lab_authors: ["dae-hong-jeong"]
 source: google-sites
+authors_pending: true   # 저자 목록을 찾지 못함. 알게 되면 authors 를 채우고 이 줄을 지우세요.

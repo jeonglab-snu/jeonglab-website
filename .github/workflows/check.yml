@@ -16,4 +16,6 @@ jobs:
           cache: npm
       - run: npm ci
       - run: node scripts/check-images.mjs
+      - name: 논문 목록 검사 (저자, 중복, 구성원 이름)
+        run: node scripts/check-publications.mjs
       - run: npm run build

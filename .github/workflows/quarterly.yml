@@ -25,6 +25,8 @@ jobs:
       - name: 신규 논문 후보 찾기 (OpenAlex)
         id: find
         run: node scripts/find-new-papers.mjs
+      - name: 구성원 이름 다시 채우기 + 논문 목록 검사
+        run: node scripts/check-publications.mjs --fix
       - name: 빌드 확인
         run: npm run build
       - name: 변경 내용 저장

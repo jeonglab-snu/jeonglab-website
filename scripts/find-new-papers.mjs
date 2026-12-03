@@ -5,32 +5,21 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import yaml from 'js-yaml';
-
 const AUTHOR = 'A5006933139';
 const root = process.cwd();
-const pubDir = path.join(root, 'content/publications');
-const peopleDir = path.join(root, 'content/people');
 const out = path.join(root, 'scripts/review/new-candidates.yaml');
 const excludedFile = path.join(root, 'scripts/review/openalex-candidates.yaml');
 
-const norm = (s) => (s ?? '').toLowerCase().replace(/[^0-9a-z가-힣]/g, '');
-const load = (f) => yaml.load(fs.readFileSync(f, 'utf8'));
+import { loadPubs, loadPeople, matchLab, dupKeys, norm } from './lib/pubs.mjs';
 
-const pubs = fs.readdirSync(pubDir).filter((f) => f.endsWith('.yaml')).map((f) => load(path.join(pubDir, f)));
-const haveDoi = new Set(pubs.map((p) => (p.doi ?? '').toLowerCase()).filter(Boolean));
-const haveTitle = new Set(pubs.map((p) => norm(p.title)));
-const excludedList = load(excludedFile)?.excluded ?? [];
-const excluded = new Set(excludedList.map((x) => (x.doi ?? '').toLowerCase()).filter(Boolean));
-for (const x of excludedList) haveTitle.add(norm(x.title));
-
-// Lab members by name, to flag papers co-written with the lab.
-const lab = new Map();
-for (const f of fs.readdirSync(peopleDir).filter((f) => f.endsWith('.yaml'))) {
-  const p = load(path.join(peopleDir, f));
-  const id = f.replace(/\.yaml$/, '');
-  if (id === 'dae-hong-jeong') continue;
-  for (const n of [p.name_en, ...(p.aliases ?? [])].filter(Boolean)) lab.set(norm(n), id);
-}
+// 이미 있는 논문과 제외 목록: DOI, 제목, 연도·권·시작 쪽 중 하나라도 같으면 건너뜁니다.
+// (국문 논문의 영문 기록도 권·쪽이 같아 걸러집니다.)
+const known = new Set(loadPubs().flatMap((p) => dupKeys(p.data)));
+const excludedList = yaml.load(fs.readFileSync(excludedFile, 'utf8'))?.excluded ?? [];
+const excludedTitles = new Set(excludedList.map((x) => norm(x.title)));
+for (const x of excludedList) if (x.doi) known.add('doi:' + x.doi.toLowerCase());
+const people = loadPeople();
+people.delete('dae-hong-jeong');
 
 const works = [];
 for (let page = 1; page < 20; page++) {
@@ -46,18 +35,20 @@ for (let page = 1; page < 20; page++) {
 const cands = [];
 for (const w of works) {
   const doi = (w.doi ?? '').replace('https://doi.org/', '').toLowerCase();
-  if ((doi && (haveDoi.has(doi) || excluded.has(doi))) || haveTitle.has(norm(w.title))) continue;
+  const b = w.biblio ?? {};
+  const biblio = [b.volume && (b.issue ? `${b.volume}(${b.issue})` : b.volume), b.first_page && (b.last_page && b.last_page !== b.first_page ? `${b.first_page}–${b.last_page}` : b.first_page)].filter(Boolean).join(', ');
+  const keys = dupKeys({ doi, title: w.title, year: w.publication_year, biblio });
+  if (keys.some((k) => known.has(k)) || excludedTitles.has(norm(w.title))) continue;
   const me = w.authorships.find((a) => a.author?.id?.endsWith(AUTHOR));
   const names = w.authorships.map((a) => a.raw_author_name || a.author?.display_name);
-  const labMembers = [...new Set(names.map((n) => lab.get(norm(n))).filter(Boolean))];
+  const labMembers = matchLab(names.join(', '), people);
   const affil = me?.raw_affiliation_strings ?? [];
   const snu = affil.some((s) => /seoul national univ/i.test(s));
-  const b = w.biblio ?? {};
   cands.push({
     title: w.title,
     year: w.publication_year,
     venue: w.primary_location?.source?.display_name ?? '',
-    biblio: [b.volume && (b.issue ? `${b.volume}(${b.issue})` : b.volume), b.first_page && (b.last_page && b.last_page !== b.first_page ? `${b.first_page}–${b.last_page}` : b.first_page)].filter(Boolean).join(', '),
+    biblio,
     authors: names.join(', '),
     doi,
     citations: w.cited_by_count,

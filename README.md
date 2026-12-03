@@ -66,4 +66,6 @@ npm run build    # dist/ 에 사이트 생성
 2. `scripts/find-new-papers.mjs`: OpenAlex에서 사이트에 없는 새 논문을 찾아 `scripts/review/new-candidates.yaml`에 적고, 후보가 있으면 GitHub 이슈를 엽니다. 사이트에는 자동으로 넣지 않습니다.
 3. 같은 날 오전 Claude 예약 작업이 후보를 검토해 확실한 논문은 추가하고, 동명이인이 의심되는 논문은 확인을 요청합니다. Google Scholar 숫자(`content/site/site.yaml`의 `scholar:`)도 이때 Chrome 확장으로 다시 읽습니다. 컴퓨터가 꺼져 있으면 Scholar 갱신만 건너뜁니다.
 
+국내 논문: DOI가 있는 국내 학술지(현장과학교육, 한국과학교육학회지, 대한화학회지 등)는 OpenAlex로 1·2단계에서 함께 처리됩니다. DOI가 없는 KCI 전용 논문과 KCI 피인용 수는 3단계의 Claude 예약 작업이 KCI 사이트를 직접 확인합니다.
+
 Actions 탭에서 `Quarterly paper update`를 골라 **Run workflow**를 누르면 언제든 바로 실행할 수 있습니다.

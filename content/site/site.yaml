@@ -20,7 +20,7 @@ show_join: false   # "합류/함께하기" 페이지 (내용은 content/site/joi
 # 값을 채우면 '논문 > 서지 분석' 화면에 사이트 집계값과 나란히 표시됩니다.
 scholar:
   url: "https://scholar.google.com/citations?user=WtqQyHkAAAAJ"
-  h_index:          # 예: 55
-  i10_index:        # 예: 150
-  citations:        # 예: 16000
-  as_of:            # 예: "2026-12-03"
+  h_index: 57
+  i10_index: 146
+  citations: 16471
+  as_of: "2026-12-03"

@@ -1,6 +1,8 @@
 name_ko: "김홍석"
 role: "alumni"
 alumni_role: "teacher"
+start: "2005"
+end: "2005"
 works:
   - title: "콜로이드의 성질"
     type: "개인 연구 보고서"

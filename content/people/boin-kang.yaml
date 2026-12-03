@@ -1,6 +1,8 @@
 name_ko: "강보인"
 role: "alumni"
 alumni_role: "teacher"
+start: "2005"
+end: "2005"
 works:
   - title: "쉬운 실험 깊게 보기: 나트륨의 불꽃반응과 색"
     type: "개인 연구 보고서"

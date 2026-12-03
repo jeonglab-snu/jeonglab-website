@@ -1,6 +1,8 @@
 name_ko: "성숙경"
 role: "alumni"
 alumni_role: "teacher"
+start: "2006"
+end: "2006"
 works:
   - title: "고등학교 화학Ⅰ에서 금속의 반응성 실험에 대한 고찰"
     type: "개인 연구 보고서"

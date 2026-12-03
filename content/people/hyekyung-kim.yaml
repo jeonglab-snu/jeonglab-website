@@ -1,6 +1,8 @@
 name_ko: "김혜경"
 role: "alumni"
 alumni_role: "teacher"
+start: "2005"
+end: "2005"
 works:
   - title: "휴대용 부탄가스에 숨겨진 과학"
     type: "개인 연구 보고서"

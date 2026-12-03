@@ -227,3 +227,4 @@ a.card:hover { border-color: #b7d7cc; transform: translateY(-2px); }
 .alumni-table .tag { margin-bottom: 4px; white-space: nowrap; }
 .alumni-table td .count { white-space: nowrap; }
 .alumni-table td.mail { word-break: break-all; min-width: 140px; }
+.people-filters .search { margin-left: 0; }

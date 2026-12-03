@@ -45,7 +45,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content/publications content/people scripts/review/new-candidates.yaml scripts/review/graduation.md
+          git add content/publications content/people scripts/review
           if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
           git commit -m "Quarterly update: citations, new paper candidates, graduations ($(date -u +%F))"
           git push

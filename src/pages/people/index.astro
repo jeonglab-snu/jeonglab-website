@@ -41,6 +41,10 @@ function status(p: P) {
   if (d.outcome === 'completed') return { ko: `${base.ko} 수료`, en: `${base.en} (completed coursework)` };
   return { ko: base.ko, en: base.en.replace(/s$/, '') };
 }
+// 검색어: 이름(한/영, 별칭), 역할, 구분, 학위논문 제목, 이메일
+const roleText = (p: P) => [roleLabel[p.data.role], p.data.alumni_role && alumniGroups.find((g) => g.key === p.data.alumni_role)].filter(Boolean).map((r) => `${r!.ko} ${r!.en}`).join(' ');
+const searchOf = (p: P, extra = '') => [p.data.name_ko, p.data.name_en, ...p.data.aliases, roleText(p), extra, p.data.position_ko, p.data.position_en, ...p.data.interests_ko, ...p.data.interests_en,
+  ...p.data.degrees.flatMap((d) => [d.degree, d.date, d.thesis]), p.data.email].filter(Boolean).join(' ').toLowerCase();
 const period = (p: P) => {
   const a = p.data.start, b = p.data.end;
   return a || b ? `${ym(a) || ''}–${ym(b) || ''}` : '';
@@ -48,10 +52,15 @@ const period = (p: P) => {
 ---
 <Base title="People">
   <div class="page-head"><h1><T ko="구성원" en="People" /></h1></div>
+  <div class="filters people-filters">
+    <label class="search"><input type="search" id="people-search" placeholder="이름·역할·학위논문 검색 / Search" aria-label="Search people" /></label>
+    <span class="count" id="people-count" hidden></span>
+  </div>
+  <p class="count" id="people-empty" hidden><T ko="찾는 사람이 없습니다." en="No one matches." /></p>
 
-  <section class="section">
+  <section class="section" data-psection>
     <h2><T ko={roleLabel.professor.ko} en={roleLabel.professor.en} /></h2>
-    <a class="card person" href={url(`/people/${pi.id}`)} style="max-width:640px">
+    <a data-search={searchOf(pi)} class="card person" href={url(`/people/${pi.id}`)} style="max-width:640px">
       <div class="avatar">{pi.data.name_ko.slice(0, 1)}</div>
       <div>
         <h3><T ko={`${pi.data.name_ko} 교수`} en={`Prof. ${pi.data.name_en}`} /></h3>
@@ -62,20 +71,20 @@ const period = (p: P) => {
   </section>
 
   {groups.map((g) => byRole(g).length > 0 && (
-    <section class="section">
+    <section class="section" data-psection>
       <h2><T ko={roleLabel[g].ko} en={roleLabel[g].en} /></h2>
-      <div class="grid three">{byRole(g).map((p) => <PersonCard person={p} />)}</div>
+      <div class="grid three">{byRole(g).map((p) => <div data-search={searchOf(p)}><PersonCard person={p} /></div>)}</div>
     </section>
   ))}
 
-  <section class="section" id="alumni">
+  <section class="section" id="alumni" data-psection>
     <h2><T ko="동문" en="Alumni" /> <span class="count">({alumni.length})</span></h2>
     <p class="count"><T ko="연구실을 거쳐 간 모든 분입니다. 학위 취득은 S-Space(서울대 학술 저장소)의 학위논문으로 확인합니다." en="Everyone who has been part of the lab. Degrees are confirmed from theses in S-Space, the SNU repository." /></p>
     <nav class="alumni-nav">
       {alumniGroups.map((g) => <a href={`#alumni-${g.key}`}><T ko={g.ko} en={g.en} /> <span>{g.list.length}</span></a>)}
     </nav>
     {alumniGroups.map((g) => (
-      <div class="alumni-group" id={`alumni-${g.key}`}>
+      <div class="alumni-group" id={`alumni-${g.key}`} data-pgroup>
         <h3><T ko={g.ko} en={g.en} /> <span class="count">({g.list.length})</span></h3>
         <div class="table-wrap">
           <table class="alumni-table">
@@ -84,7 +93,7 @@ const period = (p: P) => {
               {g.list.map((p) => {
                 const s = status(p);
                 return (
-                  <tr>
+                  <tr data-search={searchOf(p, `동문 alumni ${s.ko} ${s.en}`)}>
                     <td><strong>{p.data.name_ko}</strong>{p.data.name_en && <><br /><span class="count">{p.data.name_en}</span></>}</td>
                     <td>
                       {s.ko && <span class="tag muted"><T ko={s.ko} en={s.en} /></span>}
@@ -102,4 +111,31 @@ const period = (p: P) => {
       </div>
     ))}
   </section>
+
+<script is:inline>
+  (() => {
+    const input = document.getElementById('people-search');
+    const count = document.getElementById('people-count');
+    const items = [...document.querySelectorAll('[data-search]')];
+    const nav = document.querySelector('.alumni-nav');
+    const apply = () => {
+      const q = input.value.trim().toLowerCase();
+      const words = q.split(/\s+/).filter(Boolean);
+      let n = 0;
+      for (const el of items) { const ok = words.every((w) => el.dataset.search.includes(w)); el.hidden = !ok; if (ok) n++; }
+      for (const g of document.querySelectorAll('[data-pgroup]')) g.hidden = !g.querySelector('[data-search]:not([hidden])');
+      for (const s of document.querySelectorAll('[data-psection]')) s.hidden = !s.querySelector('[data-search]:not([hidden])');
+      if (nav) nav.hidden = !!q;
+      count.hidden = !q;
+      document.getElementById('people-empty').hidden = !q || n > 0;
+      count.textContent = document.documentElement.dataset.lang === 'en' ? `${n} found` : `${n}명`;
+      const u = new URL(location.href);
+      q ? u.searchParams.set('q', q) : u.searchParams.delete('q');
+      history.replaceState(null, '', u);
+    };
+    input.value = new URLSearchParams(location.search).get('q') ?? '';
+    input.addEventListener('input', apply);
+    if (input.value) apply();
+  })();
+</script>
 </Base>

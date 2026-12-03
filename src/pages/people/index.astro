@@ -89,6 +89,7 @@ const period = (p: P) => {
         <h3><T ko={g.ko} en={g.en} /> <span class="count">({g.list.length})</span></h3>
         <div class="table-wrap">
           <table class="alumni-table">
+            <colgroup><col class="c-name" /><col class="c-status" /><col class="c-work" /><col class="c-mail" /></colgroup>
             <thead><tr><th><T ko="이름" en="Name" /></th><th><T ko="구분" en="Status" /></th><th><T ko="학위논문·연구" en="Thesis & work" /></th><th><T ko="연락처" en="Contact" /></th></tr></thead>
             <tbody>
               {g.list.map((p) => {
@@ -106,7 +107,7 @@ const period = (p: P) => {
                       {p.data.works.map((w) => <div>{w.url ? <a href={w.url}>{w.title}</a> : w.title}</div>)}
                       {['postdoc', 'visiting'].includes(p.data.alumni_role ?? '') && !p.data.works.length && <span class="count">N.A.</span>}
                     </td>
-                    <td class="mail">{p.data.email && <a href={`mailto:${p.data.email}`}>{p.data.email}</a>}</td>
+                    <td class="mail">{p.data.email ? <a href={`mailto:${p.data.email}`}>{p.data.email}</a> : <span class="count">N.A.</span>}</td>
                   </tr>
                 );
               })}

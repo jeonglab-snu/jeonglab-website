@@ -237,3 +237,10 @@ a.card:hover { border-color: #b7d7cc; transform: translateY(-2px); }
 .role-badge.research { background: var(--edu-soft); color: var(--edu); }
 .role-badge.other { background: var(--paper); color: var(--muted); border-color: var(--line); }
 .alumni-table .role-badge { margin-bottom: 4px; }
+
+/* 동문 표: 모든 하위 표의 열 너비를 같게 */
+.alumni-group .alumni-table { table-layout: fixed; min-width: 760px; }
+.alumni-table col.c-name { width: 150px; }
+.alumni-table col.c-status { width: 150px; }
+.alumni-table col.c-mail { width: 210px; }
+.alumni-table td { overflow-wrap: anywhere; }

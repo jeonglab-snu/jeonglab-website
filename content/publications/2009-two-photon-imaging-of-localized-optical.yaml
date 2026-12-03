@@ -5,7 +5,7 @@ biblio: "11(28), 5876"
 authors: "Kohei Imura, Young Chae Kim, Seongyong Kim, Dae Hong Jeong, Hiromi Okamoto"
 doi: "10.1039/b904013g"
 area: raman
-lab_authors: ["dae-hong-jeong"]
+lab_authors: ["dae-hong-jeong","sungyong-kim"]
 source: openalex
 citations: 11
 citations_source: openalex

@@ -44,7 +44,7 @@ function status(p: P) {
 // 검색어: 이름(한/영, 별칭), 역할, 구분, 학위논문 제목, 이메일
 const roleText = (p: P) => [roleLabel[p.data.role], p.data.alumni_role && alumniGroups.find((g) => g.key === p.data.alumni_role)].filter(Boolean).map((r) => `${r!.ko} ${r!.en}`).join(' ');
 const searchOf = (p: P, extra = '') => [p.data.name_ko, p.data.name_en, ...p.data.aliases, roleText(p), extra, p.data.position_ko, p.data.position_en, ...p.data.interests_ko, ...p.data.interests_en,
-  ...p.data.degrees.flatMap((d) => [d.degree, d.date, d.thesis]), p.data.email].filter(Boolean).join(' ').toLowerCase();
+  ...p.data.degrees.flatMap((d) => [d.degree, d.date, d.thesis]), ...p.data.works.flatMap((w) => [w.title, w.type]), p.data.email].filter(Boolean).join(' ').toLowerCase();
 const period = (p: P) => {
   const a = p.data.start, b = p.data.end;
   return a || b ? `${ym(a) || ''}–${ym(b) || ''}` : '';
@@ -79,7 +79,7 @@ const period = (p: P) => {
 
   <section class="section" id="alumni" data-psection>
     <h2><T ko="동문" en="Alumni" /> <span class="count">({alumni.length})</span></h2>
-    <p class="count"><T ko="연구실을 거쳐 간 모든 분입니다. 학위 취득은 S-Space(서울대 학술 저장소)의 학위논문으로 확인합니다." en="Everyone who has been part of the lab. Degrees are confirmed from theses in S-Space, the SNU repository." /></p>
+    <p class="count"><T ko="연구실을 거쳐 간 모든 분입니다. 학위논문은 S-Space와 서울대 도서관(dCollection)에서, 파견교사의 연구 자료는 과학교육연구소 DB에서 확인했습니다." en="Everyone who has been part of the lab. Theses are from S-Space and the SNU library; seconded teachers' work is from the Science Education Research Center DB." /></p>
     <nav class="alumni-nav">
       {alumniGroups.map((g) => <a href={`#alumni-${g.key}`}><T ko={g.ko} en={g.en} /> <span>{g.list.length}</span></a>)}
     </nav>
@@ -88,7 +88,7 @@ const period = (p: P) => {
         <h3><T ko={g.ko} en={g.en} /> <span class="count">({g.list.length})</span></h3>
         <div class="table-wrap">
           <table class="alumni-table">
-            <thead><tr><th><T ko="이름" en="Name" /></th><th><T ko="구분" en="Status" /></th><th><T ko="학위논문" en="Thesis" /></th><th><T ko="연락처" en="Contact" /></th></tr></thead>
+            <thead><tr><th><T ko="이름" en="Name" /></th><th><T ko="구분" en="Status" /></th><th><T ko="학위논문·연구" en="Thesis & work" /></th><th><T ko="연락처" en="Contact" /></th></tr></thead>
             <tbody>
               {g.list.map((p) => {
                 const s = status(p);
@@ -100,7 +100,10 @@ const period = (p: P) => {
                       {p.data.degrees.map((d) => <div class="count">{d.degree} {ym(d.date)}</div>)}
                       {!p.data.degrees.length && period(p) && <div class="count">{period(p)}</div>}
                     </td>
-                    <td>{p.data.degrees.filter((d) => d.thesis).map((d) => <div>{d.url ? <a href={d.url}>{d.thesis}</a> : d.thesis}</div>)}</td>
+                    <td>
+                      {p.data.degrees.filter((d) => d.thesis).map((d) => <div>{d.url ? <a href={d.url}>{d.thesis}</a> : d.thesis}</div>)}
+                      {p.data.works.map((w) => <div>{w.url ? <a href={w.url}>{w.title}</a> : w.title}{w.type && <span class="count"> · {w.type}</span>}</div>)}
+                    </td>
                     <td class="mail">{p.data.email && <a href={`mailto:${p.data.email}`}>{p.data.email}</a>}</td>
                   </tr>
                 );

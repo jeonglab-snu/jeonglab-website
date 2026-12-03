@@ -1,3 +1,10 @@
 name_ko: "김혜경"
 role: "alumni"
 alumni_role: "teacher"
+works:
+  - title: "휴대용 부탄가스에 숨겨진 과학"
+    type: "개인 연구 보고서"
+    url: "https://serc.snu.ac.kr/wp-content/uploads/sites/80/2022/b/%EA%B9%80%ED%98%9C%EA%B2%BD_%EA%B0%9C%EC%9D%B8%EC%97%B0%EA%B5%AC%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf"
+  - title: "열의 이동"
+    type: "교수·학습 자료"
+    url: "https://serc.snu.ac.kr/wp-content/uploads/sites/80/2022/b/%EA%B9%80%ED%98%9C%EA%B2%BD_%EA%B5%90%EC%88%98%ED%95%99%EC%8A%B5%EC%9E%90%EB%A3%8C.pdf"

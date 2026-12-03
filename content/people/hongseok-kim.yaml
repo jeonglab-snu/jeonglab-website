@@ -1,3 +1,10 @@
 name_ko: "김홍석"
 role: "alumni"
 alumni_role: "teacher"
+works:
+  - title: "콜로이드의 성질"
+    type: "개인 연구 보고서"
+    url: "https://serc.snu.ac.kr/wp-content/uploads/sites/80/2022/b/%EA%B0%9C%EC%9D%B8%EC%97%B0%EA%B5%AC%EB%B3%B4%EA%B3%A0%EC%84%9C_%EA%B9%80%ED%99%8D%EC%84%9D.pdf"
+  - title: "콜로이드 용액의 성질"
+    type: "교수·학습 자료"
+    url: "https://serc.snu.ac.kr/wp-content/uploads/sites/80/2022/b/%EA%B9%80%ED%99%8D%EC%84%9D_%EA%B5%90%EC%88%98%ED%95%99%EC%8A%B5%EC%9E%90%EB%A3%8C.pdf"

@@ -37,6 +37,8 @@ const people = defineCollection({
       thesis: z.string().optional(),
       url: z.string().url().optional(), // S-Space 학위논문 주소
     })).default([]),
+    // 학위논문 외의 연구 결과물 (예: 파견교사의 개인 연구 보고서, 교수·학습 자료)
+    works: z.array(z.object({ title: z.string(), type: z.string().optional(), url: z.string().url().optional() })).default([]),
     career: z.array(z.object({ period: z.string(), title: z.string() })).default([]),
     now: z.string().optional(),
     order: z.number().default(99),

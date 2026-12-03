@@ -21,9 +21,16 @@ jobs:
           cache: npm
       - run: npm ci
       - name: 피인용 수 갱신 (OpenAlex)
+        id: cites
+        continue-on-error: true
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: node scripts/update-citations.mjs
       - name: 신규 논문 후보 찾기 (OpenAlex)
         id: find
+        continue-on-error: true
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: node scripts/find-new-papers.mjs
       - name: 학위 취득 확인 (S-Space)
         id: grad
@@ -43,7 +50,7 @@ jobs:
           git commit -m "Quarterly update: citations, new paper candidates, graduations ($(date -u +%F))"
           git push
       - name: 신규 후보 알림 이슈
-        if: steps.find.outputs.count != '0'
+        if: steps.find.outcome == 'success' && steps.find.outputs.count != '0'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -66,3 +73,10 @@ jobs:
           else
             gh issue create --title "졸업 ${{ steps.grad.outputs.grads }}건 반영 ($(date -u +%F))" --body-file scripts/review/graduation.md
           fi
+      - name: OpenAlex 실패 알림 이슈
+        if: steps.cites.outcome == 'failure' || steps.find.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "OpenAlex 조회 실패 ($(date -u +%F))" \
+            --body "피인용 수 갱신 또는 신규 논문 찾기가 OpenAlex 오류로 실패했습니다(Actions 로그 참고). OpenAlex는 2026년부터 API 키가 필요합니다. openalex.org 에서 무료 키를 받아 저장소 Settings → Secrets and variables → Actions 에 OPENALEX_API_KEY 로 넣어 주세요. 학위 취득 확인 등 다른 단계는 그대로 진행했습니다."

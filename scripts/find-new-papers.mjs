@@ -10,6 +10,7 @@ const root = process.cwd();
 const out = path.join(root, 'scripts/review/new-candidates.yaml');
 const excludedFile = path.join(root, 'scripts/review/openalex-candidates.yaml');
 
+import { openalex } from './lib/openalex.mjs';
 import { loadPubs, loadPeople, matchLab, dupKeys, norm } from './lib/pubs.mjs';
 
 // 이미 있는 논문과 제외 목록: DOI, 제목, 연도·권·시작 쪽 중 하나라도 같으면 건너뜁니다.
@@ -25,9 +26,7 @@ const works = [];
 for (let page = 1; page < 20; page++) {
   const u = `https://api.openalex.org/works?filter=authorships.author.id:${AUTHOR},type:article|review&per-page=100&page=${page}` +
     '&select=doi,title,publication_year,primary_location,authorships,biblio,cited_by_count';
-  const res = await fetch(u);
-  if (!res.ok) throw new Error(`OpenAlex ${res.status}`);
-  const { results } = await res.json();
+  const { results } = await openalex(u);
   works.push(...results);
   if (results.length < 100) break;
 }

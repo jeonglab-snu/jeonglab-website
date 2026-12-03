@@ -69,6 +69,8 @@ npm run build    # dist/ 에 사이트 생성
 
 국내 논문: DOI가 있는 국내 학술지(현장과학교육, 한국과학교육학회지, 대한화학회지 등)는 OpenAlex로 1·2단계에서 함께 처리됩니다. DOI가 없는 KCI 전용 논문과 KCI 피인용 수는 4단계의 Claude 예약 작업이 KCI 사이트를 직접 확인합니다. (KCI 상세검색에서 저자 `AU:정대홍`, 최신순. 송대빈·임기현 공저의 농업기계 논문, 식품영양 논문은 동명이인입니다.)
 
+OpenAlex는 2026년부터 API 키가 있어야 넉넉히 쓸 수 있습니다. openalex.org 에서 무료 키를 받아 저장소 Settings → Secrets and variables → Actions 에 `OPENALEX_API_KEY`로 넣어 두세요. 키가 없거나 OpenAlex가 실패해도 다른 단계는 계속 진행하고 이슈로 알립니다.
+
 Actions 탭에서 `Quarterly paper update`를 골라 **Run workflow**를 누르면 언제든 바로 실행할 수 있습니다.
 
 ## 논문 목록 규칙 (자동 검사)

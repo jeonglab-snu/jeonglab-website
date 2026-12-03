@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import yaml from 'js-yaml';
+import { openalex } from './lib/openalex.mjs';
 
 const dir = path.join(process.cwd(), 'content/publications');
 const today = new Date().toISOString().slice(0, 10);
@@ -17,9 +18,7 @@ const counts = new Map();
 for (let i = 0; i < items.length; i += 50) {
   const dois = items.slice(i, i + 50).map((x) => x.data.doi.toLowerCase());
   const u = `https://api.openalex.org/works?per-page=50&select=doi,cited_by_count&filter=doi:${dois.map(encodeURIComponent).join('|')}`;
-  const res = await fetch(u);
-  if (!res.ok) throw new Error(`OpenAlex ${res.status}`);
-  for (const w of (await res.json()).results) counts.set(w.doi.replace('https://doi.org/', '').toLowerCase(), w.cited_by_count);
+  for (const w of (await openalex(u)).results) counts.set(w.doi.replace('https://doi.org/', '').toLowerCase(), w.cited_by_count);
 }
 
 let changed = 0;

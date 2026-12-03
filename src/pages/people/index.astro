@@ -8,10 +8,43 @@ import { roleLabel, ym } from '../../lib/data';
 
 const people = await getCollection('people');
 const pi = people.find((p) => p.data.role === 'professor')!;
-const groups = ['postdoc', 'phd', 'ms', 'staff', 'undergrad'] as const;
+const groups = ['postdoc', 'phd', 'ms', 'visiting', 'teacher', 'intern', 'staff', 'undergrad'] as const;
 const byRole = (role: string) => people.filter((p) => p.data.role === role).sort((a, b) => a.data.order - b.data.order || (a.data.start ?? '').localeCompare(b.data.start ?? ''));
-const lastDegree = (p: (typeof people)[number]) => p.data.degrees.at(-1)?.date ?? '0000';
-const alumni = people.filter((p) => p.data.role === 'alumni').sort((a, b) => lastDegree(b).localeCompare(lastDegree(a)));
+
+// 동문(Alumni): 연구실에 있을 때의 역할(alumni_role)별로 나눕니다.
+type P = (typeof people)[number];
+const alumni = people.filter((p) => p.data.role === 'alumni');
+const endOf = (p: P) => p.data.end ?? p.data.degrees.at(-1)?.date ?? '0000';
+const alumniGroups = [
+  { key: 'phd', ko: '박사', en: 'Ph.D.' },
+  { key: 'ms', ko: '석사', en: 'M.S.' },
+  { key: 'postdoc', ko: '박사후연구원', en: 'Postdoctoral researchers' },
+  { key: 'visiting', ko: '방문연구원', en: 'Visiting researchers' },
+  { key: 'teacher', ko: '파견교사', en: 'Seconded teachers' },
+  { key: 'intern', ko: '인턴', en: 'Interns' },
+  { key: 'staff', ko: '연구원', en: 'Staff' },
+  { key: 'undergrad', ko: '학부연구생', en: 'Undergraduate researchers' },
+  { key: 'other', ko: '기타', en: 'Other' },
+].map((g) => ({ ...g, list: alumni.filter((p) => (p.data.alumni_role ?? 'other') === g.key).sort((a, b) => endOf(b).localeCompare(endOf(a))) }))
+  .filter((g) => g.list.length);
+
+// 구분 표시: 졸업한 학위, 수료, 또는 있을 때의 역할.
+const degreeName = (k: string) => (/^ph|박사|doctor/i.test(k) ? { ko: '박사', en: 'Ph.D.' } : { ko: '석사', en: 'M.S.' });
+function status(p: P) {
+  const d = p.data;
+  const r = d.alumni_role ?? 'other';
+  if (d.outcome === 'graduated' && d.degrees.length) {
+    const ds = d.degrees.map((g) => degreeName(g.degree));
+    return { ko: ds.map((x) => x.ko).join('·') + ' 졸업', en: ds.map((x) => x.en).join(', ') };
+  }
+  const base = r === 'other' ? { ko: '', en: '' } : r === 'phd' ? { ko: '박사과정', en: 'Ph.D. student' } : r === 'ms' ? { ko: '석사과정', en: 'M.S. student' } : roleLabel[r];
+  if (d.outcome === 'completed') return { ko: `${base.ko} 수료`, en: `${base.en} (completed coursework)` };
+  return { ko: base.ko, en: base.en.replace(/s$/, '') };
+}
+const period = (p: P) => {
+  const a = p.data.start, b = p.data.end;
+  return a || b ? `${ym(a) || ''}–${ym(b) || ''}` : '';
+};
 ---
 <Base title="People">
   <div class="page-head"><h1><T ko="구성원" en="People" /></h1></div>
@@ -35,22 +68,38 @@ const alumni = people.filter((p) => p.data.role === 'alumni').sort((a, b) => las
     </section>
   ))}
 
-  <section class="section">
-    <h2><T ko="졸업생" en="Alumni" /> <span class="count">({alumni.length})</span></h2>
-    <div class="table-wrap">
-      <table class="alumni-table">
-        <thead><tr><th><T ko="이름" en="Name" /></th><th><T ko="학위" en="Degree" /></th><th><T ko="학위논문" en="Thesis" /></th><th><T ko="연락처" en="Contact" /></th></tr></thead>
-        <tbody>
-          {alumni.map((p) => (
-            <tr>
-              <td><strong>{p.data.name_ko}</strong>{p.data.name_en && <><br /><span class="count">{p.data.name_en}</span></>}</td>
-              <td>{p.data.degrees.map((d) => <div>{d.degree} {ym(d.date)}</div>)}</td>
-              <td>{p.data.degrees.filter((d) => d.thesis).map((d) => <div>{d.thesis}</div>)}</td>
-              <td>{p.data.email && <a href={`mailto:${p.data.email}`}>{p.data.email}</a>}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
+  <section class="section" id="alumni">
+    <h2><T ko="동문" en="Alumni" /> <span class="count">({alumni.length})</span></h2>
+    <p class="count"><T ko="연구실을 거쳐 간 모든 분입니다. 학위 취득은 S-Space(서울대 학술 저장소)의 학위논문으로 확인합니다." en="Everyone who has been part of the lab. Degrees are confirmed from theses in S-Space, the SNU repository." /></p>
+    <nav class="alumni-nav">
+      {alumniGroups.map((g) => <a href={`#alumni-${g.key}`}><T ko={g.ko} en={g.en} /> <span>{g.list.length}</span></a>)}
+    </nav>
+    {alumniGroups.map((g) => (
+      <div class="alumni-group" id={`alumni-${g.key}`}>
+        <h3><T ko={g.ko} en={g.en} /> <span class="count">({g.list.length})</span></h3>
+        <div class="table-wrap">
+          <table class="alumni-table">
+            <thead><tr><th><T ko="이름" en="Name" /></th><th><T ko="구분" en="Status" /></th><th><T ko="학위논문" en="Thesis" /></th><th><T ko="연락처" en="Contact" /></th></tr></thead>
+            <tbody>
+              {g.list.map((p) => {
+                const s = status(p);
+                return (
+                  <tr>
+                    <td><strong>{p.data.name_ko}</strong>{p.data.name_en && <><br /><span class="count">{p.data.name_en}</span></>}</td>
+                    <td>
+                      {s.ko && <span class="tag muted"><T ko={s.ko} en={s.en} /></span>}
+                      {p.data.degrees.map((d) => <div class="count">{d.degree} {ym(d.date)}</div>)}
+                      {!p.data.degrees.length && period(p) && <div class="count">{period(p)}</div>}
+                    </td>
+                    <td>{p.data.degrees.filter((d) => d.thesis).map((d) => <div>{d.url ? <a href={d.url}>{d.thesis}</a> : d.thesis}</div>)}</td>
+                    <td class="mail">{p.data.email && <a href={`mailto:${p.data.email}`}>{p.data.email}</a>}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    ))}
   </section>
 </Base>

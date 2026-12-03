@@ -1,8 +1,13 @@
 name_ko: "박현주"
 name_en: "Hyun Ju Park"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2011-02"
 email: "81vivianna@hanmail.net"
 degrees:
   - degree: "M.S."
     date: "2011-02"
     institution: "Seoul National University"
+    thesis: "수업에 대한 멘토링이 초임 화학교사의 교수실행에 미치는 영향"
+    url: "https://s-space.snu.ac.kr/handle/10371/73851"

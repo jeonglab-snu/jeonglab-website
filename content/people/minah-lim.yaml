@@ -1,8 +1,13 @@
-name_ko: "임미나"
+name_ko: "임민아"
 name_en: "Minah Lim"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2015-02"
 email: "coolprim@snu.ac.kr"
 degrees:
   - degree: "M.S."
     date: "2015-02"
     institution: "Seoul National University"
+    thesis: "예상하지 못한 현상을 활용한 문제해결형 탐구 프로그램 -물과 에탄올 혼합시 발생하는 현상을 이용한 사례 연구-"
+    url: "https://s-space.snu.ac.kr/handle/10371/128037"

@@ -1,12 +1,22 @@
 name_ko: "정신영"
 name_en: "Sinyoung Jeong"
-aliases: ["Shinyoung Jeong", "Sin Young Jeong", "Sin-Young Jeong"]
-role: alumni
+aliases:
+  - "Shinyoung Jeong"
+  - "Sin Young Jeong"
+  - "Sin-Young Jeong"
+role: "alumni"
+alumni_role: "phd"
+outcome: "graduated"
+end: "2016-08"
 email: "jsy1482@snu.ac.kr"
 degrees:
   - degree: "M.S."
     date: "2012-08"
     institution: "Seoul National University"
+    thesis: "Real-time Fluorescence-Raman (Dual Modal) Endomicroscopic Imaging System for Multiplexed Diagnosis"
+    url: "https://s-space.snu.ac.kr/handle/10371/128113"
   - degree: "Ph.D."
     date: "2016-08"
     institution: "Seoul National University"
+    thesis: "Fluorescence-Raman Endoscopic System for In Vivo Multiplexed Molecular Diagnostics"
+    url: "https://s-space.snu.ac.kr/handle/10371/129663"

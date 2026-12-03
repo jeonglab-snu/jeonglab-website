@@ -1,6 +1,9 @@
 name_ko: "김경훈"
 name_en: "Kyung-Hun Kim"
-role: alumni
+role: "alumni"
+alumni_role: "phd"
+outcome: "graduated"
+end: "2024-02"
 email: "rudgns91@snu.ac.kr"
 email_alt: "star000013@naver.com"
 degrees:
@@ -8,3 +11,4 @@ degrees:
     date: "2024-02"
     institution: "Seoul National University"
     thesis: "Study of SERS Library of Natural Dyes in Heritage Using Chelation Bond-Assisted AuNP-on-AuNF Substrates"
+    url: "https://s-space.snu.ac.kr/handle/10371/210284"

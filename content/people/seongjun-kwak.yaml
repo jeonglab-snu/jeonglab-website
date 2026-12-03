@@ -1,7 +1,9 @@
 name_ko: "곽성준"
 name_en: "Seongjun Kwak"
-role: phd
+aliases:
+  - "Sungjun Kwak"
+  - "Sung Jun Kwak"
+role: "phd"
 start: "2020-09"
 email: "iwen39@snu.ac.kr"
-aliases: ["Sungjun Kwak", "Sung Jun Kwak"]
 order: 1

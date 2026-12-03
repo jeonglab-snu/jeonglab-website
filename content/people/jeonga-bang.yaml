@@ -1,7 +1,12 @@
 name_ko: "방정아"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2006"
 email: "todaysun@naver.com"
 degrees:
   - degree: "M.S."
     date: "2006"
     institution: "Seoul National University"
+    thesis: "개방적 가설검증 학습모형을 적용한 과학 탐구학습의 효과 : 화학Ⅰ`금속과 그 이용` 단원을 중심으로"
+    url: "https://s-space.snu.ac.kr/handle/10371/28286"

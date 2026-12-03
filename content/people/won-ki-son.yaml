@@ -1,6 +1,9 @@
 name_ko: "손원기"
 name_en: "Won Ki Son"
-role: alumni
+role: "alumni"
+alumni_role: "phd"
+outcome: "graduated"
+end: "2024-02"
 email: "sownz24@snu.ac.kr"
 email_alt: "sownz@naver.com"
 degrees:
@@ -8,3 +11,4 @@ degrees:
     date: "2024-02"
     institution: "Seoul National University"
     thesis: "In vivo Detection of Signaling Molecules with SERS Nanosensor for Plant Endogenous Status Monitoring"
+    url: "https://s-space.snu.ac.kr/handle/10371/210024"

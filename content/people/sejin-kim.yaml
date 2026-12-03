@@ -1,9 +1,12 @@
 name_ko: "김세진"
 name_en: "Sejin Kim"
-role: phd
+role: "phd"
 start: "2026-02"
 email: "sejini09@snu.ac.kr"
 degrees:
   - degree: "M.S."
     date: "2026-02"
+    institution: "Seoul National University"
+    thesis: "Overcoming Challenges in Trace Natural Dye Analysis through Metal Coordination Affinity-Driven SERS Detection"
+    url: "https://s-space.snu.ac.kr/handle/10371/233359"
 order: 3

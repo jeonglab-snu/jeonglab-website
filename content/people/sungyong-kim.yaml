@@ -1,5 +1,8 @@
 name_ko: "김성용"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2009-05"
 email: "jackie82@snu.ac.kr"
 degrees:
   - degree: "M.S."

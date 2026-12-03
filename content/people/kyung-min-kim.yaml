@@ -1,8 +1,13 @@
 name_ko: "김경민"
 name_en: "Kyung Min Kim"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2006"
 email: "min0506@snu.ac.kr"
 degrees:
   - degree: "M.S."
     date: "2006"
     institution: "Seoul National University"
+    thesis: "Enhancing SERS of molecules absorbed on metal surface by spreading silver nanowires"
+    url: "https://s-space.snu.ac.kr/handle/10371/28281"

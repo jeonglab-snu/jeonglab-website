@@ -1,9 +1,13 @@
 name_ko: "신민경"
 name_en: "Minkyung Shin"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2023-02"
 email: "lochve77@snu.ac.kr"
 degrees:
   - degree: "M.S."
     date: "2023-02"
     institution: "Seoul National University"
     thesis: "Enhancement of signal-to-noise ratio in fiber-optics based surface enhanced Raman scattering detection through fiber-optics tip-shape modification"
+    url: "https://s-space.snu.ac.kr/handle/10371/193759"

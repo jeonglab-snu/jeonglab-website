@@ -1,8 +1,13 @@
 name_ko: "고은별"
 name_en: "Eunbyeol Ko"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2016-08"
 email: "kounbyol@snu.ac.kr"
 degrees:
   - degree: "M.S."
     date: "2016-08"
     institution: "Seoul National University"
+    thesis: "Optically Tunable Bumpy Silver Nanoshells with Size-varied Silica cores: Synthesis and their Surface Enhanced Raman Scattering Characteristics"
+    url: "https://s-space.snu.ac.kr/handle/10371/128086"

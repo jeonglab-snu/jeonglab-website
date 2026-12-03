@@ -25,8 +25,11 @@ export const roleLabel: Record<string, { ko: string; en: string }> = {
   phd: { ko: '박사과정', en: 'Ph.D. students' },
   ms: { ko: '석사과정', en: 'M.S. students' },
   staff: { ko: '연구원', en: 'Staff' },
+  visiting: { ko: '방문연구원', en: 'Visiting researchers' },
+  teacher: { ko: '파견교사', en: 'Seconded teachers' },
+  intern: { ko: '인턴', en: 'Interns' },
   undergrad: { ko: '학부연구생', en: 'Undergraduate researchers' },
-  alumni: { ko: '졸업생', en: 'Alumni' },
+  alumni: { ko: '동문', en: 'Alumni' },
 };
 
 export const ym = (s?: string) => (s ? s.replace('-', '.') : '');

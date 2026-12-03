@@ -1,8 +1,13 @@
 name_ko: "우현승"
 name_en: "Hyunseung Woo"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2014-02"
 email: "woo_chem@naver.com"
 degrees:
   - degree: "M.S."
     date: "2014-02"
     institution: "Seoul National University"
+    thesis: "교실수업에 활용 가능한 증기압 측정방법 연구와 이를 이용한 탐구기반 수업모듈"
+    url: "https://s-space.snu.ac.kr/handle/10371/128123"

@@ -1,6 +1,9 @@
 name_ko: "차명근"
 name_en: "Myeong Geun Cha"
-role: alumni
+role: "alumni"
+alumni_role: "phd"
+outcome: "graduated"
+end: "2019-02"
 email: "cha6614@snu.ac.kr"
 degrees:
   - degree: "Ph.D."

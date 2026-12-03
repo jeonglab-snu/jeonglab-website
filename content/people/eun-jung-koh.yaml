@@ -1,8 +1,13 @@
 name_ko: "고은정"
 name_en: "Eun Jung Koh"
-role: alumni
+role: "alumni"
+alumni_role: "phd"
+outcome: "graduated"
+end: "2022-02"
 email: "ej0620@daum.net"
 degrees:
   - degree: "Ph.D."
     date: "2022-02"
     institution: "Seoul National University"
+    thesis: "중학교 물질의 입자성 영역에서 모델링 Learning Progression에 기반한 교수-학습 전략 연구"
+    url: "https://s-space.snu.ac.kr/handle/10371/183532"

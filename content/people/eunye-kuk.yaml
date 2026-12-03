@@ -1,6 +1,9 @@
 name_ko: "국은예"
 name_en: "Eunye Kuk"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2006"
 email: "kukpak@hanmail.net"
 degrees:
   - degree: "M.S."

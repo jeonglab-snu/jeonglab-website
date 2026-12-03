@@ -1,6 +1,9 @@
 name_ko: "노로 에르덴"
 name_en: "Norov Erdene"
-role: alumni
+role: "alumni"
+alumni_role: "phd"
+outcome: "graduated"
+end: "2017-02"
 email: "n_erdene@snu.ac.kr"
 degrees:
   - degree: "Ph.D."

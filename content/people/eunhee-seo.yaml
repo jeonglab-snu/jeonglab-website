@@ -1,6 +1,9 @@
 name_ko: "서은희"
 name_en: "Eunhee Seo"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2026-02"
 email: "hihello@snu.ac.kr"
 degrees:
   - degree: "M.S."

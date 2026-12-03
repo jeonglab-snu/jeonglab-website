@@ -1,8 +1,13 @@
 name_ko: "최취임"
 name_en: "Chui Im Choi"
-role: alumni
+role: "alumni"
+alumni_role: "phd"
+outcome: "graduated"
+end: "2008-08"
 email: "chichi12@snu.ac.kr"
 degrees:
   - degree: "Ph.D."
     date: "2008-08"
     institution: "Seoul National University"
+    thesis: "과학 창의적 문제해결력 평가문항의 모델 개발 : 과학영재 선발문항과 학생반응 분석을 통해서"
+    url: "https://s-space.snu.ac.kr/handle/10371/28306"

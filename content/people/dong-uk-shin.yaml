@@ -1,7 +1,12 @@
 name_ko: "신동욱"
 name_en: "Dong Uk Shin"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2021-02"
 degrees:
   - degree: "M.S."
     date: "2021-02"
     institution: "Seoul National University"
+    thesis: "Real-time SERS Detection of Wound-induced Signals in Plants with PDDA-functionalized Bumpy Silver Nanoshells"
+    url: "https://s-space.snu.ac.kr/handle/10371/176622"

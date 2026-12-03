@@ -1,7 +1,12 @@
 name_ko: "김영채"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2012-08"
 email: "bluebells@nate.com"
 degrees:
   - degree: "M.S."
     date: "2012-08"
     institution: "Seoul National University"
+    thesis: "HCl(g)과 NH3(g)를 이용한 기체 확산 속도에 관한 실험의 분석 및 개선 연구(고등학교 화학 Ⅱ 단원에서)"
+    url: "https://s-space.snu.ac.kr/handle/10371/128117"

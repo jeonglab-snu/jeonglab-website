@@ -1,7 +1,12 @@
 name_ko: "채진주"
 name_en: "Jinjoo Chae"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2012-08"
 degrees:
   - degree: "M.S."
     date: "2012-08"
     institution: "Seoul National University"
+    thesis: "Homogeneity Characterization of Nanoprobe (SERS Dot) in Shape and Enhancement Factor for Biological Application"
+    url: "https://s-space.snu.ac.kr/handle/10371/128114"

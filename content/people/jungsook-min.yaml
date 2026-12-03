@@ -1,7 +1,12 @@
 name_ko: "민정숙"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2009-02"
 email: "ggomari@snu.ac.kr"
 degrees:
   - degree: "M.S."
     date: "2009-02"
     institution: "Seoul National University"
+    thesis: "중등학교 과학과 불꽃 반응 실험 및 샤를의 법칙 실험에 대한 분석과 개선방안 연구"
+    url: "https://s-space.snu.ac.kr/handle/10371/29137"

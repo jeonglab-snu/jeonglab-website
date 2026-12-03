@@ -1,8 +1,13 @@
 name_ko: "한지윤"
 name_en: "Ji Yun Han"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2009-02"
 email: "jystu06@snu.ac.kr"
 degrees:
   - degree: "M.S."
     date: "2009-02"
     institution: "Seoul National University"
+    thesis: "Fabrication of silver cube grown directly on the glass surface and its application for SERS substrate"
+    url: "https://s-space.snu.ac.kr/handle/10371/29136"

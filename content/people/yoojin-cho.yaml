@@ -1,7 +1,12 @@
 name_ko: "조유진"
 name_en: "Yoojin Cho"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2018-08"
 degrees:
   - degree: "M.S."
     date: "2018-08"
     institution: "Seoul National University"
+    thesis: "Development and Validation of Prostate Specific Antigen Immunoassay Platform based on Surface Enhanced Raman Spectroscopic Nanoprobe"
+    url: "https://s-space.snu.ac.kr/handle/10371/143759"

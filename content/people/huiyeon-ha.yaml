@@ -1,6 +1,9 @@
 name_ko: "하희연"
 name_en: "Huiyeon Ha"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2025-02"
 email: "huiyeonha@snu.ac.kr"
 email_alt: "huiyeonha@gmail.com"
 degrees:
@@ -8,3 +11,4 @@ degrees:
     date: "2025-02"
     institution: "Seoul National University"
     thesis: "입자거동에 대한 과정적 관점에서의 교과서 설명 및 예비교사 사고 유형 분석"
+    url: "https://s-space.snu.ac.kr/handle/10371/222163"

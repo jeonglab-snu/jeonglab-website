@@ -1,8 +1,13 @@
 name_ko: "백종호"
 name_en: "Jongho Baek"
-role: alumni
+role: "alumni"
+alumni_role: "phd"
+outcome: "graduated"
+end: "2014-08"
 email: "mondeng@hotmail.com"
 degrees:
   - degree: "Ph.D."
     date: "2014-08"
     institution: "Seoul National University"
+    thesis: "비구조화된 실질적 문제 해결 중심의 과학탐구에서 논변기반 문제 해결 과정의 이해"
+    url: "https://s-space.snu.ac.kr/handle/10371/129648"

@@ -1,6 +1,9 @@
 name_ko: "이성균"
 name_en: "Sung Gun Lee"
-role: alumni
+role: "alumni"
+alumni_role: "phd"
+outcome: "graduated"
+end: "2025-02"
 email: "hw97453@snu.ac.kr"
 email_alt: "hw97453@gmail.com"
 degrees:
@@ -8,7 +11,9 @@ degrees:
     date: "2017-02"
     institution: "Seoul National University"
     thesis: "Fluorescence-raman nanoprobes synthesis for fluorescence-raman endoscopic system and its application on colorectal cancer model"
+    url: "https://s-space.snu.ac.kr/handle/10371/137716"
   - degree: "Ph.D."
     date: "2025-02"
     institution: "Seoul National University"
     thesis: "Chiral-Induced Surface-Enhanced Raman Optical Activity on Gold-nanoparticle on Gold-nanofilm Surface"
+    url: "https://s-space.snu.ac.kr/handle/10371/220458"

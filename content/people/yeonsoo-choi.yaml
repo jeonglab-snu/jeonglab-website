@@ -1,8 +1,13 @@
 name_ko: "최연수"
 name_en: "Yeonsoo Choi"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2014-02"
 email: "yschoi47@snu.ac.kr"
 degrees:
   - degree: "M.S."
     date: "2014-02"
     institution: "Seoul National University"
+    thesis: "NH3(g)와 HCl(g)의 분자 확산 실험에서 간편성, 안전성, 재현성을 고려한 실험방법 연구"
+    url: "https://s-space.snu.ac.kr/handle/10371/128125"

@@ -1,7 +1,12 @@
 name_ko: "박현미"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2008-02"
 email: "phm81@snu.ac.kr"
 degrees:
   - degree: "M.S."
     date: "2008-02"
     institution: "Seoul National University"
+    thesis: "Preparation of gold-nanoprobe to detect protein interaction and its characterization using Raman and light scattering detection"
+    url: "https://s-space.snu.ac.kr/handle/10371/29157"

@@ -1,6 +1,9 @@
 name_ko: "김민경"
 name_en: "Mingyeong Kim"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2024-02"
 email: "wnkqmf1@snu.ac.kr"
 email_alt: "alsrud806@naver.com"
 degrees:
@@ -8,3 +11,4 @@ degrees:
     date: "2024-02"
     institution: "Seoul National University"
     thesis: "SERS Detection of Benzenediol Neurotransmitter Compound using Metal-Chelated Ag Nanoshell"
+    url: "https://s-space.snu.ac.kr/handle/10371/210233"

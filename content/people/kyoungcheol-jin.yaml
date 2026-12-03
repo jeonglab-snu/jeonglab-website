@@ -1,8 +1,13 @@
 name_ko: "진경철"
 name_en: "Kyoungcheol Jin"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2011-08"
 email: "not2but1@naver.com"
 degrees:
   - degree: "M.S."
     date: "2011-08"
     institution: "Seoul National University"
+    thesis: "Analysis of spectral change of Ag nanoparticle dispersion with time"
+    url: "https://s-space.snu.ac.kr/handle/10371/157132"

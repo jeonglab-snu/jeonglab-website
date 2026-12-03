@@ -12,10 +12,15 @@ const people = defineCollection({
     name_ko: z.string(),
     name_en: z.string().optional(),
     aliases: z.array(z.string()).default([]),
-    role: z.enum(['professor', 'postdoc', 'phd', 'ms', 'staff', 'undergrad', 'alumni']),
+    // 현재 역할. 연구실을 떠난 사람은 alumni 로 두고, 있을 때의 역할은 alumni_role 에 적습니다.
+    role: z.enum(['professor', 'postdoc', 'phd', 'ms', 'visiting', 'teacher', 'intern', 'staff', 'undergrad', 'alumni']),
+    alumni_role: z.enum(['phd', 'ms', 'postdoc', 'visiting', 'teacher', 'intern', 'staff', 'undergrad', 'other']).optional(),
+    // graduated: 학위 취득(S-Space 학위논문 확인), completed: 수료, left: 학위 없이 떠남
+    outcome: z.enum(['graduated', 'completed', 'left']).optional(),
     position_ko: z.string().optional(),
     position_en: z.string().optional(),
     start: yearMonth.optional(),
+    end: yearMonth.optional(),
     email: z.string().email().optional(),
     email_alt: z.string().email().optional(),
     phone_office: z.string().optional(),
@@ -30,6 +35,7 @@ const people = defineCollection({
       date: yearMonth,
       institution: z.string().optional(),
       thesis: z.string().optional(),
+      url: z.string().url().optional(), // S-Space 학위논문 주소
     })).default([]),
     career: z.array(z.object({ period: z.string(), title: z.string() })).default([]),
     now: z.string().optional(),

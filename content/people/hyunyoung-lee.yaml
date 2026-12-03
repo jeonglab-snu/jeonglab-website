@@ -1,8 +1,13 @@
 name_ko: "이현영"
 name_en: "Hyunyoung Lee"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2015-02"
 email: "lhy532@snu.ac.kr"
 degrees:
   - degree: "M.S."
     date: "2015-02"
     institution: "Seoul National University"
+    thesis: "중학교 1학년 '분자 운동과 상태 변화' 단원에 대한 학교중심 교육과정 설계 연구 -수준별 학습이 가능한 디지털교과서 환경을 고려하여-"
+    url: "https://s-space.snu.ac.kr/handle/10371/128127"

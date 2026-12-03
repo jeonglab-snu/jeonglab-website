@@ -1,9 +1,13 @@
 name_ko: "이지은"
 name_en: "Ji Eun Lee"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2024-08"
 email: "seoulchem@snu.ac.kr"
 degrees:
   - degree: "M.S."
     date: "2024-08"
     institution: "Seoul National University"
     thesis: "화학 교사의 ‘화학 실험’ 교과 운영 경험에서 나타나는 인식 및 수업 운영 방안 탐색"
+    url: "https://s-space.snu.ac.kr/handle/10371/216341"

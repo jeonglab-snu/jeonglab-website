@@ -1,0 +1,19 @@
+// 구성원 목록 검사. 빌드 전에 실행됩니다.
+// 규칙
+//   1. 동문(role: alumni)은 있을 때의 역할 alumni_role 을 적습니다. 모르면 other (경고).
+//   2. alumni_role·outcome·end 는 동문에게만 씁니다.
+//   3. 졸업(outcome: graduated)은 학력(degrees)에 학위가 있어야 합니다.
+import { loadPeopleFiles } from './lib/people.mjs';
+const errors = [], warnings = [];
+for (const { id, data: d } of loadPeopleFiles()) {
+  if (d.role === 'alumni') {
+    if (!d.alumni_role) errors.push(`${id}: 동문은 alumni_role(phd, ms, postdoc, visiting, teacher, intern, staff, undergrad, other)을 적어야 합니다.`);
+    else if (d.alumni_role === 'other') warnings.push(`${id}: 연구실에서의 역할을 모릅니다 (alumni_role: other).`);
+    if (d.outcome === 'graduated' && !(d.degrees ?? []).length) errors.push(`${id}: 졸업(outcome: graduated)인데 학력(degrees)이 없습니다.`);
+  } else {
+    for (const k of ['alumni_role', 'outcome', 'end']) if (d[k]) errors.push(`${id}: ${k} 는 동문(role: alumni)에게만 씁니다.`);
+  }
+}
+for (const w of warnings) console.warn('경고  ' + w);
+if (errors.length) { for (const e of errors) console.error('오류  ' + e); process.exit(1); }
+console.log(`구성원 검사 통과 (경고 ${warnings.length}건).`);

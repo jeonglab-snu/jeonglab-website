@@ -1,8 +1,13 @@
 name_ko: "장혜진"
 name_en: "Hyejin Chang"
-role: alumni
+role: "alumni"
+alumni_role: "phd"
+outcome: "graduated"
+end: "2016-08"
 email: "choco42@snu.ac.kr"
 degrees:
   - degree: "Ph.D."
     date: "2016-08"
     institution: "Seoul National University"
+    thesis: "Study on Multiplexed Immunoassay Platform Using Surface Enhanced Raman Spectroscopic Nanoprobes"
+    url: "https://s-space.snu.ac.kr/handle/10371/129662"

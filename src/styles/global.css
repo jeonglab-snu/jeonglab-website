@@ -216,3 +216,14 @@ a.card:hover { border-color: #b7d7cc; transform: translateY(-2px); }
 @media (max-width: 760px) { .an-chart { overflow-x: auto; } .an-chart svg { min-width: 620px; } }
 .an-gs { display: flex; flex-wrap: wrap; gap: 8px 16px; justify-content: space-between; align-items: center; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; font-size: 14px; color: var(--muted); margin-top: -12px; }
 .an-gs b { color: var(--navy); }
+
+/* 동문 섹션 */
+.alumni-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 8px; }
+.alumni-nav a { padding: 4px 12px; border: 1px solid var(--line); border-radius: 99px; font-size: 13px; color: var(--ink); text-decoration: none; }
+.alumni-nav a span { color: var(--muted); margin-left: 2px; }
+.alumni-nav a:hover { border-color: var(--accent); color: var(--accent); }
+.alumni-group { margin-top: 28px; scroll-margin-top: 80px; }
+.alumni-group h3 { font-size: 17px; margin: 0 0 6px; }
+.alumni-table .tag { margin-bottom: 4px; white-space: nowrap; }
+.alumni-table td .count { white-space: nowrap; }
+.alumni-table td.mail { word-break: break-all; min-width: 140px; }

@@ -1,7 +1,12 @@
 name_ko: "김지현"
 name_en: "Jihyeon Kim"
-role: alumni
+role: "alumni"
+alumni_role: "ms"
+outcome: "graduated"
+end: "2017-02"
 degrees:
   - degree: "M.S."
     date: "2017-02"
     institution: "Seoul National University"
+    thesis: "과학적 언어에서 전문가와 초보자의 제스처 비교 - 분자운동과 물질의 상태변화를 중심으로 -"
+    url: "https://s-space.snu.ac.kr/handle/10371/128101"

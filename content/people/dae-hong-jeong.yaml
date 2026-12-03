@@ -1,7 +1,15 @@
 name_ko: "정대홍"
 name_en: "Dae Hong Jeong"
-aliases: ["Daehong Jeong", "Dae-Hong Jeong", "D. H. Jeong", "D.H. Jeong", "Dae H. Jeong", "Dae Hong JEONG", "Jeong, Dae-Hong", "DaeHong Jeong"]
-role: professor
+aliases:
+  - "Daehong Jeong"
+  - "Dae-Hong Jeong"
+  - "D. H. Jeong"
+  - "D.H. Jeong"
+  - "Dae H. Jeong"
+  - "Dae Hong JEONG"
+  - "Jeong, Dae-Hong"
+  - "DaeHong Jeong"
+role: "professor"
 position_ko: "교수 · 서울대학교 사범대학 화학교육과 / 대학원 과학교육과"
 position_en: "Professor, Department of Chemistry Education / Graduate Program in Science Education, Seoul National University"
 email: "jeongdh@snu.ac.kr"
@@ -15,8 +23,14 @@ links:
     url: "https://snu.elsevierpure.com/en/persons/dae-hong-jeong/publications/"
   - label: "서울대 화학교육과 교수 소개"
     url: "https://chemedu.snu.ac.kr/en/snu__professor/%EC%A0%95%EB%8C%80%ED%99%8D/"
-interests_ko: ["표면증강 라만 분광(SERS)", "플라즈모닉 나노소재·바이오 센싱", "과학교육·화학 실험 교육"]
-interests_en: ["Surface-enhanced Raman spectroscopy (SERS)", "Plasmonic nanomaterials and biosensing", "Science education and chemistry laboratory education"]
+interests_ko:
+  - "표면증강 라만 분광(SERS)"
+  - "플라즈모닉 나노소재·바이오 센싱"
+  - "과학교육·화학 실험 교육"
+interests_en:
+  - "Surface-enhanced Raman spectroscopy (SERS)"
+  - "Plasmonic nanomaterials and biosensing"
+  - "Science education and chemistry laboratory education"
 degrees:
   - degree: "B.S."
     date: "1993-02"

@@ -63,7 +63,6 @@ const period = (p: P) => {
     <h2><T ko={roleLabel.professor.ko} en={roleLabel.professor.en} /></h2>
     <a data-search={searchOf(pi)} class="card person" href={url(`/people/${pi.id}`)} style="max-width:640px">
       <div>
-        <RoleBadge role="professor" />
         <h3><T ko={`${pi.data.name_ko} 교수`} en={`Prof. ${pi.data.name_en}`} /></h3>
         <div class="sub"><T ko={pi.data.position_ko!} en={pi.data.position_en} /></div>
         <div class="sub">{pi.data.email}</div>

@@ -3,7 +3,6 @@ import { url } from '../lib/url';
 import type { CollectionEntry } from 'astro:content';
 import { ym } from '../lib/data';
 import T from './T.astro';
-import RoleBadge from './RoleBadge.astro';
 interface Props { person: CollectionEntry<'people'>; }
 const { person } = Astro.props;
 const d = person.data;
@@ -11,7 +10,6 @@ const d = person.data;
 <div class:list={['card person', { 'has-photo': d.photo }]}>
   {d.photo && <div class="avatar"><img src={url(d.photo)} alt={d.name_ko} loading="lazy" /></div>}
   <div>
-    <RoleBadge role={d.role} />
     <h3><T ko={d.name_ko} en={d.name_en} /></h3>
     <div class="sub">
       <span class="ko">{d.name_en}</span><span class="en">{d.name_ko}</span>

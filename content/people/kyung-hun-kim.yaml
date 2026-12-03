@@ -1,0 +1,10 @@
+name_ko: "김경훈"
+name_en: "Kyung-Hun Kim"
+role: alumni
+email: "rudgns91@snu.ac.kr"
+email_alt: "star000013@naver.com"
+degrees:
+  - degree: "Ph.D."
+    date: "2024-02"
+    institution: "Seoul National University"
+    thesis: "Study of SERS Library of Natural Dyes in Heritage Using Chelation Bond-Assisted AuNP-on-AuNF Substrates"

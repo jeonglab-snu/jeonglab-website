@@ -1,0 +1,19 @@
+name: Check content
+
+# Runs on every pull request: the site must build (which validates every
+# content file against src/content.config.ts) and images must stay small.
+on:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22.23
+          cache: npm
+      - run: npm ci
+      - run: node scripts/check-images.mjs
+      - run: npm run build

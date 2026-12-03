@@ -1,0 +1,9 @@
+name_ko: "서은희"
+name_en: "Eunhee Seo"
+role: alumni
+email: "hihello@snu.ac.kr"
+degrees:
+  - degree: "M.S."
+    date: "2026-02"
+    institution: "Seoul National University"
+    thesis: "Assembled Gold Nanoparticles for in vivo SERS Detection of Signaling Molecules in Diseased Apple Tree"

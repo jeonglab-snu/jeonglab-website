@@ -1,0 +1,21 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { ym } from '../lib/data';
+import T from './T.astro';
+interface Props { person: CollectionEntry<'people'>; }
+const { person } = Astro.props;
+const d = person.data;
+const initial = d.name_ko.slice(0, 1);
+---
+<div class="card person">
+  <div class="avatar">{d.photo ? <img src={d.photo} alt={d.name_ko} loading="lazy" /> : initial}</div>
+  <div>
+    <h3><T ko={d.name_ko} en={d.name_en} /></h3>
+    <div class="sub">
+      <span class="ko">{d.name_en}</span><span class="en">{d.name_ko}</span>
+      {d.position_ko && <> · <T ko={d.position_ko} en={d.position_en} /></>}
+    </div>
+    {d.start && <div class="sub">{ym(d.start)} –</div>}
+    {d.email && <a class="mail" href={`mailto:${d.email}`}>{d.email}</a>}
+  </div>
+</div>

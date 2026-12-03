@@ -1,0 +1,59 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import T from '../components/T.astro';
+import PubItem from '../components/PubItem.astro';
+import { site, areaLabel, fmtDate } from '../lib/data';
+
+const research = (await getCollection('research')).sort((a, b) => a.data.order - b.data.order);
+const pubs = await getCollection('publications');
+const people = await getCollection('people');
+const news = (await getCollection('news')).sort((a, b) => +b.data.date - +a.data.date).slice(0, 5);
+const selected = pubs.filter((p) => p.data.selected).sort((a, b) => b.data.year - a.data.year).slice(0, 4);
+const members = people.filter((p) => !['alumni', 'professor'].includes(p.data.role)).length;
+const alumni = people.filter((p) => p.data.role === 'alumni').length;
+---
+<Base>
+  <section class="hero">
+    <div>
+      <div class="eyebrow"><T ko="서울대학교 화학교육과" en="Seoul National University" /></div>
+      <h1><T ko={site.tagline_ko} en={site.tagline_en} /></h1>
+      <p class="lead"><T ko={site.intro_ko} en={site.intro_en} /></p>
+      <a class="btn" href="/research"><T ko="연구 보기" en="Our research" /></a>
+      <a class="btn ghost" href="/join"><T ko="함께하기" en="Join us" /></a>
+    </div>
+    <div class="hero-figure" aria-label="Lab at a glance">
+      <div class="stat"><span class="lbl"><T ko="학술지 논문" en="Journal papers" /></span><span class="num">{pubs.length}</span></div>
+      <div class="stat"><span class="lbl"><T ko="재학 구성원" en="Current members" /></span><span class="num">{members}</span></div>
+      <div class="stat"><span class="lbl"><T ko="졸업생" en="Alumni" /></span><span class="num">{alumni}</span></div>
+      <div class="stat"><span class="lbl"><T ko="연구 주제" en="Research themes" /></span><span class="num">{research.length}</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2><T ko="연구" en="Research" /></h2><a class="more" href="/research"><T ko="전체 보기 →" en="All research →" /></a></div>
+    <div class="grid three">
+      {research.map((r) => (
+        <a class="card" href={`/research/${r.id}`}>
+          <span class:list={['tag', r.data.area]}><T ko={areaLabel[r.data.area].ko} en={areaLabel[r.data.area].en} /></span>
+          <h3><T ko={r.data.title_ko} en={r.data.title_en} /></h3>
+          <p><T ko={r.data.summary_ko} en={r.data.summary_en} /></p>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2><T ko="소식" en="News" /></h2><a class="more" href="/news"><T ko="전체 소식 →" en="All news →" /></a></div>
+    <ul class="news-list">
+      {news.map((n) => (
+        <li><time datetime={n.data.date.toISOString()}>{fmtDate(n.data.date)}</time><span><T ko={n.data.title_ko} en={n.data.title_en} /></span></li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2><T ko="대표 논문" en="Selected publications" /></h2><a class="more" href="/publications"><T ko="전체 논문 →" en="All publications →" /></a></div>
+    {selected.map((p) => <PubItem pub={p} />)}
+  </section>
+</Base>

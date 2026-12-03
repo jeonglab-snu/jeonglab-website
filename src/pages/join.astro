@@ -1,0 +1,11 @@
+---
+import { getEntry, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import T from '../components/T.astro';
+const page = (await getEntry('pages', 'join'))!;
+const { Content } = await render(page);
+---
+<Base title="Join">
+  <div class="page-head"><h1><T ko={page.data.title_ko} en={page.data.title_en} /></h1></div>
+  <div class="prose"><Content /></div>
+</Base>

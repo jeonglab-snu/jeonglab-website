@@ -1,0 +1,29 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import T from '../components/T.astro';
+import { fmtDate } from '../lib/data';
+const news = (await getCollection('news')).sort((a, b) => +b.data.date - +a.data.date);
+const years = [...new Set(news.map((n) => n.data.date.getFullYear()))];
+const rendered = await Promise.all(news.map(async (n) => ({ n, C: (await render(n)).Content, hasBody: Boolean(n.body?.trim()) })));
+---
+<Base title="News">
+  <div class="page-head"><h1><T ko="소식" en="News" /></h1><p><T ko="논문 게재, 학회 발표, 수상, 연구실 행사 소식입니다." en="Papers, talks, awards and lab events." /></p></div>
+  {years.map((y) => (
+    <section>
+      <div class="year-head">{y}</div>
+      <ul class="news-list">
+        {rendered.filter(({ n }) => n.data.date.getFullYear() === y).map(({ n, C, hasBody }) => (
+          <li>
+            <time datetime={n.data.date.toISOString()}>{fmtDate(n.data.date)}</time>
+            <div>
+              <div><T ko={n.data.title_ko} en={n.data.title_en} />{n.data.link && <> · <a href={n.data.link}><T ko="링크" en="Link" /></a></>}</div>
+              {n.data.image && <img src={n.data.image} alt="" loading="lazy" style="margin-top:8px;border-radius:12px;max-height:280px" />}
+              {hasBody && <div class="count"><C /></div>}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>

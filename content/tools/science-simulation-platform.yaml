@@ -1,0 +1,9 @@
+title_ko: "과학 시뮬레이션 플랫폼"
+title_en: "Science Simulation Platform"
+area: education
+summary_ko: "과학 개념 학습과 평가를 위한 시뮬레이션 모음입니다. 수업에서 바로 활용할 수 있습니다."
+summary_en: "Interactive simulations for learning and assessing science concepts, ready for classroom use."
+links:
+  - label: "Open"
+    url: "https://science-simulation-platform.jeonglab.snu.ac.kr/"
+order: 1

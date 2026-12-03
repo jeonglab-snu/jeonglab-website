@@ -1,0 +1,10 @@
+name_ko: "공소영"
+name_en: "Soyeong Gong"
+role: alumni
+email: "gsy321@snu.ac.kr"
+email_alt: "gsy321@naver.com"
+degrees:
+  - degree: "M.Ed."
+    date: "2024-02"
+    institution: "Seoul National University"
+    thesis: "‘끓음’ 탐구 속 불일치 상황에 대한 실증적 고찰과 예비 화학교사의 설명 특징 분석"

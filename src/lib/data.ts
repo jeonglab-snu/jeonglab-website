@@ -1,0 +1,31 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import yaml from 'js-yaml';
+
+const read = (p: string) => yaml.load(fs.readFileSync(path.join(process.cwd(), 'content/site', p), 'utf8')) as any;
+
+export const site = read('site.yaml') as {
+  name_ko: string; name_en: string; full_name_ko: string; full_name_en: string;
+  tagline_ko: string; tagline_en: string; intro_ko: string; intro_en: string;
+  address_ko: string; address_en: string; email: string; phone_office: string; phone_lab: string; github: string;
+};
+export const patents = read('patents.yaml') as { as_of: string; items: any[] };
+export const books = read('books.yaml') as { as_of: string; korean: any[]; chapters: any[] };
+
+export const areaLabel = {
+  raman: { ko: '라만 분광·나노소재', en: 'Raman spectroscopy & nanomaterials' },
+  education: { ko: '과학교육·화학 실험', en: 'Science education & chemistry labs' },
+} as const;
+
+export const roleLabel: Record<string, { ko: string; en: string }> = {
+  professor: { ko: '책임교수', en: 'Principal Investigator' },
+  postdoc: { ko: '박사후연구원', en: 'Postdoctoral researchers' },
+  phd: { ko: '박사과정', en: 'Ph.D. students' },
+  ms: { ko: '석사과정', en: 'M.S. students' },
+  staff: { ko: '연구원', en: 'Staff' },
+  undergrad: { ko: '학부연구생', en: 'Undergraduate researchers' },
+  alumni: { ko: '졸업생', en: 'Alumni' },
+};
+
+export const ym = (s?: string) => (s ? s.replace('-', '.') : '');
+export const fmtDate = (d: Date) => `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;

@@ -1,0 +1,11 @@
+# content/publications/연도-제목-앞-단어들.yaml  (예: 2027-sers-detection-of-dopamine.yaml)
+title: "논문 제목"
+year: 2027
+venue: "학술지 이름"
+biblio: "12(3), 45–67"          # 권(호), 쪽
+authors: "Gildong Hong, Dae Hong Jeong"
+doi: "10.xxxx/xxxxx"            # DOI가 없으면 지우고 url: 을 적습니다
+area: raman                     # raman | education
+topics: ["sers-plant"]          # content/research 의 파일 이름 (선택)
+lab_authors: ["gildong-hong", "dae-hong-jeong"]   # content/people 의 파일 이름
+selected: false                 # 홈 화면 '대표 논문'에 올리려면 true

@@ -1,0 +1,34 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { getEntries } from 'astro:content';
+import { areaLabel } from '../lib/data';
+import T from './T.astro';
+
+interface Props { pub: CollectionEntry<'publications'>; showYear?: boolean; }
+const { pub, showYear = true } = Astro.props;
+const d = pub.data;
+const lab = await getEntries(d.lab_authors);
+// Names to bold in the author list (English, aliases, Korean).
+const labNames = new Set(lab.flatMap((p) => [p.data.name_en, p.data.name_ko, ...p.data.aliases]).filter(Boolean) as string[]);
+const authors = (d.authors ?? '').split(/,\s*/).filter(Boolean);
+const link = d.doi ? `https://doi.org/${d.doi}` : d.url;
+const search = [d.title, d.venue, d.authors, d.year].join(' ').toLowerCase();
+---
+<article class:list={["pub", { "no-year": !showYear }]} data-area={d.area} data-search={search}>
+  {showYear && <div class="pub-year">{d.year}</div>}
+  <div>
+    <div class="pub-title">{link ? <a href={link} style="color:inherit">{d.title}</a> : d.title}</div>
+    <div class="pub-meta"><em>{d.venue}</em>{d.biblio && `, ${d.biblio}`}{!showYear && ` (${d.year})`}</div>
+    {authors.length > 0 && (
+      <div class="pub-authors">
+        {authors.map((a, i) => (<>{labNames.has(a.trim()) ? <b>{a}</b> : a}{i < authors.length - 1 && ', '}</>))}
+      </div>
+    )}
+    <div class="pub-links">
+      <span class:list={['tag', d.area]}><T ko={areaLabel[d.area].ko} en={areaLabel[d.area].en} /></span>
+      {d.selected && <span class="tag muted"><T ko="대표 논문" en="Selected" /></span>}
+      {d.doi && <a href={link}>DOI {d.doi}</a>}
+      {!d.doi && d.url && <a href={d.url}><T ko="원문" en="Link" /></a>}
+    </div>
+  </div>
+</article>

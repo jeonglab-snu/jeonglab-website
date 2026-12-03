@@ -1,0 +1,15 @@
+# content/people/영문이름-소문자.yaml  (예: gildong-hong.yaml)
+name_ko: "홍길동"
+name_en: "Gildong Hong"
+role: ms            # professor | postdoc | phd | ms | staff | undergrad | alumni
+start: "2027-03"    # 입학(합류) 연월
+email: "gildong@snu.ac.kr"
+# photo: "/images/people/gildong-hong.jpg"   # 정사각형, 1MB 이하
+# interests_ko: ["SERS", "과학교육"]
+# 졸업 시: role 을 alumni 로 바꾸고 아래를 채웁니다.
+# degrees:
+#   - degree: "M.S."
+#     date: "2029-02"
+#     institution: "Seoul National University"
+#     thesis: "학위논문 제목"
+# now: "현재 소속 / 진로"

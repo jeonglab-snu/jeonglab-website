@@ -1,0 +1,96 @@
+as_of: '2026-11-20'
+items:
+- title: 금속-리간드 배위 결합을 이용한 화학 물질 검출용 SERS 기판 구조체와 그 제조 방법 및 SERS를 이용한 화학 물질 검출 방법
+  applicationNo: 10-2023-0014551
+  registrationNo: 10-2946280
+  year: 2026
+  status: 등록
+  url: https://patents.google.com/patent/KR102946280B1/ko
+  group: domestic
+- title: 식물 내 생성 물질 검출용 SERS 나노센서와 그 제조 방법 및 SERS 나노센서를 적용한 식물 모니터링 장치 및 방법
+  applicationNo: 10-2022-0140236
+  registrationNo: 10-2797126
+  year: 2025
+  status: 등록
+  url: https://patents.google.com/patent/KR102797126B1/ko
+  group: domestic
+- title: 표면에 금 나노입자가 도입된 실리카 나노입자 및 이의 제조방법
+  applicationNo: 10-2022-0026986
+  registrationNo: 10-2705367
+  year: 2024
+  status: 등록
+  url: https://patents.google.com/patent/KR102705367B1/ko
+  group: domestic
+- title: 플라즈몬을 이용한 라만 신호 증강장치 및 이를 이용한 라만 신호 측정 시스템
+  applicationNo: 10-2019-0023530
+  registrationNo: 10-2234980
+  year: 2021
+  status: 등록
+  url: https://patents.google.com/patent/KR102234980B1/ko
+  group: domestic
+- title: 항체 작용화 방법 및 나노입자-항체 결합 나노플랫폼의 제조 방법
+  applicationNo: 10-2017-0034521
+  registrationNo: 10-1919427
+  year: 2018
+  status: 등록
+  url: https://patents.google.com/patent/KR101919427B1/ko
+  group: domestic
+- title: 비특이적 결합이 최소화된 나노입자 기반 체외진단 방법 및 반응용기
+  applicationNo: 10-2015-0122958
+  registrationNo: 10-1616985
+  year: 2016
+  status: 등록
+  url: https://patents.google.com/patent/KR101616985B1/ko
+  group: domestic
+- title: 공기로 전달되는 분석물질을 검출하기 위한 나노바이오닉 SERS 센서, 이를 포함하는 시스템 및 공기로 전달되는 분석물질의 검출 방법
+  jurisdiction: 국내
+  applicationNo: 10-2023-0170964
+  year: 2023
+  status: 공개 출원 · 등록 미확인
+  url: https://patents.google.com/patent/KR20240110485A/ko
+  group: applications
+- title: 식물 내 생성 물질 검출용 SERS 나노센서 및 식물 모니터링 방법
+  jurisdiction: 미국
+  applicationNo: US 18/705,360 · US20250003883A1
+  year: 2025
+  status: 출원 진행 중
+  url: https://patents.google.com/patent/US20250003883A1/en
+  group: applications
+- title: 식물 내 생성 물질 검출용 SERS 나노센서 및 식물 모니터링 방법
+  jurisdiction: 아일랜드
+  applicationNo: IE20220229A · IE20220229A3
+  year: 2023
+  status: 공개 출원 · 등록 여부 미확인
+  url: https://patents.google.com/patent/IE20220229A3/en
+  group: applications
+- title: Surface enhanced Raman scattering nano-tagging particle and method for preparing
+    thereof
+  jurisdiction: 미국
+  registrationNo: US7982870B2
+  year: 2011
+  status: 등록
+  url: https://patents.google.com/patent/US7982870B2/en
+  group: overseasRegistered
+- title: Simultaneous detection apparatus of raman and light scattering
+  jurisdiction: 미국
+  registrationNo: US8018582B2
+  year: 2011
+  status: 등록
+  url: https://patents.google.com/patent/US8018582B2/en
+  group: overseasRegistered
+- title: Method for simultaneously detecting fluorescence and raman signals for multiple
+    fluorescence and raman signal targets, and medical imaging device for simultaneously
+    detecting multiple targets using the method
+  jurisdiction: 미국
+  registrationNo: US9833145B2
+  year: 2017
+  status: 등록
+  url: https://patents.google.com/patent/US9833145B2/en
+  group: overseasRegistered
+- title: Medical imaging device for simultaneously detecting multiple targets
+  jurisdiction: 유럽특허청(EP)
+  registrationNo: EP2604168B1
+  year: 2019
+  status: 등록
+  url: https://patents.google.com/patent/EP2604168B1/en
+  group: overseasRegistered

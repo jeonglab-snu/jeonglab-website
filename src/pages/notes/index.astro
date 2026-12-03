@@ -1,0 +1,25 @@
+---
+import { getCollection, getEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import T from '../../components/T.astro';
+import { fmtDate } from '../../lib/data';
+const notes = (await getCollection('notes', (n) => !n.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
+const catLabel: Record<string, [string, string]> = { research: ['연구 해설', 'Research'], protocol: ['실험 프로토콜', 'Protocol'], education: ['교육', 'Education'], essay: ['에세이', 'Essay'], lab: ['연구실', 'Lab'] };
+const authors = Object.fromEntries(await Promise.all(notes.map(async (n) => [n.id, (await getEntry(n.data.author))?.data.name_ko])));
+---
+<Base title="Notes">
+  <div class="page-head">
+    <h1><T ko="노트" en="Notes" /></h1>
+    <p><T ko="연구 해설, 실험 프로토콜, 교육 자료, 세미나 정리 등 연구실이 쌓아 가는 지식 저장소입니다." en="Our growing knowledge base: research explainers, lab protocols, teaching materials and seminar notes." /></p>
+  </div>
+  <div class="grid two">
+    {notes.map((n) => (
+      <a class="card" href={`/notes/${n.id}`}>
+        <span class="tag muted"><T ko={catLabel[n.data.category][0]} en={catLabel[n.data.category][1]} /></span>
+        <h3>{n.data.title}</h3>
+        {n.data.summary && <p>{n.data.summary}</p>}
+        <p class="count" style="margin-top:8px">{fmtDate(n.data.date)} · {authors[n.id]}</p>
+      </a>
+    ))}
+  </div>
+</Base>

@@ -1,0 +1,27 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import T from '../../components/T.astro';
+import { areaLabel } from '../../lib/data';
+const research = (await getCollection('research')).sort((a, b) => a.data.order - b.data.order);
+const areas = ['raman', 'education'] as const;
+---
+<Base title="Research">
+  <div class="page-head">
+    <h1><T ko="연구" en="Research" /></h1>
+    <p><T ko="연구실은 두 축으로 연구합니다. 라만 분광으로 분자와 나노소재를 이해하고, 그 이해를 학교 현장의 화학 실험과 과학 교육으로 잇습니다." en="Our work has two strands: understanding molecules and nanomaterials with Raman spectroscopy, and carrying that understanding into school chemistry labs and science education." /></p>
+  </div>
+  {areas.map((a) => (
+    <section class="section">
+      <h2><T ko={areaLabel[a].ko} en={areaLabel[a].en} /></h2>
+      <div class="grid two">
+        {research.filter((r) => r.data.area === a).map((r) => (
+          <a class="card" href={`/research/${r.id}`}>
+            <h3><T ko={r.data.title_ko} en={r.data.title_en} /></h3>
+            <p><T ko={r.data.summary_ko} en={r.data.summary_en} /></p>
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+</Base>

@@ -1,0 +1,7 @@
+---
+// Bilingual text: shows Korean by default, English when the visitor switches language.
+// If English is missing, Korean is shown in both modes.
+interface Props { ko: string; en?: string; }
+const { ko, en } = Astro.props;
+---
+{en && en !== ko ? (<><span class="ko" lang="ko">{ko}</span><span class="en" lang="en">{en}</span></>) : <span>{ko}</span>}

@@ -1,0 +1,145 @@
+as_of: '2026-12-02'
+korean:
+- title: 중학 과학2 평가문제집(정대홍)(2026)
+  year: 2026
+  publisher: 천재교육
+  role: 교재 저술 · 공저
+  url: https://product.kyobobook.co.kr/detail/S000219011038
+  note: 도서 판매 페이지에 정대홍 외 19인으로 표시 · 2025.12 발행
+- title: 중학 과학2 자습서(정대홍)(2026)
+  year: 2026
+  publisher: 천재교육
+  role: 교재 저술 · 공저
+  url: https://product.kyobobook.co.kr/detail/S000219011036
+  note: 도서 판매 페이지에 정대홍 외 15인으로 표시 · 2025.12 발행
+- title: 중학 과학1 평가문제집(정대홍)(2025)
+  year: 2025
+  publisher: 천재교과서
+  role: 교재 저술
+  url: https://m.chunjaetext.co.kr/product/%EC%A4%91%ED%95%99-%EA%B3%BC%ED%95%99-1%EC%A0%95%EB%8C%80%ED%99%8D-%ED%8F%89%EA%B0%80%EB%AC%B8%EC%A0%9C%EC%A7%91/6515/category/64/display/1/
+  note: ISBN 979-11-7236-370-3 · 2025.02.01 발행
+- title: 디지털 교육
+  year: 2025
+  publisher: 교육과학사
+  role: 공저
+  url: https://product.kyobobook.co.kr/detail/S000215969722
+  note: 교보문고 저자 목록에 정대홍 포함 · 2025.03.03 발행
+- title: 고등학교 화학 (2022 개정)
+  year: 2025
+  publisher: 미래엔
+  role: 교과서 저술
+  url: https://www.yes24.com/product/goods/191941968
+  note: 2022 개정 교육과정 교과서 · 2025년판
+- title: 고등학교 화학반응의 세계 (2022 개정)
+  year: 2025
+  publisher: 미래엔
+  role: 교과서 저술
+  url: https://item.gmarket.co.kr/Item?goodsCode=4718860484
+  note: 저자 정대홍 · 2025.03.02 발행 정보 확인
+- title: 나노세계로 보는 과학의 빅 아이디어
+  year: 2023
+  publisher: 자유아카데미
+  role: 번역
+  url: https://product.kyobobook.co.kr/detail/S000202388400
+  note: 원서 저자 Shawn Y. Stevens, LeeAnn M. Sutherland, Joseph S. Krajcik · 정대홍 외 번역
+    · 2023.04.28
+- title: '하이테크 교실 수업: 챗GPT 시대 인공지능 디지털 소양을 키우는'
+  year: 2023
+  publisher: 다빈치books
+  role: 공저
+  url: https://product.kyobobook.co.kr/detail/S000201045622
+  note: 공동 저술 · 2023.03.01 발행
+- title: 예비화학교사를 위한 화학실험
+  year: 2022
+  publisher: 자유아카데미
+  role: 공저
+  url: https://www.yes24.com/Product/Goods/112254674
+  note: 저자 김현정, 박종석, 장낙한, 정대홍, 최원호 · ISBN 979-11-5808-378-6 · 2022.08.30 발행
+- title: 인공지능 시대, 교사가 만드는 미래학교
+  year: 2022
+  publisher: 교육과학사
+  role: 공저
+  url: https://product.kyobobook.co.kr/detail/S000061694036
+  note: 정대홍 외 다수 저술 · 2022.08.30 발행
+- title: 고등학교 통합과학 (2015 개정)
+  year: 2018
+  publisher: 금성출판사
+  role: 교과서 저술 · 공저
+  url: https://text.kumsung.co.kr/high/book/bookSearchList.do?bookGroupItemlId=21&userGroup=39&userGroup=40&userGroup=41
+  note: 정대홍 외 11명 · 2018.03.01 발행
+- title: 고등학교 통합과학 평가문제집
+  year: 2018
+  publisher: 금성출판사
+  role: 교재 저술 · 공저
+  url: https://kobic.net/book/searchBook/list.do?category_id=25050505
+  note: 정대홍 외 공저 · ISBN 978-89-0710-147-1
+- title: 고등학교 통합과학 자습서
+  year: 2018
+  publisher: 금성출판사
+  role: 교재 저술 · 공저
+  url: https://kobic.net/book/searchBook/list.do?category_id=25050505
+  note: 정대홍 외 공저 · ISBN 978-89-0710-134-1
+chapters:
+- title: 'Authentic Thinking with Argumentation: Putting on the Thinking Caps of Scientists
+    and Designers'
+  year: 2015
+  container: Authentic Problem Solving and Learning in the 21st Century
+  publisher: Springer Singapore
+  role: Book chapter · 공저
+  pages: 173–191
+  doi: 10.1007/978-981-287-521-1_10
+  url: https://link.springer.com/chapter/10.1007/978-981-287-521-1_10
+- title: Silica Nanoparticles
+  year: 2021
+  container: Nanotechnology for Bioapplications · Advances in Experimental Medicine
+    and Biology 1309
+  publisher: Springer
+  role: Book chapter · 공저
+  pages: 41–65
+  doi: 10.1007/978-981-33-6158-4_3
+  url: https://snu.elsevierpure.com/en/publications/silica-nanoparticles/
+- title: Luminescent Nanomaterials (I)
+  year: 2021
+  container: Nanotechnology for Bioapplications · Advances in Experimental Medicine
+    and Biology 1309
+  publisher: Springer
+  role: Book chapter · 공저
+  pages: 67–96
+  doi: 10.1007/978-981-33-6158-4_4
+  url: https://snu.elsevierpure.com/en/publications/luminescent-nanomaterials-i/
+- title: Luminescent Nanomaterials (II)
+  year: 2021
+  container: Nanotechnology for Bioapplications · Advances in Experimental Medicine
+    and Biology 1309
+  publisher: Springer
+  role: Book chapter · 공저
+  pages: 97–132
+  doi: 10.1007/978-981-33-6158-4_5
+  url: https://snu.elsevierpure.com/en/publications/luminescent-nanomaterials-ii/
+- title: 'Plasmonic Nanoparticles: Basics to Applications (I)'
+  year: 2021
+  container: Nanotechnology for Bioapplications · Advances in Experimental Medicine
+    and Biology 1309
+  publisher: Springer
+  role: Book chapter · 공저
+  pages: 133–159
+  doi: 10.1007/978-981-33-6158-4_6
+  url: https://snu.elsevierpure.com/en/publications/plasmonic-nanoparticles-basics-to-applications-i/
+- title: 'Plasmonic Nanoparticles: Advanced Researches (II)'
+  year: 2021
+  container: Nanotechnology for Bioapplications · Advances in Experimental Medicine
+    and Biology 1309
+  publisher: Springer
+  role: Book chapter · 공저
+  pages: 161–190
+  doi: 10.1007/978-981-33-6158-4_7
+  url: https://snu.elsevierpure.com/en/publications/plasmonic-nanoparticles-advanced-researches-ii/
+- title: Conclusion and Perspective
+  year: 2021
+  container: Nanotechnology for Bioapplications · Advances in Experimental Medicine
+    and Biology 1309
+  publisher: Springer
+  role: Book chapter · 공저
+  pages: 289–292
+  doi: 10.1007/978-981-33-6158-4_13
+  url: https://snu.elsevierpure.com/en/publications/conclusion-and-perspective/

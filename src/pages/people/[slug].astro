@@ -1,0 +1,85 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import T from '../../components/T.astro';
+import PubItem from '../../components/PubItem.astro';
+import { patents, books, roleLabel, ym } from '../../lib/data';
+
+// Profile pages: the professor and current members. Alumni are listed on /people.
+export async function getStaticPaths() {
+  const people = await getCollection('people', (p) => p.data.role !== 'alumni');
+  return people.map((p) => ({ params: { slug: p.id }, props: { p } }));
+}
+const { p } = Astro.props;
+const d = p.data;
+const isPI = d.role === 'professor';
+const pubs = (await getCollection('publications', (x) => x.data.lab_authors.some((a) => a.id === p.id)))
+  .sort((a, b) => b.data.year - a.data.year);
+const shownPubs = isPI ? pubs.filter((x) => x.data.selected || x.data.year >= new Date().getFullYear() - 2) : pubs;
+---
+<Base title={d.name_en ?? d.name_ko}>
+  <div class="profile">
+    <div class="avatar">{d.photo ? <img src={d.photo} alt={d.name_ko} /> : d.name_ko.slice(0, 1)}</div>
+    <div>
+      <div class="eyebrow"><T ko={roleLabel[d.role].ko} en={roleLabel[d.role].en} /></div>
+      <h1><T ko={d.name_ko} en={d.name_en} /></h1>
+      {d.position_ko && <p class="count"><T ko={d.position_ko} en={d.position_en} /></p>}
+      <dl class="kv">
+        {d.email && <><dt>Email</dt><dd><a href={`mailto:${d.email}`}>{d.email}</a></dd></>}
+        {d.phone_office && <><dt><T ko="교수실" en="Office" /></dt><dd>{d.phone_office}</dd></>}
+        {d.phone_lab && <><dt><T ko="실험실" en="Lab" /></dt><dd>{d.phone_lab}</dd></>}
+        {d.orcid && <><dt>ORCID</dt><dd><a href={`https://orcid.org/${d.orcid}`}>{d.orcid}</a></dd></>}
+        {d.start && <><dt><T ko="합류" en="Joined" /></dt><dd>{ym(d.start)}</dd></>}
+        {d.interests_ko.length > 0 && <><dt><T ko="연구 분야" en="Interests" /></dt><dd><span class="ko">{d.interests_ko.join(' · ')}</span><span class="en">{d.interests_en.join(' · ')}</span></dd></>}
+      </dl>
+      {d.links.length > 0 && <p style="margin-top:16px">{d.links.map((l) => <a class="btn ghost" href={l.url} style="margin:0 8px 8px 0">{l.label}</a>)}</p>}
+    </div>
+  </div>
+
+  {d.degrees.length > 0 && (
+    <section class="section">
+      <h2><T ko="학력" en="Education" /></h2>
+      <ul class="timeline">
+        {d.degrees.map((g) => <li><span>{ym(g.date)}</span><div>{g.degree}{g.institution && `, ${g.institution}`}{g.thesis && <div class="count">{g.thesis}</div>}</div></li>)}
+      </ul>
+    </section>
+  )}
+
+  {d.career.length > 0 && (
+    <section class="section">
+      <h2><T ko="경력" en="Career" /></h2>
+      <ul class="timeline">{d.career.map((c) => <li><span>{c.period}</span><div>{c.title}</div></li>)}</ul>
+    </section>
+  )}
+
+  {shownPubs.length > 0 && (
+    <section class="section">
+      <div class="section-head">
+        <h2>{isPI ? <T ko="최근·대표 논문" en="Recent & selected papers" /> : <T ko="논문" en="Publications" />}</h2>
+        {isPI && <a class="more" href="/publications"><T ko={`전체 ${pubs.length}편 보기 →`} en={`All ${pubs.length} papers →`} /></a>}
+      </div>
+      {shownPubs.map((x) => <PubItem pub={x} />)}
+    </section>
+  )}
+
+  {isPI && (
+    <>
+      <section class="section">
+        <div class="section-head"><h2><T ko="특허" en="Patents" /></h2><span class="count"><T ko={`${patents.as_of} 확인`} en={`as of ${patents.as_of}`} /></span></div>
+        <ul class="timeline">
+          {patents.items.map((x) => (
+            <li><span>{x.year} · {x.status}</span><div>{x.url ? <a href={x.url}>{x.title}</a> : x.title}<div class="count">{[x.jurisdiction, x.registrationNo && `등록 ${x.registrationNo}`, x.applicationNo && `출원 ${x.applicationNo}`, x.number].filter(Boolean).join(' · ')}</div></div></li>
+          ))}
+        </ul>
+      </section>
+      <section class="section">
+        <div class="section-head"><h2><T ko="저서·교과서·북 챕터" en="Books & chapters" /></h2></div>
+        <ul class="timeline">
+          {[...books.korean, ...books.chapters].sort((a, b) => b.year - a.year).map((x) => (
+            <li><span>{x.year}</span><div>{x.url ? <a href={x.url}>{x.title}</a> : x.title}<div class="count">{[x.container, x.publisher, x.role].filter(Boolean).join(' · ')}</div></div></li>
+          ))}
+        </ul>
+      </section>
+    </>
+  )}
+</Base>

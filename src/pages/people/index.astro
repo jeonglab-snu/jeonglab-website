@@ -1,0 +1,55 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import T from '../../components/T.astro';
+import PersonCard from '../../components/PersonCard.astro';
+import { roleLabel, ym } from '../../lib/data';
+
+const people = await getCollection('people');
+const pi = people.find((p) => p.data.role === 'professor')!;
+const groups = ['postdoc', 'phd', 'ms', 'staff', 'undergrad'] as const;
+const byRole = (role: string) => people.filter((p) => p.data.role === role).sort((a, b) => a.data.order - b.data.order || (a.data.start ?? '').localeCompare(b.data.start ?? ''));
+const lastDegree = (p: (typeof people)[number]) => p.data.degrees.at(-1)?.date ?? '0000';
+const alumni = people.filter((p) => p.data.role === 'alumni').sort((a, b) => lastDegree(b).localeCompare(lastDegree(a)));
+---
+<Base title="People">
+  <div class="page-head"><h1><T ko="구성원" en="People" /></h1></div>
+
+  <section class="section">
+    <h2><T ko={roleLabel.professor.ko} en={roleLabel.professor.en} /></h2>
+    <a class="card person" href={`/people/${pi.id}`} style="max-width:640px">
+      <div class="avatar">{pi.data.name_ko.slice(0, 1)}</div>
+      <div>
+        <h3><T ko={`${pi.data.name_ko} 교수`} en={`Prof. ${pi.data.name_en}`} /></h3>
+        <div class="sub"><T ko={pi.data.position_ko!} en={pi.data.position_en} /></div>
+        <div class="sub">{pi.data.email}</div>
+      </div>
+    </a>
+  </section>
+
+  {groups.map((g) => byRole(g).length > 0 && (
+    <section class="section">
+      <h2><T ko={roleLabel[g].ko} en={roleLabel[g].en} /></h2>
+      <div class="grid three">{byRole(g).map((p) => <PersonCard person={p} />)}</div>
+    </section>
+  ))}
+
+  <section class="section">
+    <h2><T ko="졸업생" en="Alumni" /> <span class="count">({alumni.length})</span></h2>
+    <div class="table-wrap">
+      <table class="alumni-table">
+        <thead><tr><th><T ko="이름" en="Name" /></th><th><T ko="학위" en="Degree" /></th><th><T ko="학위논문" en="Thesis" /></th><th><T ko="연락처" en="Contact" /></th></tr></thead>
+        <tbody>
+          {alumni.map((p) => (
+            <tr>
+              <td><strong>{p.data.name_ko}</strong>{p.data.name_en && <><br /><span class="count">{p.data.name_en}</span></>}</td>
+              <td>{p.data.degrees.map((d) => <div>{d.degree} {ym(d.date)}</div>)}</td>
+              <td>{p.data.degrees.filter((d) => d.thesis).map((d) => <div>{d.thesis}</div>)}</td>
+              <td>{p.data.email && <a href={`mailto:${p.data.email}`}>{p.data.email}</a>}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</Base>

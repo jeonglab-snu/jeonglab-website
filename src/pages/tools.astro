@@ -1,0 +1,20 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import T from '../components/T.astro';
+import { areaLabel } from '../lib/data';
+const tools = (await getCollection('tools')).sort((a, b) => a.data.order - b.data.order);
+---
+<Base title="Tools">
+  <div class="page-head"><h1><T ko="도구" en="Tools" /></h1><p><T ko="연구실이 만든 교육용 시뮬레이션, 소프트웨어, 데이터입니다." en="Simulations, software and data made by the lab." /></p></div>
+  <div class="grid two">
+    {tools.map((t) => (
+      <div class="card">
+        <span class:list={['tag', t.data.area]}><T ko={areaLabel[t.data.area].ko} en={areaLabel[t.data.area].en} /></span>
+        <h3><T ko={t.data.title_ko} en={t.data.title_en} /></h3>
+        <p><T ko={t.data.summary_ko} en={t.data.summary_en} /></p>
+        <p style="margin-top:14px">{t.data.links.map((l) => <a class="btn" href={l.url} style="margin-right:8px">{l.label} →</a>)}</p>
+      </div>
+    ))}
+  </div>
+</Base>

@@ -1,0 +1,116 @@
+import { defineCollection, reference } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+
+const yearMonth = z.string().regex(/^\d{4}(-\d{2})?$/, 'YYYY 또는 YYYY-MM 형식이어야 합니다');
+const link = z.object({ label: z.string(), url: z.string().url() });
+const area = z.enum(['raman', 'education']);
+
+const people = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './content/people' }),
+  schema: z.object({
+    name_ko: z.string(),
+    name_en: z.string().optional(),
+    aliases: z.array(z.string()).default([]),
+    role: z.enum(['professor', 'postdoc', 'phd', 'ms', 'staff', 'undergrad', 'alumni']),
+    position_ko: z.string().optional(),
+    position_en: z.string().optional(),
+    start: yearMonth.optional(),
+    email: z.string().email().optional(),
+    email_alt: z.string().email().optional(),
+    phone_office: z.string().optional(),
+    phone_lab: z.string().optional(),
+    photo: z.string().optional(),
+    orcid: z.string().optional(),
+    links: z.array(link).default([]),
+    interests_ko: z.array(z.string()).default([]),
+    interests_en: z.array(z.string()).default([]),
+    degrees: z.array(z.object({
+      degree: z.string(),
+      date: yearMonth,
+      institution: z.string().optional(),
+      thesis: z.string().optional(),
+    })).default([]),
+    career: z.array(z.object({ period: z.string(), title: z.string() })).default([]),
+    now: z.string().optional(),
+    order: z.number().default(99),
+  }),
+});
+
+const publications = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './content/publications' }),
+  schema: z.object({
+    title: z.string(),
+    year: z.number().int().min(1980).max(2100),
+    venue: z.string(),
+    biblio: z.string().optional(),
+    authors: z.string().optional(),
+    doi: z.string().regex(/^10\.\S+\/\S+$/, 'DOI는 10.xxxx/... 형식이어야 합니다').optional(),
+    url: z.string().url().optional(),
+    area,
+    topics: z.array(reference('research')).default([]),
+    lab_authors: z.array(reference('people')).default([]),
+    selected: z.boolean().default(false),
+    source: z.string().optional(),
+  }),
+});
+
+const research = defineCollection({
+  loader: glob({ pattern: '*.md', base: './content/research' }),
+  schema: z.object({
+    title_ko: z.string(),
+    title_en: z.string().optional(),
+    area,
+    order: z.number().default(99),
+    summary_ko: z.string(),
+    summary_en: z.string().optional(),
+    image: z.string().optional(),
+  }),
+});
+
+const news = defineCollection({
+  loader: glob({ pattern: '*.md', base: './content/news' }),
+  schema: z.object({
+    date: z.coerce.date(),
+    title_ko: z.string(),
+    title_en: z.string().optional(),
+    kind: z.enum(['paper', 'award', 'talk', 'event', 'people', 'lab']).default('lab'),
+    link: z.string().url().optional(),
+    image: z.string().optional(),
+    people: z.array(reference('people')).default([]),
+  }),
+});
+
+const notes = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './content/notes' }),
+  schema: z.object({
+    title: z.string(),
+    date: z.coerce.date(),
+    author: reference('people'),
+    category: z.enum(['research', 'protocol', 'education', 'essay', 'lab']),
+    tags: z.array(z.string()).default([]),
+    summary: z.string().optional(),
+    draft: z.boolean().default(false),
+  }),
+});
+
+const tools = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './content/tools' }),
+  schema: z.object({
+    title_ko: z.string(),
+    title_en: z.string().optional(),
+    area,
+    summary_ko: z.string(),
+    summary_en: z.string().optional(),
+    links: z.array(link).default([]),
+    image: z.string().optional(),
+    order: z.number().default(99),
+  }),
+});
+
+const pages = defineCollection({
+  loader: glob({ pattern: '*.md', base: './content/site' }),
+  schema: z.object({ title_ko: z.string(), title_en: z.string().optional() }),
+});
+
+export const collections = { people, publications, research, news, notes, tools, pages };

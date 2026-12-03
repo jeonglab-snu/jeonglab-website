@@ -1,0 +1,11 @@
+name_ko: "이민우"
+name_en: "Minwoo Lee"
+role: alumni
+email: "minwooskys@gmail.com"
+degrees:
+  - degree: "M.S."
+    date: "2012-02"
+    institution: "Seoul National University"
+  - degree: "Ph.D."
+    date: "2018-02"
+    institution: "Seoul National University"

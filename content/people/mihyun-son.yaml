@@ -1,0 +1,11 @@
+name_ko: "손미현"
+name_en: "Mihyun Son"
+role: alumni
+email: "79algus@hanmail.net"
+degrees:
+  - degree: "M.Ed."
+    date: "2017-02"
+    institution: "Seoul National University"
+  - degree: "Ph.D."
+    date: "2020-02"
+    institution: "Seoul National University"

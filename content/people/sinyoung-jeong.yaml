@@ -1,0 +1,11 @@
+name_ko: "정신영"
+name_en: "Sinyoung Jeong"
+role: alumni
+email: "jsy1482@snu.ac.kr"
+degrees:
+  - degree: "M.S."
+    date: "2012-08"
+    institution: "Seoul National University"
+  - degree: "Ph.D."
+    date: "2016-08"
+    institution: "Seoul National University"

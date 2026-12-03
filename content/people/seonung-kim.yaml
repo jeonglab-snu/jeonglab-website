@@ -1,0 +1,10 @@
+name_ko: "김선웅"
+name_en: "Seonung Kim"
+role: alumni
+email: "ksunwung123@snu.ac.kr"
+email_alt: "ksunwung123@o365.pen.go.kr"
+degrees:
+  - degree: "M.S."
+    date: "2024-08"
+    institution: "Seoul National University"
+    thesis: "Analyzing the Difference of Surface Plasmon Resonance and Raman Scattering Light Collection at interface of Angled Fiber Optics End"

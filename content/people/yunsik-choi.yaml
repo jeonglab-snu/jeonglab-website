@@ -1,0 +1,10 @@
+name_ko: "최윤식"
+name_en: "Yunsik Choi"
+role: alumni
+email: "cys71388@snu.ac.kr"
+email_alt: "71388c@naver.com"
+degrees:
+  - degree: "Ph.D."
+    date: "2025-02"
+    institution: "Seoul National University"
+    thesis: "Nanobionic surface-enhanced Raman scattering sensor plant for sensitive airborne chemical detection"

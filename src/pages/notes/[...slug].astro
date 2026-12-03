@@ -1,0 +1,21 @@
+---
+import { getCollection, getEntry, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import T from '../../components/T.astro';
+import { fmtDate } from '../../lib/data';
+export async function getStaticPaths() {
+  const notes = await getCollection('notes', (n) => !n.data.draft);
+  return notes.map((n) => ({ params: { slug: n.id }, props: { n } }));
+}
+const { n } = Astro.props;
+const { Content } = await render(n);
+const author = await getEntry(n.data.author);
+---
+<Base title={n.data.title} description={n.data.summary}>
+  <div class="page-head">
+    <a href="/notes" class="more">← <T ko="노트" en="Notes" /></a>
+    <h1 style="margin-top:16px">{n.data.title}</h1>
+    <p class="count">{fmtDate(n.data.date)} · {author?.data.name_ko}{n.data.tags.length > 0 && ` · ${n.data.tags.join(', ')}`}</p>
+  </div>
+  <article class="prose"><Content /></article>
+</Base>

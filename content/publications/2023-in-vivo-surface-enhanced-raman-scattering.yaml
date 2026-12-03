@@ -5,7 +5,7 @@ biblio: "18(2), 205–216"
 authors: "Won Ki Son, Yun Sik Choi, Young Woo Han, Dong Wook Shin, Kyunghun Min, Jiyoung Shin, Min Jeong Lee, Hokyoung Son, Dae Hong Jeong, Seon-Yeong Kwak"
 doi: "10.1038/s41565-022-01274-2"
 area: raman
-lab_authors: ["won-ki-son", "yunsik-choi", "dae-hong-jeong"]
+lab_authors: ["dae-hong-jeong", "won-ki-son", "yunsik-choi"]
 source: google-sites
 topics: ["sers-plant"]
 selected: true

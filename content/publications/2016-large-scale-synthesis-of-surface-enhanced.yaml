@@ -5,7 +5,7 @@ biblio: "33, 22–27"
 authors: "Hyung-Mo Kim, Sinyoung Jeong, Eunil Hahm, Jaehi Kim, Myeong Geun Cha, Kyoung-Min Kim, Homan Kang, San Kyeong, Xuan-Hung Pham, Yoon-Sik Lee, Dae Hong Jeong, Bong-Hyun Jun"
 doi: "10.1016/j.jiec.2015.09.035"
 area: raman
-lab_authors: ["sinyoung-jeong", "myeong-geun-cha", "dae-hong-jeong"]
+lab_authors: ["dae-hong-jeong", "sinyoung-jeong", "myeong-geun-cha"]
 source: google-sites
 citations: 39
 citations_source: openalex

@@ -5,7 +5,7 @@ biblio: "7(4), 1700870"
 authors: "Homan Kang, Sinyoung Jeong, Ahla Jo, Hyejin Chang, Jin‐Kyoung Yang, Cheolhwan Jeong, San Kyeong, Youn Woo Lee, Animesh Samanta, Kaustabh Kumar Maiti, Myeong Geun Cha, Taek‐Keun Kim, Sukmook Lee, Bong‐Hyun Jun, Young‐Tae Chang, Junho Chung, Ho‐Young Lee, Dae Hong Jeong, Yoon‐Sik Lee"
 doi: "10.1002/adhm.201700870"
 area: raman
-lab_authors: ["sinyoung-jeong", "hyejin-chang", "myeong-geun-cha", "dae-hong-jeong"]
+lab_authors: ["dae-hong-jeong", "sinyoung-jeong", "hyejin-chang", "myeong-geun-cha"]
 source: google-sites
 citations: 25
 citations_source: openalex

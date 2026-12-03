@@ -5,7 +5,7 @@ biblio: "13(16), 7298"
 authors: "Bong-Hyun Jun, Gunsung Kim, Jongho Baek, Homan Kang, Taeho Kim, Taeghwan Hyeon, Dae Hong Jeong, Yoon-Sik Lee"
 doi: "10.1039/c0cp02055a"
 area: raman
-lab_authors: ["jongho-baek", "dae-hong-jeong"]
+lab_authors: ["dae-hong-jeong", "jongho-baek"]
 source: google-sites
 citations: 37
 citations_source: openalex

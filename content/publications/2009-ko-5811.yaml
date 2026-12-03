@@ -2,10 +2,11 @@ title: "화학 교사에게 필요한 실험 능력"
 year: 2009
 venue: "대한화학회지"
 biblio: "53, 6, 765-773"
+authors: "박현주, 정대홍, 노석구, 임희준, 한재영, 박종윤"
 area: education
-lab_authors: ["dae-hong-jeong"]
+lab_authors: ["dae-hong-jeong", "hyun-ju-park"]
 source: google-sites
 doi: "10.5012/jkcs.2009.53.6.765"
-citations: 11
-citations_source: openalex
+citations: 5
+citations_source: kci
 citations_checked: "2026-12-03"

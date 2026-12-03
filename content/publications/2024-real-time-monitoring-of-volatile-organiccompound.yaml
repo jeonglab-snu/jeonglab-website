@@ -2,8 +2,10 @@ title: "Real-Time Monitoring of Volatile OrganicCompound-Mediated Plant Intercom
 year: 2024
 venue: "Advanced Science"
 biblio: "2412732"
+authors: "Yun Sik Choi, Won Ki Son, Hyuna Kwak, Jiyeun Park, Sumin Choi, Daeseob Sim, Min Gyeong Kim, Hyungsuk Kimm, Hokyoung Son, Dae Hong Jeong, Seon‐Yeong Kwak"
+doi: "10.1002/advs.202412732"
 area: raman
-lab_authors: ["dae-hong-jeong"]
+lab_authors: ["dae-hong-jeong", "yunsik-choi", "mingyeong-kim", "won-ki-son"]
 source: google-sites
 topics: ["sers-plant"]
 selected: true

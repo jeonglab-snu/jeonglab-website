@@ -5,7 +5,7 @@ biblio: "96, 24, 9894-9900"
 authors: "Sung Gun Lee, Sungjun Kwak, Won-Ki Son, Seonung Kim, Ki Tae Nam, Ho-Young Lee, Dae Hong Jeong"
 doi: "10.1021/acs.analchem.4c00772"
 area: raman
-lab_authors: ["sung-gun-lee", "seongjun-kwak", "won-ki-son", "seonung-kim", "dae-hong-jeong"]
+lab_authors: ["dae-hong-jeong", "sung-gun-lee", "seongjun-kwak", "won-ki-son", "seonung-kim"]
 source: google-sites
 topics: ["seroa"]
 selected: true

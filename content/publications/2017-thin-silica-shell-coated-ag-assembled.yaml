@@ -5,7 +5,7 @@ biblio: "12(6), e0178651"
 authors: "Myeong Geun Cha, Hyung-Mo Kim, Yoo-Lee Kang, Minwoo Lee, Homan Kang, Jaehi Kim, Xuan-Hung Pham, Tae Han Kim, Eunil Hahm, Yoon-Sik Lee, Dae Hong Jeong, Bong-Hyun Jun"
 doi: "10.1371/journal.pone.0178651"
 area: raman
-lab_authors: ["myeong-geun-cha", "minwoo-lee", "dae-hong-jeong"]
+lab_authors: ["dae-hong-jeong", "myeong-geun-cha", "minwoo-lee"]
 source: google-sites
 citations: 23
 citations_source: openalex

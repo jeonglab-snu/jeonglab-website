@@ -5,7 +5,7 @@ biblio: "1(6), 645–649"
 authors: "Hyejin Chang, Homan Kang, Eunbyeol Ko, Bong-Hyun Jun, Ho-Young Lee, Yoon-Sik Lee, Dae Hong Jeong"
 doi: "10.1021/acssensors.6b00053"
 area: raman
-lab_authors: ["hyejin-chang", "eunbyeol-ko", "dae-hong-jeong"]
+lab_authors: ["dae-hong-jeong", "hyejin-chang", "eunbyeol-ko"]
 source: google-sites
 citations: 89
 citations_source: openalex

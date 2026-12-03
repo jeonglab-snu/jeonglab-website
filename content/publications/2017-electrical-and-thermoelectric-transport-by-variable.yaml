@@ -5,7 +5,7 @@ biblio: "111(17), 173103"
 authors: "Min Park, Sung Ju Hong, Kyung Ho Kim, Hojin Kang, Minwoo Lee, Dae Hong Jeong, Yung Woo Park, Byung Hoon Kim"
 doi: "10.1063/1.4987021"
 area: raman
-lab_authors: ["minwoo-lee", "dae-hong-jeong"]
+lab_authors: ["dae-hong-jeong", "minwoo-lee"]
 source: google-sites
 citations: 41
 citations_source: openalex

@@ -2,10 +2,11 @@ title: "기체 부피변화를 이용한 화학반응속도 측정 실험의 이
 year: 2006
 venue: "대한화학회지"
 biblio: "50, 5, 404-414"
+authors: "방정아, 윤희숙, 최원호, 정대홍"
 area: education
-lab_authors: ["dae-hong-jeong"]
+lab_authors: ["dae-hong-jeong", "jeonga-bang", "heesook-yoon"]
 source: google-sites
 doi: "10.5012/jkcs.2006.50.5.404"
-citations: 4
-citations_source: openalex
+citations: 18
+citations_source: kci
 citations_checked: "2026-12-03"

@@ -2,10 +2,11 @@ title: "과학영재 선발을 위한 선발문항 분석: 서울대학교 과�
 year: 2008
 venue: "대한화학회지"
 biblio: "52, 3, 295-302"
+authors: "최취임, 정민수, 홍훈기, 채희권, 정대홍"
 area: education
-lab_authors: ["dae-hong-jeong"]
+lab_authors: ["dae-hong-jeong", "chui-im-choi"]
 source: google-sites
 doi: "10.5012/jkcs.2008.52.3.295"
-citations: 1
-citations_source: openalex
+citations: 7
+citations_source: kci
 citations_checked: "2026-12-03"

@@ -5,7 +5,7 @@ biblio: "78(19), 6967–6973"
 authors: "Jong-Ho Kim, Jun-Sung Kim, Heejeong Choi, Sang-Myung Lee, Bong-Hyun Jun, Kyeong-Nam Yu, Eunye Kuk, Yong-Kweon Kim, Dae Hong Jeong, Myung-Haing Cho, Yoon-Sik Lee"
 doi: "10.1021/ac0607663"
 area: raman
-lab_authors: ["heejeong-choi", "eunye-kuk", "dae-hong-jeong"]
+lab_authors: ["dae-hong-jeong", "heejeong-choi", "eunye-kuk"]
 source: google-sites
 citations: 282
 citations_source: openalex

@@ -5,7 +5,7 @@ biblio: "18(4), 1155–1162"
 authors: "Kyeong Nam Yu, Sang-Myung Lee, Ji Yun Han, Hyunmi Park, Min-Ah Woo, Mi Suk Noh, Soon-Kyung Hwang, Jung-Taek Kwon, Hua Jin, Yong-Kweon Kim, Paul J. Hergenrother, Dae Hong Jeong, Yoon-Sik Lee, Myung-Haing Cho"
 doi: "10.1021/bc070011i"
 area: raman
-lab_authors: ["ji-yun-han", "dae-hong-jeong"]
+lab_authors: ["dae-hong-jeong", "ji-yun-han"]
 source: google-sites
 citations: 91
 citations_source: openalex

@@ -5,7 +5,7 @@ biblio: "21(18), 9044–9051"
 authors: "Hyejin Chang, Yoon Young Lee, Hye Eun Lee, Hyo-Yong Ahn, Eunbyeol Ko, Ki Tae Nam, Dae Hong Jeong"
 doi: "10.1039/c9cp00138g"
 area: raman
-lab_authors: ["hyejin-chang", "eunbyeol-ko", "dae-hong-jeong"]
+lab_authors: ["dae-hong-jeong", "hyejin-chang", "eunbyeol-ko"]
 source: google-sites
 citations: 14
 citations_source: openalex

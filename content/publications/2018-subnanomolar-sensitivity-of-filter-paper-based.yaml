@@ -5,7 +5,7 @@ biblio: "3(1), 151–159"
 authors: "Minwoo Lee, Kyudeok Oh, Han-Kyu Choi, Sung Gun Lee, Hye Jung Youn, Hak Lae Lee, Dae Hong Jeong"
 doi: "10.1021/acssensors.7b00782"
 area: raman
-lab_authors: ["minwoo-lee", "sung-gun-lee", "dae-hong-jeong"]
+lab_authors: ["dae-hong-jeong", "minwoo-lee", "sung-gun-lee"]
 source: google-sites
 citations: 225
 citations_source: openalex

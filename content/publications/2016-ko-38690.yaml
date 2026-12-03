@@ -5,8 +5,8 @@ biblio: "10(2), 182–194"
 authors: "백종호, 정대홍, 조영환"
 doi: "10.15737/ssj.10.2.201606.182"
 area: education
-lab_authors: ["jongho-baek", "dae-hong-jeong"]
+lab_authors: ["dae-hong-jeong", "jongho-baek"]
 source: google-sites
-citations: 0
-citations_source: openalex
+citations: 2
+citations_source: kci
 citations_checked: "2026-12-03"

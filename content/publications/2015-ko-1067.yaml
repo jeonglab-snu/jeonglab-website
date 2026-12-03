@@ -2,10 +2,11 @@ title: "문제 해결 중심 탐구실험에서 예비 화학교사들이 경험
 year: 2015
 venue: "대한화학회지"
 biblio: "59, 5, 434-444"
+authors: "백종호, 최취임, 정대홍"
 area: education
-lab_authors: ["dae-hong-jeong"]
+lab_authors: ["dae-hong-jeong", "chui-im-choi", "jongho-baek"]
 source: google-sites
 doi: "10.5012/jkcs.2015.59.5.434"
-citations: 1
-citations_source: openalex
+citations: 15
+citations_source: kci
 citations_checked: "2026-12-03"

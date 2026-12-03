@@ -2,6 +2,8 @@ name_ko: "황선미"
 name_en: "Sun Mi Hwang"
 role: "alumni"
 alumni_role: "teacher"
+start: "2012"
+end: "2012"
 works:
   - title: "기체발생 과정에서 질량 확인 실험의 문제 및 개선 방안 (2013, 현장과학교육)"
     type: "공동 논문"

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   # Pushes made by the quarterly job do not trigger 'push', so deploy after it.
   workflow_run:
-    workflows: [Quarterly paper update]
+    workflows: [Quarterly paper update, News from issue]
     types: [completed]
 
 permissions:

@@ -23,6 +23,7 @@ const people = defineCollection({
     end: yearMonth.optional(),
     email: z.string().email().optional(),
     email_alt: z.string().email().optional(),
+    github: z.string().optional(),
     phone_office: z.string().optional(),
     phone_lab: z.string().optional(),
     photo: z.string().optional(),

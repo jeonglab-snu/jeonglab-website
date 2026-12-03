@@ -1,0 +1,67 @@
+name: News from issue
+
+# "소식 올리기" 이슈를 소식 파일과 사진으로 바꿔 main에 올립니다(→ 자동 배포).
+# - 현재 구성원(구성원 파일에 github 아이디가 있음)이나 저장소 주인이 올리면 바로 게시합니다.
+# - 그 밖의 사람이 올린 이슈는 관리자가 "게시" 라벨을 붙이면 게시합니다.
+# 이 과정은 content/news 와 public/images/news 만 바꿉니다.
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: news-from-issue
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: (github.event.action == 'opened' && contains(github.event.issue.labels.*.name, '소식')) || (github.event.action == 'labeled' && github.event.label.name == '게시')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22.23
+          cache: npm
+      - run: npm ci
+      - id: news
+        run: node scripts/news-from-issue.mjs
+      - if: steps.news.outputs.skipped != '1'
+        run: node scripts/check-images.mjs
+      - if: steps.news.outputs.skipped != '1'
+        run: npm run build
+      - name: Commit
+        if: steps.news.outputs.skipped != '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/news public/images/news
+          git commit -m "News from issue #${{ github.event.issue.number }}"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Comment and close
+        if: steps.news.outputs.skipped != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue comment ${{ github.event.issue.number }} --repo ${{ github.repository }} --body "홈페이지에 올렸습니다 (사진 ${{ steps.news.outputs.photos }}장, \`${{ steps.news.outputs.file }}\`). 몇 분 뒤 https://jeonglab-snu.github.io/jeonglab-website/news 에서 볼 수 있습니다."
+          gh issue close ${{ github.event.issue.number }} --repo ${{ github.repository }}
+      - name: Waiting for approval
+        if: steps.news.outputs.skipped == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue comment ${{ github.event.issue.number }} --repo ${{ github.repository }} --body "감사합니다. 구성원 명단에 GitHub 아이디가 등록되어 있지 않아 관리자가 확인한 뒤 게시됩니다."
+      - name: Report failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ERR: ${{ steps.news.outputs.error }}
+        run: |
+          msg=$(node -e 'console.log(decodeURIComponent(process.env.ERR || "") || "자동 게시 중 오류가 났습니다. Actions 기록을 확인해 주세요.")')
+          gh issue comment ${{ github.event.issue.number }} --repo ${{ github.repository }} --body "게시하지 못했습니다: $msg
+          이슈 내용을 고친 뒤 \"게시\" 라벨을 뗐다가 다시 붙여 주세요."

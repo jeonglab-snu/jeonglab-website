@@ -100,3 +100,12 @@ Actions 탭에서 `Quarterly paper update`를 골라 **Run workflow**를 누르�
   - 찾지 못하면 비워 두고, 페이지에는 "N.A."로 나옵니다. 연락처가 없을 때도 "N.A."입니다.
 - 교수 페이지: 사이트의 기존 내용이 CV보다 정확합니다. 경력은 CV로 보충하되 학회·학술지 이름은 확인합니다(한국현장과학교육학회, 현장과학교육). 학과장 경력은 서울대 겸무·보직 기록을 기준으로 하고, 전공주임·겸무 등 다른 보직은 넣지 않습니다.
 
+## 소식 자동 게시 (이슈 양식)
+
+- 재학생은 [소식 올리기 양식](https://github.com/jeonglab-snu/jeonglab-website/issues/new?template=news.yml)으로 소식과 사진을 올립니다. 자세한 안내는 CONTRIBUTING.md 맨 위에 있습니다.
+- `.github/workflows/news-from-issue.yml` 과 `scripts/news-from-issue.mjs` 가 이슈를 `content/news/<날짜>-issue-<번호>.md` 와 `public/images/news/` 사진(최대 1600px, 1MB 미만)으로 바꿔 main에 올리고, 배포는 자동으로 이어집니다.
+- 바로 게시되는 사람: 저장소 주인, 그리고 구성원 파일에 `github:` 아이디가 적힌 현재 구성원(동문 제외). 졸업해서 `role: alumni` 가 되면 자동으로 권한이 없어집니다.
+- 그 밖의 사람이 올린 이슈는 관리자가 이슈에 `게시` 라벨을 붙이면 게시됩니다.
+- 이 경로는 소식 폴더와 소식 사진 폴더만 바꿉니다. 학생을 저장소 협업자(collaborator)로 초대할 필요가 없습니다.
+- 옛 Google Sites 사진과 소식의 대응표: `scripts/review/old-site-photos.txt`.
+

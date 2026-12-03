@@ -1,0 +1,58 @@
+name: 소식 올리기
+description: 학회, 수상, 논문 게재, 연구실 행사 소식과 사진을 올립니다. 정대홍 교수님이 확인 후 "게시" 라벨을 붙이면 홈페이지에 자동으로 올라갑니다.
+title: "[소식] "
+labels: ["소식"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        칸을 채우고 사진은 **사진** 칸에 끌어다 놓으세요(여러 장 가능). 크기는 자동으로 줄여 줍니다.
+        이미 있는 소식에 사진만 더하려면 날짜를 그 소식 날짜로 적고 맨 아래 칸을 체크하세요.
+  - type: input
+    id: date
+    attributes:
+      label: 날짜
+      description: "행사·발표·게재 날짜. 예: 2027-03-02"
+      placeholder: "2027-03-02"
+    validations:
+      required: true
+  - type: input
+    id: title_ko
+    attributes:
+      label: 제목 (한국어)
+      placeholder: "대한화학회 춘계 학술발표회 참가"
+    validations:
+      required: true
+  - type: input
+    id: title_en
+    attributes:
+      label: 제목 (영어, 선택)
+      placeholder: "Attended the KCS spring meeting"
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 종류
+      options: [행사, 발표, 수상, 논문, 구성원, 연구실]
+    validations:
+      required: true
+  - type: textarea
+    id: body
+    attributes:
+      label: 내용 (선택)
+      description: 한두 문장이면 충분합니다. 미발표 데이터나 개인정보는 적지 마세요.
+  - type: textarea
+    id: photos
+    attributes:
+      label: 사진
+      description: 사진 파일을 이 칸에 끌어다 놓으세요. 첫 사진이 목록의 대표 사진이 됩니다.
+  - type: input
+    id: link
+    attributes:
+      label: 관련 링크 (선택)
+      placeholder: "https://"
+  - type: checkboxes
+    id: add_only
+    attributes:
+      label: 기존 소식에 사진만 추가
+      options:
+        - label: 위 날짜의 기존 소식에 사진만 더합니다 (제목·내용은 바꾸지 않음)

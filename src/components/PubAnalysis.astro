@@ -6,6 +6,9 @@ import type { CollectionEntry } from 'astro:content';
 import { getEntries } from 'astro:content';
 import { url } from '../lib/url';
 import T from './T.astro';
+import { site } from '../lib/data';
+const gs = site.scholar;
+const hasGs = !!(gs && (gs.h_index || gs.citations));
 
 interface Props { pubs: CollectionEntry<'publications'>[]; area: 'all' | 'raman' | 'education'; }
 const { pubs: all, area } = Astro.props;
@@ -68,6 +71,17 @@ const linkable = new Set(['professor', 'postdoc', 'phd', 'ms', 'staff', 'undergr
     <div class="an-card"><div class="k">h-index</div><div class="v">{cited.length ? hIndex : 'N.A.'}</div><div class="n"><T ko="이 목록 기준" en="This list only" /></div></div>
     <div class="an-card"><div class="k"><T ko="최근 5년" en="Last 5 years" /></div><div class="v">{recent}</div><div class="n">{recentFrom}–{thisYear}</div></div>
   </div>
+
+  {area === 'all' && gs?.url && (
+    <div class="an-gs">
+      {hasGs ? (
+        <span><T ko="Google Scholar 기준" en="Google Scholar" />{gs.as_of && ` (${gs.as_of})`}: {gs.citations && <><T ko="피인용" en="citations" /> <b>{fmt(gs.citations)}</b> · </>}h-index <b>{gs.h_index}</b>{gs.i10_index && <> · i10-index <b>{gs.i10_index}</b></>}</span>
+      ) : (
+        <span><T ko="Google Scholar는 학회 발표·학위논문·책까지 포함해 집계하므로 이 목록 기준보다 수치가 큽니다." en="Google Scholar also counts proceedings, theses and books, so its numbers are higher." /></span>
+      )}
+      <a href={gs.url}><T ko="Google Scholar 프로필 →" en="Google Scholar profile →" /></a>
+    </div>
+  )}
 
   <h3 class="an-h"><T ko="연도별 발표" en="Papers per year" /></h3>
   <div class="an-chart">

@@ -214,3 +214,5 @@ a.card:hover { border-color: #b7d7cc; transform: translateY(-2px); }
   .an-table .hide-m { display: none; }
 }
 @media (max-width: 760px) { .an-chart { overflow-x: auto; } .an-chart svg { min-width: 620px; } }
+.an-gs { display: flex; flex-wrap: wrap; gap: 8px 16px; justify-content: space-between; align-items: center; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; font-size: 14px; color: var(--muted); margin-top: -12px; }
+.an-gs b { color: var(--navy); }

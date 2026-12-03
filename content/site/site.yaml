@@ -15,3 +15,12 @@ github: "https://github.com/jeonglab-snu/jeonglab-website"
 
 # 메뉴 표시 설정. true로 바꾸면 해당 페이지가 다시 나타납니다.
 show_join: false   # "합류/함께하기" 페이지 (내용은 content/site/join.md 에 보존)
+
+# Google Scholar 기준 지표. Scholar는 자동으로 읽어올 수 없어 직접 적어 넣습니다.
+# 값을 채우면 '논문 > 서지 분석' 화면에 사이트 집계값과 나란히 표시됩니다.
+scholar:
+  url: "https://scholar.google.com/citations?user=WtqQyHkAAAAJ"
+  h_index:          # 예: 55
+  i10_index:        # 예: 150
+  citations:        # 예: 16000
+  as_of:            # 예: "2026-12-03"

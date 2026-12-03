@@ -35,3 +35,6 @@ excluded:
   - doi: ""
     title: "Multiplex Molecular Target Detection in a Colorectal Cancer Orthotopic Xenograft Model Utilizing Simultaneous Fluorescence-Raman Endoscopic System"
     reason: "Journal of Nuclear Medicine 학회 초록 (학술지 논문 아님)"
+  - doi: ""
+    title: "금속 원소의 불꽃 반응 실험에서 스펙트럼 세기에 따른 색상 인지에 관한 실증적 고찰"
+    reason: "정대홍 교수 논문 아님 (현장과학교육 13(4), 2019; 저자 이성균·손원기·신동욱·이경건). 교수 확인 2026-12-03"

@@ -1,0 +1,8 @@
+name_ko: "김기훈"
+role: "alumni"
+alumni_role: "teacher"
+start: "2025"
+end: "2025"
+works:
+  - title: "과학 수업에서의 글쓰기 어려움 해결을 위한 생성형 AI 챗봇 설계와 적용 가능성 탐색"
+    type: "개인 연구 보고서"

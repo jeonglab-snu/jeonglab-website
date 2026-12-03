@@ -3,3 +3,6 @@ role: "alumni"
 alumni_role: "teacher"
 start: "2021"
 end: "2021"
+works:
+  - title: "아이오딘 시계 반응의 역사와 교과서 실험 분석"
+    type: "개인 연구 보고서"

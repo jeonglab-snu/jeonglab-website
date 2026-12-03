@@ -17,5 +17,6 @@ const d = person.data;
     </div>
     {d.start && <div class="sub">{ym(d.start)} –</div>}
     {d.email && <a class="mail" href={`mailto:${d.email}`}>{d.email}</a>}
+    {d.role !== 'professor' && (d.phone_office ?? d.phone_lab) && <div class="sub">{d.phone_office ?? d.phone_lab}</div>}
   </div>
 </div>

@@ -9,7 +9,7 @@ import { roleLabel, ym } from '../../lib/data';
 
 const people = await getCollection('people');
 const pi = people.find((p) => p.data.role === 'professor')!;
-const groups = ['postdoc', 'phd', 'ms', 'visiting', 'teacher', 'intern', 'staff', 'undergrad'] as const;
+const groups = ['postdoc', 'phd', 'ms', 'admin', 'visiting', 'teacher', 'intern', 'staff', 'undergrad'] as const;
 const byRole = (role: string) => people.filter((p) => p.data.role === role).sort((a, b) => a.data.order - b.data.order || (a.data.start ?? '').localeCompare(b.data.start ?? ''));
 
 // 동문(Alumni): 연구실에 있을 때의 역할(alumni_role)별로 나눕니다.
@@ -24,6 +24,7 @@ const alumniGroups = [
   { key: 'teacher', ko: '파견교사', en: 'Seconded teachers' },
   { key: 'intern', ko: '인턴', en: 'Interns' },
   { key: 'staff', ko: '연구원', en: 'Staff' },
+  { key: 'admin', ko: '행정', en: 'Administration' },
   { key: 'undergrad', ko: '학부연구생', en: 'Undergraduate researchers' },
   { key: 'other', ko: '기타', en: 'Other' },
 ].map((g) => ({ ...g, list: alumni.filter((p) => (p.data.alumni_role ?? 'other') === g.key).sort((a, b) => endOf(b).localeCompare(endOf(a))) }))

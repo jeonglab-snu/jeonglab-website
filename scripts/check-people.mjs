@@ -7,7 +7,7 @@ import { loadPeopleFiles } from './lib/people.mjs';
 const errors = [], warnings = [];
 for (const { id, data: d } of loadPeopleFiles()) {
   if (d.role === 'alumni') {
-    if (!d.alumni_role) errors.push(`${id}: 동문은 alumni_role(phd, ms, postdoc, visiting, teacher, intern, staff, undergrad, other)을 적어야 합니다.`);
+    if (!d.alumni_role) errors.push(`${id}: 동문은 alumni_role(phd, ms, postdoc, visiting, teacher, intern, staff, admin, undergrad, other)을 적어야 합니다.`);
     else if (d.alumni_role === 'other') warnings.push(`${id}: 연구실에서의 역할을 모릅니다 (alumni_role: other).`);
     if (d.outcome === 'graduated' && !(d.degrees ?? []).length) errors.push(`${id}: 졸업(outcome: graduated)인데 학력(degrees)이 없습니다.`);
   } else {

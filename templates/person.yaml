@@ -1,7 +1,7 @@
 # content/people/영문이름-소문자.yaml  (예: gildong-hong.yaml)
 name_ko: "홍길동"
 name_en: "Gildong Hong"
-role: ms            # professor | postdoc | phd | ms | visiting(방문연구원) | teacher(파견교사) | intern | staff | undergrad | alumni
+role: ms            # professor | postdoc | phd | ms | visiting(방문연구원) | teacher(파견교사) | intern | staff | admin(행정) | undergrad | alumni
 start: "2027-03"    # 입학(합류) 연월. 모르면 연도만 "2027"
 email: "gildong@snu.ac.kr"   # 없으면 지웁니다. 페이지에는 N.A.로 나옵니다.
 # photo: "/images/people/gildong-hong.jpg"   # 정사각형, 1MB 이하. 없으면 사진 자리 없이 이름만 나옵니다.

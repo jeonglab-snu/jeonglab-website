@@ -25,6 +25,7 @@ export const roleLabel: Record<string, { ko: string; en: string }> = {
   phd: { ko: '박사과정', en: 'Ph.D. students' },
   ms: { ko: '석사과정', en: 'M.S. students' },
   staff: { ko: '연구원', en: 'Staff' },
+  admin: { ko: '행정', en: 'Administration' },
   visiting: { ko: '방문연구원', en: 'Visiting researchers' },
   teacher: { ko: '파견교사', en: 'Seconded teachers' },
   intern: { ko: '인턴', en: 'Interns' },
@@ -42,6 +43,7 @@ export const roleShort: Record<string, { ko: string; en: string }> = {
   teacher: { ko: '파견교사', en: 'Seconded teacher' },
   intern: { ko: '인턴', en: 'Intern' },
   staff: { ko: '연구원', en: 'Staff' },
+  admin: { ko: '행정', en: 'Admin' },
   undergrad: { ko: '학부연구생', en: 'Undergrad' },
   other: { ko: '기타', en: 'Other' },
 };

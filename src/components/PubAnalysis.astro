@@ -62,7 +62,7 @@ const memberCount = Object.entries(
 const people = await getEntries(memberCount.map(([id]) => ({ collection: 'people' as const, id })));
 const personOf = Object.fromEntries(people.filter(Boolean).map((p) => [p.id, p]));
 const memberMax = memberCount[0]?.[1] ?? 1;
-const linkable = new Set(['professor', 'postdoc', 'phd', 'ms', 'staff', 'undergrad', 'visiting', 'teacher', 'intern']);
+const linkable = new Set(['professor', 'postdoc', 'phd', 'ms', 'staff', 'admin', 'undergrad', 'visiting', 'teacher', 'intern']);
 ---
 <div class="an" data-analysis={area} hidden={area !== 'all'}>
   <div class="an-cards">

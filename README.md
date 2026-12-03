@@ -52,4 +52,8 @@ npm run build    # dist/ 에 사이트 생성
 
 초기 내용은 기존 Google Sites 홈페이지(2026-12-03 확인)에서 옮겼습니다. 논문의 DOI·저자는 OpenAlex(저자 ID A5006933139)와 KCI 기록을 대조해 채웠고, 대조되지 않은 42편은 DOI 없이 기존 표기를 유지했습니다. 특허·저서 목록은 연구자 학술 포트폴리오(2026-12-02 확인)에서 가져왔습니다.
 
+'논문' 탭의 **서지 분석**은 `content/publications/`의 목록만으로 빌드할 때 계산됩니다. 피인용 수(`citations`)는 OpenAlex·KCI 스냅샷(2026-12-02) 값이며, `node scripts/update-citations.mjs`를 실행하면 DOI가 있는 논문의 OpenAlex 피인용 수를 새로 받아옵니다.
+
+'합류' 페이지는 지금 숨겨져 있습니다. `content/site/site.yaml`의 `show_join`을 `true`로 바꾸면 메뉴와 페이지가 다시 나타납니다.
+
 `scripts/review/openalex-candidates.yaml`에는 OpenAlex에 정대홍 교수로 연결되었지만 기존 목록에 없던 논문 후보 132편이 있습니다. 동명이인 오연결이 섞여 있을 수 있어 사이트에는 넣지 않았습니다. 확인한 논문만 `content/publications/`로 옮겨 주세요.

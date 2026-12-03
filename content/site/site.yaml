@@ -12,3 +12,6 @@ email: "jeongdh@snu.ac.kr"
 phone_office: "+82-2-880-8012"
 phone_lab: "+82-2-880-9258"
 github: "https://github.com/jeonglab-snu/jeonglab-website"
+
+# 메뉴 표시 설정. true로 바꾸면 해당 페이지가 다시 나타납니다.
+show_join: false   # "합류/함께하기" 페이지 (내용은 content/site/join.md 에 보존)

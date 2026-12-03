@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import T from '../components/T.astro';
 import PubItem from '../components/PubItem.astro';
+import PubAnalysis from '../components/PubAnalysis.astro';
 
 const pubs = (await getCollection('publications')).sort((a, b) => b.data.year - a.data.year || a.data.title.localeCompare(b.data.title));
 const years = [...new Set(pubs.map((p) => p.data.year))];
@@ -13,12 +14,22 @@ const count = (a: string) => pubs.filter((p) => p.data.area === a).length;
     <h1><T ko="논문" en="Publications" /></h1>
     <p><T ko="연구실 구성원 이름은 굵게 표시했습니다. 제목을 누르면 원문(DOI)으로 이동합니다." en="Lab members are shown in bold. Click a title to open the paper." /></p>
   </div>
+  <div class="view-tabs" role="tablist" aria-label="View">
+    <button type="button" role="tab" data-view="list" aria-selected="true"><T ko="논문 목록" en="List" /></button>
+    <button type="button" role="tab" data-view="analysis" aria-selected="false"><T ko="서지 분석" en="Bibliometrics" /></button>
+  </div>
   <div class="filters" role="group" aria-label="Filter">
     <button type="button" data-filter="all" aria-pressed="true"><T ko="전체" en="All" /> {pubs.length}</button>
     <button type="button" data-filter="raman" aria-pressed="false"><T ko="라만 분광·나노소재" en="Raman & nanomaterials" /> {count('raman')}</button>
     <button type="button" data-filter="education" aria-pressed="false"><T ko="과학교육" en="Science education" /> {count('education')}</button>
     <label class="search"><input type="search" id="pub-search" placeholder="제목·저자·학술지 검색 / Search" aria-label="Search publications" /></label>
   </div>
+  <div id="view-analysis" hidden>
+    <PubAnalysis pubs={pubs} area="all" />
+    <PubAnalysis pubs={pubs} area="raman" />
+    <PubAnalysis pubs={pubs} area="education" />
+  </div>
+  <div id="view-list">
   <p class="count" id="pub-count" aria-live="polite"></p>
   {years.map((y) => (
     <section class="year-block" data-year={y}>
@@ -26,6 +37,7 @@ const count = (a: string) => pubs.filter((p) => p.data.area === a).length;
       {pubs.filter((p) => p.data.year === y).map((p) => <PubItem pub={p} showYear={false} />)}
     </section>
   ))}
+  </div>
   <script is:inline>
     (() => {
       const btns = [...document.querySelectorAll('[data-filter]')];
@@ -33,6 +45,15 @@ const count = (a: string) => pubs.filter((p) => p.data.area === a).length;
       const out = document.getElementById('pub-count');
       const params = new URLSearchParams(location.search);
       let area = ['raman', 'education'].includes(params.get('area')) ? params.get('area') : 'all';
+      let view = params.get('view') === 'analysis' ? 'analysis' : 'list';
+      const tabs = [...document.querySelectorAll('[data-view]')];
+      const searchBox = input.closest('.search');
+      const sync = () => {
+        const u = new URL(location.href);
+        area === 'all' ? u.searchParams.delete('area') : u.searchParams.set('area', area);
+        view === 'list' ? u.searchParams.delete('view') : u.searchParams.set('view', view);
+        history.replaceState(null, '', u);
+      };
       const apply = () => {
         const q = input.value.trim().toLowerCase();
         let n = 0;
@@ -42,9 +63,15 @@ const count = (a: string) => pubs.filter((p) => p.data.area === a).length;
         });
         document.querySelectorAll('.year-block').forEach((b) => { b.hidden = !b.querySelector('.pub:not([hidden])'); });
         btns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filter === area)));
+        tabs.forEach((t) => t.setAttribute('aria-selected', String(t.dataset.view === view)));
+        document.getElementById('view-list').hidden = view !== 'list';
+        document.getElementById('view-analysis').hidden = view !== 'analysis';
+        searchBox.hidden = view !== 'list';
+        document.querySelectorAll('[data-analysis]').forEach((el) => { el.hidden = el.dataset.analysis !== area; });
         out.textContent = n + (document.documentElement.dataset.lang === 'en' ? ' papers' : '편');
       };
-      btns.forEach((b) => b.addEventListener('click', () => { area = b.dataset.filter; apply(); }));
+      btns.forEach((b) => b.addEventListener('click', () => { area = b.dataset.filter; apply(); sync(); }));
+      tabs.forEach((t) => t.addEventListener('click', () => { view = t.dataset.view; apply(); sync(); }));
       input.addEventListener('input', apply);
       apply();
     })();

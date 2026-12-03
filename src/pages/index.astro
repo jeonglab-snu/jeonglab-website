@@ -21,7 +21,7 @@ const alumni = people.filter((p) => p.data.role === 'alumni').length;
       <h1><T ko={site.tagline_ko} en={site.tagline_en} /></h1>
       <p class="lead"><T ko={site.intro_ko} en={site.intro_en} /></p>
       <a class="btn" href={url("/research")}><T ko="연구 보기" en="Our research" /></a>
-      <a class="btn ghost" href={url("/join")}><T ko="함께하기" en="Join us" /></a>
+      {site.show_join && <a class="btn ghost" href={url("/join")}><T ko="함께하기" en="Join us" /></a>}
     </div>
     <div class="hero-figure" aria-label="Lab at a glance">
       <div class="stat"><span class="lbl"><T ko="학술지 논문" en="Journal papers" /></span><span class="num">{pubs.length}</span></div>

@@ -8,6 +8,7 @@ export const site = read('site.yaml') as {
   name_ko: string; name_en: string; full_name_ko: string; full_name_en: string;
   tagline_ko: string; tagline_en: string; intro_ko: string; intro_en: string;
   address_ko: string; address_en: string; email: string; phone_office: string; phone_lab: string; github: string;
+  show_join?: boolean;
 };
 export const patents = read('patents.yaml') as { as_of: string; items: any[] };
 export const books = read('books.yaml') as { as_of: string; korean: any[]; chapters: any[] };

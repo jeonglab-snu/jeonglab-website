@@ -7,3 +7,6 @@ url: "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?se
 area: education
 lab_authors: ["sookkyoung-sung", "jongho-baek", "dae-hong-jeong"]
 source: kci
+citations: 5
+citations_source: kci
+citations_checked: "2026-12-02"

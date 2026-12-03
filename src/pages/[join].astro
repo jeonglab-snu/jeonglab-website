@@ -2,6 +2,12 @@
 import { getEntry, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import T from '../components/T.astro';
+import { site } from '../lib/data';
+
+// Built only when show_join is true in content/site/site.yaml.
+export function getStaticPaths() {
+  return site.show_join ? [{ params: { join: 'join' } }] : [];
+}
 const page = (await getEntry('pages', 'join'))!;
 const { Content } = await render(page);
 ---

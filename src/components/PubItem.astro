@@ -28,6 +28,7 @@ const search = [d.title, d.venue, d.authors, d.year].join(' ').toLowerCase();
       <span class:list={['tag', d.area]}><T ko={areaLabel[d.area].ko} en={areaLabel[d.area].en} /></span>
       {d.selected && <span class="tag muted"><T ko="대표 논문" en="Selected" /></span>}
       {d.doi && <a href={link}>DOI {d.doi}</a>}
+      {typeof d.citations === 'number' && d.citations > 0 && <span class="cites" title={`${d.citations_source ?? ''} ${d.citations_checked ?? ''}`.trim()}><T ko={`피인용 ${d.citations}`} en={`Cited ${d.citations}`} /></span>}
       {!d.doi && d.url && <a href={d.url}><T ko="원문" en="Link" /></a>}
     </div>
   </div>

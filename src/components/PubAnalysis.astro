@@ -1,0 +1,138 @@
+---
+// Bibliometric summary of the publications listed on this site.
+// Everything is computed at build time from content/publications/*.yaml,
+// so the numbers always match the list on the same page.
+import type { CollectionEntry } from 'astro:content';
+import { getEntries } from 'astro:content';
+import { url } from '../lib/url';
+import T from './T.astro';
+
+interface Props { pubs: CollectionEntry<'publications'>[]; area: 'all' | 'raman' | 'education'; }
+const { pubs: all, area } = Astro.props;
+const pubs = area === 'all' ? all : all.filter((p) => p.data.area === area);
+const fmt = (n: number) => n.toLocaleString('en-US');
+
+const years = pubs.map((p) => p.data.year);
+const minY = Math.min(...years), maxY = Math.max(...years);
+const thisYear = Math.max(maxY, new Date().getFullYear());
+const recentFrom = thisYear - 4;
+const recent = pubs.filter((p) => p.data.year >= recentFrom).length;
+
+// Citations: only papers whose count was checked in a source.
+const cited = pubs.filter((p) => typeof p.data.citations === 'number');
+const cites = cited.map((p) => p.data.citations!).sort((a, b) => b - a);
+const totalCites = cites.reduce((a, b) => a + b, 0);
+const hIndex = cites.reduce((h, c, i) => (c >= i + 1 ? i + 1 : h), 0);
+const median = cites.length ? cites[Math.floor((cites.length - 1) / 2)] : 0;
+const bySource = Object.entries(
+  cited.reduce<Record<string, number>>((m, p) => ((m[p.data.citations_source ?? 'manual'] = (m[p.data.citations_source ?? 'manual'] ?? 0) + 1), m), {}),
+).sort((a, b) => b[1] - a[1]);
+const sourceName: Record<string, string> = { openalex: 'OpenAlex', kci: 'KCI', scholar: 'Google Scholar', manual: '직접 입력 / Manual' };
+const checked = cited.map((p) => p.data.citations_checked).filter(Boolean).sort().at(-1);
+
+// Papers per year, split by area.
+const yearRange = Array.from({ length: maxY - minY + 1 }, (_, i) => minY + i);
+const perYear = yearRange.map((y) => ({
+  y,
+  raman: pubs.filter((p) => p.data.year === y && p.data.area === 'raman').length,
+  education: pubs.filter((p) => p.data.year === y && p.data.area === 'education').length,
+}));
+const peak = Math.max(1, ...perYear.map((r) => r.raman + r.education));
+const W = 940, H = 150, top = 18, bottom = 22, left = 4;
+const slot = (W - left * 2) / perYear.length;
+const bw = Math.max(3, slot * 0.72);
+const scale = (n: number) => (n / peak) * (H - top - bottom);
+
+// Top venues.
+const venueCount = Object.entries(pubs.reduce<Record<string, number>>((m, p) => ((m[p.data.venue] = (m[p.data.venue] ?? 0) + 1), m), {}))
+  .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 8);
+const venueMax = venueCount[0]?.[1] ?? 1;
+
+// Most cited.
+const topCited = [...cited].sort((a, b) => b.data.citations! - a.data.citations!).slice(0, 8);
+
+// Lab members (other than the PI) by number of papers on this list.
+const memberCount = Object.entries(
+  pubs.flatMap((p) => p.data.lab_authors.map((r) => r.id)).filter((id) => id !== 'dae-hong-jeong')
+    .reduce<Record<string, number>>((m, id) => ((m[id] = (m[id] ?? 0) + 1), m), {}),
+).sort((a, b) => b[1] - a[1]).slice(0, 10);
+const people = await getEntries(memberCount.map(([id]) => ({ collection: 'people' as const, id })));
+const personOf = Object.fromEntries(people.filter(Boolean).map((p) => [p.id, p]));
+const memberMax = memberCount[0]?.[1] ?? 1;
+const linkable = new Set(['professor', 'postdoc', 'phd', 'ms', 'staff', 'undergrad']);
+---
+<div class="an" data-analysis={area} hidden={area !== 'all'}>
+  <div class="an-cards">
+    <div class="an-card"><div class="k"><T ko="논문" en="Papers" /></div><div class="v">{fmt(pubs.length)}</div><div class="n">{minY}–{maxY}</div></div>
+    <div class="an-card"><div class="k"><T ko="피인용 합계" en="Total citations" /></div><div class="v">{fmt(totalCites)}</div><div class="n"><T ko={`${cited.length}편 기준 · 중앙값 ${median}회`} en={`${cited.length} papers · median ${median}`} /></div></div>
+    <div class="an-card"><div class="k">h-index</div><div class="v">{cited.length ? hIndex : 'N.A.'}</div><div class="n"><T ko="이 목록 기준" en="This list only" /></div></div>
+    <div class="an-card"><div class="k"><T ko="최근 5년" en="Last 5 years" /></div><div class="v">{recent}</div><div class="n">{recentFrom}–{thisYear}</div></div>
+  </div>
+
+  <h3 class="an-h"><T ko="연도별 발표" en="Papers per year" /></h3>
+  <div class="an-chart">
+    <svg viewBox={`0 0 ${W} ${H}`} width="100%" role="img" aria-label="Papers per year">
+      {perYear.map((r, i) => {
+        const x = left + i * slot + (slot - bw) / 2;
+        const hr = scale(r.raman), he = scale(r.education);
+        const base = H - bottom;
+        return (
+          <g>
+            <title>{`${r.y} · ${r.raman + r.education}`}</title>
+            {hr > 0 && <rect x={x} y={base - hr} width={bw} height={hr} rx="1.5" fill="var(--accent)" />}
+            {he > 0 && <rect x={x} y={base - hr - he} width={bw} height={he} rx="1.5" fill="var(--edu)" />}
+            {(r.y % 5 === 0 || i === 0 || i === perYear.length - 1) && (
+              <text x={x + bw / 2} y={H - 6} font-size="11" fill="var(--muted)" text-anchor="middle">{r.y}</text>
+            )}
+          </g>
+        );
+      })}
+      <line x1="0" y1={H - bottom} x2={W} y2={H - bottom} stroke="var(--line)" />
+      <text x="2" y="11" font-size="11" fill="var(--muted)">max {peak}</text>
+    </svg>
+    {area === 'all' && (
+      <div class="an-legend">
+        <span><i style="background:var(--accent)"></i><T ko="라만 분광·나노소재" en="Raman & nanomaterials" /></span>
+        <span><i style="background:var(--edu)"></i><T ko="과학교육" en="Science education" /></span>
+      </div>
+    )}
+  </div>
+
+  <div class="an-two">
+    <div>
+      <h3 class="an-h"><T ko="주요 게재지" en="Top venues" /></h3>
+      {venueCount.map(([v, n]) => (
+        <div class="an-row"><span class="an-label">{v}</span><span class="an-track"><span class="an-bar" style={`width:${(n / venueMax) * 100}%`}></span></span><span class="an-num">{n}</span></div>
+      ))}
+    </div>
+    <div>
+      <h3 class="an-h"><T ko="논문이 많은 구성원" en="Lab members by papers" /></h3>
+      {memberCount.length === 0 && <p class="count"><T ko="해당 없음" en="None" /></p>}
+      {memberCount.map(([id, n]) => {
+        const p = personOf[id];
+        const name = p ? <T ko={p.data.name_ko} en={p.data.name_en} /> : id;
+        return (
+          <div class="an-row"><span class="an-label">{p && linkable.has(p.data.role) ? <a href={url(`/people/${id}`)}>{name}</a> : name}</span><span class="an-track"><span class="an-bar alt" style={`width:${(n / memberMax) * 100}%`}></span></span><span class="an-num">{n}</span></div>
+        );
+      })}
+    </div>
+  </div>
+
+  <h3 class="an-h"><T ko="많이 인용된 논문" en="Most cited" /></h3>
+  <div class="an-wrap">
+    <table class="an-table">
+      <thead><tr><th class="num"><T ko="연도" en="Year" /></th><th><T ko="제목" en="Title" /></th><th class="hide-m"><T ko="게재지" en="Venue" /></th><th class="num"><T ko="피인용" en="Cited" /></th></tr></thead>
+      <tbody>
+        {topCited.map((p) => {
+          const link = p.data.doi ? `https://doi.org/${p.data.doi}` : p.data.url;
+          return <tr><td class="num">{p.data.year}</td><td>{link ? <a href={link}>{p.data.title}</a> : p.data.title}</td><td class="hide-m">{p.data.venue}</td><td class="num">{fmt(p.data.citations!)}</td></tr>;
+        })}
+      </tbody>
+    </table>
+  </div>
+
+  <p class="an-note">
+    <span class="ko">이 수치는 위 목록에 실린 논문 {pubs.length}편만 집계한 것입니다. 피인용은 {cited.length}편에서 확인했고 출처는 {bySource.map(([s, n]) => `${sourceName[s]} ${n}편`).join(', ')}입니다{checked && ` (확인일 ${checked})`}. 색인마다 수록 범위가 달라 Web of Science·Scopus·Google Scholar의 수치와 다를 수 있습니다.</span>
+    <span class="en">Counts cover only the {pubs.length} papers in the list above. Citations were found for {cited.length} papers ({bySource.map(([s, n]) => `${sourceName[s]} ${n}`).join(', ')}{checked && `; checked ${checked}`}). Numbers may differ from Web of Science, Scopus or Google Scholar.</span>
+  </p>
+</div>

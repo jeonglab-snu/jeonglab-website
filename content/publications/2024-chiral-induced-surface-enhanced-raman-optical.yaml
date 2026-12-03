@@ -9,3 +9,6 @@ lab_authors: ["sung-gun-lee", "seongjun-kwak", "won-ki-son", "seonung-kim", "dae
 source: google-sites
 topics: ["seroa"]
 selected: true
+citations: 15
+citations_source: openalex
+citations_checked: "2026-12-02"

@@ -9,3 +9,6 @@ lab_authors: ["won-ki-son", "yunsik-choi", "dae-hong-jeong"]
 source: google-sites
 topics: ["sers-plant"]
 selected: true
+citations: 185
+citations_source: openalex
+citations_checked: "2026-12-02"

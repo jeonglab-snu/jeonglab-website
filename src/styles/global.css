@@ -177,3 +177,40 @@ a.card:hover { border-color: #b7d7cc; transform: translateY(-2px); }
   .brand-text small { display: none; }
   .search { max-width: none; margin-left: 0; }
 }
+
+/* Publications: list / bibliometrics tabs */
+.view-tabs { display: inline-flex; gap: 4px; padding: 4px; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 16px; }
+.view-tabs button { border: 0; background: transparent; padding: 8px 16px; border-radius: 9px; font-family: inherit; font-size: 14px; font-weight: 600; color: var(--muted); cursor: pointer; }
+.view-tabs button[aria-selected="true"] { background: #fff; color: var(--navy); box-shadow: 0 1px 3px rgba(15,39,66,.12); }
+.pub-links .cites { font-size: 13px; color: var(--muted); }
+.an { margin-top: 8px; }
+.an-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 28px; }
+.an-card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+.an-card .k { font-size: 13px; color: var(--muted); font-weight: 600; }
+.an-card .v { font: 700 30px/1.2 'DM Sans', sans-serif; color: var(--navy); margin-top: 6px; font-variant-numeric: tabular-nums; }
+.an-card .n { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+.an-h { font-size: 17px; margin: 28px 0 12px; }
+.an-chart { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px 16px 10px; }
+.an-chart svg { display: block; height: auto; }
+.an-legend { display: flex; gap: 18px; flex-wrap: wrap; font-size: 13px; color: var(--muted); margin-top: 8px; }
+.an-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+.an-two { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.an-row { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) 36px; gap: 12px; align-items: center; padding: 6px 0; font-size: 14px; }
+.an-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.an-track { background: var(--paper); border-radius: 4px; height: 8px; overflow: hidden; }
+.an-bar { display: block; height: 100%; background: var(--navy); border-radius: 4px; }
+.an-bar.alt { background: var(--accent); }
+.an-num { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+.an-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.an-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.an-table th, .an-table td { padding: 10px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.an-table tr:last-child td { border-bottom: 0; }
+.an-table th { font-size: 12.5px; color: var(--muted); font-weight: 600; background: var(--paper); }
+.an-table .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.an-note { font-size: 13px; color: var(--muted); margin-top: 18px; line-height: 1.6; }
+@media (max-width: 760px) {
+  .an-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .an-two { grid-template-columns: 1fr; gap: 0; }
+  .an-table .hide-m { display: none; }
+}
+@media (max-width: 760px) { .an-chart { overflow-x: auto; } .an-chart svg { min-width: 620px; } }

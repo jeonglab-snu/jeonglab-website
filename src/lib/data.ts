@@ -32,5 +32,19 @@ export const roleLabel: Record<string, { ko: string; en: string }> = {
   alumni: { ko: '동문', en: 'Alumni' },
 };
 
+// 배지에 쓰는 짧은 역할 이름
+export const roleShort: Record<string, { ko: string; en: string }> = {
+  professor: { ko: '교수', en: 'PI' },
+  postdoc: { ko: '박사후연구원', en: 'Postdoc' },
+  phd: { ko: '박사과정', en: 'Ph.D.' },
+  ms: { ko: '석사과정', en: 'M.S.' },
+  visiting: { ko: '방문연구원', en: 'Visiting' },
+  teacher: { ko: '파견교사', en: 'Seconded teacher' },
+  intern: { ko: '인턴', en: 'Intern' },
+  staff: { ko: '연구원', en: 'Staff' },
+  undergrad: { ko: '학부연구생', en: 'Undergrad' },
+  other: { ko: '기타', en: 'Other' },
+};
+
 export const ym = (s?: string) => (s ? s.replace('-', '.') : '');
 export const fmtDate = (d: Date) => `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;

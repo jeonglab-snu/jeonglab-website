@@ -1,0 +1,10 @@
+---
+// 역할 배지. 색은 세 계열로만 나눕니다: 학생(초록), 연구원(파랑), 그 밖(회색).
+import T from './T.astro';
+import { roleShort } from '../lib/data';
+interface Props { role: string; label?: { ko: string; en: string } }
+const { role, label } = Astro.props;
+const tone = ['phd', 'ms', 'undergrad'].includes(role) ? 'student' : ['professor', 'postdoc', 'visiting', 'staff'].includes(role) ? 'research' : 'other';
+const l = label ?? roleShort[role] ?? { ko: role, en: role };
+---
+<span class={`role-badge ${tone}`}><T ko={l.ko} en={l.en} /></span>

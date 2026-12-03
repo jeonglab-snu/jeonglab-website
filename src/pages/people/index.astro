@@ -4,6 +4,7 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import T from '../../components/T.astro';
 import PersonCard from '../../components/PersonCard.astro';
+import RoleBadge from '../../components/RoleBadge.astro';
 import { roleLabel, ym } from '../../lib/data';
 
 const people = await getCollection('people');
@@ -61,8 +62,8 @@ const period = (p: P) => {
   <section class="section" data-psection>
     <h2><T ko={roleLabel.professor.ko} en={roleLabel.professor.en} /></h2>
     <a data-search={searchOf(pi)} class="card person" href={url(`/people/${pi.id}`)} style="max-width:640px">
-      <div class="avatar">{pi.data.name_ko.slice(0, 1)}</div>
       <div>
+        <RoleBadge role="professor" />
         <h3><T ko={`${pi.data.name_ko} 교수`} en={`Prof. ${pi.data.name_en}`} /></h3>
         <div class="sub"><T ko={pi.data.position_ko!} en={pi.data.position_en} /></div>
         <div class="sub">{pi.data.email}</div>
@@ -96,7 +97,7 @@ const period = (p: P) => {
                   <tr data-search={searchOf(p, `동문 alumni ${s.ko} ${s.en}`)}>
                     <td><strong>{p.data.name_ko}</strong>{p.data.name_en && <><br /><span class="count">{p.data.name_en}</span></>}</td>
                     <td>
-                      {s.ko && <span class="tag muted"><T ko={s.ko} en={s.en} /></span>}
+                      {s.ko && <RoleBadge role={p.data.alumni_role ?? 'other'} label={s} />}
                       {p.data.degrees.map((d) => <div class="count">{d.degree} {ym(d.date)}</div>)}
                       {!p.data.degrees.length && period(p) && <div class="count">{period(p)}</div>}
                     </td>

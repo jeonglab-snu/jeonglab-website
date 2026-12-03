@@ -19,8 +19,8 @@ const pubs = (await getCollection('publications', (x) => x.data.lab_authors.some
 const shownPubs = isPI ? pubs.filter((x) => x.data.selected || x.data.year >= new Date().getFullYear() - 2) : pubs;
 ---
 <Base title={d.name_en ?? d.name_ko}>
-  <div class="profile">
-    <div class="avatar">{d.photo ? <img src={url(d.photo)} alt={d.name_ko} /> : d.name_ko.slice(0, 1)}</div>
+  <div class:list={['profile', { 'has-photo': d.photo }]}>
+    {d.photo && <div class="avatar"><img src={url(d.photo)} alt={d.name_ko} /></div>}
     <div>
       <div class="eyebrow"><T ko={roleLabel[d.role].ko} en={roleLabel[d.role].en} /></div>
       <h1><T ko={d.name_ko} en={d.name_en} /></h1>

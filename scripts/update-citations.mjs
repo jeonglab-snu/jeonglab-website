@@ -29,7 +29,7 @@ for (const x of items) {
   const fields = { citations: n, citations_source: 'openalex', citations_checked: today };
   let text = x.text;
   for (const [k, v] of Object.entries(fields)) {
-    const line = `${k}: ${typeof v === 'string' ? `"${v}"` : v}`;
+    const line = `${k}: ${k === 'citations_checked' ? `"${v}"` : v}`;
     const re = new RegExp(`^${k}:.*$`, 'm');
     text = re.test(text) ? text.replace(re, line) : text.replace(/\n?$/, `\n${line}\n`);
   }

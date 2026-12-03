@@ -38,10 +38,13 @@ degrees:
   - degree: "M.S."
     date: "1995-02"
     institution: "Seoul National University"
+    thesis: "은 콜로이드 표면에 흡착된 분자의 SERS 연구"
+    url: "https://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&control_no=2f44cd79a93ca2c9"
   - degree: "Ph.D."
     date: "1999-08"
     institution: "Seoul National University"
     thesis: "Surface Enhanced Photochemistry of Molecules Adsorbed on Silver Colloid Surfaces"
+    url: "https://www.riss.kr/search/detail/DetailView.do?p_mat_type=be54d9b8bc7cdb09&control_no=a4cf10b2bf45831c"
 career:
   - period: "2026.03 – present"
     title: "Chair, Department of Science Education, Seoul National University"

@@ -41,7 +41,7 @@ const shownPubs = isPI ? pubs.filter((x) => x.data.selected || x.data.year >= ne
     <section class="section">
       <h2><T ko="학력" en="Education" /></h2>
       <ul class="timeline">
-        {d.degrees.map((g) => <li><span>{ym(g.date)}</span><div>{g.degree}{g.institution && `, ${g.institution}`}{g.thesis && <div class="count">{g.thesis}</div>}</div></li>)}
+        {d.degrees.map((g) => <li><span>{ym(g.date)}</span><div>{g.degree}{g.institution && `, ${g.institution}`}{g.thesis && <div class="count">{g.url ? <a href={g.url}>{g.thesis}</a> : g.thesis}</div>}</div></li>)}
       </ul>
     </section>
   )}

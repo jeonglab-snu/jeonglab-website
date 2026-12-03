@@ -103,7 +103,7 @@ const period = (p: P) => {
                     </td>
                     <td>
                       {p.data.degrees.filter((d) => d.thesis).map((d) => <div>{d.url ? <a href={d.url}>{d.thesis}</a> : d.thesis}</div>)}
-                      {p.data.works.map((w) => <div>{w.url ? <a href={w.url}>{w.title}</a> : w.title}{w.type && <span class="count"> · {w.type}</span>}</div>)}
+                      {p.data.works.map((w) => <div>{w.url ? <a href={w.url}>{w.title}</a> : w.title}</div>)}
                     </td>
                     <td class="mail">{p.data.email && <a href={`mailto:${p.data.email}`}>{p.data.email}</a>}</td>
                   </tr>

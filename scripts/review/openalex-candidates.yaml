@@ -38,3 +38,6 @@ excluded:
   - doi: ""
     title: "금속 원소의 불꽃 반응 실험에서 스펙트럼 세기에 따른 색상 인지에 관한 실증적 고찰"
     reason: "정대홍 교수 논문 아님 (현장과학교육 13(4), 2019; 저자 이성균·손원기·신동욱·이경건). 교수 확인 2026-12-03"
+  - doi: ""
+    title: "Surfactant effects on excited state relaxation of water soluble VO (IV) porphyrins by Raman and time-resolved spectroscopies"
+    reason: "J. Porphyrins Phthalocyanines 8 (2004) 학회 초록호. 정식 논문은 J. Photochem. Photobiol. A 174 (2005). 교수 확인 2026-12-03"

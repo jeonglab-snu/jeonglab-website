@@ -17,7 +17,7 @@
 | 소식 올리기 (논문 게재, 수상, 학회, 행사) | `content/news/날짜-제목.md` | `templates/news.md` |
 | 논문 추가 | `content/publications/연도-제목.yaml` | `templates/publication.yaml` |
 | 입학 (구성원 추가) | `content/people/영문이름.yaml` | `templates/person.yaml` |
-| 졸업 | 본인 파일에서 `role: alumni`, `degrees`, `now` 수정 | |
+| 졸업·떠남 | 본인 파일에서 `role: alumni`, `alumni_role`, `outcome`, `end`, `degrees`, `now` 수정 (분기 점검이 S-Space로 자동 처리하기도 함) | `templates/person.yaml` |
 | 노트 쓰기 | `content/notes/제목.md` | `templates/note.md` |
 | 사진 올리기 | `public/images/폴더/파일.jpg` (1MB 이하) | |
 
@@ -33,5 +33,5 @@
 ## 운영 약속
 
 - 논문 게재가 확정되면 제1저자가 1주 안에 논문 파일과 소식 1건을 올립니다.
-- 입학·졸업 때 본인이 프로필을 추가하거나 졸업생으로 바꿉니다.
+- 입학·졸업 때 본인이 프로필을 추가하거나 동문(Alumni)으로 바꿉니다. 역할을 모르겠으면 관리자에게 묻고 추측해서 적지 않습니다.
 - 학회·행사 뒤에는 담당자가 소식(사진 포함)을 올립니다.

@@ -1,4 +1,5 @@
 ---
+import { url } from '../../lib/url';
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import T from '../../components/T.astro';
@@ -16,12 +17,12 @@ const pubs = (await getCollection('publications', (p) => p.data.topics.some((t) 
 ---
 <Base title={r.data.title_en ?? r.data.title_ko} description={r.data.summary_ko}>
   <div class="page-head">
-    <a href="/research" class="more">← <T ko="연구" en="Research" /></a>
+    <a href={url("/research")} class="more">← <T ko="연구" en="Research" /></a>
     <div style="margin-top:16px"><span class:list={['tag', r.data.area]}><T ko={areaLabel[r.data.area].ko} en={areaLabel[r.data.area].en} /></span></div>
     <h1 style="margin-top:12px"><T ko={r.data.title_ko} en={r.data.title_en} /></h1>
     <p><T ko={r.data.summary_ko} en={r.data.summary_en} /></p>
   </div>
-  {r.data.image && <img src={r.data.image} alt="" />}
+  {r.data.image && <img src={url(r.data.image)} alt="" />}
   <div class="prose"><Content /></div>
   {pubs.length > 0 && (
     <section class="section">

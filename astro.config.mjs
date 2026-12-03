@@ -2,17 +2,25 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
+// In GitHub Actions, actions/configure-pages tells us where the site is served:
+// https://jeonglab-snu.github.io/jeonglab-website/ before the custom domain is set,
+// https://jeonglab.snu.ac.kr/ after. Locally both default to the custom domain.
+const site = process.env.SITE_ORIGIN || 'https://jeonglab.snu.ac.kr';
+const base = process.env.SITE_BASE_PATH || '/';
+const to = (p) => base.replace(/\/$/, '') + p;
+
 export default defineConfig({
-  site: 'https://jeonglab.snu.ac.kr',
+  site,
+  base,
   integrations: [sitemap()],
   trailingSlash: 'ignore',
   // Old Google Sites addresses keep working after the move.
   redirects: {
-    '/home': '/',
-    '/professor': '/people/dae-hong-jeong',
-    '/members': '/people',
-    '/photos': '/news',
-    '/publication/raman-spectroscopy': '/publications?area=raman',
-    '/publication/science-education': '/publications?area=education',
+    '/home': to('/'),
+    '/professor': to('/people/dae-hong-jeong'),
+    '/members': to('/people'),
+    '/photos': to('/news'),
+    '/publication/raman-spectroscopy': to('/publications?area=raman'),
+    '/publication/science-education': to('/publications?area=education'),
   },
 });

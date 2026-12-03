@@ -1,4 +1,5 @@
 ---
+import { url, stripBase } from '../lib/url';
 import '../styles/global.css';
 import T from '../components/T.astro';
 import { site } from '../lib/data';
@@ -6,7 +7,7 @@ import { site } from '../lib/data';
 interface Props { title?: string; description?: string; }
 const { title, description = site.intro_ko } = Astro.props;
 const pageTitle = title ? `${title} · ${site.name_en}` : `${site.name_en} · ${site.full_name_en}`;
-const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const path = stripBase(Astro.url.pathname).replace(/\/$/, '') || '/';
 const nav = [
   { href: '/research', ko: '연구', en: 'Research' },
   { href: '/people', ko: '구성원', en: 'People' },
@@ -32,8 +33,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <meta property="og:url" content={canonical} />
   <meta property="og:site_name" content={site.name_en} />
   <meta name="theme-color" content="#ffffff" />
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  <link rel="sitemap" href="/sitemap-index.xml" />
+  <link rel="icon" href={url("/favicon.svg")} type="image/svg+xml" />
+  <link rel="sitemap" href={url("/sitemap-index.xml")} />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -45,7 +46,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <a class="skip" href="#main"><T ko="본문으로 건너뛰기" en="Skip to content" /></a>
   <header class="topbar">
     <div class="shell topbar-inner">
-      <a class="brand" href="/">
+      <a class="brand" href={url("/")}>
         <span class="brand-mark" aria-hidden="true">J</span>
         <span class="brand-text"><strong>JEONG LAB</strong><small>SEOUL NATIONAL UNIVERSITY</small></span>
       </a>
@@ -54,7 +55,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
         <label for="nav-toggle" class="nav-burger" aria-label="Menu"><span></span></label>
         <ul>
           {nav.map((n) => (
-            <li><a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}><T ko={n.ko} en={n.en} /></a></li>
+            <li><a href={url(n.href)} aria-current={path.startsWith(n.href) ? 'page' : undefined}><T ko={n.ko} en={n.en} /></a></li>
           ))}
         </ul>
       </nav>

@@ -1,4 +1,5 @@
 ---
+import { url } from '../lib/url';
 import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import T from '../components/T.astro';
@@ -18,7 +19,7 @@ const rendered = await Promise.all(news.map(async (n) => ({ n, C: (await render(
             <time datetime={n.data.date.toISOString()}>{fmtDate(n.data.date)}</time>
             <div>
               <div><T ko={n.data.title_ko} en={n.data.title_en} />{n.data.link && <> · <a href={n.data.link}><T ko="링크" en="Link" /></a></>}</div>
-              {n.data.image && <img src={n.data.image} alt="" loading="lazy" style="margin-top:8px;border-radius:12px;max-height:280px" />}
+              {n.data.image && <img src={url(n.data.image)} alt="" loading="lazy" style="margin-top:8px;border-radius:12px;max-height:280px" />}
               {hasBody && <div class="count"><C /></div>}
             </div>
           </li>

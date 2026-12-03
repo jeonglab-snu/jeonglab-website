@@ -24,8 +24,13 @@ jobs:
           node-version: 22.23
           cache: npm
       - run: npm ci
+      - id: pages
+        uses: actions/configure-pages@v6
       - run: node scripts/check-images.mjs
       - run: npm run build
+        env:
+          SITE_ORIGIN: ${{ steps.pages.outputs.origin }}
+          SITE_BASE_PATH: ${{ steps.pages.outputs.base_path }}
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist

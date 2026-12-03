@@ -7,6 +7,6 @@ doi: "10.1021/tx400397g"
 area: raman
 lab_authors: ["dae-hong-jeong", "jinjoo-chae"]
 source: openalex
-citations: 12
-citations_source: openalex
-citations_checked: "2026-12-02"
+citations: 13
+citations_source: "openalex"
+citations_checked: "2026-12-03"

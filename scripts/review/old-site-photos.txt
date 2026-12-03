@@ -1,5 +1,5 @@
-# 옛 Google Sites(jeonglab.snu.ac.kr/photos) 사진 목록, 2026-12-03 수집.
-# 파일 이름 = public/images/news/<이름>, 뒤는 lh7-us.googleusercontent.com/sitesv-images-rt/ 의 이미지 id.
+# 옛 Google Sites(jeonglab.snu.ac.kr/photos) 사진과 소식의 대응표, 2026-12-03 수집.
+# 파일 이름(=소식 날짜) 뒤는 Google Sites 이미지 id. 사진 파일은 public/images/news/<파일 이름> 에 둡니다.
 2026-10-29.jpg APXyLQeWPPfqsfdniMRyl0cOom2OZJcvJpamX9lspz7Rz7nikc5zwpHCtHpbCzUfNkAmRCE3lAIjBKMes7wcslxL2mZ_BZXMbpeUg8T5jocQyoWcxqJ-ZZMnRa-Xaz-FctxLvuzqo3obwkVouMTcGz271EU7w35w1gyagw7dVaY84BMzXPOEoVPLJRXbVsPBrLfve_g_rm_gRw96luNjFRBROBe1U1yt_AJ6Z23gfu9T
 2026-10-28.jpg APXyLQfa8Ro7vLdw7M_It_XwNOXv8Z0BX1kQvWxOZLFdb1PK4WMqfBb7yhz_IZeL1LR56hlSR9vdM4TKTLNfORwHipjRFob60wSQPf3LhK4aVa7T8DnDqkgELX4s4Eq635i5n_JaPMleOH4Wl2HVlN5gDIPkpiY3nkksIcqDXQfljFCv5mK8H2KHg8K6zd3-g31xnIyHj90TnHVLDwQEWHfMsVOzJBtI8k3_1pjYjwmT
 2026-10-20.jpg APXyLQeKbTUtsasVpgWheq9mBiDtTvur181DXeQ-NsfPgeGwYeGtji4OWASHl68GfQTrBl9OMugRC6b1v5fLIRBmIwQ-FLLGR66h9aZV9FEnrUUcBbsHAxkHE24z1RwmKq-zbhIItEaCnNgTnktnamDp0ufPulJBM_zQHXaunpbRP9505RKIFZ5V92qzkk0LsNTaFY233aztZGiL60To5WY4PGSu6E0s9XtmtiVVCKBn

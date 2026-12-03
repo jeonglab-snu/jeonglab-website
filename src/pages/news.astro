@@ -4,27 +4,62 @@ import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import T from '../components/T.astro';
 import { fmtDate } from '../lib/data';
+
+const kindLabel: Record<string, [string, string]> = {
+  paper: ['논문', 'Paper'], award: ['수상', 'Award'], talk: ['발표', 'Talk'],
+  event: ['행사', 'Event'], people: ['구성원', 'People'], lab: ['연구실', 'Lab'],
+};
 const news = (await getCollection('news')).sort((a, b) => +b.data.date - +a.data.date);
 const years = [...new Set(news.map((n) => n.data.date.getFullYear()))];
-const rendered = await Promise.all(news.map(async (n) => ({ n, C: (await render(n)).Content, hasBody: Boolean(n.body?.trim()) })));
+const items = await Promise.all(news.map(async (n) => {
+  const photos = [...(n.data.image ? [n.data.image] : []), ...n.data.images].map((p) => url(p));
+  return { n, photos, C: (await render(n)).Content, hasBody: Boolean(n.body?.trim()) };
+}));
 ---
 <Base title="News">
   <div class="page-head"><h1><T ko="소식" en="News" /></h1><p><T ko="논문 게재, 학회 발표, 수상, 연구실 행사 소식입니다." en="Papers, talks, awards and lab events." /></p></div>
   {years.map((y) => (
     <section>
       <div class="year-head">{y}</div>
-      <ul class="news-list">
-        {rendered.filter(({ n }) => n.data.date.getFullYear() === y).map(({ n, C, hasBody }) => (
-          <li>
-            <time datetime={n.data.date.toISOString()}>{fmtDate(n.data.date)}</time>
-            <div>
-              <div><T ko={n.data.title_ko} en={n.data.title_en} />{n.data.link && <> · <a href={n.data.link}><T ko="링크" en="Link" /></a></>}</div>
-              {n.data.image && <img src={url(n.data.image)} alt="" loading="lazy" style="margin-top:8px;border-radius:12px;max-height:280px" />}
-              {hasBody && <div class="count"><C /></div>}
-            </div>
-          </li>
-        ))}
-      </ul>
+      <div class="news-grid">
+        {items.filter(({ n }) => n.data.date.getFullYear() === y).map(({ n, photos, C, hasBody }) => {
+          const [ko, en] = kindLabel[n.data.kind];
+          return (
+            <article class="news-card" id={n.id}>
+              <button type="button" class="news-open" data-dialog={`d-${n.id}`} aria-haspopup="dialog">
+                <div class={`news-thumb${photos.length ? '' : ' empty'}`}>
+                  {photos.length > 0
+                    ? <img src={photos[0]} alt="" loading="lazy" />
+                    : <span><T ko={ko} en={en} /></span>}
+                  {photos.length > 1 && <span class="news-count">{photos.length}</span>}
+                </div>
+                <div class="news-meta">
+                  <time datetime={n.data.date.toISOString()}>{fmtDate(n.data.date)}</time>
+                  <span class="news-kind"><T ko={ko} en={en} /></span>
+                </div>
+                <div class="news-title"><T ko={n.data.title_ko} en={n.data.title_en} /></div>
+              </button>
+              <dialog id={`d-${n.id}`} class="news-dialog">
+                <form method="dialog"><button class="news-close" aria-label="닫기">×</button></form>
+                <div class="news-meta"><time>{fmtDate(n.data.date)}</time><span class="news-kind"><T ko={ko} en={en} /></span></div>
+                <h2><T ko={n.data.title_ko} en={n.data.title_en} /></h2>
+                {photos.map((p) => <img src={p} alt="" loading="lazy" />)}
+                {hasBody && <div class="news-body"><C /></div>}
+                {n.data.link && <p><a href={n.data.link}><T ko="관련 링크 →" en="Related link →" /></a></p>}
+              </dialog>
+            </article>
+          );
+        })}
+      </div>
     </section>
   ))}
+  <script is:inline>
+    document.querySelectorAll('.news-open').forEach((b) => b.addEventListener('click', () => {
+      const d = document.getElementById(b.dataset.dialog);
+      if (d && d.showModal) d.showModal();
+    }));
+    document.querySelectorAll('.news-dialog').forEach((d) => d.addEventListener('click', (e) => { if (e.target === d) d.close(); }));
+    const open = location.hash && document.getElementById('d-' + decodeURIComponent(location.hash.slice(1)));
+    if (open && open.showModal) open.showModal();
+  </script>
 </Base>

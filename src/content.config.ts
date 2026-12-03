@@ -90,6 +90,7 @@ const news = defineCollection({
     kind: z.enum(['paper', 'award', 'talk', 'event', 'people', 'lab']).default('lab'),
     link: z.string().url().optional(),
     image: z.string().optional(),
+    images: z.array(z.string()).default([]),
     people: z.array(reference('people')).default([]),
   }),
 });

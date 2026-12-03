@@ -8,3 +8,6 @@ lab_authors: ["dae-hong-jeong","doohyun-baik","sung-gun-lee","won-ki-son"]
 source: google-sites
 selected: true
 doi: "10.1021/acs.jchemed.5c00754"
+citations: 1
+citations_source: openalex
+citations_checked: "2026-12-03"

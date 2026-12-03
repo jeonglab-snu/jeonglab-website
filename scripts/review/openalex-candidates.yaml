@@ -1,13 +1,7 @@
-# OpenAlex에서 정대홍 교수(A5006933139)로 연결되었지만 본인 논문인지 확인이 필요한 후보입니다.
-# 2026-12-03 검토: 나머지 130편은 content/publications/ 로 옮겼습니다.
-# 본인 논문이 맞으면 content/publications/ 로 옮기고, 아니면 이 파일에서 지우세요.
-- title: "Electrochemical behaviour of Heusler alloy Co2MnSi for secondary lithium batteries"
-  year: 2008
-  venue: "Journal of Power Sources"
-  authors: "Jun H. Park, Dae H. Jeong, Sang M. Cha, Yang-Kook Sun, Chong S. Yoon"
-  doi: "10.1016/j.jpowsour.2008.11.094"
-- title: "Environmental levels of ultraviolet light potentiate the toxicity of sulfonamide antibiotics in Daphnia magna"
-  year: 2007
-  venue: "Ecotoxicology"
-  authors: "Jinyong Jung, Younghee Kim, Jungkon Kim, Dae-Hong Jeong, Kyungho Choi"
-  doi: "10.1007/s10646-007-0174-9"
+# OpenAlex 저자 A5006933139 후보 검토 완료 (2026-12-03, 정대홍 교수 확인).
+# 모두 content/publications/ 로 옮겼고, 아래 논문은 동명이인이라 제외했습니다.
+# 앞으로 OpenAlex에서 다시 나타나도 추가하지 마세요.
+excluded:
+  - doi: "10.1016/j.jpowsour.2008.11.094"
+    title: "Electrochemical behaviour of Heusler alloy Co2MnSi for secondary lithium batteries"
+    reason: "동명이인 (한양대 재료공학과 Dae H. Jeong)"

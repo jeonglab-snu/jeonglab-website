@@ -56,4 +56,4 @@ npm run build    # dist/ 에 사이트 생성
 
 '합류' 페이지는 지금 숨겨져 있습니다. `content/site/site.yaml`의 `show_join`을 `true`로 바꾸면 메뉴와 페이지가 다시 나타납니다.
 
-`scripts/review/openalex-candidates.yaml`에는 OpenAlex에 정대홍 교수로 연결되었지만 기존 목록에 없던 논문 후보가 있었습니다. 그중 본인 논문으로 확인된 것은 2026-12-03에 목록에 옮겼고, 동명이인으로 의심되는 2편만 남아 있습니다. 확인되면 `content/publications/`로 옮겨 주세요.
+`scripts/review/openalex-candidates.yaml`에는 OpenAlex에 정대홍 교수로 연결되었지만 기존 목록에 없던 논문 후보가 있었습니다. 그중 본인 논문으로 확인된 것은 2026-12-03에 목록에 옮겼고, 동명이인으로 확인되어 제외한 논문은 이 파일에 기록해 두었습니다.

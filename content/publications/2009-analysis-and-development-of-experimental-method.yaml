@@ -6,6 +6,7 @@ authors: "Jung-Sook Min, Sung-Hee Kim, Dae-Hong Jeong"
 doi: "10.5012/jkcs.2009.53.2.175"
 area: education
 lab_authors: ["dae-hong-jeong"]
+topics: ["lab-education"]
 source: openalex
 citations: 1
 citations_source: openalex

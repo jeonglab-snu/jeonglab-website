@@ -64,7 +64,7 @@ npm run build    # dist/ 에 사이트 생성
 
 1. `scripts/update-citations.mjs`: 목록에 있는 논문의 OpenAlex 피인용 수를 새로 받아옵니다.
 2. `scripts/find-new-papers.mjs`: OpenAlex에서 사이트에 없는 새 논문을 찾아 `scripts/review/new-candidates.yaml`에 적고, 후보가 있으면 GitHub 이슈를 엽니다. 사이트에는 자동으로 넣지 않습니다.
-3. `scripts/check-graduation.mjs`: 현재 박사·석사과정 구성원의 학위논문이 S-Space(지도교수 정대홍)에 올라왔는지 확인합니다. 있으면 동문으로 옮기고(`role: alumni`, `alumni_role`, `outcome: graduated`, `end`, 학력에 논문 주소) 이슈로 알립니다. 석사 후 박사과정에 진학했다면 `role: phd`로 직접 고쳐 주세요. S-Space에 접속하지 못하면 아무것도 바꾸지 않고 이슈만 엽니다.
+3. `scripts/check-graduation.mjs`: 현재 박사·석사과정 구성원의 학위논문이 S-Space(지도교수 정대홍)에 올라왔는지 확인합니다. 있으면 동문으로 옮기고(`role: alumni`, `alumni_role`, `outcome: graduated`, `end`, 학력에 논문 주소) 이슈로 알립니다. 석사 후 박사과정에 진학했다면 `role: phd`로 직접 고쳐 주세요. GitHub 서버에서는 S-Space에 접속되지 않아, 이 단계만 연구실 Mac(항상 켜 둔 self-hosted runner, 라벨 `self-hosted, macOS`)에서 따로 돌립니다(2026-12-04 시험 통과). Mac이 꺼져 있거나 S-Space에 접속하지 못하면 아무것도 바꾸지 않고, 같은 날 Claude 예약 작업이 브라우저로 대신 확인합니다.
 4. 같은 날 오전 Claude 예약 작업이 후보를 검토해 확실한 논문은 추가하고, 동명이인이 의심되는 논문은 확인을 요청합니다. Google Scholar 숫자(`content/site/site.yaml`의 `scholar:`)도 이때 Chrome 확장으로 다시 읽습니다. 컴퓨터가 꺼져 있으면 Scholar 갱신만 건너뜁니다.
 
 국내 논문: DOI가 있는 국내 학술지(현장과학교육, 한국과학교육학회지, 대한화학회지 등)는 OpenAlex로 1·2단계에서 함께 처리됩니다. DOI가 없는 KCI 전용 논문과 KCI 피인용 수는 4단계의 Claude 예약 작업이 KCI 사이트를 직접 확인합니다. (KCI 상세검색에서 저자 `AU:정대홍`, 최신순. 송대빈·임기현 공저의 농업기계 논문, 식품영양 논문은 동명이인입니다.)
@@ -108,4 +108,10 @@ Actions 탭에서 `Quarterly paper update`를 골라 **Run workflow**를 누르�
 - 그 밖의 사람이 올린 이슈는 관리자가 이슈에 `게시` 라벨을 붙이면 게시됩니다.
 - 이 경로는 소식 폴더와 소식 사진 폴더만 바꿉니다. 학생을 저장소 협업자(collaborator)로 초대할 필요가 없습니다.
 - 옛 Google Sites 사진과 소식의 대응표: `scripts/review/old-site-photos.txt`.
+
+## 연구실 Mac 러너 (self-hosted runner)
+
+- 분기 점검의 졸업 확인 작업(`quarterly.yml`의 `graduation`)만 이 Mac에서 돌립니다. 다른 작업은 GitHub 서버에서 돕니다.
+- 공개 저장소라서, 외부인이 보낸 Pull Request의 워크플로가 이 Mac에서 돌지 않도록 Settings → Actions → General → "Approval for running fork pull request workflows from contributors"를 **Require approval for all external contributors**로 두세요. 학생 소식은 이슈 양식으로 올리므로 영향이 없습니다.
+- 러너 상태: Settings → Actions → Runners 에서 Idle(초록)이면 정상입니다.
 

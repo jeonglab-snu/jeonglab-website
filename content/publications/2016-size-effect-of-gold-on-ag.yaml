@@ -6,6 +6,7 @@ authors: "Seongbo Shim, Xuan-Hung Pham, Myeong Geun Cha, Yoon-Sik Lee, Dae Hong 
 doi: "10.1039/c6ra04296a"
 area: raman
 lab_authors: ["dae-hong-jeong", "myeong-geun-cha"]
+topics: ["sers-nanoprobes"]
 source: openalex
 citations: 24
 citations_source: openalex

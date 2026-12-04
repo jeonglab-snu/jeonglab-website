@@ -2,7 +2,7 @@
 title_ko: "표면 증강 라만 광학 활성 (SEROA)"
 title_en: "Surface-enhanced Raman optical activity (SEROA)"
 area: raman
-order: 2
+order: 14
 summary_ko: "좌·우 원편광에 따른 라만 신호 차이로 거울상 이성질체와 거대 분자의 미세 구조 변화를 측정합니다."
 summary_en: "Measuring chirality and subtle structural changes of macromolecules from circular-polarisation-resolved Raman signals."
 ---

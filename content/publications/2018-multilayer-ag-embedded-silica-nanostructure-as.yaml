@@ -6,6 +6,7 @@ authors: "Eunil Hahm, Myeong Geun Cha, Eun Ji Kang, Xuan-Hung Pham, Sang Hun Lee
 doi: "10.1021/acsami.8b12640"
 area: raman
 lab_authors: ["dae-hong-jeong", "myeong-geun-cha"]
+topics: ["sers-nanoprobes"]
 source: openalex
 citations: 65
 citations_source: openalex

@@ -6,6 +6,7 @@ authors: "Taegyu Kang, Sinyoung Jeong, Homan Kang, Jaehi Kim, Hyung-Mo Kim, San 
 doi: "10.1016/j.jiec.2015.09.016"
 area: raman
 lab_authors: ["dae-hong-jeong", "sinyoung-jeong"]
+topics: ["sers-nanoprobes"]
 source: openalex
 citations: 7
 citations_source: openalex

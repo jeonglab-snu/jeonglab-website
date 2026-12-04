@@ -6,6 +6,7 @@ authors: "Cheolhwan Jeong, Hyung-Mo Kim, So Park, Myeong Cha, Sung-Jun Park, San
 doi: "10.3390/nano7060146"
 area: raman
 lab_authors: ["dae-hong-jeong"]
+topics: ["sers-nanoprobes"]
 source: openalex
 citations: 10
 citations_source: openalex

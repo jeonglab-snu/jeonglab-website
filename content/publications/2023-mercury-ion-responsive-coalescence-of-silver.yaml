@@ -6,6 +6,7 @@ authors: "Yoon-Hee Kim, Eunil Hahm, Xuan-Hung Pham, Homan Kang, Dae-Hong Jeong, 
 doi: "10.1021/acsanm.3c04843"
 area: raman
 lab_authors: ["dae-hong-jeong", "hyejin-chang"]
+topics: ["sers-nanoprobes"]
 source: openalex
 citations: 10
 citations_source: openalex

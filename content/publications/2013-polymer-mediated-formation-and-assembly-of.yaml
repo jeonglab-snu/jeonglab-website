@@ -6,6 +6,7 @@ authors: "Homan Kang, Joonhyuk Yim, Sinyoung Jeong, Jin-Kyoung Yang, San Kyeong,
 doi: "10.1021/am404435d"
 area: raman
 lab_authors: ["dae-hong-jeong", "sinyoung-jeong"]
+topics: ["sers-nanoprobes"]
 source: openalex
 citations: 19
 citations_source: openalex

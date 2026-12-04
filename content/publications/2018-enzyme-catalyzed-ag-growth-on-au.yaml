@@ -6,6 +6,7 @@ authors: "Xuan-Hung Pham, Eunil Hahm, Tae Han Kim, Hyung-Mo Kim, Sang Hun Lee, Y
 doi: "10.1038/s41598-018-24664-w"
 area: raman
 lab_authors: ["dae-hong-jeong"]
+topics: ["sers-diagnostics"]
 source: openalex
 citations: 54
 citations_source: openalex

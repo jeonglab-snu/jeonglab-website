@@ -6,6 +6,7 @@ authors: "Hyung-Mo Kim, Jaehi Kim, Sungje Bock, Jaehyun An, Yun-Sik Choi, Xuan-H
 doi: "10.3390/s21124099"
 area: raman
 lab_authors: ["dae-hong-jeong", "yunsik-choi", "myeong-geun-cha"]
+topics: ["sers-diagnostics"]
 source: openalex
 citations: 34
 citations_source: openalex

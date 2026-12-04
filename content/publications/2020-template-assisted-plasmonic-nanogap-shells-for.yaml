@@ -6,6 +6,7 @@ authors: "Homan Kang, Sinyoung Jeong, Jin-Kyoung Yang, Ahla Jo, Hyunmi Lee, Eun 
 doi: "10.3390/ijms22041752"
 area: raman
 lab_authors: ["dae-hong-jeong", "sinyoung-jeong", "hyejin-chang"]
+topics: ["sers-nanoprobes", "sers-diagnostics"]
 source: openalex
 citations: 21
 citations_source: openalex

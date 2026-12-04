@@ -6,6 +6,7 @@ authors: "Kim-Hung Huynh, Eunil Hahm, Mi Suk Noh, Jong-Hwan Lee, Xuan-Hung Pham,
 doi: "10.3390/nano11051215"
 area: raman
 lab_authors: ["dae-hong-jeong", "hyejin-chang"]
+topics: ["sers-nanoprobes"]
 source: openalex
 citations: 25
 citations_source: openalex

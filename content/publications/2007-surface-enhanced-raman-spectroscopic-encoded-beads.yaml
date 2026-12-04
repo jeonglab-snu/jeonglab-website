@@ -6,6 +6,7 @@ authors: "Bong-Hyun Jun, Jong-Ho Kim, Hyunmi Park, Jun-Sung Kim, Kyeong-Nam Yu, 
 doi: "10.1021/cc0600831"
 area: raman
 lab_authors: ["dae-hong-jeong", "heejeong-choi"]
+topics: ["sers-diagnostics"]
 source: openalex
 citations: 96
 citations_source: openalex

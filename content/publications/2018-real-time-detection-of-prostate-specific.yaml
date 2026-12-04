@@ -6,6 +6,7 @@ authors: "Hyeong-Min Kim, Jae-Hyoung Park, Dae Hong Jeong, Ho-Young Lee, Seung-K
 doi: "10.1016/j.snb.2018.07.007"
 area: raman
 lab_authors: ["dae-hong-jeong"]
+topics: ["sers-diagnostics", "fo-sers"]
 source: openalex
 citations: 71
 citations_source: openalex

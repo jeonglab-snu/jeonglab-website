@@ -2,7 +2,7 @@
 title_ko: "FO-SERS 광학계 디자인"
 title_en: "Fibre-optic SERS (FO-SERS) optics"
 area: raman
-order: 5
+order: 15
 summary_ko: "광섬유 끝면을 개질해 광섬유 자체 신호는 줄이고 SERS 수집 효율은 높여, 원격 정량 분석의 신호 대 잡음비를 개선합니다."
 summary_en: "Modifying fibre tips to suppress fibre background and raise SERS collection for remote quantitative sensing."
 ---

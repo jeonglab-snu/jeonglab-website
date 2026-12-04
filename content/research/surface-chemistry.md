@@ -2,7 +2,7 @@
 title_ko: "표면 화학"
 title_en: "Surface chemistry"
 area: raman
-order: 4
+order: 12
 summary_ko: "나노입자와 기판 표면에 흡착한 분자의 구조 변화를 SERS로 측정하고, 이를 센서로 활용합니다."
 summary_en: "Tracking structural changes of molecules adsorbed on nanoparticle and substrate surfaces by SERS, and using them as sensors."
 ---

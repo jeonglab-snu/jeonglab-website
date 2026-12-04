@@ -6,6 +6,7 @@ authors: "Juno Hwang, Sungjun Kwak, Mi Sook Cho, Jang-Jon Lee, Dae Hong Jeong, J
 doi: "10.1016/j.chemolab.2026.105902"
 area: raman
 lab_authors: ["dae-hong-jeong", "seongjun-kwak"]
+topics: ["sers-diagnostics"]
 source: openalex
 citations: 0
 citations_source: openalex

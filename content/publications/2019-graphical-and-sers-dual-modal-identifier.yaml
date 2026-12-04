@@ -6,6 +6,7 @@ authors: "Homan Kang, Yul Koh, Sinyoung Jeong, Chulhwan Jeong, Myeong Geun Cha, 
 doi: "10.1016/j.snb.2019.127211"
 area: raman
 lab_authors: ["dae-hong-jeong", "sinyoung-jeong", "myeong-geun-cha", "hyejin-chang"]
+topics: ["sers-diagnostics"]
 source: openalex
 citations: 10
 citations_source: openalex

@@ -6,6 +6,7 @@ authors: "Eunil Hahm, Daham Jeong, Myeong Geun Cha, Jae Min Choi, Xuan-Hung Pham
 doi: "10.1038/srep26082"
 area: raman
 lab_authors: ["dae-hong-jeong", "myeong-geun-cha"]
+topics: ["sers-nanoprobes", "surface-chemistry"]
 source: openalex
 citations: 44
 citations_source: openalex

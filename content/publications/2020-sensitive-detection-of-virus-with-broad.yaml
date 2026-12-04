@@ -6,6 +6,7 @@ authors: "Ahla Jo, Tae Han Kim, Dong-Min Kim, Hyung-Mo Kim, Bomi Seong, Jaehi Ki
 doi: "10.1016/j.jiec.2020.07.030"
 area: raman
 lab_authors: ["dae-hong-jeong"]
+topics: ["sers-diagnostics"]
 source: openalex
 citations: 15
 citations_source: openalex

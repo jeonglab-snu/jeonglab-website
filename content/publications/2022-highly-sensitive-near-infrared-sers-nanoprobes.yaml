@@ -6,6 +6,7 @@ authors: "Sungje Bock, Yun-Sik Choi, Minhee Kim, Yewon Yun, Xuan-Hung Pham, Jaeh
 doi: "10.1186/s12951-022-01327-7"
 area: raman
 lab_authors: ["dae-hong-jeong", "yunsik-choi", "sung-gun-lee", "hyejin-chang"]
+topics: ["sers-nanoprobes"]
 source: openalex
 citations: 75
 citations_source: openalex

@@ -2,7 +2,7 @@
 title_ko: "유기색료 분석 기술 개발"
 title_en: "SERS analysis of natural dyes"
 area: raman
-order: 1
+order: 13
 summary_ko: "섬유에 염색된 상태의 염료 분자를 금 나노필름 위에 재현해, 해리된 염료와 염색된 염료의 구조 차이를 SERS로 구분합니다."
 summary_en: "We mimic dyed fibre surfaces on gold nanofilms to distinguish dyed and free dye molecules by SERS."
 ---

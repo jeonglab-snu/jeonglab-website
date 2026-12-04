@@ -6,6 +6,7 @@ authors: "Sungwoo Park, Jonghyun Shin, Yoon-Hee Kim, Hye-Seong Cho, Cho-Hee Yang
 doi: "10.1021/acsanm.5c02071"
 area: raman
 lab_authors: ["dae-hong-jeong", "hyejin-chang"]
+topics: ["sers-nanoprobes"]
 source: openalex
 citations: 4
 citations_source: openalex

@@ -6,6 +6,7 @@ authors: "Hyung-Mo Kim, Yoo-Lee Kang, Woo-Jae Chung, San Kyeong, Sinyoung Jeong,
 doi: "10.1016/j.jiec.2014.06.010"
 area: raman
 lab_authors: ["dae-hong-jeong", "sinyoung-jeong"]
+topics: ["sers-diagnostics"]
 source: openalex
 citations: 12
 citations_source: openalex

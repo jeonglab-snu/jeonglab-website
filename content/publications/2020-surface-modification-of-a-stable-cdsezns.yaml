@@ -6,6 +6,7 @@ authors: "Jaehyun An, Kim-Hung Huynh, Yuna Ha, Heung Su Jung, Hyung-Mo Kim, Dong
 doi: "10.1155/2020/4937049"
 area: raman
 lab_authors: ["dae-hong-jeong"]
+topics: ["sers-diagnostics"]
 source: openalex
 citations: 13
 citations_source: openalex

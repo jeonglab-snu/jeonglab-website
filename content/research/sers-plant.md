@@ -2,7 +2,7 @@
 title_ko: "식물 연구"
 title_en: "SERS nanosensors in living plants"
 area: raman
-order: 6
+order: 16
 summary_ko: "살아 있는 식물 안에서 살리실산 등 미량 호르몬을 실시간·비파괴로 추적하는 SERS 나노센서를 개발합니다."
 summary_en: "Real-time, non-destructive SERS nanosensors for trace hormones such as salicylic acid inside living plants."
 ---

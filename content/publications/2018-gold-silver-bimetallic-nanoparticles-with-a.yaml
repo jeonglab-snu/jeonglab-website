@@ -6,6 +6,7 @@ authors: "Xuan-Hung Pham, Eunil Hahm, Eunji Kang, Yu Na Ha, Sang Hun Lee, Won-Ye
 doi: "10.1016/j.jallcom.2018.11.270"
 area: raman
 lab_authors: ["dae-hong-jeong"]
+topics: ["sers-nanoprobes"]
 source: openalex
 citations: 38
 citations_source: openalex

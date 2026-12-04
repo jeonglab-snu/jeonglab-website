@@ -6,6 +6,7 @@ authors: "Yong-il Kim, Sinyoung Jeong, Kyung Oh Jung, Myung Geun Song, Chul-Hee 
 doi: "10.1038/s41598-017-01020-y"
 area: raman
 lab_authors: ["dae-hong-jeong", "sinyoung-jeong", "myeong-geun-cha", "sung-gun-lee"]
+topics: ["sers-diagnostics"]
 source: openalex
 citations: 42
 citations_source: openalex

@@ -86,7 +86,7 @@ Actions 탭에서 `Quarterly paper update`를 골라 **Run workflow**를 누르�
 - 현재 역할(`role`): `professor`, `postdoc`, `phd`, `ms`, `visiting`(방문연구원), `teacher`(파견교사), `intern`, `staff`, `admin`(행정), `undergrad`. 떠난 사람은 `alumni`.
 - 동문은 있을 때의 역할 `alumni_role`(`phd`, `ms`, `postdoc`, `visiting`, `teacher`, `intern`, `staff`, `undergrad`, `other`)을 꼭 적습니다. 구성원 페이지의 "동문 (Alumni)"은 이 값으로 섹션이 나뉩니다.
 - `outcome`: `graduated`(학위 취득, S-Space 학위논문으로 확인), `completed`(수료), `left`(학위 없이 떠남). 졸업이면 학력(`degrees`)에 학위가 있어야 합니다.
-- `alumni_role`·`outcome`·`end`는 동문에게만 씁니다. `node scripts/check-people.mjs`가 빌드 전에 검사합니다.
+- `alumni_role`·`outcome`·`end`는 동문 기록입니다. 졸업 후 다시 합류한 사람(예: 백종호, 2026 방문연구원)은 `role`을 현재 역할로 바꾸고 동문 기록은 그대로 둡니다. 그러면 현재 구성원과 동문 표에 모두 나옵니다. `node scripts/check-people.mjs`가 빌드 전에 검사합니다.
 
 ## 구성원 페이지 표시 규칙 (2026-12 정대홍 교수 결정)
 

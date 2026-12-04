@@ -14,7 +14,8 @@ const byRole = (role: string) => people.filter((p) => p.data.role === role).sort
 
 // 동문(Alumni): 연구실에 있을 때의 역할(alumni_role)별로 나눕니다.
 type P = (typeof people)[number];
-const alumni = people.filter((p) => p.data.role === 'alumni');
+// 다시 합류한 동문(현재 역할 + alumni_role)은 현재 구성원과 동문 표에 모두 나옵니다.
+const alumni = people.filter((p) => p.data.role === 'alumni' || p.data.alumni_role);
 const endOf = (p: P) => p.data.end ?? p.data.degrees.at(-1)?.date ?? '0000';
 const alumniGroups = [
   { key: 'phd', ko: '박사', en: 'Ph.D.' },

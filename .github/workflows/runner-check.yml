@@ -1,0 +1,24 @@
+name: Runner check
+
+# 연구실 Mac(self-hosted runner)이 켜져 있고 S-Space에 접속되는지 한 번 확인합니다.
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/runner-check.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: [self-hosted, macOS]
+    timeout-minutes: 10
+    steps:
+      - run: |
+          uname -sm
+          sw_vers -productVersion || true
+          which node && node -v || echo "node 없음 (setup-node가 설치합니다)"
+          code=$(curl -s -o /dev/null -m 30 -w '%{http_code}' 'https://s-space.snu.ac.kr/simple-search?query=%EC%A0%95%EB%8C%80%ED%99%8D&rpp=5')
+          echo "S-Space HTTP $code"
+          [ "$code" = 200 ]

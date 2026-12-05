@@ -6,7 +6,7 @@ authors: "Hyeong-Min Kim, Dae Hong Jeong, Ho-Young Lee, Jae-Hyoung Park, Seung-K
 doi: "10.1038/s41598-021-95375-y"
 area: raman
 lab_authors: ["dae-hong-jeong"]
-topics: ["sers-diagnostics", "fo-sers"]
+topics: ["sers-diagnostics", "fo-sers", "plasmonic-sensors"]
 source: openalex
 citations: 48
 citations_source: openalex

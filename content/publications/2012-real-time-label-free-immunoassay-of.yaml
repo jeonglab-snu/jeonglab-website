@@ -6,7 +6,7 @@ authors: "Hyeon-Ho Jeong, Norov Erdene, Jae-Hyoung Park, Dae-Hong Jeong, Ho-Youn
 doi: "10.1016/j.bios.2012.08.013"
 area: raman
 lab_authors: ["dae-hong-jeong", "norov-erdene"]
-topics: ["sers-diagnostics", "fo-sers"]
+topics: ["sers-diagnostics", "fo-sers", "plasmonic-sensors"]
 source: openalex
 citations: 172
 citations_source: openalex

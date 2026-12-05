@@ -5,6 +5,7 @@ area: raman
 order: 11
 summary_ko: "실리카 코어 위 은·금 나노구조, 나노갭 쉘, 자성·형광 복합 프로브 등 밝고 재현성 높은 SERS 나노프로브를 설계하고 합성합니다."
 summary_en: "Designing and synthesising bright, reproducible SERS nanoprobes: Ag/Au nanostructures on silica cores, nanogap shells, and magnetic or fluorescent hybrids."
+image: "/images/research/sers-nanoprobes.svg"
 ---
 SERS 분석의 감도와 신뢰성은 금속 나노구조가 만드는 핫스팟(hot spot)에 크게 좌우됩니다. 신호가 강하면서도 입자마다 고르게 나오고, 오래 보관해도 변하지 않는 나노프로브를 만드는 것이 진단과 센서 응용의 출발점입니다.
 

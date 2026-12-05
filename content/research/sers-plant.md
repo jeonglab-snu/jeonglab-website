@@ -5,6 +5,7 @@ area: raman
 order: 16
 summary_ko: "살아 있는 식물 안에서 살리실산 등 미량 호르몬을 실시간·비파괴로 추적하는 SERS 나노센서를 개발합니다."
 summary_en: "Real-time, non-destructive SERS nanosensors for trace hormones such as salicylic acid inside living plants."
+image: "/images/research/sers-plant.svg"
 ---
 표면 증강 라만 산란(SERS) 기술을 기반으로 식물 체내의 화학적 변화를 실시간으로 추적하는 고감도 나노 센서 연구에 주력하고 있습니다. 일반적으로 식물 내 미량 물질 분석은 복잡한 전처리 과정이나 조직의 파괴가 수반되지만, SERS 기술은 비파괴적인 방식으로 분자 수준의 정보를 제공한다는 강점이 있습니다.
 

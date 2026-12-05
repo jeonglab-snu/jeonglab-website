@@ -21,16 +21,12 @@ body:
         - "seroa | 표면 증강 라만 광학 활성 (SEROA)"
         - "fo-sers | FO-SERS 광학계 디자인"
         - "sers-plant | 식물 연구"
+        - "raman-collab | 라만·플라즈모닉 분광 공동연구"
         - "lab-education | 화학 실험교육"
         - "particle-concepts | 입자 개념과 모델링 학습"
         - "science-inquiry | 과학 탐구와 데이터·디지털 기반 탐구"
         - "competency-curriculum | 핵심역량과 교육과정"
         - "steam-gifted | STEAM·융합·영재 교육"
-        - "raman-carbon | 탄소 나노소재·2D 소재의 라만 분석"
-        - "raman-energy | 이차전지·에너지 소재의 라만 분석"
-        - "raman-porphyrin | 포르피린 배열의 공명 라만·광물리"
-        - "raman-nanobio | 나노소재의 생물 영향 평가"
-        - "plasmonic-sensors | 광섬유 플라즈모닉 센서"
     validations:
       required: true
   - type: textarea

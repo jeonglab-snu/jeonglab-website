@@ -58,6 +58,8 @@ const publications = defineCollection({
     url: z.string().url().optional(),
     area,
     topics: z.array(reference('research')).default([]),
+    // '라만·플라즈모닉 분광 공동연구' 페이지 안에서 논문을 나누어 보여 줄 분야
+    collab: z.enum(['carbon', 'energy', 'porphyrin', 'nanobio', 'plasmonic']).optional(),
     lab_authors: z.array(reference('people')).default([]),
     selected: z.boolean().default(false),
     source: z.string().optional(),
@@ -79,8 +81,7 @@ const research = defineCollection({
     summary_ko: z.string(),
     summary_en: z.string().optional(),
     image: z.string().optional(),
-    // 'collab': 라만·플라즈모닉 분광 공동연구 (연구 페이지에서 별도 묶음으로 표시)
-    group: z.enum(['core', 'collab']).default('core'),
+    image_alt: z.string().optional(),
   }),
 });
 

@@ -10,4 +10,5 @@ source: openalex
 citations: 33
 citations_source: openalex
 citations_checked: "2026-12-03"
-topics: ["plasmonic-sensors"]
+topics: ["raman-collab"]
+collab: "plasmonic"

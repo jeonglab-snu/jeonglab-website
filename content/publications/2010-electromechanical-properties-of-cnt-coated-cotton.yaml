@@ -10,4 +10,5 @@ source: openalex
 citations: 74
 citations_source: openalex
 citations_checked: "2026-12-03"
-topics: ["raman-carbon"]
+topics: ["raman-collab"]
+collab: "carbon"

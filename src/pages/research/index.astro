@@ -6,7 +6,6 @@ import T from '../../components/T.astro';
 import { areaLabel } from '../../lib/data';
 const research = (await getCollection('research')).sort((a, b) => a.data.order - b.data.order);
 const areas = ['raman', 'education'] as const;
-const collab = research.filter((r) => r.data.group === 'collab');
 ---
 <Base title="Research">
   <div class="page-head">
@@ -17,7 +16,7 @@ const collab = research.filter((r) => r.data.group === 'collab');
     <section class="section">
       <h2><T ko={areaLabel[a].ko} en={areaLabel[a].en} /></h2>
       <div class="grid two">
-        {research.filter((r) => r.data.area === a && r.data.group === 'core').map((r) => (
+        {research.filter((r) => r.data.area === a).map((r) => (
           <a class="card has-img" href={url(`/research/${r.id}`)}>
             {r.data.image && <img class="card-img" src={url(r.data.image)} alt="" loading="lazy" width="640" height="360" />}
             <h3><T ko={r.data.title_ko} en={r.data.title_en} /></h3>
@@ -27,19 +26,4 @@ const collab = research.filter((r) => r.data.group === 'collab');
       </div>
     </section>
   ))}
-  {collab.length > 0 && (
-    <section class="section">
-      <h2><T ko="라만·플라즈모닉 분광 공동연구" en="Raman and plasmonic spectroscopy collaborations" /></h2>
-      <p class="section-lead"><T ko="다른 연구실과의 공동연구에서 라만 분광과 플라즈모닉 분광으로 소재의 구조와 변화를 분석하고 센서를 만들어 왔습니다. 어떤 연구에 라만·플라즈모닉 분광이 쓰일 수 있는지, 우리 연구실이 어떤 도움을 드릴 수 있는지 분야별로 모았습니다." en="In collaborations with other groups we have used Raman and plasmonic spectroscopy to analyse materials and build sensors. These pages show where these methods help and how our lab can contribute." /></p>
-      <div class="grid two">
-        {collab.map((r) => (
-          <a class="card has-img" href={url(`/research/${r.id}`)}>
-            {r.data.image && <img class="card-img" src={url(r.data.image)} alt="" loading="lazy" width="640" height="360" />}
-            <h3><T ko={r.data.title_ko} en={r.data.title_en} /></h3>
-            <p><T ko={r.data.summary_ko} en={r.data.summary_en} /></p>
-          </a>
-        ))}
-      </div>
-    </section>
-  )}
 </Base>

@@ -14,6 +14,19 @@ const { r } = Astro.props;
 const { Content } = await render(r);
 const pubs = (await getCollection('publications', (p) => p.data.topics.some((t) => t.id === r.id)))
   .sort((a, b) => b.data.year - a.data.year);
+// 공동연구 페이지: 논문의 collab 값에 따라 분야별로 나눠 보여 줍니다.
+const collabLabel = {
+  carbon: { ko: '탄소 나노소재·2D 소재', en: 'Carbon nanomaterials and 2D materials' },
+  energy: { ko: '이차전지·에너지 소재', en: 'Battery and energy materials' },
+  porphyrin: { ko: '포르피린 배열의 공명 라만·광물리', en: 'Resonance Raman and photophysics of porphyrin arrays' },
+  nanobio: { ko: '나노소재의 생물 영향', en: 'Biological effects of nanomaterials' },
+  plasmonic: { ko: '광섬유 플라즈모닉 센서', en: 'Fibre-optic plasmonic sensors' },
+} as const;
+const collabGroups = r.id === 'raman-collab'
+  ? (Object.keys(collabLabel) as (keyof typeof collabLabel)[])
+      .map((k) => ({ ...collabLabel[k], pubs: pubs.filter((p) => p.data.collab === k) }))
+      .filter((g) => g.pubs.length > 0)
+  : [];
 ---
 <Base title={r.data.title_en ?? r.data.title_ko} description={r.data.summary_ko}>
   <div class="page-head">
@@ -22,12 +35,19 @@ const pubs = (await getCollection('publications', (p) => p.data.topics.some((t) 
     <h1 style="margin-top:12px"><T ko={r.data.title_ko} en={r.data.title_en} /></h1>
     <p><T ko={r.data.summary_ko} en={r.data.summary_en} /></p>
   </div>
-  {r.data.image && <img class="research-figure" src={url(r.data.image)} alt={r.data.title_ko} width="640" height="360" />}
+  {r.data.image && <img class="research-figure" src={url(r.data.image)} alt={r.data.image_alt ?? r.data.title_ko} width="640" height="360" />}
   <div class="prose"><Content /></div>
   {pubs.length > 0 && (
     <section class="section">
       <h2><T ko="관련 논문" en="Related publications" /></h2>
-      {pubs.map((p) => <PubItem pub={p} />)}
+      {collabGroups.length > 0
+        ? collabGroups.map((g) => (
+            <div class="pub-group">
+              <h3><T ko={g.ko} en={g.en} /> <span class="muted">({g.pubs.length})</span></h3>
+              {g.pubs.map((p) => <PubItem pub={p} />)}
+            </div>
+          ))
+        : pubs.map((p) => <PubItem pub={p} />)}
     </section>
   )}
 </Base>

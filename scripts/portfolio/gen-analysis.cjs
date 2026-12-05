@@ -4,6 +4,7 @@
 //       Claude 클라우드 환경에는 설치되어 있음). 월간 KCI 반영 뒤 실행해 분석 수치를 화면 기록과 맞춥니다.
 // 원칙: 각 연구자 기록 페이지(index.html)를 브라우저로 열어 화면에 실린 항목만 집계한다.
 //       데이터베이스를 다시 조회하지 않는다(OpenAlex 목록은 빌드에 든 스냅샷을 쓴다).
+//       같은 화면 목록으로 목록 카드의 '논문 키워드'(categories.cjs)도 다시 셉니다.
 const {chromium} = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -14,7 +15,8 @@ const findDir = () => {
   if (d.length !== 1) throw new Error('public/r/ 아래 포트폴리오 폴더를 하나로 특정하지 못했습니다.');
   return path.join(base, d[0]);
 };
-const BUILD = process.argv[2] ? path.resolve(process.argv[2]) : findDir();
+const MAIN = require.main === module;
+const BUILD = MAIN && process.argv[2] ? path.resolve(process.argv[2]) : findDir();
 const OUT = path.resolve(process.argv[3] || BUILD);
 const DATE = process.argv[4] || new Date().toISOString().slice(0, 10);
 const COLORS = ['#101c2d', '#087a5d', '#5b7fa6', '#a98b4e', '#7a6b9b', '#9aa6b4'];
@@ -203,13 +205,40 @@ ${rows(comp, compTotal)}
 <a href="../../methodology.html">조사 방법과 한계 보기</a></p></footer></div></body></html>`;
 }
 
-(async () => {
+async function collectAll() {
   const slugs = fs.readdirSync(path.join(BUILD, 'researchers')).filter(s => fs.existsSync(path.join(BUILD, 'researchers', s, 'index.html')));
   const b = await chromium.launch();
   const page = await b.newPage();
   const data = {};
   for (const s of slugs) data[s] = await collect(page, s);
   await b.close();
+  return {slugs, data};
+}
+
+// 목록 카드의 '논문 키워드'와 data/research-categories.json 갱신
+function updateCategories(slugs, data, dir = OUT) {
+  const {loadRules, classify, cardHtml} = require('./categories.cjs');
+  const rules = loadRules();
+  const out = {};
+  let html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
+  for (const s of slugs) {
+    if (!rules[s]) { console.warn(`논문 키워드 규칙 없음: ${s} (scripts/review/portfolio/research-categories.yaml 에 추가하세요)`); continue; }
+    const r = classify(rules[s], data[s].papers.map(p => p.title));
+    out[s] = r;
+    const re = new RegExp(`(<article class="person-card"(?:(?!</article>)[\\s\\S])*?researchers/${s}/(?:(?!</article>)[\\s\\S])*?)(?:<div class="paper-topics"[\\s\\S]*?</div>\\n?)?(</article>)`);
+    if (!re.test(html)) { console.warn(`목록 카드 없음: ${s}`); continue; }
+    html = html.replace(re, (m, a, b) => `${a.replace(/\n?$/, '\n')}${cardHtml(r)}\n${b}`);
+    for (const p of r.papers.filter(p => !p.categories.length)) console.log(`  기타(${s}): ${p.title}`);
+  }
+  fs.writeFileSync(path.join(dir, 'index.html'), html);
+  fs.writeFileSync(path.join(dir, 'data', 'research-categories.json'), JSON.stringify(out, null, 1) + '\n');
+  for (const [s, r] of Object.entries(out)) console.log(s, r.total, r.categories.map(c => `${c.label} ${c.count}`).join(' · '), r.other ? `· 기타 ${r.other}` : '');
+}
+
+module.exports = {collectAll, updateCategories, BUILD};
+
+if (MAIN) (async () => {
+  const {slugs, data} = await collectAll();
   const al = aliases();
   const names = Object.fromEntries(slugs.map(s => [s, data[s].name]));
   for (const s of slugs) {
@@ -219,4 +248,5 @@ ${rows(comp, compTotal)}
     const d = data[s];
     console.log(s, d.papers.length, 'lead', d.lead.length, 'w', d.writings, 'p', d.patents, 'd', d.dissertations);
   }
+  updateCategories(slugs, data);
 })();

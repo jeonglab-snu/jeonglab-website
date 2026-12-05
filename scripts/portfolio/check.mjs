@@ -8,9 +8,13 @@
 //   4. 같은 논문이 한 연구자 목록에 두 번 나오면 안 됨: DOI, 같은 해의 같은 제목, 같은 해의 같은 권(호)·시작 쪽.
 //   5. 목록 파일(*-kci-publications.js)과 data/researchers.json 의 KCI 목록·피인용이 같아야 함.
 //   6. 목록 카드: 연구자 수, KCI 건수, 연구자별 확인일(lastUpdatedAt), 상단 '최신 자료 반영'(asOf)이 데이터와 같아야 함.
+//   7. 목록 카드 '논문 키워드': data/research-categories.json 이 분류 규칙(research-categories.yaml)으로 다시 셌을 때와 같고,
+//      카드 표시가 그 파일과 같으며, KCI·해외 목록 논문이 모두 분류에 들어 있어야 함(빠지면 gen-categories.cjs 를 다시 돌림).
 import fs from 'node:fs';
 import path from 'node:path';
+import { createRequire } from 'node:module';
 import { portfolioDir, loadData, readBlocks, listFiles, norm, dupKeys } from './lib.mjs';
+const { loadRules, classify, cardHtml } = createRequire(import.meta.url)('./categories.cjs');
 
 const dir = portfolioDir();
 const errors = [];
@@ -44,6 +48,10 @@ const countText = index.match(/(\d+)명 연구자/);
 if (!countText || Number(countText[1]) !== recs.length) errors.push(`index.html: 상단 연구자 수(${countText?.[1] ?? '없음'})가 데이터의 ${recs.length}명과 다릅니다.`);
 if (cards.length !== recs.length) errors.push(`index.html: 연구자 카드 ${cards.length}개, 데이터 ${recs.length}명.`);
 if (!index.includes(`최신 자료 반영 ${dot(data.asOf)}`)) errors.push(`index.html: '최신 자료 반영' 날짜가 데이터 asOf(${data.asOf})와 다릅니다.`);
+
+const catPath = path.join(dir, 'data', 'research-categories.json');
+const catData = fs.existsSync(catPath) ? JSON.parse(fs.readFileSync(catPath, 'utf8')) : {};
+const catRules = loadRules();
 
 function checkCitation(where, p, kind) {
   const c = p[kind === 'js' ? 'citations' : 'citationCount'];
@@ -90,6 +98,20 @@ for (const r of recs) {
         else if ((j.citationCount ?? null) !== (p.citations ?? null)) errors.push(`${file}: "${p.title.slice(0, 40)}" 피인용 ${p.citations}, researchers.json ${j.citationCount}.`);
       }
     }
+  }
+  // 7. 논문 키워드
+  const cat = catData[s];
+  if (!cat) errors.push(`data/research-categories.json: ${r.name}(${s})의 논문 키워드가 없습니다. node scripts/portfolio/gen-categories.cjs 를 실행하세요.`);
+  else if (!catRules[s]) errors.push(`research-categories.yaml: ${s} 규칙이 없습니다.`);
+  else {
+    const n = catRules[s].categories?.length ?? 0;
+    if (n < 3 || n > 4) errors.push(`research-categories.yaml: ${s} 카테고리는 3~4개입니다(지금 ${n}개).`);
+    const again = classify(catRules[s], cat.papers.map((p) => p.title));
+    if (JSON.stringify(again) !== JSON.stringify(cat)) errors.push(`data/research-categories.json: ${s} 분류가 규칙과 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
+    if (card && !card.includes(cardHtml(cat))) errors.push(`index.html: ${r.name} 카드의 논문 키워드가 data/research-categories.json 과 다릅니다.`);
+    const titles = new Set(cat.papers.map((p) => norm(p.title)));
+    const missing = shown.filter((p) => !titles.has(norm(p.title)));
+    if (missing.length > Math.max(0, shown.length - cat.total)) errors.push(`${s}: 목록 논문 ${missing.length}건(예: "${missing[0].title.slice(0, 30)}")이 논문 키워드 분류에 없습니다. gen-categories.cjs 를 다시 실행하세요.`);
   }
   // 4. 중복
   const seen = new Map();

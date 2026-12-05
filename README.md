@@ -161,6 +161,17 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
 4. 한 연구자의 화면 목록(KCI + 해외)에 같은 논문이 두 번 없음: DOI, 같은 해의 같은 제목, 같은 해의 같은 권(호)·시작 쪽.
 5. KCI 목록 js와 `data/researchers.json`의 KCI 목록·피인용이 같음.
 6. 상단 연구자 수, 카드 수, 카드의 KCI 건수와 확인일(`lastUpdatedAt`), 상단 "최신 자료 반영"(`asOf`)이 데이터와 같음.
+7. 카드의 '논문 키워드': `data/research-categories.json`이 분류 규칙으로 다시 센 결과와 같고, 카드 표시가 그 파일과 같으며, 목록 논문이 모두 분류에 들어 있음. 연구자마다 카테고리 3~4개.
+
+### 논문 키워드 (목록 카드의 연구 분야 카테고리, 2026-12-05)
+
+홈페이지가 논문마다 연구 주제(`topics`)를 붙여 주제별로 모으는 방식을 연구자별로 적용한 것입니다(정대홍 교수 승인, 2026-12-05).
+
+- **카테고리**: 연구자마다 따로 3~4개. 그 연구자의 화면 목록(기록 페이지 '전체' 탭, KCI·해외·OpenAlex 목록을 중복 없이 합친 것)의 논문 제목에서 되풀이되는 주제로 정했습니다. 카드 위쪽의 분야 태그(프로필 기준)와는 별개입니다.
+- **분류 근거**: 논문 제목. 규칙은 `scripts/review/portfolio/research-categories.yaml`에 카테고리별 제목 키워드로 적습니다(대소문자 무시, `/.../`는 정규식). 자동 분류가 틀린 논문은 같은 파일 `overrides`에 제목 앞부분 → 카테고리 목록으로 직접 정합니다.
+- **산식**: 카테고리 편수 = 그 카테고리 키워드가 제목에 하나라도 들어 있는 논문 수. **한 논문이 여러 카테고리에 겹쳐 셀 수 있어서**(정대홍 교수 결정, 2026-12-05) 카테고리 편수의 합은 전체 편수와 다를 수 있습니다. 어느 카테고리에도 안 걸린 논문은 '기타'로 세고, 1편 이상일 때만 카드에 보입니다. 카드에는 '전체 N편'(화면 목록 논문 수)을 함께 적습니다.
+- **갱신**: `node scripts/portfolio/gen-analysis.cjs`가 서지 분석과 함께 카드 키워드를 다시 셉니다. 키워드만 다시 셀 때는 `node scripts/portfolio/gen-categories.cjs`(playwright 필요). 실행 로그의 `기타(...)` 줄은 규칙에 안 걸린 새 논문이니, 맞는 카테고리가 있으면 키워드나 `overrides`를 추가하고 다시 실행합니다. 결과는 `index.html` 카드와 `data/research-categories.json`(논문별 분류)에 저장됩니다.
+- 연구자를 추가하면 yaml에 그 연구자 규칙을 먼저 넣습니다(없으면 검사가 멈춤).
 
 ### 포트폴리오 매월 갱신
 
@@ -172,5 +183,5 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
    - 검사·빌드를 통과하면 main에 커밋하고 배포가 이어집니다. 실패하면 기존 값을 두고 이슈로 알립니다. 기록은 `scripts/review/portfolio/openalex-log.txt`.
 2. **같은 날 09:47 (Claude 예약 작업)**: KCI 웹의 개별 서지 페이지에서 피인용·새 논문을 확인합니다(KCI API는 쓰지 않음). 1단계 후보도 검토합니다.
    - 입력 `scripts/review/portfolio/runs/<날짜>/kci-citations-<날짜>.json`, `update-input-<날짜>.json` → `python3 scripts/portfolio/apply_monthly.py <날짜>` (목록 js·researchers.json·카드 확인일을 함께 바꿈)
-   - `node scripts/portfolio/gen-analysis.cjs` 로 서지 분석 페이지를 다시 만듭니다(playwright 필요). '함께 등재'는 명단 13명 사이만 세고, 정대홍 교수와의 함께 등재는 넣지 않습니다(정대홍 교수 결정, 2026-12-05).
+   - `node scripts/portfolio/gen-analysis.cjs` 로 서지 분석 페이지와 카드의 논문 키워드를 다시 만듭니다(playwright 필요, 로그의 `기타(...)` 논문 검토). '함께 등재'는 명단 13명 사이만 세고, 정대홍 교수와의 함께 등재는 넣지 않습니다(정대홍 교수 결정, 2026-12-05).
    - `node scripts/portfolio/check.mjs` → `npm run build` → main push → 배포 확인.

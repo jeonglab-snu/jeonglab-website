@@ -1,0 +1,4678 @@
+{
+ "baek-jongho": {
+  "total": 27,
+  "categories": [
+   {
+    "label": "학업성취도·평가",
+    "count": 9
+   },
+   {
+    "label": "탐구 수업·교사 교육",
+    "count": 12
+   },
+   {
+    "label": "화학 실험 개발·개선",
+    "count": 9
+   },
+   {
+    "label": "문제 해결·과학적 추론",
+    "count": 5
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "2015 개정 교육과정 시기 중학생들의 화학 성취 특성에 대한 상세 분석: 국가수준 학업성취도 평가 구성형 문항을 중심으로",
+    "categories": [
+     "학업성취도·평가"
+    ]
+   },
+   {
+    "title": "국가수준 학업성취도 평가 결과에 기초한 2015 개정 교육과정 시기 중학생들의 과학 성취 및 정의적 특성 추이 분석",
+    "categories": [
+     "학업성취도·평가"
+    ]
+   },
+   {
+    "title": "국가수준 학업성취도 평가 결과에서 나타난 ‘물질의 입자성’에 대한 중학생들의 이해 분석",
+    "categories": [
+     "학업성취도·평가"
+    ]
+   },
+   {
+    "title": "컴퓨터 기반 평가 체제의 프로세스 데이터를 활용한 학생 문항 해결 특성 분석 사례 연구",
+    "categories": [
+     "학업성취도·평가"
+    ]
+   },
+   {
+    "title": "소통과 자기 반성을 강조한 자기주도적 과학 탐구 수업에서 예비 과학 교사의 학습에 대한 인식론적 관점 변화",
+    "categories": [
+     "탐구 수업·교사 교육"
+    ]
+   },
+   {
+    "title": "이론망 개념을 활용한 참탐구 분석 사례 제시: 예비 화학교사의 반응 속도 측정 실험 분석",
+    "categories": [
+     "탐구 수업·교사 교육",
+     "화학 실험 개발·개선"
+    ]
+   },
+   {
+    "title": "초등학교 6학년 학생들의 ‘산과 염기’, ‘여러 가지 기체’에 대한 학업 성취 특성 분석: 학업성취도 평가 결과를 중심으로",
+    "categories": [
+     "학업성취도·평가"
+    ]
+   },
+   {
+    "title": "탐구 기반 교수학습 맥락에 따른 예비 화학교사의 탐구에 대한 인식 및 신념 분석",
+    "categories": [
+     "탐구 수업·교사 교육"
+    ]
+   },
+   {
+    "title": "과학 교과의 학생 평가에서 ChatGPT의 활용 가능성 및 교사 인식 탐색",
+    "categories": [
+     "학업성취도·평가",
+     "탐구 수업·교사 교육"
+    ]
+   },
+   {
+    "title": "Exploring Scientists’ and Students’ Perceptions about Competencies in ‘Doing Science’ and Science-Related Experience",
+    "categories": [
+     "문제 해결·과학적 추론"
+    ]
+   },
+   {
+    "title": "컴퓨터 기반 평가와 지필평가 간 학생 응답 특성 탐색 -컴퓨터 기반 국가수준 학업성취도 평가 병행 시행 결과를 중심으로-",
+    "categories": [
+     "학업성취도·평가"
+    ]
+   },
+   {
+    "title": "기초 탐구 기반의 초등 과학과 교수ㆍ학습 자료 개발",
+    "categories": [
+     "탐구 수업·교사 교육"
+    ]
+   },
+   {
+    "title": "물질의 성질 및 물질의 변화 영역에서 중학생들의 학업성취 특성 분석 : 2009 개정 교육과정 시기 국가수준 학업성취도 평가 결과를 중심으로",
+    "categories": [
+     "학업성취도·평가"
+    ]
+   },
+   {
+    "title": "기체의 확산 실험의 목표와 활용 도구의 변화 과정 탐색: 도구와 이론 간의 상호 연관을 중심으로",
+    "categories": [
+     "화학 실험 개발·개선"
+    ]
+   },
+   {
+    "title": "중학생의 화학 반응식 및 작성 과정에 대한 이해 특성 탐색",
+    "categories": [
+     "학업성취도·평가"
+    ]
+   },
+   {
+    "title": "문제의 구성을 강조한 프로그램에서 나타난 탐구 문제와 과학적 추론의 관련성 탐색 -삼투 현상 탐구 활동을 중심으로-",
+    "categories": [
+     "탐구 수업·교사 교육",
+     "문제 해결·과학적 추론"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정‘과학탐구실험’운영 실태 조사",
+    "categories": [
+     "탐구 수업·교사 교육",
+     "화학 실험 개발·개선"
+    ]
+   },
+   {
+    "title": "문제기반학습(Problem-Based learning) 프로그램에서 과학사 및 과학철학 기반 융합 문제를 해결한 이공계열과 인문사회계열 대학생들의 사례연구",
+    "categories": [
+     "문제 해결·과학적 추론"
+    ]
+   },
+   {
+    "title": "학교의 변화를 마주한 과학 교사들의 인식과 수업 실천에서 나타난 도전과 변화",
+    "categories": [
+     "탐구 수업·교사 교육"
+    ]
+   },
+   {
+    "title": "대학생들의 융합형 문제 해결 활동에서 문제발견 및 과학기술 분야 활용 양상 분석",
+    "categories": [
+     "문제 해결·과학적 추론"
+    ]
+   },
+   {
+    "title": "순수한 원소 불꽃색 관찰을 위한 불꽃 반응 실험 방법 개선 - 물질의 용해도를 고려하여 -",
+    "categories": [
+     "화학 실험 개발·개선"
+    ]
+   },
+   {
+    "title": "문제 해결 중심 탐구실험에서 예비 화학교사들이 경험한 어려움에 대한 연구",
+    "categories": [
+     "탐구 수업·교사 교육",
+     "화학 실험 개발·개선",
+     "문제 해결·과학적 추론"
+    ]
+   },
+   {
+    "title": "예비 과학교사의 탐구지도 경험에 관한 사례연구: 탐구의 인식과 실천 사이의 딜레마 해소를 중심으로",
+    "categories": [
+     "탐구 수업·교사 교육"
+    ]
+   },
+   {
+    "title": "탐구 실험을 활용한 과학교사 논변 과제 개발과정에서 드러난 쟁점 및 수정 효과: 기체에 대한 샤를의 법칙 실험 사례",
+    "categories": [
+     "탐구 수업·교사 교육",
+     "화학 실험 개발·개선"
+    ]
+   },
+   {
+    "title": "보일의 법칙과 샤를의 법칙 정량 실험에 모두 사용 가능한 빨대 기구 개발 -학교 현장에 적용 가능한 실험 제안-",
+    "categories": [
+     "화학 실험 개발·개선"
+    ]
+   },
+   {
+    "title": "HCl(aq) + Mg(s) 반응의 반응속도 정량 측정 방법 개선 -조작의 편이성과 재현성을 고려하여-",
+    "categories": [
+     "화학 실험 개발·개선"
+    ]
+   },
+   {
+    "title": "분자확산에 대한 이론적 고찰과 탐구실험을 통한 예비교사의 개념변화",
+    "categories": [
+     "탐구 수업·교사 교육",
+     "화학 실험 개발·개선"
+    ]
+   }
+  ]
+ },
+ "ha-minsu": {
+  "total": 207,
+  "categories": [
+   {
+    "label": "평가·AI 자동채점",
+    "count": 74
+   },
+   {
+    "label": "진화·생명과학 개념",
+    "count": 75
+   },
+   {
+    "label": "인지편향·메타인지",
+    "count": 29
+   },
+   {
+    "label": "과학 학습 동기·태도·인식",
+    "count": 81
+   }
+  ],
+  "other": 18,
+  "papers": [
+   {
+    "title": "THE IMPACT OF REDUCED EDUCATIONAL TIME ON PERFORMANCE, CONFIDENCE, AND METACOGNITIVE ACCURACY IN LOWER SECONDARY GENETICS LEARNING",
+    "categories": [
+     "진화·생명과학 개념",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "Metacognitive Experiences in a Web-Based Cognitive Bias Learning Program: A Study of Collaborative Researchers in Science and Engineering",
+    "categories": [
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "고등학생 탐구활동 발표 평가에서 평가자 위치성에 따른 자기·동료·교사·참관자 평가 비교",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "동료 피드백 코딩 프레임워크 기반 자동 분류 최적 모델과 교실 환경 조건에 따른 활용 가능성 탐색",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "본질주의적 편향 완화를 위한 인간 종내변이 활용 고등학교 생명과학 수업의 개발 및 적용",
+    "categories": [
+     "진화·생명과학 개념",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "생명 영역에서 의인화의 강도에 따른 예비 초등교사의 설명 적합성 판단과 판단 근거 유형",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "예비 교사의 인식과 경험에 기반한 교원양성기관의 통합과학 교육과정 개선 방향",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "이중언어 학습자를 위한 과학과 수학 기초학력 진단평가 도구의 개발 및 적용",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "자기⋅동료평정을 활용한 고등학생 과학협력탐구의 규칙⋅역할⋅가치 인식 측정 도구 타당화와 문항 수준 분석",
+    "categories": [
+     "평가·AI 자동채점",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "통합과학 교육과정의 통합적 지향과 실행의 간극 -실행 맥락에서 본 운영 제약 요인 분석-",
+    "categories": []
+   },
+   {
+    "title": "현장과학교육 연구사례에 기반한 평가의 타당도 실천 지침 개발 및 적용",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Assessing Overconfidence in Science Learning Through Local Metacognitive Judgments: A Comparison Across Gender, Country, and Grade Level",
+    "categories": [
+     "평가·AI 자동채점",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "STEAM and Disaster Mitigation in Curriculum Merdeka for Junior High School Phase D",
+    "categories": []
+   },
+   {
+    "title": "The features of visual models generated by primary school students in an online learning platform",
+    "categories": []
+   },
+   {
+    "title": "Development of a digital literacy measurement tool for middle and high school students in the context of scientific practice",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Exploring the role of biospheric/egoistic values, scientific engagement, and cross-cultural effects in high school students’ willingness to take climate action",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "Integrating Problem-Based Learning Through Worksheet Development To Enhance Students' Critical Thinking Skills",
+    "categories": []
+   },
+   {
+    "title": "Literacy Profile of Flood and Rob Disaster Mitigation Among Sciences Teachers in Central Java",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Systematic Review of Educational Level and Evaluation Tools for Computational Thinking Skill",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "TOWARDS EFFECTIVE ARGUMENTATION: DESIGN AND IMPLEMENTATION OF A GENERATIVE AI-BASED EVALUATION AND FEEDBACK SYSTEM",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "The Impact of Integrated and Separate Meta-Affective and Meta-Cognitive-Based Training on Students' Reconciling Tensions and Dilemmas Competency in Science Learning",
+    "categories": [
+     "평가·AI 자동채점",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "The attitude of Korean and Indonesian scientists toward Merton’s scientific norms",
+    "categories": [
+     "인지편향·메타인지",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "Using Rubrics to Enhance Accuracy of Peer Assessment and Self-Judgment in Biology Learning",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "교양교육을 위한 인공지능 활용 서⋅논술형 평가 및 피드백 적용 사례－‘지속가능발전의 이해’ 기초교양 강좌를 중심으로",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "수학 구성형 답안의 자동 채점 연구에 관한 체계적 문헌 고찰",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "ASSESSMENT OF COMPUTATIONAL THINKING: SEBUAH KAJIAN LITERATUR SISTEMATIS",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Digital Competencies of Pre-Service Teachers in Indonesia: Are They Qualified for Digital Education?",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "EXPLORING CONFIDENCE ACCURACY AND ITEM DIFFICULTY IN CHANGING MULTIPLE-CHOICE ANSWERS OF SCIENTIFIC REASONING TEST",
+    "categories": [
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "The Implementation of Creative Problem Solving Model in Teaching of Biodeviersity at Senior High School",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "Development of an Unsupervised LearningBased Automated Evaluation System of Descriptive Assessment",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Unveiling Argumentation Skill Profiles: Using Toulmin’s Argumentation Model on Senior High School Students' Responses to General Biology Open-Ended Questions",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "과학교사가 서술형 평가에서 겪는딜레마 경험 탐색",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "국어과 읽기 영역 서술형 평가를 위한 비지도 기반 인공지능 채점 보조 프로그램(SAAI)의 성능과 활용도 탐색",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "논증 구조 기반 논증 평가 및 피드백에 관한 연구",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Assessing Cognitive Bias in Korean and Indonesian Scientists: Considering Sociocultural Factors in Judgment and Choice",
+    "categories": [
+     "평가·AI 자동채점",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "Coping with Challenges and Uncertainty in Scientific Research: Case Studies of Two Postdoctoral Researchers in an Epigenetics Laboratory",
+    "categories": [
+     "진화·생명과학 개념",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "Exploring Korean scientists’ perceptions of scientific creativity and education for scientific creativity",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "THE INFLUENCE OF INTEGRATED AND SEPARATE TRAINING ON STUDENTS’ META-AFFECTIVE DURING SCIENCE LEARNING",
+    "categories": [
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "The Investigation of Meta-Affective Differences Between Gender in Vocational High Schools During Learning Science",
+    "categories": [
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "Comparison of Biological Concept Assessment Scores by Handwriting and Computer Writing",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "Development and Application of Web-based Machine Learning Program for Automated Assessment Model Generation",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "고등학교 학생의 자기조절 학습전략 유형 탐색",
+    "categories": [
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "과학 영재원 재학생의 과학적 추론 능력에 대한 연구",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "과학연구자의 인지편향 조절을 위한 개별화 웹기반 교육 프로그램 개발",
+    "categories": [
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "대학 연구 공동체의 사회적⋅재정적 구조에 대한 이공계 학문후속세대의 인식 및 과학교육에 대한 제언",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "이공계연구실 대학원생의 연구실 문화와 동료상호작용 탐색 - 중등학교에서의 개방형 탐구활동을 위한 함의 -",
+    "categories": []
+   },
+   {
+    "title": "중등 과학교육에서 학생의 인식적 행위주체성 측정 문항 개발",
+    "categories": [
+     "평가·AI 자동채점",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "지진 재해에 대한 시민들의 준비도 분석",
+    "categories": []
+   },
+   {
+    "title": "초‧중등 과학교사들의 인공지능 기반 서술형 자동채점 시스템 수용의도에 대한 연구",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "A comparison of Korean and Indonesian secondary school students’ career values",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "Biological Conceptualization of Race: The Unintended Consequence of Korean College Students' Learning of Biology",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "COMPREHENSIVE ANALYSIS OF THE FORT INSTRUMENT: USING DISTRACTOR ANALYSIS TO EXPLORE STUDENTS’ SCIENTIFIC REASONING BASED ON ACADEMIC LEVEL AND GENDER DIFFERENCE",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Crossing borders between science and religion: Muslim Indonesian biology teachers’ perceptions of teaching the theory of evolution",
+    "categories": [
+     "진화·생명과학 개념",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "Improvement of Earthquake Risk Awareness and Seismic Literacy of Korean Citizens through Earthquake Vulnerability Map from the 2017 Pohang Earthquake, South Korea",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Psychometric properties of MATE: A study focused on testing the generalizability of the measure of acceptance of the theory of evolution",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "Spelling Errors in Korean Students’ Constructed Responses and the Efficacy of Automatic Spelling Correction on Automated Computer Scoring",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Teaching Korean science for Indonesian middle school students: promoting Indonesian students’ attitude towards science through the global science exchange programme",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "The Genetics Conceptual Understanding of Indonesian and United States Undergraduate Biology Students",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "AAAS 생태개념 검사도구를 이용한 중·고등학생들의 생태 개념수준 및 오개념 탐색",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "Addressing Challenges to a Systematic Thinking Pattern of Scientists: A Literature Review of Cognitive Bias in Scientific Work",
+    "categories": [
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "Bibliometric and Clustering Keywords Network Analysis of Scientist Creativity Research",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "과학교사의 수행평가에 대한 평가 전문성 탐색",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "과학연구자의 연구환경에서 인지편향적 요소를 진단하는 설문도구 개발",
+    "categories": [
+     "평가·AI 자동채점",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "메타정동(meta-affective)과 메타인지(meta-cognitive) 검사도구의 타당도 확인 및 우리나라 고등학교 학생의 집단유형분석",
+    "categories": [
+     "평가·AI 자동채점",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "생명과학 분야 학문후속세대의 조언으로부터 본 과학자에게 필요한 핵심역량",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "생명과학 수업 중 재미 경험에 대한 현상학적 해석- 고등학교 수업을 중심으로 -",
+    "categories": [
+     "진화·생명과학 개념",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "생물개념평가의 자기모니터링에서 과신편향과 어려움-쉬움 효과 탐색",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "인간 및 비인간 주체의 교육적 피드백에 대한 고등학생의 인식 분석: 교사, 또래, 인공지능의 피드백을 중심으로",
+    "categories": [
+     "평가·AI 자동채점",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "자기주도적 탐구 활동에 대한 과학 교사의 인식과 교수 학습 전략",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "Debiasing Overconfidence among Indonesian Undergraduate Students in the Biology Classroom: An Intervention Study of the KAAR Model",
+    "categories": [
+     "진화·생명과학 개념",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "Indonesian Pre-service Biology Teachers’ and Biology Education Professors’ Views on Evolution",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "공학계열 대학생의 물리학습동기 측정",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "과학기술 미래세대들의 나침반은 모두 같은 쪽을 향하고 있는가?: 과학중점고등학교 학생들의 계열별 직업 가치관 분석",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "과학중점고등학교 학생들의 직업가치관 유형 탐색 및 종단변화",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "뉴미디어 콘텐츠에서 재현되는 과산화수소 분해 실험의 이미지 -시뮬라크르와 시뮬라시옹을 중심으로-",
+    "categories": []
+   },
+   {
+    "title": "복잡한 문제해결에서 중등 예비교사들의 복잡도, 난이도, 재미, 문제해결의지 인식: 실생활 맥락 사례를 중심으로",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "순환신경망을 적용한 초등학교 5학년 과학 서술형 평가 자동채점시스템 개발 및 활용 방안 모색",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "예비 생물교사들의 생물 이미지의 객관성 인식 - 이미지 재현 방식을 중심으로 -",
+    "categories": [
+     "진화·생명과학 개념",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "인공지능 기반 자동평가의 현재와 미래: 서술형 문항에 관한 문헌 고찰과 그 너머",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "질병과 관련된 생명과학개념에 대한 예비과학교사들의 개념 분석",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "집단중심 추세모형을 적용한 과학고등학교 학생들의 통합 탐구 기능 변화 분석",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Chinese pre-service biology teachers’ evolutionary knowledge, reasoning patterns, and acceptance levels",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "Examining high-school students’ overconfidence bias in biology exam: a focus on the effects of country and gender",
+    "categories": [
+     "진화·생명과학 개념",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "INDONESIAN PRIMARY SCHOOL AND MIDDLE SCHOOL STUDENTS’ ATTITUDES TOWARD SCIENCE: FOCUS ON GENDER AND ACADEMIC LEVEL",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "Indonesian High School Students’ Perception of Scientific Experiment Using Network Analysis: Differences between Science and Humanities Group",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "Indonesian and Korean high school student’s disparities in science learning orientations: an approach to multi-group structural equation modeling",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "Preservice science teachers’ ecological value orientation: A comparative study between Indonesia and Korea",
+    "categories": [
+     "진화·생명과학 개념",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "Probing high school students’ perceptions of the concept of species: a semantic network analysis approach",
+    "categories": [
+     "진화·생명과학 개념",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "Relations among education, religiosity and socioeconomic variables",
+    "categories": []
+   },
+   {
+    "title": "THE RELATION OF GENDER AND TRACK ON HIGH SCHOOL STUDENTS’ ATTITUDE TOWARD CONVERGENCE",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "Verbal Interaction Types in Science Inquiry Activities by Group Size",
+    "categories": []
+   },
+   {
+    "title": "Biology Teachers’ Perception of Value of Biology Learning",
+    "categories": [
+     "진화·생명과학 개념",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "고등학생들의 과학사, 과학, 역사 과목에 대한 관계인식 탐색 -2015 개정 과학과 교육과정 진로선택 과목 ‘과학사’를 중심으로-",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "고등학생의 자기 주도적 과학탐구연구에서 나타난 어려움 탐색",
+    "categories": []
+   },
+   {
+    "title": "과학 규범에 관한 인식 측정 도구 개발 및 예비 과학교사 대상 적용",
+    "categories": [
+     "평가·AI 자동채점",
+     "인지편향·메타인지",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "시지푸스의 과학하기: 영구기관 발명가 3인이 보여주는 심리․사회학적 특성에 대한 사례연구",
+    "categories": []
+   },
+   {
+    "title": "양서류에 대한 긍정적 감정의 비선형적 발생- 카타스트로프 모델링 분석 -",
+    "categories": [
+     "진화·생명과학 개념",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "집단중심 추세모형을 이용한 과학중점학교 1학년 프로그램이 고등학생들의 과학과 핵심역량과 과학학습동기에 미치는 영향 탐색",
+    "categories": [
+     "평가·AI 자동채점",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "학습 도구로서의 서술형 평가 그리고 인공지능의 활용: WA3I 프로젝트 사례",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "A LONGITUDINAL TRAJECTORY OF SCIENCE LEARNING MOTIVATION IN KOREAN HIGH SCHOOL STUDENTS",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "Career motivation of secondary students in STEM: a cross-cultural study between Korea and Indonesia",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "IDENTIFYING INDONESIAN UPPER-SECONDARY SCHOOL STUDENTS’ ORIENTATIONS TO LEARN SCIENCE AND GENDER EFFECT THROUGH THE USE OF STRUCTURAL EQUATION MODELING",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "The Secondary-Student Science Learning Motivation in Korea and Indonesia",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "2015 개정 과학과 교육과정에 기초한 과학과 핵심역량 조사 문항의 개발 및 적용",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Rogers의 혁신특성에 기반한 융합교육에 대한 중등교사의 구조적 인식 분석",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "‘재미있는 과학수업’에 대한 교사와 학생의 인식 비교",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "게이미피케이션 콘텐츠가 과학 수업에 미치는 영향",
+    "categories": []
+   },
+   {
+    "title": "고등학생들이 이해하는 기초과학, 응용과학, 융합과학의 의미에 대한 언어네트워크 분석",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "과학교육의 재미에 대한 재발견 -재미의 의미와 가치를 중심으로-",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "과학적 사고의 걸림돌 동기기반추론 -과학기술 분야 학문후속세대들의 사례를 중심으로-",
+    "categories": [
+     "인지편향·메타인지",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "과학탐구 상황에서 고등학생들의 반회의주의적 태도 측정도구 개발 및 적용",
+    "categories": [
+     "평가·AI 자동채점",
+     "인지편향·메타인지",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "복잡한 문제해결에 대한 복잡한 문제: 유형과 수준 그리고 과학교육 현장에서의 의미",
+    "categories": []
+   },
+   {
+    "title": "예비 생물교사들의 ‘좋은 과학교과서’에 대한 가치지향 탐색 - 모의 과학교과서 선정위원회 활동 사례를 중심으로 -",
+    "categories": [
+     "진화·생명과학 개념",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "인공지능에 대한 초등학생들의 이미지 탐색",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Analysis of Stability in Verbal Interaction Types of Science-gifted Students",
+    "categories": []
+   },
+   {
+    "title": "Developing a Four-level Learning Progression and Assessment for the Concept of Buoyancy",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Influence of Career Motivation on Science Learning in Korean High-School Students",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "THE EFFECTS OF CURRICULUM, GENDER AND STUDENTS’ FAVORITE SCIENCE SUBJECT ON INDONESIAN HIGH-SCHOOL STUDENTS’ CONCEPTIONS OF LEARNING SCIENCE",
+    "categories": []
+   },
+   {
+    "title": "21세기 과학적 소양에 맞춘 예비교사를 위한진화 수업 프로그램 개발",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "The History of the Korean Science Curriculum and the Introduction of the Present 2015 Science Curriculum",
+    "categories": []
+   },
+   {
+    "title": "고등학생들의 인공지능(AI)에 대한 개념인식과 정서 구조 탐색",
+    "categories": [
+     "평가·AI 자동채점",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "공과대학 학생들의 융합에 대한 태도와 공학교육인증, 성별, 학년과의 관련성 -잠재집단분석의 적용-",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "공업계 특성화고 학생의 진화 및 유전 개념 분석",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "과학 관련성 태도 변화 검사도구(CARS-Changes in Attitude about the Relevance of Science) 번역본의 타당도와 관련 변인 탐색 및 동형 검사 도구 구성",
+    "categories": [
+     "평가·AI 자동채점",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "과학 학습에 대한 이해 및 접근법 평가 도구 번역본의 타당화 및 관련 변인 탐색",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "과학영재학생과 일반학생에 대한 완벽주의 성향 검사도구의 일반화타당도 검증 및 집단간 차이 분석",
+    "categories": [
+     "평가·AI 자동채점",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "기초과학, 응용과학, 융합과학에 대한 과학교사들의 인식구조 탐색",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "미국 대학생과 비교한 한국 예비과학교사의 진화론의 실용성에 대한 인식과 진화 수용",
+    "categories": [
+     "진화·생명과학 개념",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "사회네트워크 분석을 통한 과학교육영역에서의 진로교육 연구동향: 국내 학술지를 중심으로",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "용도 고안 문항을 활용한 기능적 고착 인지편향 측정도구 개발 및 타당화",
+    "categories": [
+     "평가·AI 자동채점",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "유전과 진화개념 문제를 활용한 과잉확신 인지편향 측정의 타당화 및 성별과 계열차 분석",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "일반계 고등학생과의 비교를 통한 공업계 특성화고등학교 학생들의 과학학습동기 탐색",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "잠재집단분석방법을 통한 공과대학 학생들의 성별, 학년별, 공학인증제 프로그램 선택에 따른 공학 창의성 유형 탐색",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "잠재집단분석방법을 통한 공과대학 학생들의 직업가치관 유형탐색",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "중등 학생들의 세 가지 진화적 설명에 대한 수용 문항의 타당도 탐색 및 개념 군집 분석",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "진화개념의 역사에 근거한 한국과 미국 대학생의 진화개념 수준 비교",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "The Impact of Misspelled Words on Automated Computer Scoring: A Case Study of Scientific Explanations",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "800만권의 책들을 과학교실로: Google Ngram Viewer로 배우는 빅데이터와 생물학의 역사",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "APA 기준에 근거한 과학교육 실험연구의 분석",
+    "categories": []
+   },
+   {
+    "title": "계열과 다른 대학 전공으로 진학한 고등학교 3학년 학생의 과학학습동기의 특성 탐색",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "고등학생들을 위한 이공계 진로동기 검사도구 개발 및 타당화",
+    "categories": [
+     "평가·AI 자동채점",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "과학사에 근거한 진화개념검사도구의 타당도 확인 및 맥락에 따른 진화개념 발달 탐색",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "과학중점고등학교 학생들의 이공계 진로동기에 대한 종단분석",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "관찰과 재현에 대한 예비 생물교사들의 가치지향점 - 객관성을 중심으로 -",
+    "categories": [
+     "진화·생명과학 개념",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "문화와 생태 관점에서 인도네시아 과학(생물)교육의 이해",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "생태개념과 유전개념에 따른 예비과학교사의 진화개념 발달 탐색",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "선택형, 서술형, 면담 방법을 통한 생물 예비교사들의 자연선택개념 이해 비교분석",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "영어기반 컴퓨터자동채점모델과 기계번역을 활용한 서술형 한국어 응답 채점 - 자연선택개념평가 사례 -",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "예비과학교사들의 진화와 유전에 대한 중요성과 유용성에 대한 인식",
+    "categories": [
+     "진화·생명과학 개념",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "예비생물교사와 현직생물교사의 진화 개념 비교 분석",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "중국, 미국, 독일의 생물전공자와 비교한 한국 생물예비교사의 자연선택개념 이해 수준 분석",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "커뮤니티 매핑을 활용한 집단지성 기반 생태교육에 대한 사례연구: 무주 푸른꿈 고등학교의 ‘반딧불이 프로젝트’",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "합리적 문제해결을 저해하는 인지편향과 과학교육을 통한 탈인지편향 방법 탐색",
+    "categories": [
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "현직 생물교사의 종교성과 진화/창조 교육에 대한 태도 사이의 관계에서 과학의 본성 이해와 진화 수용의 매개 효과",
+    "categories": [
+     "진화·생명과학 개념",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "Clicker Score Trajectories and Concept Inventory Scores as Predictors for Early Warning Systems for Large STEM Classes",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "The Long-Term Impacts of Short-Term Professional Development: Science Teachers and Evolution",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "AAAS 유전 개념 문항을 활용한 고등학생들의 유전 개념 확인 및 국제 비교",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "AAAS유전 문항과 라쉬 모델을 활용한 동형의 유전개념검사지 개발",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "과학영재 중학생들과 일반 중학생들의 과학과 관련된 직업에 대한 인식 비교: 언어 네트워크 분석법 중심으로",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "중등학생들의 과학과 생물에서의 ‘실험’의 의미에 대한 인식구조 비교",
+    "categories": [
+     "진화·생명과학 개념",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "중학교 과학영재학생과 일반학생들의 직업가치관 구조분석: 사회네트워크적 접근",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "Darwin’s Difficulties and Students’ Struggles with Trait Loss: Cognitive-Historical Parallelisms in Evolutionary Explanation",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "Using Lexical Analysis Software to Assess Student Writing in Statistics",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "고등학생들의 융합에 대한 태도 검사도구의 개발과 타당화",
+    "categories": [
+     "평가·AI 자동채점",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "고등학생들의 융합에 대한 태도 검사도구의 일반화 타당도 검정 및 집단간 차이 분석",
+    "categories": [
+     "평가·AI 자동채점",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "과학교사들의 2009 개정 교육과정 융합형 ‘과학’ 수용에 관한 인과 모델 연구",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "광합성 문제 해결에 대한 과잉 효능감과 과잉확신: 선다형과 서답형의 비교 연구",
+    "categories": [
+     "진화·생명과학 개념",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "언어네트워크분석에 기초한 과학학습의 목적에 대한고등학교 교사와 학생들의 인식",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "Assessing Scientific Practices Using Machine-Learning Methods: How Closely Do They Match Clinical Interview Performance?",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Science Motivation Questionnaire Ⅱ(SMQⅡ) 번역본의 문항 반응, 일반화, 및 구조 타당도",
+    "categories": [
+     "평가·AI 자동채점",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "고등학생들의 생태 인식에 관한 두 가지 모델 검증: 친숙함의 효과와 생태-자연적 관점 경로",
+    "categories": [
+     "진화·생명과학 개념",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "교사들의 아이디어 융합 과정에서 나타나는 교역지대의 진화과정 탐색:자율적 학습공동체‘STEAM 교사 연구회’사례연구",
+    "categories": [
+     "진화·생명과학 개념",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "Cognitive foundations for science assessment design: Knowing what students know about evolution",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "Feeling of certainty: Uncovering a missing link between knowledge and acceptance of evolution",
+    "categories": [
+     "진화·생명과학 개념",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "Reasoning About Natural Selection: Diagnosing Contextual Competency Using the ACORNS Instrument",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "과학 동기의 요인 구조 및 성별과 선호 계열별 과학 동기 차이 분석",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "기초과학과 응용과학의 융합에 관한 학생들의 이해와 관련된 변인 분석",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "다문화 가정 학생들의 과학 학습 동기 수준 및 구조 분석",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "언어 네트워크 분석법을 통한 중학교 과학영재들의 사실, 가설, 이론, 법칙과 과학적인 것의 의미에 대한 인식 조사",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "언어 네트워크 분석법을 활용한 초등학교 및 중학교 과학영재들의‘과학적’의 의미에 대한 인식 비교",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "일반고 학생들과의 비교 분석을 통한 자연과학고 학생들의 과학 동기 수준 및 구조 분석",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "자연과학고등학교 학생들의 학년과 성별에 따른 과학 학습 동기 구조의 차이 분석",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "초등 영재학생의 영재학급과 일반학급에서의 교우관계 분석",
+    "categories": []
+   },
+   {
+    "title": "한국과 미국 대학생들의 종교성, 진화 흥미, 진화 개념, 진화 수용의 수준과 구조 비교",
+    "categories": [
+     "진화·생명과학 개념",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "Applying Computerized-Scoring Models of Written Biological Explanations across Courses and Colleges: Prospects and Limitations",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "Transforming Biology Assessment with Machine Learning: Automated Scoring of Written Evolutionary Explanations",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "Development of an Effective Strategy to Teach Evolution",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "생물 예비 교사의 선택형과 개방형 문항에서 나타난 자연선택 설명 분석",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "생물 예비교사들의 진화 이론의 실용성에 관한 인식",
+    "categories": [
+     "진화·생명과학 개념",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "중학생 대상의 광합성에 관한 선택형 평가 방식과 개방형 평가 방식에서 나타난 자아 효능감, 확신성, 지식의 관련성 분석",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "Item feature effects in evolution assessment",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "“Force-Talk” in Evolutionary Explanation: Metaphors and Misconceptions",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "검사 상황 차이에 따른 진화 기작 개념의 응답 유형 분석",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "생물 전공자와 비전공자의 진화에 관한 개념, 흥미, 수용 및 종교성에 관한 연구",
+    "categories": [
+     "진화·생명과학 개념",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "PBL 기반의 환경교육 프로그램이 환경에 대한 태도, 행동, 지식에 미치는 효과",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "중학교 과학 수업에 활용하기 좋은 조건을 고려한 생물 탐구 모듈의 개발",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "관찰 자료의 종류와 제시 방법에 따른 초등학생들의 생물 관찰 유형 분석",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "분류 과제 제시 형태에 따른 초등학생들의 잎 분류 행동 차이",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "세균과 바이러스에 대한 학생들의 감성",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "울산 지역의 생태적 특성을 반영한 STS모듈의 개발 및 적용 효과",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "초등교사의 과학 전문성과 과학관련 연수에 대한 인식 조사",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "과학 관련 태도의 성차와 관련된 사회적 요인 분석",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "중학생의 과학 탐구 능력 측정을 위한 평가 도구의 개발",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "진화 기작에 관한 설명의 질적 횡단 연구",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "TV 만화와 아동 과학 도서에 의한 진화의 오개념 분석",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "생물 오개념 논문의 분석을 통한 생물 오개념 편람의 제작",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "설명대상에 따른 학생들의 진화 개념과 진화 개념 형성의 특성에 관한 횡단적 연구",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   }
+  ]
+ },
+ "hyesun-you": {
+  "total": 28,
+  "categories": [
+   {
+    "label": "학제간 과학 학습·탄소 순환",
+    "count": 12
+   },
+   {
+    "label": "평가 도구 개발·타당화",
+    "count": 11
+   },
+   {
+    "label": "AI·머신러닝·데이터 분석",
+    "count": 9
+   },
+   {
+    "label": "교사 전문성 개발",
+    "count": 7
+   }
+  ],
+  "other": 2,
+  "papers": [
+   {
+    "title": "Advancing Interdisciplinary Science Education: Validating the Interdisciplinary Science Assessment of Carbon Cycling II Through Internal Structure and External Factors",
+    "categories": [
+     "학제간 과학 학습·탄소 순환",
+     "평가 도구 개발·타당화"
+    ]
+   },
+   {
+    "title": "Developing a Conceptual Framework of Interdisciplinary Understanding for Meaningful Learning in Science Education",
+    "categories": [
+     "학제간 과학 학습·탄소 순환"
+    ]
+   },
+   {
+    "title": "Developing a Custom GPT for NGSS-PLUS-5E Lesson Planning in Elementary Science Education",
+    "categories": [
+     "AI·머신러닝·데이터 분석",
+     "교사 전문성 개발"
+    ]
+   },
+   {
+    "title": "Next-gen assessment for interdisciplinary learning: development and validation of the interdisciplinary science assessment of carbon cycling II",
+    "categories": [
+     "학제간 과학 학습·탄소 순환",
+     "평가 도구 개발·타당화"
+    ]
+   },
+   {
+    "title": "Machine Learning Approaches for Predicting U.S. Students’ Scientific Literacy: An Analysis of Key Factors Across Performance Levels and Socioeconomic Statuses",
+    "categories": [
+     "AI·머신러닝·데이터 분석"
+    ]
+   },
+   {
+    "title": "Measuring Size and Scale: The Development and Validation of the Assessment of Size and Scale Cognition (ASSC)",
+    "categories": [
+     "평가 도구 개발·타당화"
+    ]
+   },
+   {
+    "title": "Predictive insights into U.S. students’ mathematics performance on PISA 2022 using ensemble tree-based machine learning models",
+    "categories": [
+     "AI·머신러닝·데이터 분석"
+    ]
+   },
+   {
+    "title": "Enhancing Rubric Development in Science Education through Topic Modeling Techniques",
+    "categories": [
+     "평가 도구 개발·타당화",
+     "AI·머신러닝·데이터 분석"
+    ]
+   },
+   {
+    "title": "Looking Beyond Disciplinary Silos: Revealing Students’ Interdisciplinary Understanding by Applying the Topic Modeling Technique",
+    "categories": [
+     "학제간 과학 학습·탄소 순환",
+     "AI·머신러닝·데이터 분석"
+    ]
+   },
+   {
+    "title": "Unveiling effectiveness: A meta‐analysis of professional development programs in science education",
+    "categories": [
+     "교사 전문성 개발"
+    ]
+   },
+   {
+    "title": "Machine Learning Mixed Methods Text Analysis: An Illustration From Automated Scoring Models of Student Writing in Biology Education",
+    "categories": [
+     "AI·머신러닝·데이터 분석"
+    ]
+   },
+   {
+    "title": "Bayesian Versus Frequentist Estimation for Item Response Theory Models of Interdisciplinary Science Assessment",
+    "categories": [
+     "학제간 과학 학습·탄소 순환",
+     "평가 도구 개발·타당화",
+     "AI·머신러닝·데이터 분석"
+    ]
+   },
+   {
+    "title": "Examining the Effectiveness of a Professional Development Program: Integration of Educational Robotics into Science and Mathematics Curricula",
+    "categories": [
+     "교사 전문성 개발"
+    ]
+   },
+   {
+    "title": "Experts’ Model-Based Reasoning and Interdisciplinary Understanding of Carbon Cycling",
+    "categories": [
+     "학제간 과학 학습·탄소 순환"
+    ]
+   },
+   {
+    "title": "A closer look at US schools: What characteristics are associated with scientific literacy? A multivariate multilevel analysis using PISA 2015",
+    "categories": [
+     "AI·머신러닝·데이터 분석"
+    ]
+   },
+   {
+    "title": "Interdisciplinary Science Assessment of Carbon Cycling: Construct Validity Evidence Based on Internal Structure",
+    "categories": [
+     "학제간 과학 학습·탄소 순환",
+     "평가 도구 개발·타당화"
+    ]
+   },
+   {
+    "title": "Mixed Student Ideas about Mechanisms of Human Weight Loss",
+    "categories": []
+   },
+   {
+    "title": "Toward Interdisciplinary Learning: Development and Validation of an Assessment for Interdisciplinary Understanding of Global Carbon Cycling",
+    "categories": [
+     "학제간 과학 학습·탄소 순환",
+     "평가 도구 개발·타당화"
+    ]
+   },
+   {
+    "title": "Assessing Science Motivation for College Students: Validation of the Science Motivation Questionnaire II using the Rasch-Andrich Rating Scale Model",
+    "categories": [
+     "평가 도구 개발·타당화"
+    ]
+   },
+   {
+    "title": "Assessing the Effectiveness of Sustainability Learning",
+    "categories": [
+     "학제간 과학 학습·탄소 순환",
+     "평가 도구 개발·타당화"
+    ]
+   },
+   {
+    "title": "Assessing students' disciplinary and interdisciplinary understanding of global carbon cycling",
+    "categories": [
+     "학제간 과학 학습·탄소 순환",
+     "평가 도구 개발·타당화"
+    ]
+   },
+   {
+    "title": "Scale and the evolutionarily based approximate number system: an exploratory study",
+    "categories": []
+   },
+   {
+    "title": "Why Teach Science with an Interdisciplinary Approach: History, Trends, and Conceptual Frameworks",
+    "categories": [
+     "학제간 과학 학습·탄소 순환"
+    ]
+   },
+   {
+    "title": "No Teacher Left Behind: Curriculum Knowledge of Science Teachers",
+    "categories": [
+     "교사 전문성 개발"
+    ]
+   },
+   {
+    "title": "Rasch Validation of a Measure of Reform-Oriented Science Teaching Practices",
+    "categories": [
+     "평가 도구 개발·타당화",
+     "교사 전문성 개발"
+    ]
+   },
+   {
+    "title": "Toward an Interdisciplinary Science Curriculum: Analysis of the Connections across Science Learning Progressions",
+    "categories": [
+     "학제간 과학 학습·탄소 순환"
+    ]
+   },
+   {
+    "title": "Examining the Predictability of Information Literacy and Cognitive Presence on Training Outcomes in a Blended STEAM Elementary Teacher Training",
+    "categories": [
+     "AI·머신러닝·데이터 분석",
+     "교사 전문성 개발"
+    ]
+   },
+   {
+    "title": "혼합형 STEAM 초등교원연수성과에 대한 교사의 정보활용능력과 인지실재감의 예측력 규명",
+    "categories": [
+     "교사 전문성 개발"
+    ]
+   }
+  ]
+ },
+ "kang-hunsik": {
+  "total": 131,
+  "categories": [
+   {
+    "label": "과학영재교육",
+    "count": 43
+   },
+   {
+    "label": "창의성·과학 정의적 영역",
+    "count": 53
+   },
+   {
+    "label": "개념 학습·다중 표상·비유",
+    "count": 48
+   },
+   {
+    "label": "교사 전문성·PCK",
+    "count": 48
+   }
+  ],
+  "other": 2,
+  "papers": [
+   {
+    "title": "초등 과학영재교육에서 교사의 연구윤리교육 실행에 대한 사례 연구",
+    "categories": [
+     "과학영재교육",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등학교 3학년 과학영재수업 설계와 실행의 실천적 특징 - 지도교사 심층 면담을 중심으로 -",
+    "categories": [
+     "과학영재교육",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등학생의 언어 창의성이 창의적 문제해결력에 미치는 영향",
+    "categories": [
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정 초등학교 5학년 과학 검정 교과서의 과학적 창의성 특징 분석",
+    "categories": [
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "‘초등과학탐구교육’ 강좌가 초등 예비교사의 과학 탐구 교수 지향에 미치는 영향과 관련 경험 요인",
+    "categories": [
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "유아 교사의 유아 창의성 교육에 대한 인식이 교수창의성에 미치는 영향",
+    "categories": [
+     "창의성·과학 정의적 영역",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등 과학 수업에서 인포그래픽 구성 활동이 초등학생의 창의성에 미치는 효과 및 활동에 대한 인식",
+    "categories": [
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "초등 과학영재교육 지도 교사의 진로교육 실행에 영향을 미치는 경험 요인",
+    "categories": [
+     "과학영재교육",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "‘과학 전시전 기획’ 탐방 프로그램에 대한 초등 과학영재 학생의 인식에 영향을 미친 학습 경험 탐색",
+    "categories": [
+     "과학영재교육"
+    ]
+   },
+   {
+    "title": "교육대학교 교수가 경험한 연구 열정에 영향을 미치는 환경 요인: 공동 자문화기술지 연구",
+    "categories": [
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "초등 예비교사가 과학 탐구 관련 강좌에서 만든 인포그래픽의 특성 분석",
+    "categories": [
+     "창의성·과학 정의적 영역",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등 일반 학생과 과학영재 학생의 과학 탐구 학습 지향과 불일치 상황에 대한 대처 전략의 관계 비교",
+    "categories": [
+     "과학영재교육"
+    ]
+   },
+   {
+    "title": "초등 일반 학생과 과학영재 학생의 인공지능에 대한 태도와 윤리의식 수준 및 관계 비교",
+    "categories": [
+     "과학영재교육",
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "초등 일반 학생과 과학영재 학생의 인공지능에 대한 태도와 이미지 비교",
+    "categories": [
+     "과학영재교육",
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "교육대학 부설 과학영재교육원 프로그램이 초등 과학영재 학생의 과학 학업 열정에 미치는 영향",
+    "categories": [
+     "과학영재교육",
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "영재교육종합데이터베이스(GED)의 초등 과학영재교육 프로그램에 포함된 인포그래픽의 특성 분석",
+    "categories": [
+     "과학영재교육",
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "초등 과학영재 학생의 과학 학업 열정 및 과학 긍정 경험과 과학적 창의성의 관계",
+    "categories": [
+     "과학영재교육",
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "초등 과학영재 학생의 과학 학업 열정 향상을 위한 학습 경험 탐색",
+    "categories": [
+     "과학영재교육",
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "초등 예비교사의 과학 PCK에 대한 학업 열정 수준과 영향 요인 탐색",
+    "categories": [
+     "창의성·과학 정의적 영역",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등 일반 학생과 과학영재 학생이 만든 과학티콘의 특성 비교",
+    "categories": [
+     "과학영재교육",
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "담화 맥락을 고려한 예비과학교사의 발문 반성 과정에서 나타나는 특징",
+    "categories": [
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "예비과학교사의 교육실습 과학수업에서의 발문에 대한 반성 분석",
+    "categories": [
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "우리나라 학생의 과학긍정경험 추이 및 하락 원인 분석",
+    "categories": [
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "초⋅중⋅고등학생들의 과학 정의적 성취가 낮은 원인에 대한 질적 연구",
+    "categories": [
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "초등 과학영재 학생의 과학티콘 유형 및 과학티콘 만들기에 대한 인식 분석",
+    "categories": [
+     "과학영재교육",
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "초등 예비교사와 현직교사의 과학 PCK에 대한 학업 열정 수준 비교",
+    "categories": [
+     "창의성·과학 정의적 영역",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등 일반 학생과 과학영재 학생의 과학 학업 열정과 과학 긍정 경험의 관계",
+    "categories": [
+     "과학영재교육",
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "초등학교 교사의 과학 PCK에 대한 학업 열정 수준 및 영향 요인 탐색",
+    "categories": [
+     "창의성·과학 정의적 영역",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등학습자의 창의성 함양을 위한 다학문적 통합프로그램의 현장 적합성 사례 연구",
+    "categories": [
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정에 따른 초등학교 교과서의 창의성 요소분석: 과학과, 영어과, 미술과, 음악과를 중심으로",
+    "categories": [
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "과학적 창의성 관점에서 살펴본 영재교육종합 데이터베이스(GED)의 초등 과학영재교육 프로그램 특징 분석",
+    "categories": [
+     "과학영재교육",
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "초등 과학영재 학생의 과학긍정경험 향상을 위한 교수-학습 경험 탐색",
+    "categories": [
+     "과학영재교육",
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "초등 과학영재 학생의 자유탐구 보고서의 시각화 자료 활용 실태 분석- 인포그래픽을 중심으로 -",
+    "categories": [
+     "과학영재교육",
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "초등 일반 학생과 과학영재 학생의 과학 학업적 열정 비교",
+    "categories": [
+     "과학영재교육",
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "Teacher Competency in Competency-Focused Science Teaching in the South Korean Context: Teacher Self-Assessment Instrument Development and Application",
+    "categories": [
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "PCK에 근거한 초등학교 교사의 과학영재수업과 발명영재수업 구성과 실천의 특징 비교",
+    "categories": [
+     "과학영재교육",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "고등학생의 과학긍정경험 향상을 위한 교수학습 및평가 개선 방안에 대한 질적 탐구",
+    "categories": [
+     "창의성·과학 정의적 영역",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등 과학영재학생들의 자유탐구 산출물 특성 분석",
+    "categories": [
+     "과학영재교육"
+    ]
+   },
+   {
+    "title": "초등학교 과학 수업에서 과학영재 학생의 행동 특성이 일반 학생에게 미치는 영향에 대한 교사의 인식",
+    "categories": [
+     "과학영재교육",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등학생과 중학생의 과학긍정경험 향상 요인에 대한 질적 탐구",
+    "categories": [
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "초등학생의 유머 감각과 창의성, 과학 유머 창의성, 과학 유머 만들기의 교육적 효과에 대한 인식의 관계",
+    "categories": [
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "PCK에 근거한 초등교사 임용후보자 선정경쟁시험의 과학과 문항 분석",
+    "categories": [
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "과학선도학교 사업이 학생의 과학긍정경험에 미치는 영향및 관련 교육과정 요소에 대한 교사의 인식",
+    "categories": [
+     "창의성·과학 정의적 영역",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등 과학영재 학생과 일반 학생의 과학 동시 특성 및 과학 동시 쓰기에 대한 인식 비교",
+    "categories": [
+     "과학영재교육",
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "초등 일반 및 과학영재 학생의 과학 유머 유형과 창의성 수준, 과학 유머 만들기의 교육적 효과에 대한 인식 비교",
+    "categories": [
+     "과학영재교육",
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "초등학생의 통합 창의성, 과학 유머 창의성, 과학 유머 만들기의 교육적 효과에 대한 인식의 관계",
+    "categories": [
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "학생들의 과학긍정경험에 영향을 주는 과학교육 선도학교 특성에 대한 질적 탐구",
+    "categories": [
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "학생들의 과학긍정경험에 영향을 주는 과학중점학교의 특성에 대한 질적 탐구",
+    "categories": [
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "구성주의적 수행평가 워크숍에 참여한 예비 화학교사의 수행평가 과제 개발 과정에서 고려된 교과교육학 지식(PCK) 구성 요소 및 연계의 특징",
+    "categories": [
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "중등 예비 화학교사의 해결자⋅청취자 활동을 통한 지필평가 문항 제작 과정에서 언어적 행동 및 상호작용",
+    "categories": [
+     "개념 학습·다중 표상·비유",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등 과학영재학생들이 만든 과학 유머의 유형 및 과학 유머 만들기에 대한 인식 분석",
+    "categories": [
+     "과학영재교육",
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "과학 긍정경험 구성 변인 간의 구조방정식 모형에 관한 연구",
+    "categories": [
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "과학관련 사회쟁점(SSI) 토론 수업에서 스마트 기기의 활용 방식과 수업의 특징",
+    "categories": []
+   },
+   {
+    "title": "과학관련 정의적 영역 검사도구에 대한 조사 연구",
+    "categories": [
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "과학긍정경험 지표 검사를 위한 도구 개발 연구",
+    "categories": [
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "발성 사고법을 이용한 예비 화학 교사의 지필평가 문항 제작 과정의 특징 분석",
+    "categories": [
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "중등 예비 화학교사의 수행평가 개발 과정에서 나타나는 교과교육학 지식(PCK) 요소의 특징",
+    "categories": [
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "해결자⋅청취자 활동이 예비 화학교사의 지필평가 문항 제작 과정에서 고려된 교과교육학 지식(PCK) 구성 요소 사이의 상호작용에 미치는 영향",
+    "categories": [
+     "개념 학습·다중 표상·비유",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "2009 개정 교육과정에 따른 초등학교 과학 교과서의 글과 삽화에 나타난 성역할 고정관념 실태 분석",
+    "categories": []
+   },
+   {
+    "title": "기초공통개념으로서 에너지에 대한 3∼9학년 학생들의 문항 반응 분석",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "용해와 용액 개념에 대한 학습발달과정 조사",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "중등 예비 화학교사의 지필평가 문항 제작 과정에서 고려된 교과교육학 지식(PCK) 구성 요소 사이의 상호작용",
+    "categories": [
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "중등 과학교사의 과학 평가 실태와 지향",
+    "categories": [
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등 과학영재 학생과 일반 학생의 과학상상화 특성 및 과학상상화 그리기에 대한 인식 비교",
+    "categories": [
+     "과학영재교육",
+     "창의성·과학 정의적 영역",
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "초등학교 교사의 과학 평가 전문성에 대한 자가진단 내용 분석",
+    "categories": [
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등학생의 창의적 환경, 통합 창의성, 학습 기술 사이의 인과구조 분석",
+    "categories": [
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "2009 개정 교육과정에 따른 초등학교 3~4학년 과학 교과용 도서 실험본의 ‘기초탐구’ 단원의 효과에 대한 초등학교 교사의 인식",
+    "categories": [
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "짝 활동이 초등학생의 과학상상화 특성 및 과학상상화에 대한 인식에 미치는 영향",
+    "categories": [
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "초등 과학 영재 학생들의 과학 영재 수업에 대한 반성의 특징",
+    "categories": [
+     "과학영재교육",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등학생의 과학 상상화 특성 및 과학 상상화 그리기에 대한 인식",
+    "categories": [
+     "창의성·과학 정의적 영역",
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "멘토링을 통한 코티칭 과학영재수업에 대한초임 과학영재교육 담당교사의 반성의 특징",
+    "categories": [
+     "과학영재교육",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "멘토링을 통한 코티칭이 초임 과학영재교육 담당교사들의 교과교육학지식에 미치는 영향",
+    "categories": [
+     "과학영재교육",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "불일치 상황의 활용을 통한 초등 과학영재학생들의 과학에 대한 인식론적 신념 분석",
+    "categories": [
+     "과학영재교육",
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "중등 초임 과학영재교육 담당교사의 코티칭 과정에서 나타나는 과학 수업 반성의 특징 분석",
+    "categories": [
+     "과학영재교육",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등 과학영재교육 담당교사의 과학영재수업에 대한 반성의 특징",
+    "categories": [
+     "과학영재교육",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등학교 교사들에 의해 제기된 2007 개정 교육과정에 따른 초등학교 3∼4학년 과학 교과서의 문제점 분석",
+    "categories": [
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "과학 수업에서 불일치 상황에의 대처 전략 유형 조사를 통한 초등학생들의 인식론적 신념 분석",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "멘토링을 통한 초임 과학영재교육 담당교사들의 PCK 측면에서의 수업 전문성 변화에 대한 사례연구",
+    "categories": [
+     "과학영재교육",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "중등 과학영재교육에서 초임 교사의 수업 전문성 제고 전략으로써의 멘토링 적용 사례연구",
+    "categories": [
+     "과학영재교육",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등 과학영재교육에서 코티칭 과학수업이 학생들의 개념 적용 능력과 수업에 대한 인식에 미치는 효과",
+    "categories": [
+     "과학영재교육",
+     "개념 학습·다중 표상·비유",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "코티칭을 통한 초임 과학영재교육 담당교사의 수업 전문성 변화에 관한 사례연구",
+    "categories": [
+     "과학영재교육",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "포화 용액 개념 학습에서 비유 표현 방식과 언어적 학습 양식에 따른 비유 사용 수업의 효과",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "과학영재교육에서 비유 만들기 활동의 활용에 대한 초등학교 교사들의 인식",
+    "categories": [
+     "과학영재교육",
+     "개념 학습·다중 표상·비유",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "과학영재교육에서 초임 교사들의 PCK 측면에서의 수업 전문성에 대한 사례연구",
+    "categories": [
+     "과학영재교육",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "중등 과학영재교육 담당교사의 전문성 향상을 위한 멘토링 프로그램에 대한 교사들의 요구 분석",
+    "categories": [
+     "과학영재교육",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등 과학영재교육에서 포화용액 개념에 대한 소집단 비유 만들기의 효과",
+    "categories": [
+     "과학영재교육",
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "초등 과학영재수업에서 코티칭의 활용에 대한 사례 연구",
+    "categories": [
+     "과학영재교육",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "포화 용액 개념에 대해 초등학교 교사와 일반 학생 및 과학영재 학생들이 만든 비유의 특성 비교",
+    "categories": [
+     "과학영재교육",
+     "개념 학습·다중 표상·비유",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "Cognitive conflict and situational interest as factors influencing conceptual change",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "교육실습이 초등 예비교사들의 과학 교수에 대한 자기 이미지에 미치는 영향",
+    "categories": [
+     "창의성·과학 정의적 영역",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등 예비교사들의 과학 교수에 대한 자기 이미지와 이미지 형성에 영향을 미치는 요인",
+    "categories": [
+     "창의성·과학 정의적 영역",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등학교 5학년 과학영재와 일반 학생들의 포화 용액 개념에 대한 비유 만들기 과정의 유형과 비유 만들기에 대한 인식",
+    "categories": [
+     "과학영재교육",
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "초등학생들의 과학 수업에 대한 이미지와 이미지 형성에 영향을 미치는 요인",
+    "categories": [
+     "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "초등학생의 학습접근양식에 따른 비유 만들기 특성, 대응 관계 이해도, 대응 오류, 비유 만들기에 대한 인식",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "교육실습이 중등 예비교사들의 순환학습에 대한 인식에 미치는 영향",
+    "categories": [
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "다중표상학습에서 학생들의 장독립성ㆍ장의존성에 따른 동화상의 효과: 연계 오류와 개념 이해를 중심으로",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "중학생들의 과학 그래프 작성 과정에서의 오류 유형 분석",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "초 ․ 중등 예비교사들의 과학과 협동학습에 대한 인식과 교육요구",
+    "categories": [
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "초등학교 3～4학년 차세대 과학 교과용 도서의 실험본에 대한 교사와 학생 및 학부모들의 인식",
+    "categories": [
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "포화 용액 개념에 대해 초등 과학 영재와 일반 학생들이 만든 비유의 특성과 대응 관계 이해도 및 대응 오류",
+    "categories": [
+     "과학영재교육",
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "다중 표상을 활용한 보일과 샤를의 법칙 개념 학습에서 유발되는 학생들의 연계 오류의 원인 탐색",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "다중 표상을 활용한 화학 개념 학습에서 학생들의 연계 오류 감소를 위한 처방적인 교수 전략의 효과",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "다중 표상을 활용한 화학 개념 학습에서 학생들의 장독립성-장의존성에 따른 연계 오류 분석",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "비유를 사용한 반응 속도 개념 학습에서 유발되는 대응 오류에 대한 분석과 비유 표현 방식에 따른 비교",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "제7차 초등학교 3~6학년 과학 교과서에 제시된 외적 표상들의 활용 실태 분석",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "초등교사의 과학 교수에 대한 자기 이미지 조사",
+    "categories": [
+     "창의성·과학 정의적 영역",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "대안가설이 도입된 인지갈등 전략에서 인지갈등 및 상황흥미와 학습 과정 변인이 개념변화에 미치는 영향",
+    "categories": [
+     "창의성·과학 정의적 영역",
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "밀도 학습에서 인식론적 신념이 개념변화 과정에 미치는 영향",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "변칙사례 및 대안가설에 의해 유발된 인지갈등과 비인지적 변인이 개념변화에 미치는 영향",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "소집단 토론과 시각적 학습 양식이 그리기와 쓰기를 활용한 다중 표상 학습에 미치는 영향: 화학 개념을 중심으로",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "인지갈등과 비인지적 변인이 개념변화에 미치는 영향 및 변칙사례에 의해 유발된 상황 흥미의 근원",
+    "categories": [
+     "창의성·과학 정의적 영역",
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "제7차 중학교 1학년 과학 교과서의 물질 단원에서 외적 표상들의 활용 실태 분석",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "주단위 보고서를 활용한 질문 촉진 수업에서 상호동료교수 전략 및 장독립성-장의존성의 영향",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "중학교 3학년 과학 교과서에서 원자 및 분자 개념을 표상한 시각자료의 기호학적 분석",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "중학교 화학에 적용한 해결자 ·청취자 활동에서 의사소통 불안 수준에 따른 소집단 구성의 효과",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "현행 예비 화학교사 교육과정이 예비 과학교사의 과학교사로서의 자기 이미지에 미치는 영향",
+    "categories": [
+     "창의성·과학 정의적 영역",
+     "교사 전문성·PCK"
+    ]
+   },
+   {
+    "title": "그리기를 활용한 다중 표상 학습에서 언어적 정보 형태와 언어적 학습 양식의 영향",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "다중 표상 학습에 적용한 그리기에서 학생들의 정신 모형을 그리는 시기 및 장의존성ㆍ장독립성에 따른 효과",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "다중 표상 학습에 적용한 그리기와 쓰기에서시각적 정보의 형태에 따른 교수 효과",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "변칙 사례의 제시 방법이 개념 변화 과정에 미치는 영향- 인지적, 정의적, 동기적 측면을 고려하여 -",
+    "categories": [
+     "창의성·과학 정의적 영역",
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "변칙사례에 의한 인지적 반응 유형에 따른 정의적 반응 및 학생들이 제시하는 효과적인 개념변화 교수-학습 전략",
+    "categories": [
+     "창의성·과학 정의적 영역",
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "외적 표상들 간의 연계와 통합을 촉진하는 방안으로서의 그리기에 미치는 상황 흥미, 주의집중, 인지적 노력의 영향",
+    "categories": [
+     "창의성·과학 정의적 영역",
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "중학교 과학 수업에서 학생 질문을 촉진하는 방안으로서의주단위 보고서의 효과",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "플로지스톤설에서 산소설로의 개념 변화 과정에서 변칙 사례와 대안 가설에 대한 과학자들과 학생들의 반응 비교",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "물질의 입자성에 대한 학습에서 소집단 그림 그리기의 효과",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "물질의 입자적 성질에 대한 다중 표상 학습에서 외적 표상들 간의 연계와 통합을 촉진시키는 방안으로서의 그리기와 쓰기",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "계획과 검토 단계를 강조한 문제 해결 전략의 효과",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "수리 문제와 개념 문제 사이의 유도 효과",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "해결자·청취자 활동을 이용한 화학 문제 해결에서 소집단 구성 방법에 따른 효과",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "문제 해결 전략을 사용하는 해결자？청취자 활동에서 내？외향성에 따른 소집단 구성의 효과",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   },
+   {
+    "title": "해결자·청취자 활동에서의 언어적 상호작용: 성취도에 의한 소집단별 특성 비교",
+    "categories": [
+     "개념 학습·다중 표상·비유"
+    ]
+   }
+  ]
+ },
+ "kim-hyunjung": {
+  "total": 34,
+  "categories": [
+   {
+    "label": "학업성취·국제 비교(PISA)",
+    "count": 13
+   },
+   {
+    "label": "예비교사 교육·교육실습",
+    "count": 12
+   },
+   {
+    "label": "과학 교육과정·탐구 프로그램",
+    "count": 13
+   },
+   {
+    "label": "과학 정의적 영역·태도",
+    "count": 9
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "PISA 2022 과학 영역 성취 특성 분석:PISA 2018과의 비교 분석을 중심으로",
+    "categories": [
+     "학업성취·국제 비교(PISA)"
+    ]
+   },
+   {
+    "title": "고교학점제 운영의 형평성 제고를 위한 실태 분석",
+    "categories": [
+     "과학 교육과정·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "과학 고도영재 선별의 가능성 탐색: 행동특성 평정 척도 개발을 중심으로",
+    "categories": [
+     "학업성취·국제 비교(PISA)"
+    ]
+   },
+   {
+    "title": "과학교육 전공과 타 전공 예비교사의 학교현장실습에 대한 인식과 요구도 비교 분석",
+    "categories": [
+     "예비교사 교육·교육실습"
+    ]
+   },
+   {
+    "title": "대학수학능력시험에서 화학 선택의 역설",
+    "categories": [
+     "학업성취·국제 비교(PISA)"
+    ]
+   },
+   {
+    "title": "화학 관련 직업의 화학 지식 중요도에 대한 대학생의 인식 분석",
+    "categories": [
+     "과학 정의적 영역·태도"
+    ]
+   },
+   {
+    "title": "2022 개정 과학과 교육과정의 탐구활동과 필요 교구분석",
+    "categories": [
+     "과학 교육과정·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "Impact of Teaching Practicum Experiences Through Teaching Portfolios on the Agency of Pre-service Science Teachers",
+    "categories": [
+     "예비교사 교육·교육실습"
+    ]
+   },
+   {
+    "title": "예비 화학교사와 화학교사의 실험 관련 불안 비교",
+    "categories": [
+     "예비교사 교육·교육실습",
+     "과학 정의적 영역·태도"
+    ]
+   },
+   {
+    "title": "예비과학교사가 학교현장실습에서 겪는 감정과 수업 실행의 변화: 티칭 포트폴리오를 통한 반성과 고등학생의 영향",
+    "categories": [
+     "예비교사 교육·교육실습"
+    ]
+   },
+   {
+    "title": "예비과학교사의 교육봉사 경험에 대한 인식 조사",
+    "categories": [
+     "예비교사 교육·교육실습"
+    ]
+   },
+   {
+    "title": "중등학교 학생들의 화학에 대한 태도 연구",
+    "categories": [
+     "과학 정의적 영역·태도"
+    ]
+   },
+   {
+    "title": "학교현장실습학기제에 참여하는 예비과학교사의 수업 변화 분석",
+    "categories": [
+     "예비교사 교육·교육실습"
+    ]
+   },
+   {
+    "title": "A Study on the Science-Affective Domain of Students Participating in a Chemistry Experience Camp",
+    "categories": [
+     "과학 교육과정·탐구 프로그램",
+     "과학 정의적 영역·태도"
+    ]
+   },
+   {
+    "title": "데이터 과학을 활용한 과학 탐구 프로그램의 개발과적용",
+    "categories": [
+     "과학 교육과정·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "학교현장실습학기제에 참여한 예비과학교사들이 경험하는 수업에서 나타나는 교실대화 분석",
+    "categories": [
+     "예비교사 교육·교육실습"
+    ]
+   },
+   {
+    "title": "학교현장실습학기제에 참여한 예비과학교사의 수업 전문성 발달에 관한 근거이론적 접근",
+    "categories": [
+     "예비교사 교육·교육실습"
+    ]
+   },
+   {
+    "title": "과학 성취 우수 집단 예측 변인 분석",
+    "categories": [
+     "학업성취·국제 비교(PISA)"
+    ]
+   },
+   {
+    "title": "과학 체험 프로그램 운영이 예비교사의 과학문화소양 및 핵심역량 성장에 미치는 영향",
+    "categories": [
+     "예비교사 교육·교육실습",
+     "과학 교육과정·탐구 프로그램",
+     "과학 정의적 영역·태도"
+    ]
+   },
+   {
+    "title": "Korean Students’ Responses to Non-Cognitive Variables Compared to Japanese and Singaporean Students Based on TIMSS Data",
+    "categories": [
+     "학업성취·국제 비교(PISA)",
+     "과학 정의적 영역·태도"
+    ]
+   },
+   {
+    "title": "Random Forest Analysis of Factors Predicting Science Achievement Groups: Focusing on Science Activities and Learning in School",
+    "categories": [
+     "학업성취·국제 비교(PISA)"
+    ]
+   },
+   {
+    "title": "PISA 설문에서 나타난 한국 과학교사들의 인식: 미국, 중국과 비교를 중심으로",
+    "categories": [
+     "학업성취·국제 비교(PISA)",
+     "예비교사 교육·교육실습"
+    ]
+   },
+   {
+    "title": "수행평가에 대한 고등학생의 인식: 화학 교사의 수행평가를 중심으로",
+    "categories": [
+     "예비교사 교육·교육실습",
+     "과학 교육과정·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "우리나라 학생의 과학긍정경험 추이 및 하락 원인 분석",
+    "categories": [
+     "과학 정의적 영역·태도"
+    ]
+   },
+   {
+    "title": "컴퓨터 기반 과학 탐구 프로그램을 활용한 화학 수업이 과학 긍정경험, 과학과 핵심역량 및 학업성취도에 미치는 영향",
+    "categories": [
+     "학업성취·국제 비교(PISA)",
+     "과학 교육과정·탐구 프로그램",
+     "과학 정의적 영역·태도"
+    ]
+   },
+   {
+    "title": "PISA 2018 과학 영역에서 나타난 교육맥락변인 특성과 영향력 분석",
+    "categories": [
+     "학업성취·국제 비교(PISA)"
+    ]
+   },
+   {
+    "title": "시뮬레이션 기반 과학 탐구 프로그램의 개발 및 현장 적용 가능성 탐색",
+    "categories": [
+     "과학 교육과정·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "우리나라 과학 수업에서 이루어지는 교수법에 대한 인식 – PISA 2015 설문을 중심으로",
+    "categories": [
+     "학업성취·국제 비교(PISA)",
+     "과학 교육과정·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "우리나라 학생들의 과학 영역 성취 특성 탐색",
+    "categories": [
+     "학업성취·국제 비교(PISA)"
+    ]
+   },
+   {
+    "title": "한국과 에스토니아의 과학 교육과정 비교 연구: 화학 영역을 중심으로",
+    "categories": [
+     "학업성취·국제 비교(PISA)",
+     "과학 교육과정·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "2015 개정 과학과 교육과정 초등학교 3~4학년 운영 실태 분석",
+    "categories": [
+     "과학 교육과정·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "중학교 2학년 학생들의 과학 교과 역량에 대한 인식",
+    "categories": [
+     "과학 정의적 영역·태도"
+    ]
+   },
+   {
+    "title": "과학 교육과정의 탐구 내용 및 요소 국제 비교: 싱가포르, 에스토니아, 캐나다, 호주를 중심으로",
+    "categories": [
+     "학업성취·국제 비교(PISA)",
+     "과학 교육과정·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "통합과학 실행에 대한 과학 교사의 인식",
+    "categories": [
+     "예비교사 교육·교육실습",
+     "과학 교육과정·탐구 프로그램"
+    ]
+   }
+  ]
+ },
+ "kim-minhwan": {
+  "total": 23,
+  "categories": [
+   {
+    "label": "과학의 본성(NOS) 수업",
+    "count": 7
+   },
+   {
+    "label": "교육실습·예비교사 PCK",
+    "count": 15
+   },
+   {
+    "label": "교과서·자기 평가",
+    "count": 7
+   },
+   {
+    "label": "비유 활용 수업",
+    "count": 4
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "과학교사의 학생 자기 평가 활용 실태 분석",
+    "categories": [
+     "교과서·자기 평가"
+    ]
+   },
+   {
+    "title": "교육실습에 참여한 예비화학교사의 NOS를 가르치는 수업 실행에서 나타난 PCK에 대한 사례 연구",
+    "categories": [
+     "과학의 본성(NOS) 수업",
+     "교육실습·예비교사 PCK"
+    ]
+   },
+   {
+    "title": "교육실습의 수업 협의회에서 예비과학교사의 자기 수업에 대한 반성과 동료 수업에 대한 반성 비교",
+    "categories": [
+     "교육실습·예비교사 PCK"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정과 2022 개정 교육과정에 따른 중학교 1학년 과학 교과서의 물질 영역에 나타난 자기 평가 분석",
+    "categories": [
+     "교과서·자기 평가"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정에 따른 화학 I 교과서에 제시된 자기 평가 분석",
+    "categories": [
+     "교과서·자기 평가"
+    ]
+   },
+   {
+    "title": "교육실습 수업 협의회의 반성에서 나타난 예비과학교사와 지도교사의 PCK 요소와 PCK 요소의 상호작용",
+    "categories": [
+     "교육실습·예비교사 PCK"
+    ]
+   },
+   {
+    "title": "예비화학교사의 맥락적 NOS 수업 시연에서 나타난 교수전략 분석",
+    "categories": [
+     "과학의 본성(NOS) 수업",
+     "교육실습·예비교사 PCK"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정에 따른 초등학교 3학년 과학과 교과서의 물질 영역에 나타난 자기 평가 분석",
+    "categories": [
+     "교과서·자기 평가"
+    ]
+   },
+   {
+    "title": "PCK 관점에서 사범대학의 교육과정에 대한 예비과학교사의 인식 및 요구 탐색 -A 대학교 사례를 중심으로-",
+    "categories": [
+     "교육실습·예비교사 PCK"
+    ]
+   },
+   {
+    "title": "PCK 관점에서 예비과학교사의 맥락적 NOS 수업 계획 분석",
+    "categories": [
+     "과학의 본성(NOS) 수업",
+     "교육실습·예비교사 PCK"
+    ]
+   },
+   {
+    "title": "과학탐구실험의 ‘역사 속의 과학 탐구’에서 과학교사의 NOS 평가 실행에 대한 사례 연구",
+    "categories": [
+     "과학의 본성(NOS) 수업",
+     "교과서·자기 평가"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정에 따른 초등학교 과학과 디지털교과서의 물질 영역에 나타난 외적 표상의 양식과 제시 방법, 상호작용성 분석",
+    "categories": [
+     "교과서·자기 평가"
+    ]
+   },
+   {
+    "title": "과학탐구실험의 ‘역사 속의 과학 탐구’에서 과학교사의 평가 실태와 평가 지향 조사",
+    "categories": [
+     "과학의 본성(NOS) 수업",
+     "교과서·자기 평가"
+    ]
+   },
+   {
+    "title": "예비과학교사의 NOS 수업 계획 및 시연에서 나타나는 NOS-PCK 분석 - 2015 개정 교육과정에 따른 ‘과학탐구실험’ 교과의 맥락에서 -",
+    "categories": [
+     "과학의 본성(NOS) 수업",
+     "교육실습·예비교사 PCK"
+    ]
+   },
+   {
+    "title": "CHAT을 이용한 사회문화적 관점에서 교육실습에 참여하는 예비과학교사의 수업 설계 및 실행 과정 분석",
+    "categories": [
+     "교육실습·예비교사 PCK"
+    ]
+   },
+   {
+    "title": "예비과학교사의 교육실습에서 나타나는 어려움 - 예비교사와 지도교사의 관점을 중심으로 -",
+    "categories": [
+     "교육실습·예비교사 PCK"
+    ]
+   },
+   {
+    "title": "과학교사의 과학의 본성 수업에 대한 교과교육학 지식(NOS-PCK) 탐색 -과학탐구실험을 중심으로-",
+    "categories": [
+     "과학의 본성(NOS) 수업",
+     "교육실습·예비교사 PCK"
+    ]
+   },
+   {
+    "title": "문화역사적 활동이론(CHAT)을 활용한 과학교사의 교육실습 지도 분석",
+    "categories": [
+     "교육실습·예비교사 PCK"
+    ]
+   },
+   {
+    "title": "학생 중심 비유를 사용한 예비과학교사의 수업에서 나타나는 특징 분석",
+    "categories": [
+     "교육실습·예비교사 PCK",
+     "비유 활용 수업"
+    ]
+   },
+   {
+    "title": "예비과학교사의 비유 사용 수업에 대한 PCK 분석",
+    "categories": [
+     "교육실습·예비교사 PCK",
+     "비유 활용 수업"
+    ]
+   },
+   {
+    "title": "발성사고법을 활용한 고등학생의 비유 생성 과정 분석",
+    "categories": [
+     "비유 활용 수업"
+    ]
+   },
+   {
+    "title": "예비과학교사의 비유 생성 수업 계획 및 시연에서 나타나는 특징",
+    "categories": [
+     "교육실습·예비교사 PCK",
+     "비유 활용 수업"
+    ]
+   },
+   {
+    "title": "중등 과학교사의 융합인재교육(STEAM) 실행에 대한 문화역사적 활동이론(CHAT) 측면에서의 이해",
+    "categories": [
+     "교육실습·예비교사 PCK"
+    ]
+   }
+  ]
+ },
+ "lee-gyeong-geon": {
+  "total": 42,
+  "categories": [
+   {
+    "label": "AI·자동채점",
+    "count": 14
+   },
+   {
+    "label": "과학 교육과정·역량",
+    "count": 11
+   },
+   {
+    "label": "과학교육학 이론·교사 교육",
+    "count": 12
+   },
+   {
+    "label": "원격·협력 학습과 동기",
+    "count": 11
+   }
+  ],
+  "other": 2,
+  "papers": [
+   {
+    "title": "Transforming science teacher education in the era of generative artificial intelligence: global perspectives",
+    "categories": [
+     "AI·자동채점",
+     "과학교육학 이론·교사 교육"
+    ]
+   },
+   {
+    "title": "학문으로서 과학교육학의 정체성 재음미 -예비 과학 교사 교육을 고려한 비판적 고찰-",
+    "categories": [
+     "과학교육학 이론·교사 교육"
+    ]
+   },
+   {
+    "title": "헤스 법칙 관련 실험 상황 해석 과정에서 나타나는 예비 화학 교사의 개념 자원 활성화 분석 -자원기반관점을 중심으로-",
+    "categories": [
+     "과학교육학 이론·교사 교육"
+    ]
+   },
+   {
+    "title": "Multimodality of AI for Education: Toward Artificial General Intelligence",
+    "categories": [
+     "AI·자동채점"
+    ]
+   },
+   {
+    "title": "Collaborative Learning with Artificial Intelligence Speakers",
+    "categories": [
+     "AI·자동채점",
+     "원격·협력 학습과 동기"
+    ]
+   },
+   {
+    "title": "Confronting Imminent Challenges in Humane Epistemic Agency in Science Education: An Interview with ChatGPT",
+    "categories": [
+     "AI·자동채점",
+     "과학교육학 이론·교사 교육"
+    ]
+   },
+   {
+    "title": "University students’ perceptions of remote laboratory courses necessitated by COVID-19: differences in emergent teaching strategies at a Korean university",
+    "categories": [
+     "원격·협력 학습과 동기"
+    ]
+   },
+   {
+    "title": "Artificial Intelligence in Science Education Research: Current States and Challenges",
+    "categories": [
+     "AI·자동채점"
+    ]
+   },
+   {
+    "title": "Unveiling Scoring Processes: Dissecting the Differences Between LLMs and Human Graders in Automatic Scoring",
+    "categories": [
+     "AI·자동채점"
+    ]
+   },
+   {
+    "title": "Using GPT-4 to Augment Imbalanced Data for Automatic Scoring",
+    "categories": [
+     "AI·자동채점"
+    ]
+   },
+   {
+    "title": "Realizing Visual Question Answering for Education: GPT-4V as a Multimodal AI",
+    "categories": [
+     "AI·자동채점"
+    ]
+   },
+   {
+    "title": "A Multimodal Interactive Framework for Science Assessment in the Era of Generative Artificial Intelligence",
+    "categories": [
+     "AI·자동채점"
+    ]
+   },
+   {
+    "title": "NERIF: GPT-4V for Automatic Scoring of Drawn Models",
+    "categories": [
+     "AI·자동채점"
+    ]
+   },
+   {
+    "title": "Reconceptualizing Epistemic Dependence for Future Scientific Literacy: A Lesson from the LK-99 Case",
+    "categories": [
+     "과학 교육과정·역량",
+     "과학교육학 이론·교사 교육"
+    ]
+   },
+   {
+    "title": "Using ChatGPT for Science Learning: A Study on Pre-service Teachers’ Lesson Planning",
+    "categories": [
+     "AI·자동채점",
+     "과학교육학 이론·교사 교육"
+    ]
+   },
+   {
+    "title": "A Systematic Review of Research on Cooperative/Collaborative Learning in Science and Engineering Education in the Republic of Korea",
+    "categories": [
+     "원격·협력 학습과 동기"
+    ]
+   },
+   {
+    "title": "Applying large language models and chain-of-thought for automatic scoring",
+    "categories": [
+     "AI·자동채점"
+    ]
+   },
+   {
+    "title": "Development and validation of the blended laboratory and e-learning instructional design (BLEND) model for university remote laboratory sessions",
+    "categories": [
+     "원격·협력 학습과 동기"
+    ]
+   },
+   {
+    "title": "Multi-level structural equation modelling for factors affecting science achievement of Korean middle school students before and after COVID-19",
+    "categories": [
+     "원격·협력 학습과 동기"
+    ]
+   },
+   {
+    "title": "우리나라 국가 교육과정 문서상 교과 내용 체계표의 변천과 쟁점 -과학과 사례를 중심으로-",
+    "categories": [
+     "과학 교육과정·역량"
+    ]
+   },
+   {
+    "title": "From science motivation to science identity: The mediating effect of science achievement according to gender",
+    "categories": [
+     "원격·협력 학습과 동기"
+    ]
+   },
+   {
+    "title": "The emergence of remote laboratory courses in an emergency situation: University instructors’ agency during the COVID-19 pandemic",
+    "categories": [
+     "원격·협력 학습과 동기"
+    ]
+   },
+   {
+    "title": "Catalytically Synthesized Prussian Blue by a One-Step Copolymerization of Polydopamine-Polypyrrole for Electrochemical Sensing of Hydrogen Peroxide",
+    "categories": []
+   },
+   {
+    "title": "「현장과학교육」 학술지 연구논문 및 교육자료의 동향 분석",
+    "categories": [
+     "과학교육학 이론·교사 교육"
+    ]
+   },
+   {
+    "title": "폴라니의 인격적 지식 관점에서 바라본 과학적 실행 기반의 과학 교육의 당위성",
+    "categories": [
+     "과학교육학 이론·교사 교육"
+    ]
+   },
+   {
+    "title": "21세기 과학 교육과정 개혁 논리로서의 과학적 소양 및 핵심 역량 담론 비교 연구",
+    "categories": [
+     "과학 교육과정·역량"
+    ]
+   },
+   {
+    "title": "과학 학습 동기가 높은 학생이 과학 학업 성취도가 높아지는가, 또는 그 역인가? -양자가 지닌 교차지연 효과 및 이공계 진로 동기에 미치는 효과-",
+    "categories": [
+     "원격·협력 학습과 동기"
+    ]
+   },
+   {
+    "title": "우리나라 예비 과학교사 교육 연구의 동향",
+    "categories": [
+     "과학교육학 이론·교사 교육"
+    ]
+   },
+   {
+    "title": "The effects of cooperative flipped learning on science achievement and motivation in high school students",
+    "categories": [
+     "원격·협력 학습과 동기"
+    ]
+   },
+   {
+    "title": "John Amos Comenius as the prophet of modern ideas in science education: in the light of Pansophia",
+    "categories": [
+     "과학교육학 이론·교사 교육"
+    ]
+   },
+   {
+    "title": "Decentralization and recentralization of Korean curriculum documents 2012–2017: a novel approach to text mining in curriculum studies",
+    "categories": [
+     "과학 교육과정·역량"
+    ]
+   },
+   {
+    "title": "COVID-19으로 인해 촉발된 원격 실험 수업에 대한 과학교육 전문가들의 인식",
+    "categories": [
+     "원격·협력 학습과 동기"
+    ]
+   },
+   {
+    "title": "과학과 교육과정 지역화 정책에 대한 전문가 인식 탐색 -교육과정 편성⋅운영 지침 및 성취기준 개정을 중심으로-",
+    "categories": [
+     "과학 교육과정·역량",
+     "원격·협력 학습과 동기"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정의 「과학탐구실험」이 고등학생의 과학 및 일반 핵심역량에 미치는 효과: 교수학습 방법을 중심으로",
+    "categories": [
+     "과학 교육과정·역량"
+    ]
+   },
+   {
+    "title": "인공지능 기반 자동평가의 현재와 미래: 서술형 문항에 관한 문헌 고찰과 그 너머",
+    "categories": [
+     "AI·자동채점"
+    ]
+   },
+   {
+    "title": "Three dimensional visualization of hydrogen atomic orbitals using excel for school science education",
+    "categories": []
+   },
+   {
+    "title": "과학교과 역량의 다면적 이해와 쟁점의 탐색: 일반 핵심역량과의 관계를 고려하여",
+    "categories": [
+     "과학 교육과정·역량"
+    ]
+   },
+   {
+    "title": "교사의 과정 중심 평가 역량(T-PEC) 진단도구 개발 및 타당화",
+    "categories": [
+     "과학 교육과정·역량",
+     "과학교육학 이론·교사 교육"
+    ]
+   },
+   {
+    "title": "교사의 과정 중심 평가 역량에 관한 사례 연구 -중⋅고등학교 과학 교사 사례를 중심으로-",
+    "categories": [
+     "과학 교육과정·역량",
+     "과학교육학 이론·교사 교육"
+    ]
+   },
+   {
+    "title": "전국과학전람회 출품작 분석을 통한 과학과 교육과정과 학생 과학탐구활동 간의 연계성 고찰",
+    "categories": [
+     "과학 교육과정·역량"
+    ]
+   },
+   {
+    "title": "머신 러닝을 활용한 과학 논변 구성 요소 코딩 자동화 가능성 탐색 연구",
+    "categories": [
+     "AI·자동채점"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정에서 도입한 ‘핵심 개념’의 의미 변화 과정 분석",
+    "categories": [
+     "과학 교육과정·역량"
+    ]
+   }
+  ]
+ },
+ "park-chulkyu": {
+  "total": 18,
+  "categories": [
+   {
+    "label": "화학 개념·입자적 설명",
+    "count": 6
+   },
+   {
+    "label": "과학 탐구·실험",
+    "count": 5
+   },
+   {
+    "label": "AI·디지털 교육",
+    "count": 7
+   },
+   {
+    "label": "교육과정·평가·과학자 교육",
+    "count": 6
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "Towards a Philosophy of Ensemble Cognition: Reconceptualising Agency and Mind in AI-Mediated Educational Environments",
+    "categories": [
+     "AI·디지털 교육"
+    ]
+   },
+   {
+    "title": "Elo 평점 체계를 활용한 성장참조 성적 산출 방법의 제안",
+    "categories": [
+     "교육과정·평가·과학자 교육"
+    ]
+   },
+   {
+    "title": "실험 실패에 대한 예비 화학교사들의 인식과 수업 설계",
+    "categories": [
+     "과학 탐구·실험"
+    ]
+   },
+   {
+    "title": "회귀 모델에 대한 해석을 강조한 인공지능 융합 화학 수업의 교육적 영향 분석: 고등학생들의 인공지능 리터러시, 지식정보처리 역량, 수업에 대한 인식 관점에서",
+    "categories": [
+     "AI·디지털 교육"
+    ]
+   },
+   {
+    "title": "High school students’ evolving alternative conceptions related to the volume of gas: A Lakatosian perspective",
+    "categories": [
+     "화학 개념·입자적 설명"
+    ]
+   },
+   {
+    "title": "국가 교육 사업의 협력적 거버넌스 실천 사례 분석: 교원의 AI·디지털 역량 강화를 위한 AIEDAP(아이에답) 사업을 중심으로",
+    "categories": [
+     "AI·디지털 교육",
+     "교육과정·평가·과학자 교육"
+    ]
+   },
+   {
+    "title": "인공지능 기반 과학 연구에 대한 고등학생들의 인식: 과학과 비과학의 구분 기준을 중심으로",
+    "categories": [
+     "AI·디지털 교육"
+    ]
+   },
+   {
+    "title": "보일의 법칙 설명에서 사용되는 충돌횟수의 의미에 대한 분석",
+    "categories": [
+     "화학 개념·입자적 설명"
+    ]
+   },
+   {
+    "title": "Educational Practices in Sommerfeld School: A Case of Scientist Education from the View of Nature of Science",
+    "categories": [
+     "교육과정·평가·과학자 교육"
+    ]
+   },
+   {
+    "title": "예상하지 못한 과학 현상에 관한 과학적 정보 제공이 고등학생들의 탐구 주제 설정에 미치는 영향",
+    "categories": [
+     "과학 탐구·실험"
+    ]
+   },
+   {
+    "title": "Undergraduate Students’ Understanding of Surface Tension Considering Molecular Area",
+    "categories": [
+     "화학 개념·입자적 설명"
+    ]
+   },
+   {
+    "title": "자유학기제에서 중등 과학교사의 플립러닝 실행에 대한 문화역사적 활동이론 측면에서의 이해",
+    "categories": [
+     "AI·디지털 교육",
+     "교육과정·평가·과학자 교육"
+    ]
+   },
+   {
+    "title": "중등 과학교육에서 증강현실의 활용 및 발전방안 탐색",
+    "categories": [
+     "AI·디지털 교육"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정의 ‘과학탐구실험’ 실행에 대한 사례연구: 문화역사적 활동이론(CHAT) 측면에서의 이해",
+    "categories": [
+     "과학 탐구·실험",
+     "교육과정·평가·과학자 교육"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정의 통합과학과 과학탐구실험 성취기준 분석: 실천전통 교육관을 중심으로",
+    "categories": [
+     "과학 탐구·실험",
+     "교육과정·평가·과학자 교육"
+    ]
+   },
+   {
+    "title": "Flash와 Actionscript 3.0을 이용한 과학 시뮬레이션 앱의 디자인 및 효과: 중학교 과학 ‘물질의 구성’ 단원을 중심으로",
+    "categories": [
+     "화학 개념·입자적 설명",
+     "AI·디지털 교육"
+    ]
+   },
+   {
+    "title": "끓는점 오름의 비이상성 관찰과 입자적 관점의 설명",
+    "categories": [
+     "화학 개념·입자적 설명"
+    ]
+   },
+   {
+    "title": "학교 수업 현장에서 활용할 수 있는 표면장력 측정 장치 개발",
+    "categories": [
+     "화학 개념·입자적 설명",
+     "과학 탐구·실험"
+    ]
+   }
+  ]
+ },
+ "park-jihun": {
+  "total": 31,
+  "categories": [
+   {
+    "label": "논의·협력 기반 과학 수업",
+    "count": 11
+   },
+   {
+    "label": "과학교사 전문성·교사 교육",
+    "count": 11
+   },
+   {
+    "label": "화학교육·교과서·시험 분석",
+    "count": 10
+   },
+   {
+    "label": "과학 탐구·영재",
+    "count": 13
+   }
+  ],
+  "other": 2,
+  "papers": [
+   {
+    "title": "A Comparative Analysis of Beginning and Experienced Secondary Science Teachers' Recognition and Implementation of Learning objectives",
+    "categories": []
+   },
+   {
+    "title": "고등학교 화학 교과서와 대학 일반화학 교재의 엔트로피 개념 서술 및 탐구 활동 비교: 2009·2022 개정 교육과정을 중심으로",
+    "categories": [
+     "화학교육·교과서·시험 분석",
+     "과학 탐구·영재"
+    ]
+   },
+   {
+    "title": "과학 고도영재 선별의 가능성 탐색: 행동특성 평정 척도 개발을 중심으로",
+    "categories": [
+     "과학 탐구·영재"
+    ]
+   },
+   {
+    "title": "과학탐구대회 지도 경험으로 살펴본 초등교사의 개방형 과학 탐구 전문성과 지원 요구",
+    "categories": [
+     "과학교사 전문성·교사 교육",
+     "과학 탐구·영재"
+    ]
+   },
+   {
+    "title": "교육대학교 대학원생의 생성형 AI 활용 양상과 사용 빈도 영향 요인 – G 교육대학교 사례를 중심으로 –",
+    "categories": [
+     "과학교사 전문성·교사 교육"
+    ]
+   },
+   {
+    "title": "구성주의 과학 수업 분석을 위한 AI 기반 RTOP 자동 채점 시스템의 개발 및 적용 가능성 탐색",
+    "categories": []
+   },
+   {
+    "title": "대학수학능력시험에서 화학 선택의 역설",
+    "categories": [
+     "화학교육·교과서·시험 분석"
+    ]
+   },
+   {
+    "title": "초등교사의 개방형 과학탐구 지도 전문성 발달과정에 대한 근거이론적 접근",
+    "categories": [
+     "과학교사 전문성·교사 교육",
+     "과학 탐구·영재"
+    ]
+   },
+   {
+    "title": "화학 관련 직업의 화학 지식 중요도에 대한 대학생의 인식 분석",
+    "categories": [
+     "화학교육·교과서·시험 분석"
+    ]
+   },
+   {
+    "title": "2022 개정 교육과정의 초등학교 3, 4학년군 과학 교과서 탐구 활동 분석 – 물질 영역을 중심으로 –",
+    "categories": [
+     "화학교육·교과서·시험 분석",
+     "과학 탐구·영재"
+    ]
+   },
+   {
+    "title": "논의기반 초등 과학탐구수업이 초등학생의 과학 관련 태도에 미치는 영향",
+    "categories": [
+     "논의·협력 기반 과학 수업",
+     "과학 탐구·영재"
+    ]
+   },
+   {
+    "title": "논의기반 초등 과학탐구수업이 초등학생의 과학탐구 능력에 미치는 영향",
+    "categories": [
+     "논의·협력 기반 과학 수업",
+     "과학 탐구·영재"
+    ]
+   },
+   {
+    "title": "논의기반 탐구 수업 실행과 동료 평가를 포함한 학습 경험이 예비 화학 교사의 과학 탐구 교수효능감에 미치는 영향",
+    "categories": [
+     "논의·협력 기반 과학 수업",
+     "과학교사 전문성·교사 교육",
+     "화학교육·교과서·시험 분석",
+     "과학 탐구·영재"
+    ]
+   },
+   {
+    "title": "예비 과학 교사의 학년에 따른 과학 교수 효능감 조사: 사범대학 교육과정을 중심으로",
+    "categories": [
+     "과학교사 전문성·교사 교육"
+    ]
+   },
+   {
+    "title": "전보 초임 과학고등학교 교사의 적응과 전문성 형성에 대한 근거이론 연구",
+    "categories": [
+     "과학교사 전문성·교사 교육",
+     "과학 탐구·영재"
+    ]
+   },
+   {
+    "title": "중등학교 학생들의 화학에 대한 태도 연구",
+    "categories": [
+     "화학교육·교과서·시험 분석"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정에 따른 고등학교 과학탐구실험 수행평가 분석",
+    "categories": [
+     "과학 탐구·영재"
+    ]
+   },
+   {
+    "title": "2020~2024학년도 중등화학교사 임용시험의 교과내용학 출제 문항 분석",
+    "categories": [
+     "과학교사 전문성·교사 교육",
+     "화학교육·교과서·시험 분석"
+    ]
+   },
+   {
+    "title": "논의기반 탐구(ABI) 과학수업에서 What-If 활동이 과학 고등학교 학생들의 논의에 미치는 영향",
+    "categories": [
+     "논의·협력 기반 과학 수업",
+     "과학 탐구·영재"
+    ]
+   },
+   {
+    "title": "대학수학능력시험 화학 I 문항 분석을 위한 3차원 분석틀 개발과 화학 I 문항 분석",
+    "categories": [
+     "화학교육·교과서·시험 분석"
+    ]
+   },
+   {
+    "title": "사범대학교 과학계열 신입생들의 과학 탐구 역량 조사 : 일반화학 실험 수행을 중심으로",
+    "categories": [
+     "화학교육·교과서·시험 분석",
+     "과학 탐구·영재"
+    ]
+   },
+   {
+    "title": "학교현장실습학기제에 참여한 예비과학교사의 수업 전문성 발달에 관한 근거이론적 접근",
+    "categories": [
+     "과학교사 전문성·교사 교육"
+    ]
+   },
+   {
+    "title": "과학 텍스트 의미지도 읽기 전략이 고등학생의 추론적 이해에 미치는 영향",
+    "categories": [
+     "논의·협력 기반 과학 수업"
+    ]
+   },
+   {
+    "title": "과학고 첨단 장비를 활용한 화학 실험 활동이 이공계 진로 희망 일반계 고등학교 학생들의 과학에 대한 정의적 특성 함양에 미치는 영향",
+    "categories": [
+     "화학교육·교과서·시험 분석",
+     "과학 탐구·영재"
+    ]
+   },
+   {
+    "title": "중학교 과학 수업에서 학생주도평가가 성취정서와 과학개념이해에 미치는 영향",
+    "categories": [
+     "논의·협력 기반 과학 수업"
+    ]
+   },
+   {
+    "title": "과학 읽기 자료를 이용한 협력적 문제해결 중심 과학 수업이 초등학교 학생들의 과학 읽기 능력에 미치는 영향",
+    "categories": [
+     "논의·협력 기반 과학 수업"
+    ]
+   },
+   {
+    "title": "COVID-19 상황에서 온라인 비대면 수업에 대한 초등교사의 인식- 과학교과를 중심으로 -",
+    "categories": [
+     "과학교사 전문성·교사 교육"
+    ]
+   },
+   {
+    "title": "협력적 문제해결 중심 교수모델(CoProC)을 적용한 과학 수업이 공업계열 특성화고 학생들의 인성 역량과 과학의 정의적 특성에 미치는 영향",
+    "categories": [
+     "논의·협력 기반 과학 수업"
+    ]
+   },
+   {
+    "title": "협력적 문제해결 중심(CoProC) 과학 교수 전략이 초등학생의 인성역량에 미치는 영향",
+    "categories": [
+     "논의·협력 기반 과학 수업"
+    ]
+   },
+   {
+    "title": "협력적 문제해결 중심(CoProC) 교수모델이 중등 과학 교사의 인성 교육에 대한 인식과 인성 중심 수업 실행 수준에 미치는 영향 분석",
+    "categories": [
+     "논의·협력 기반 과학 수업",
+     "과학교사 전문성·교사 교육"
+    ]
+   },
+   {
+    "title": "협력적 멘토링 과정에서 나타나는 초임중등과학교사의 교수실행 문제점",
+    "categories": [
+     "논의·협력 기반 과학 수업",
+     "과학교사 전문성·교사 교육"
+    ]
+   }
+  ]
+ },
+ "shim-sooyean": {
+  "total": 26,
+  "categories": [
+   {
+    "label": "교사학습공동체·교사 학습",
+    "count": 17
+   },
+   {
+    "label": "과학 논변·소집단 담화",
+    "count": 13
+   },
+   {
+    "label": "인식론적 프레이밍·행위주체성",
+    "count": 9
+   },
+   {
+    "label": "모형 구성·불확실성",
+    "count": 7
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "과학 논변 활동 도입에서 나타난 두 교사의 행위주체성 발현 양상 -생태학적 관점을 중심으로-",
+    "categories": [
+     "교사학습공동체·교사 학습",
+     "과학 논변·소집단 담화",
+     "인식론적 프레이밍·행위주체성"
+    ]
+   },
+   {
+    "title": "실제 데이터 탐구 지도를 위한 전문적 학습 기회 -교사들의 협력적 문제 해결 과정을 중심으로-",
+    "categories": [
+     "교사학습공동체·교사 학습",
+     "모형 구성·불확실성"
+    ]
+   },
+   {
+    "title": "Contextual resources supporting the co‐evolution of teachers' collective inquiry and classroom practice after the grant ended",
+    "categories": [
+     "교사학습공동체·교사 학습"
+    ]
+   },
+   {
+    "title": "교사학습공동체에서 나타난 생산적 담화의 질적 분석 -활동 종류에 따른 자원과 결과물의 조합을 중심으로-",
+    "categories": [
+     "교사학습공동체·교사 학습",
+     "과학 논변·소집단 담화"
+    ]
+   },
+   {
+    "title": "불확실성의 제기 및 유지 과정에서 나타나는 소집단 과학 논변 양상과 학습 기회 탐색",
+    "categories": [
+     "과학 논변·소집단 담화",
+     "모형 구성·불확실성"
+    ]
+   },
+   {
+    "title": "소집단 모형구성 수업 진행에서 나타난 초임 과학 교사의 인식론적 메시지 변화와 이에 대한 소집단 학생들의 반응",
+    "categories": [
+     "교사학습공동체·교사 학습",
+     "과학 논변·소집단 담화",
+     "인식론적 프레이밍·행위주체성",
+     "모형 구성·불확실성"
+    ]
+   },
+   {
+    "title": "초등학생들의 소집단 논변 수준 향상을 위한 교수적 지원",
+    "categories": [
+     "과학 논변·소집단 담화"
+    ]
+   },
+   {
+    "title": "Which ideas, when, and why? An experienced teacher's in‐the‐moment pedagogical reasoning about facilitating student sense‐making discussions",
+    "categories": [
+     "교사학습공동체·교사 학습",
+     "과학 논변·소집단 담화"
+    ]
+   },
+   {
+    "title": "“Protected Teaching Spaces”: Opportunities and Constraints When Teaching for the edTPA",
+    "categories": [
+     "교사학습공동체·교사 학습"
+    ]
+   },
+   {
+    "title": "고등학생의 그린 급식 관련 사회 속 과학 쟁점(SSI) 수업에서 나타난 담화 내 특징 및 의사결정 변화 양상 탐색",
+    "categories": [
+     "과학 논변·소집단 담화"
+    ]
+   },
+   {
+    "title": "과학적 실행에서 학생들이 경험하는 불확실성에 대한 이론적 고찰",
+    "categories": [
+     "모형 구성·불확실성"
+    ]
+   },
+   {
+    "title": "소집단 논변 활동에서 학생들이 제기하는 불확실성의 유형과 불확실성을 다루는 과정 탐색",
+    "categories": [
+     "과학 논변·소집단 담화",
+     "모형 구성·불확실성"
+    ]
+   },
+   {
+    "title": "소집단 모형구성 수업 진행에서 나타난 초임 과학 교사의 인식론적 프레이밍 변화 탐색 -‘빈칸 채우기’에서 ‘사회적 추론 구성’으로-",
+    "categories": [
+     "교사학습공동체·교사 학습",
+     "과학 논변·소집단 담화",
+     "인식론적 프레이밍·행위주체성",
+     "모형 구성·불확실성"
+    ]
+   },
+   {
+    "title": "전문적학습공동체에서 수행 평가를 개발할 때 교사들이 긴장을 다루는 양상 탐색",
+    "categories": [
+     "교사학습공동체·교사 학습"
+    ]
+   },
+   {
+    "title": "Teacher Noticing for Supporting Students’ Epistemic Agency in Science Sensemaking Discussions",
+    "categories": [
+     "교사학습공동체·교사 학습",
+     "과학 논변·소집단 담화",
+     "인식론적 프레이밍·행위주체성"
+    ]
+   },
+   {
+    "title": "생산적 교사학습공동체에서 나타난 반복적 탐구의 유형과 전문적 학습 기회의 특징",
+    "categories": [
+     "교사학습공동체·교사 학습"
+    ]
+   },
+   {
+    "title": "Expanding the interpretive functions of framing for understanding marginalized students’ participation in collaboration and learning",
+    "categories": [
+     "인식론적 프레이밍·행위주체성"
+    ]
+   },
+   {
+    "title": "Four years of collaboration in a professional learning community: Shifting toward supporting students' epistemic practices",
+    "categories": [
+     "교사학습공동체·교사 학습",
+     "과학 논변·소집단 담화",
+     "인식론적 프레이밍·행위주체성"
+    ]
+   },
+   {
+    "title": "Learning to teach science during the clinical experience: Agency, opportunity, and struggle",
+    "categories": [
+     "교사학습공동체·교사 학습",
+     "인식론적 프레이밍·행위주체성"
+    ]
+   },
+   {
+    "title": "교사학습공동체에 참여한 한 고등학교 교사의 과학적 모델링에 대한 이해 및 수업 실행 변화 탐색 -프레임 분석을 중심으로-",
+    "categories": [
+     "교사학습공동체·교사 학습",
+     "모형 구성·불확실성"
+    ]
+   },
+   {
+    "title": "교사학습공동체에서 이루어지는 생산적, 비생산적 탐구의 특성에 관한 사례연구",
+    "categories": [
+     "교사학습공동체·교사 학습"
+    ]
+   },
+   {
+    "title": "Launching Networked PLCs: Footholds Into Creating and Improving Knowledge of Ambitious and Equitable Teaching Practices in an RPP",
+    "categories": [
+     "교사학습공동체·교사 학습"
+    ]
+   },
+   {
+    "title": "Agree/Disagree T-charts",
+    "categories": [
+     "과학 논변·소집단 담화"
+    ]
+   },
+   {
+    "title": "Framing negotiation: Dynamics of epistemological and positional framing in small groups during scientific modeling",
+    "categories": [
+     "과학 논변·소집단 담화",
+     "인식론적 프레이밍·행위주체성"
+    ]
+   },
+   {
+    "title": "과학 관련 진로에 대한 포부가 낮은 초등 4학년 학생들의 과학 정체성 탐색",
+    "categories": [
+     "인식론적 프레이밍·행위주체성"
+    ]
+   },
+   {
+    "title": "생물 예비 교사들의 탐구 수업 시연에서 나타난 설명 구성 비계 설정 :학습 접근 양식과 교수 지향을 중심으로",
+    "categories": [
+     "교사학습공동체·교사 학습"
+    ]
+   }
+  ]
+ },
+ "son-mi-hyun": {
+  "total": 36,
+  "categories": [
+   {
+    "label": "데이터 기반 탐구·지식정보처리역량",
+    "count": 12
+   },
+   {
+    "label": "AI·디지털 리터러시",
+    "count": 8
+   },
+   {
+    "label": "STEAM·융합교육",
+    "count": 7
+   },
+   {
+    "label": "화학 실험·개념 설명",
+    "count": 9
+   }
+  ],
+  "other": 3,
+  "papers": [
+   {
+    "title": "Engagement, preference and identity: Proposing a developmental engagement framework",
+    "categories": []
+   },
+   {
+    "title": "From Cognition to Embodiment to Partnership: A Developmental Framework for Human–AI Educational Relationships",
+    "categories": [
+     "AI·디지털 리터러시"
+    ]
+   },
+   {
+    "title": "과학영재 중학교 1학년 표준 교육과정 개발 연구: 역량기반 성취기준을 중심으로",
+    "categories": []
+   },
+   {
+    "title": "헤스 법칙 관련 실험 상황 해석 과정에서 나타나는 예비 화학 교사의 개념 자원 활성화 분석 -자원기반관점을 중심으로-",
+    "categories": [
+     "화학 실험·개념 설명"
+    ]
+   },
+   {
+    "title": "AI 시대 중학교 과학영재에게 요구되는 핵심역량 탐색",
+    "categories": [
+     "AI·디지털 리터러시"
+    ]
+   },
+   {
+    "title": "Changes in High School Students’ Views of the Nature of Science through Instruction with Historical Vignettes: An Analysis Based on the VOSE",
+    "categories": [
+     "화학 실험·개념 설명"
+    ]
+   },
+   {
+    "title": "과학 교과 온톨로지 개발과정에서 내용 전문가들이 겪는 어려움과 해결방안",
+    "categories": [
+     "AI·디지털 리터러시"
+    ]
+   },
+   {
+    "title": "인공지능 활용 리버스 엔지니어링 수업 지원 웹 애플리케이션 개발",
+    "categories": [
+     "AI·디지털 리터러시"
+    ]
+   },
+   {
+    "title": "Development of a digital literacy measurement tool for middle and high school students in the context of scientific practice",
+    "categories": [
+     "AI·디지털 리터러시"
+    ]
+   },
+   {
+    "title": "Effects of Descriptive Peer Assessment on the Learning of Middle and High School Students in South Korea",
+    "categories": []
+   },
+   {
+    "title": "기체압력 센서를 이용한 화학 반응 속도 측정의 개선 방안 연구",
+    "categories": [
+     "화학 실험·개념 설명"
+    ]
+   },
+   {
+    "title": "서지분석을 이용한 AI 리터러시, 디지털 리터러시, 데이터 리터러시, 지식정보처리역량의 연구 동향 및 관계 분석",
+    "categories": [
+     "데이터 기반 탐구·지식정보처리역량",
+     "AI·디지털 리터러시"
+    ]
+   },
+   {
+    "title": "입자 거동에 대한 미시적 관점과 과정적 관점에서의 교과서 설명 분석 - 샤를 법칙을 중심으로",
+    "categories": [
+     "화학 실험·개념 설명"
+    ]
+   },
+   {
+    "title": "환경과학 행위주체성 함양을 위한 데이터 기반 탐구프로그램 개발",
+    "categories": [
+     "데이터 기반 탐구·지식정보처리역량"
+    ]
+   },
+   {
+    "title": "과학 교사의 인공지능 활용 역량과 디지털 역량에 대한 필요성과 활용 사례 분석",
+    "categories": [
+     "AI·디지털 리터러시"
+    ]
+   },
+   {
+    "title": "끓는점 오름에 대한 실증적 고찰",
+    "categories": [
+     "화학 실험·개념 설명"
+    ]
+   },
+   {
+    "title": "끓음에 대한 교과서 설명과 실험 관찰 간 불일치 상황의 실증적 고찰",
+    "categories": [
+     "화학 실험·개념 설명"
+    ]
+   },
+   {
+    "title": "실제 데이터 분석 과정이 고등학생의 질문 생성에 미치는 영향",
+    "categories": [
+     "데이터 기반 탐구·지식정보처리역량"
+    ]
+   },
+   {
+    "title": "지식정보처리역량 자가진단을 위한 측정도구 개발 및 타당화",
+    "categories": [
+     "데이터 기반 탐구·지식정보처리역량"
+    ]
+   },
+   {
+    "title": "The Suitability and Characteristics Analysis of Key Science Inquiry Activities in the 2015 National Science Curriculum in Korea",
+    "categories": [
+     "데이터 기반 탐구·지식정보처리역량"
+    ]
+   },
+   {
+    "title": "고교학점제를 위한 융합교육(STEAM) 프로그램 개발",
+    "categories": [
+     "STEAM·융합교육"
+    ]
+   },
+   {
+    "title": "과학과 교육과정 개정에 따른 중학교 화학 내용의 통시적 분석",
+    "categories": [
+     "화학 실험·개념 설명"
+    ]
+   },
+   {
+    "title": "정량적 반응 속도 측정 탐구 도구 개발 - 과산화 수소 반응을 이용하여",
+    "categories": [
+     "데이터 기반 탐구·지식정보처리역량",
+     "화학 실험·개념 설명"
+    ]
+   },
+   {
+    "title": "Development of Data-Driven Science Inquiry Model and Strategy for Cultivating Knowledge-Information-Processing Competency",
+    "categories": [
+     "데이터 기반 탐구·지식정보처리역량"
+    ]
+   },
+   {
+    "title": "지식정보처리역량 함양을 위한 데이터 기반 과학탐구 모형 개발",
+    "categories": [
+     "데이터 기반 탐구·지식정보처리역량"
+    ]
+   },
+   {
+    "title": "지식정보화 사회에서의 과학탐구 교육 방향성 탐색",
+    "categories": [
+     "데이터 기반 탐구·지식정보처리역량"
+    ]
+   },
+   {
+    "title": "한국 STEAM 교사연구회의 특징 분석: 우수 교사연구회 보고서를 중심으로",
+    "categories": [
+     "STEAM·융합교육"
+    ]
+   },
+   {
+    "title": "STEAM 교육의 한계와 개선방향 - STEAM 교육 전문성을 가진 교사의 견해를 바탕으로",
+    "categories": [
+     "STEAM·융합교육"
+    ]
+   },
+   {
+    "title": "시스템 사고력 평가를 위한 활동지와 루브릭 개발 – 통합과학 지구 시스템 단원을 중심으로",
+    "categories": [
+     "STEAM·융합교육"
+    ]
+   },
+   {
+    "title": "융합 사례 분석을 통한 융합교육의 방향성 모색",
+    "categories": [
+     "STEAM·융합교육"
+    ]
+   },
+   {
+    "title": "어포던스 관점에서 살펴본 디지털 탐구도구의 역할과 특징: 과학탐구 활동 사례를 중심으로",
+    "categories": [
+     "데이터 기반 탐구·지식정보처리역량",
+     "AI·디지털 리터러시"
+    ]
+   },
+   {
+    "title": "연잎 구조의 초발수 특성을 구현한 실험자료 개발",
+    "categories": [
+     "화학 실험·개념 설명"
+    ]
+   },
+   {
+    "title": "지식정보처리역량 관점에서 중학생들의 과학탐구활동 어려움 분석",
+    "categories": [
+     "데이터 기반 탐구·지식정보처리역량"
+    ]
+   },
+   {
+    "title": "지식정보처리역량에 대한 과학교사의 인식 조사",
+    "categories": [
+     "데이터 기반 탐구·지식정보처리역량"
+    ]
+   },
+   {
+    "title": "나노 STEAM 프로그램의 적용이 자유학기제 학생들의 정의적 측면에 미치는 영향",
+    "categories": [
+     "STEAM·융합교육"
+    ]
+   },
+   {
+    "title": "나노과학 기반의 STEAM 프로그램 개발과정에서 개발자 교사들이 경험하는 어려움과 극복 방안 사례 연구",
+    "categories": [
+     "STEAM·융합교육"
+    ]
+   }
+  ]
+ },
+ "song-nayoon": {
+  "total": 28,
+  "categories": [
+   {
+    "label": "교사 노티싱·교육적 추론",
+    "count": 10
+   },
+   {
+    "label": "교사용 지도서·교과서 분석",
+    "count": 8
+   },
+   {
+    "label": "예비교사·교수 전문성",
+    "count": 14
+   },
+   {
+    "label": "증강현실·소집단 학습",
+    "count": 3
+   }
+  ],
+  "other": 2,
+  "papers": [
+   {
+    "title": "2015 및 2022 개정 교육과정에 따른 중학교 1학년 과학과 교사용 지도서에 나타난 노티싱 지원 분석",
+    "categories": [
+     "교사 노티싱·교육적 추론",
+     "교사용 지도서·교과서 분석"
+    ]
+   },
+   {
+    "title": "2022 개정 교육과정에 따른 초등학교 과학과 교사용 지도서에 나타난 노티싱 지원 분석 - ‘용해와 용액’ 단원을 중심으로 -",
+    "categories": [
+     "교사 노티싱·교육적 추론",
+     "교사용 지도서·교과서 분석"
+    ]
+   },
+   {
+    "title": "4단계 문제해결 전략에 기반한 해결자⋅청취자 활동 수업에서 나타나는 고등학생의 문제해결에 관한 교사의 노티싱 분석",
+    "categories": [
+     "교사 노티싱·교육적 추론"
+    ]
+   },
+   {
+    "title": "과학 관련 정보에 대한 초등예비교사의 비판적 평가",
+    "categories": [
+     "예비교사·교수 전문성"
+    ]
+   },
+   {
+    "title": "레슨 플레이에 나타난 초등 예비 교사와 경력 교사의 학생 질문에 대한 대응 분석",
+    "categories": [
+     "교사 노티싱·교육적 추론",
+     "예비교사·교수 전문성"
+    ]
+   },
+   {
+    "title": "발성사고법을 활용한 고등학생의 화학 문제해결 과정에 대한 교사의 노티싱(Noticing) 분석",
+    "categories": [
+     "교사 노티싱·교육적 추론"
+    ]
+   },
+   {
+    "title": "초등 예비교사는 학생의 질문에 어떻게 대응하는가?",
+    "categories": [
+     "교사 노티싱·교육적 추론",
+     "예비교사·교수 전문성"
+    ]
+   },
+   {
+    "title": "학생의 서술형 검사 결과에 대한 화학 교사의 노티싱: 4단계 문제해결 전략 제시 전후 비교 분석",
+    "categories": [
+     "교사 노티싱·교육적 추론"
+    ]
+   },
+   {
+    "title": "고등학생의 화학 문제해결 산출물에 대한 화학 교사의 노티싱(Noticing) 탐색",
+    "categories": [
+     "교사 노티싱·교육적 추론"
+    ]
+   },
+   {
+    "title": "과학 관련 직업과 진로 교육에 대한 중학교 과학 교사의 인식",
+    "categories": []
+   },
+   {
+    "title": "과학과 교사용 지도서를 활용한 초등 예비교사의 교수 설계에서 나타나는 특징",
+    "categories": [
+     "교사용 지도서·교과서 분석",
+     "예비교사·교수 전문성"
+    ]
+   },
+   {
+    "title": "비디오 클립을 활용한 교육적 추론 활동이 초등 예비교사의 과학 수업 계획에 미치는 영향",
+    "categories": [
+     "교사 노티싱·교육적 추론",
+     "예비교사·교수 전문성"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정에 따른 초등학교 과학과 검정 교사용 지도서에 나타난 교과교육학 지식(PCK) 요소 분석 - 3∼4학년 물질 영역을 중심으로 -",
+    "categories": [
+     "교사용 지도서·교과서 분석",
+     "예비교사·교수 전문성"
+    ]
+   },
+   {
+    "title": "과학기술관련 사회쟁점(SSI) 토론 수업에서 예비과학교사들의 정보 탐색에 대한 연구",
+    "categories": [
+     "예비교사·교수 전문성"
+    ]
+   },
+   {
+    "title": "증강현실을 활용한 소집단 학습에서 나타나는 중학생의 지식 형성 담화 유형과 지식 형성 과정 탐색",
+    "categories": [
+     "증강현실·소집단 학습"
+    ]
+   },
+   {
+    "title": "증강현실을 활용한 소집단 학습에서 도구 사용 환경에 따른 담화 비교",
+    "categories": [
+     "증강현실·소집단 학습"
+    ]
+   },
+   {
+    "title": "학생의 용해와 용액 개념에 대한 초등 예비교사의 교육적 추론 분석",
+    "categories": [
+     "교사 노티싱·교육적 추론",
+     "예비교사·교수 전문성"
+    ]
+   },
+   {
+    "title": "과학교사의 해외 교육봉사활동 참여 의의와 어려움 탐색",
+    "categories": []
+   },
+   {
+    "title": "소집단 크기에 따른 중학생의 증강현실을 활용한 소집단 학습에서 나타나는 언어적⋅물리적 상호작용",
+    "categories": [
+     "증강현실·소집단 학습"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정에 따른 중학교 과학 서책형 교과서와 디지털 교과서의 삽화에 나타난 성역할 고정관념 분석",
+    "categories": [
+     "교사용 지도서·교과서 분석"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정에 따른 중학교 1학년 디지털교과서의 물질 단원에서 나타난 외적 표상의 활용 실태 분석",
+    "categories": [
+     "교사용 지도서·교과서 분석"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정에 따른 초등학교 과학과 서책형교과서와 디지털교과서의 삽화에 나타난 성역할 고정관념 실태 분석",
+    "categories": [
+     "교사용 지도서·교과서 분석"
+    ]
+   },
+   {
+    "title": "CoRe를 활용한 수업 설계가 이공계열 교수의 수업 전문성에 미치는 영향",
+    "categories": [
+     "예비교사·교수 전문성"
+    ]
+   },
+   {
+    "title": "이공 계열 교수의 강의 실행에 대한 이해: 문화역사적 활동이론(CHAT)을 활용한 사례연구",
+    "categories": [
+     "예비교사·교수 전문성"
+    ]
+   },
+   {
+    "title": "이공계열 대학교수의 수업 전문성에 대한 PCK 측면에서의 사례 연구",
+    "categories": [
+     "예비교사·교수 전문성"
+    ]
+   },
+   {
+    "title": "예비과학교사의 비유 생성 수업 계획 및 시연에서 나타나는 특징",
+    "categories": [
+     "예비교사·교수 전문성"
+    ]
+   },
+   {
+    "title": "과학관 활용 수업을 위한 교육 프로그램에 참여한 예비화학교사의 교수 설계에서 나타나는 특징",
+    "categories": [
+     "예비교사·교수 전문성"
+    ]
+   },
+   {
+    "title": "중등 예비화학교사의 수업 계획에서 교사용 지도서의 활용 방식 분석",
+    "categories": [
+     "교사용 지도서·교과서 분석",
+     "예비교사·교수 전문성"
+    ]
+   }
+  ]
+ },
+ "yoon-jihyun": {
+  "total": 66,
+  "categories": [
+   {
+    "label": "메이커·디자인씽킹",
+    "count": 18
+   },
+   {
+    "label": "창의성·과학영재",
+    "count": 19
+   },
+   {
+    "label": "과학교사 교육·PCK",
+    "count": 25
+   },
+   {
+    "label": "교육과정·미래교육·STS",
+    "count": 14
+   }
+  ],
+  "other": 5,
+  "papers": [
+   {
+    "title": "순환적 학습경험 기반 온라인 석사학위과정 운영 설계와 사례 제시: 교육대학원 운영 사례를 중심으로",
+    "categories": []
+   },
+   {
+    "title": "대학 과학 교양 수업에서 지역사회 문제 해결 중심 활동이 학생의 STS 인식에 미친 효과 분석",
+    "categories": [
+     "교육과정·미래교육·STS"
+    ]
+   },
+   {
+    "title": "2022 개정 초등학교 교육과정 성취기준에 나타난 생태전환교육 관련 생태소양 요소 분포 분석",
+    "categories": [
+     "교육과정·미래교육·STS"
+    ]
+   },
+   {
+    "title": "중등 화학 예비 교사를 대상으로 한 원격 제어 ‘산-염기 적정’ 실험 활동의 개발과 효과 탐색",
+    "categories": [
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "지역사회 연계 교육의 실천 과정에서 나타난 마을교육공동체 구성원의 인식 조사 연구 : 마을결합혁신학교 사례를 중심으로",
+    "categories": [
+     "교육과정·미래교육·STS"
+    ]
+   },
+   {
+    "title": "학생 선택 특성화 교육과정 운영 분석 및 현장 인식 조사 : 세종시 교과중점학교 사례를 중심으로",
+    "categories": [
+     "교육과정·미래교육·STS"
+    ]
+   },
+   {
+    "title": "Maker Competency Instrument for Elementary and Secondary School Science",
+    "categories": [
+     "메이커·디자인씽킹"
+    ]
+   },
+   {
+    "title": "AI 활용 역량 강화 교육 프로그램이 중등 과학 예비교사들의 AI 이해, AI 효능감 및 AI 활용에 대한 인식 개선에 미친 효과 분석",
+    "categories": [
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정에 따른 ‘과학사 교과서’의 과학의 본성(NOS) 반영 정도 분석",
+    "categories": [
+     "교육과정·미래교육·STS"
+    ]
+   },
+   {
+    "title": "고교학점제 운영 과정에서 고교 교사들이 겪은 어려움에 대한 인식과 역할 내용 탐색",
+    "categories": [
+     "과학교사 교육·PCK",
+     "교육과정·미래교육·STS"
+    ]
+   },
+   {
+    "title": "대학 수학 기초능력평가 도구 개발 및 비교과 프로그램의 적용 효과",
+    "categories": []
+   },
+   {
+    "title": "초·중등 컴퓨터 비전공 현장교사들을 대상으로 한 AI 교육내용 및 방법에 관한 탐색 연구",
+    "categories": [
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "A Study on the Development of Arduino-Electrochemical Cell and the Exploration of Educational Possibilities from the Perspective of Learning by Making",
+    "categories": [
+     "메이커·디자인씽킹"
+    ]
+   },
+   {
+    "title": "과학 개념 기반 메이커 교육 활동에 대한 탐색 연구 -대학생들을 대상으로-",
+    "categories": [
+     "메이커·디자인씽킹"
+    ]
+   },
+   {
+    "title": "교원능력개발평가 제도에 대한 학생 및 학부모의 인식 FGI 조사",
+    "categories": [
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "저경력 생활과학교실 강사들이 수업 계획 및 운영 과정에서 겪고 있는 어려움에 대한 인식 연구",
+    "categories": [
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "중등 과학 예비교사들의 실험 설계 역량 함양을 위한 메이커 교육 기반 실험 설계 프로그램 개발 및 효과 탐색",
+    "categories": [
+     "메이커·디자인씽킹",
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "특성화고등학교에서 창의적 체험활동을 위한 리빙랩 기반의 수업자료 개발",
+    "categories": [
+     "메이커·디자인씽킹",
+     "창의성·과학영재"
+    ]
+   },
+   {
+    "title": "A study on the possibility of the relationship among group creativity, empathy, and scientific inquiry ability of elementary school students",
+    "categories": [
+     "창의성·과학영재"
+    ]
+   },
+   {
+    "title": "Exploring the Types and Processes of Prototype in Undergraduate Students’ Chemistry Laboratory",
+    "categories": [
+     "메이커·디자인씽킹"
+    ]
+   },
+   {
+    "title": "과학 수업에서 공감 요소의 분석: 일반적 공감 요소와의 비교를 중심으로",
+    "categories": [
+     "창의성·과학영재"
+    ]
+   },
+   {
+    "title": "교육주체 및 국내·외 교육전문가의 FGI를 통한 미래교육 방향 탐색",
+    "categories": [
+     "교육과정·미래교육·STS"
+    ]
+   },
+   {
+    "title": "초·중등 교사들의 인식에 기반한 메이커 교육운영 현황에 대한 기초 탐색 연구",
+    "categories": [
+     "메이커·디자인씽킹",
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "Applying Chemistry Knowledge to Code, Construct, and Demonstrate an Arduino–Carbon Dioxide Fountain",
+    "categories": [
+     "메이커·디자인씽킹"
+    ]
+   },
+   {
+    "title": "교육 개혁의 방향에 관한 학생·학부모·교원 및 교육정책전문가들의 인식 조사 연구",
+    "categories": [
+     "과학교사 교육·PCK",
+     "교육과정·미래교육·STS"
+    ]
+   },
+   {
+    "title": "디자인 사고 기반 메이커 교육 프로그램이 초등학생의 창의적 문제해결력에 미치는 영향",
+    "categories": [
+     "메이커·디자인씽킹",
+     "창의성·과학영재"
+    ]
+   },
+   {
+    "title": "아두이노를 활용한 디자인씽킹 기반의 중학생 메이커 교육 프로그램 개발 및 적용",
+    "categories": [
+     "메이커·디자인씽킹"
+    ]
+   },
+   {
+    "title": "중학생을 위한 디자인 씽킹 기반 메이커 교육 프로그램의 효과 검증",
+    "categories": [
+     "메이커·디자인씽킹"
+    ]
+   },
+   {
+    "title": "거꾸로 교실을 적용한 일반화학실험 강좌의 효과 및 가능성 탐색 연구",
+    "categories": []
+   },
+   {
+    "title": "공감 중심 디자인적 사고 프로그램 적용을 통한 초등 과학영재학생의 집단 창의성 함양 연구",
+    "categories": [
+     "메이커·디자인씽킹",
+     "창의성·과학영재"
+    ]
+   },
+   {
+    "title": "대학교 전공 계열별 교수자들의 학습 평가 목적에 대한 인식과 수업유형에 따른 평가 방법 활용 현황",
+    "categories": [
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "메이커 역량 모델 개발 및초·중등 교육 현장에서의 메이커 교육 방안 탐색",
+    "categories": [
+     "메이커·디자인씽킹"
+    ]
+   },
+   {
+    "title": "미래교육 관련 연구 메타분석을 통한 미래교육의 방향",
+    "categories": [
+     "교육과정·미래교육·STS"
+    ]
+   },
+   {
+    "title": "초등학생들의 집단 창의성 개발 전략으로서 디자인 씽킹 기반 문제 해결 프로그램의 가능성 탐색",
+    "categories": [
+     "메이커·디자인씽킹",
+     "창의성·과학영재"
+    ]
+   },
+   {
+    "title": "학생 주도 프로젝트형 교육 활동에 대한 인식 분석: 경기도 중등교사를 중심으로",
+    "categories": [
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "Empathy as an Element of Promoting the Manifestation of Group Creativity and Survey on Empathic Ability of Korean Elementary School Students",
+    "categories": [
+     "창의성·과학영재"
+    ]
+   },
+   {
+    "title": "과학기술의 사회적 쟁점에서 시민 참여에 대한 대학생들의 인식과 실천 역량에 대한 분석",
+    "categories": [
+     "교육과정·미래교육·STS"
+    ]
+   },
+   {
+    "title": "중등 과학 예비교사들의 PCK 요소 개발을 위한 교육실습에서의 경험 요소에 대한 사례 분석 연구",
+    "categories": [
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정에서 통합과학과 과학탐구실험 교과에 관해 고등학교 과학 교사들이 기대하는 부분과 우려하는 부분에 대한 분석",
+    "categories": [
+     "과학교사 교육·PCK",
+     "교육과정·미래교육·STS"
+    ]
+   },
+   {
+    "title": "과학문화 활동에서 과학기술자의 사회적 역할 강화를 위한 실태 조사 및 제도적 개선 방안 연구",
+    "categories": [
+     "교육과정·미래교육·STS"
+    ]
+   },
+   {
+    "title": "자기주도적 학습을 위한초등 과학 디지털교과서의 개선 방안 연구",
+    "categories": []
+   },
+   {
+    "title": "중등 과학 영재들의 집단 창의성을 돕기 위한 전략으로서 디자인적사고 프로그램의 가능성 탐색",
+    "categories": [
+     "메이커·디자인씽킹",
+     "창의성·과학영재"
+    ]
+   },
+   {
+    "title": "초등 과학영재의 집단 창의성 발현을 돕는 전략으로써 디자인적 사고의 가능성 탐색",
+    "categories": [
+     "메이커·디자인씽킹",
+     "창의성·과학영재"
+    ]
+   },
+   {
+    "title": "과학 교육에서 초・중등학생의 집단 창의성 함양을 위한 디자인적 사고프로세스의 제안 및 타당성 검토 연구",
+    "categories": [
+     "메이커·디자인씽킹",
+     "창의성·과학영재"
+    ]
+   },
+   {
+    "title": "과학기술자의 사회적 역할과 과학 영재 교육의 방향",
+    "categories": [
+     "창의성·과학영재",
+     "교육과정·미래교육·STS"
+    ]
+   },
+   {
+    "title": "교육봉사 교과에서 예비교사들의 수업 실행을 돕기 위한 방안으로 코티칭 전략의 가능성 및 유용성 탐색을 위한 사례 연구",
+    "categories": [
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "시민 참여 중심의 과학기술과 사회의 관계에 대한 중등 과학 예비교사들의 인식 분석",
+    "categories": [
+     "과학교사 교육·PCK",
+     "교육과정·미래교육·STS"
+    ]
+   },
+   {
+    "title": "중등 과학 예비교사의 인식에 기반한 교육봉사활동 교과의 운영 실태 분석: 수업 실행을 중심으로",
+    "categories": [
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "초등학생의 창의성 계발을 위한 방안으로서 아이디어 생성 및 검토 단계에 창의적 사고 기법을 도입한 문제 해결 프로그램의 가능성 탐색",
+    "categories": [
+     "창의성·과학영재"
+    ]
+   },
+   {
+    "title": "Exploration on Characteristics of Idea Discovery Process Based on Assumption Reversal Thinking Skill: Focusing on Undergraduate Students in Korea",
+    "categories": [
+     "창의성·과학영재"
+    ]
+   },
+   {
+    "title": "과학 영재들의 학습양식에 따른 소집단 구성이 언어적 상호작용에 미치는 영향 탐색",
+    "categories": [
+     "창의성·과학영재"
+    ]
+   },
+   {
+    "title": "과학적 사례에 기반한 역발상적 사고 기법의 유형화",
+    "categories": [
+     "창의성·과학영재"
+    ]
+   },
+   {
+    "title": "멘토링이 중등 과학 예비교사들의 교과교육학 지식 함양에 미치는 영향과 멘토링 운영 방안 고찰",
+    "categories": [
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "역량 중심의 과학 영재 교육을 위한 과학자의 핵심 역량 모델 개발 및 타당화",
+    "categories": [
+     "창의성·과학영재"
+    ]
+   },
+   {
+    "title": "집단 창의성 교육을 위한 방안으로서 과학 교육에 디자인적 사고의 도입과 속성 탐색",
+    "categories": [
+     "메이커·디자인씽킹",
+     "창의성·과학영재"
+    ]
+   },
+   {
+    "title": "관찰․추천제에서 교사의 관찰 평가를 돕기 위한 루브릭의 개발",
+    "categories": [
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "역발상적 사고 기법의 가능성 탐색: 대학생들의 아이디어 생성 과정의 특징을 중심으로",
+    "categories": [
+     "창의성·과학영재"
+    ]
+   },
+   {
+    "title": "예비과학교사에게 필요한 과학교육학 이론에 대한 과학교육 연구자들의 의견과 중등과학교사임용시험의 연관성",
+    "categories": [
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "중등과학교사임용시험 문항에 나타난 과학교육학 이론의 분석",
+    "categories": [
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "토의를 강조한 소집단 활동이 과학고 학생의 탐구 과정에 미치는 영향과 학습양식․사고양식 간의 관계에 대한 사례 연구",
+    "categories": []
+   },
+   {
+    "title": "과학 영재의 역량 탐색 및 역량 사전의 개발",
+    "categories": [
+     "창의성·과학영재"
+    ]
+   },
+   {
+    "title": "교원능력개발평가에서 과학 교사의 수업 능력 평가를 위한 이해당사자 기반의 평가 관점 분석",
+    "categories": [
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "멘토링을 통한 초등 예비교사의 과학 PCK의 특징 및 멘토링에 대한 인식 고찰",
+    "categories": [
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "예비 교사의 세미나 발표에 대한 인식 및 발표 능력 발달 사례",
+    "categories": [
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "초등 예비 교사들이 과학 수업 시연 계획 및 실행에서 고려하는 교과교육학지식 요소",
+    "categories": [
+     "과학교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "초등 예비 교사의 구성주의적 과학 평가관에 대한 연구",
+    "categories": [
+     "과학교사 교육·PCK"
+    ]
+   }
+  ]
+ }
+}

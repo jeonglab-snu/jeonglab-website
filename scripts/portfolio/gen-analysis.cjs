@@ -225,9 +225,12 @@ function updateCategories(slugs, data, dir = OUT) {
     if (!rules[s]) { console.warn(`논문 키워드 규칙 없음: ${s} (scripts/review/portfolio/research-categories.yaml 에 추가하세요)`); continue; }
     const r = classify(rules[s], data[s].papers.map(p => p.title));
     out[s] = r;
-    const re = new RegExp(`(<article class="person-card"(?:(?!</article>)[\\s\\S])*?researchers/${s}/(?:(?!</article>)[\\s\\S])*?)(?:<div class="paper-topics"[\\s\\S]*?</div>\\n?)?(</article>)`);
-    if (!re.test(html)) { console.warn(`목록 카드 없음: ${s}`); continue; }
-    html = html.replace(re, (m, a, b) => `${a.replace(/\n?$/, '\n')}${cardHtml(r)}\n${b}`);
+    const re = new RegExp(`<article class="person-card"(?:(?!</article>)[\\s\\S])*?researchers/${s}/(?:(?!</article>)[\\s\\S])*?</article>`);
+    const m = html.match(re);
+    if (!m) { console.warn(`목록 카드 없음: ${s}`); continue; }
+    // 예전 초록색 분야 태그(.fields)와 이전 키워드 줄을 지우고 새 키워드를 카드 끝에 넣음
+    const card = m[0].replace(/<div class="(?:fields|paper-topics)[^"]*"[^>]*>[\s\S]*?<\/div>\n?/g, '').replace(/\n?<\/article>$/, `\n${cardHtml(r)}\n</article>`);
+    html = html.replace(m[0], card);
     for (const p of r.papers.filter(p => !p.categories.length)) console.log(`  기타(${s}): ${p.title}`);
   }
   fs.writeFileSync(path.join(dir, 'index.html'), html);

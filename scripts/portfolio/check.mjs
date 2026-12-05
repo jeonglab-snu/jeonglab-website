@@ -108,6 +108,7 @@ for (const r of recs) {
     if (n < 3 || n > 5) errors.push(`research-categories.yaml: ${s} 카테고리는 3~5개입니다(지금 ${n}개).`);
     const again = classify(catRules[s], cat.papers.map((p) => p.title));
     if (JSON.stringify(again) !== JSON.stringify(cat)) errors.push(`data/research-categories.json: ${s} 분류가 규칙과 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
+    if (card && /<div class="(?:fields|paper-topics)"/.test(card)) errors.push(`index.html: ${r.name} 카드에 예전 분야 태그가 남아 있습니다. 논문 키워드로 대체합니다.`);
     if (card && !card.includes(cardHtml(cat))) errors.push(`index.html: ${r.name} 카드의 논문 키워드가 data/research-categories.json 과 다릅니다.`);
     const titles = new Set(cat.papers.map((p) => norm(p.title)));
     const missing = shown.filter((p) => !titles.has(norm(p.title)));

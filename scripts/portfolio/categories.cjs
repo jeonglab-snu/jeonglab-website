@@ -33,8 +33,10 @@ function classify(rule, titles) {
 }
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const cardHtml = r => `<div class="paper-topics" aria-label="논문 키워드와 편수"><span class="topics-label" title="한 논문이 여러 키워드에 겹쳐 셀 수 있습니다">논문 키워드 · 전체 ${r.total}편</span>` +
-  r.categories.map(c => `<span class="topic">${esc(c.label)} <b>${c.count}</b></span>`).join('') +
-  (r.other ? `<span class="topic other">기타 <b>${r.other}</b></span>` : '') + `</div>`;
+// 카드의 초록색 분야 태그(.fields) 자리에 들어감. 한 논문이 여러 키워드에 겹쳐 셀 수 있음.
+const cardHtml = r => `<div class="fields paper-topics" aria-label="논문 키워드와 편수 (한 논문이 여러 키워드에 겹쳐 셀 수 있음)">` +
+  r.categories.map(c => `<span class="tag">${esc(c.label)} <b>${c.count}</b></span>`).join('') +
+  (r.other ? `<span class="tag other">기타 <b>${r.other}</b></span>` : '') +
+  `<span class="topics-total" title="한 논문이 여러 키워드에 겹쳐 셀 수 있습니다">전체 ${r.total}편 · 겹쳐 셈</span></div>`;
 
 module.exports = {loadRules, classify, cardHtml, normTitle};

@@ -23,3 +23,7 @@ excluded:
     doi: "10.1016/j.image.2025.117376"
     reason: "ORCID 연결 기록이나 분야(영상처리) 불일치 — 동명이인 가능성, 제외"
     decided: "2026-12-02"
+  - researcher: ha-minsu
+    title: "Analysis of Social Factors Affecting Gender Differences in Science-Related Attitudes"
+    reason: "KCI 국문 논문 '과학 관련 태도의 성차와 관련된 사회적 요인 분석'(한국과학교육학회지 27(7), ART001112985)의 영문 기록. OpenAlex 쪽수(583)가 KCI(586)와 달라 자동 중복 판정에서 빠짐"
+    decided: "2026-12-05"

@@ -76,7 +76,7 @@ const period = (p: P) => {
   {groups.map((g) => byRole(g).length > 0 && (
     <section class="section" data-psection>
       <h2><T ko={roleLabel[g].ko} en={roleLabel[g].en} /></h2>
-      <div class="grid three">{byRole(g).map((p) => <div data-search={searchOf(p)}><PersonCard person={p} /></div>)}</div>
+      <div class="grid four people-cards">{byRole(g).map((p) => <div data-search={searchOf(p)}><PersonCard person={p} /></div>)}</div>
     </section>
   ))}
 

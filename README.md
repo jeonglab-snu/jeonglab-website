@@ -156,7 +156,7 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
 `npm run check`, Pull Request 검사, 배포 때 함께 돌고, 어기면 배포가 멈춥니다.
 
 1. 모든 HTML에 `noindex,nofollow`, 내부 링크는 상대 경로, API 키·토큰 없음.
-2. 정대홍 교수 페이지(`jeong-dae-hong`)·OpenAlex 저자 목록(A5006933139)이 없고, "정대홍"에 링크가 없음.
+2. 정대홍 교수 페이지(`jeong-dae-hong`)·OpenAlex 저자 목록(A5006933139)이 없고, "정대홍"에 링크가 없음. 서지 분석의 '함께 등재'에 정대홍 교수가 없음.
 3. 피인용: 확인한 수(0 포함)는 0 이상의 정수 + 출처(`citationDatabase`) + 근거 주소. 확인 불가는 `null` 또는 `"N.A."`. 학위논문에는 피인용이 없음.
 4. 한 연구자의 화면 목록(KCI + 해외)에 같은 논문이 두 번 없음: DOI, 같은 해의 같은 제목, 같은 해의 같은 권(호)·시작 쪽.
 5. KCI 목록 js와 `data/researchers.json`의 KCI 목록·피인용이 같음.
@@ -172,5 +172,5 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
    - 검사·빌드를 통과하면 main에 커밋하고 배포가 이어집니다. 실패하면 기존 값을 두고 이슈로 알립니다. 기록은 `scripts/review/portfolio/openalex-log.txt`.
 2. **같은 날 09:47 (Claude 예약 작업)**: KCI 웹의 개별 서지 페이지에서 피인용·새 논문을 확인합니다(KCI API는 쓰지 않음). 1단계 후보도 검토합니다.
    - 입력 `scripts/review/portfolio/runs/<날짜>/kci-citations-<날짜>.json`, `update-input-<날짜>.json` → `python3 scripts/portfolio/apply_monthly.py <날짜>` (목록 js·researchers.json·카드 확인일을 함께 바꿈)
-   - `node scripts/portfolio/gen-analysis.cjs` 로 서지 분석 페이지를 다시 만듭니다(playwright 필요). 정대홍 교수와의 공저 건수는 홈페이지 논문 목록(`content/publications`)과 대조합니다.
+   - `node scripts/portfolio/gen-analysis.cjs` 로 서지 분석 페이지를 다시 만듭니다(playwright 필요). '함께 등재'는 명단 13명 사이만 세고, 정대홍 교수와의 함께 등재는 넣지 않습니다(정대홍 교수 결정, 2026-12-05).
    - `node scripts/portfolio/check.mjs` → `npm run build` → main push → 배포 확인.

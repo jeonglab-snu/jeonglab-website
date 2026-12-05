@@ -8,15 +8,6 @@ const {chromium} = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
-// 정대홍 교수 논문 기록: 홈페이지 논문 목록의 저자 줄만 읽습니다.
-const JEONG = (() => {
-  const d = path.resolve('content/publications');
-  if (!fs.existsSync(d)) return [];
-  return fs.readdirSync(d).filter(f => f.endsWith('.yaml')).map(f => {
-    const m = fs.readFileSync(path.join(d, f), 'utf8').match(/^authors:\s*"?(.*?)"?\s*$/m);
-    return {authors: m ? m[1] : ''};
-  });
-})();
 const findDir = () => {
   const base = path.resolve('public/r');
   const d = fs.readdirSync(base).filter(x => fs.existsSync(path.join(base, x, 'data/researchers.json')));
@@ -37,7 +28,6 @@ function aliases() {
   const t = fs.readFileSync(path.join(BUILD, 'other-publication-tabs.js'), 'utf8');
   const a = {};
   for (const m of t.matchAll(/'([a-z-]+)': \[([^\]]*)\]/g)) a[m[1]] = [...m[2].matchAll(/'([^']+)'/g)].map(x => x[1]);
-  a['jeong-dae-hong'] = a['jeong-dae-hong'] || ['정대홍', 'Dae Hong Jeong', 'Dae-Hong Jeong', 'DaeHong Jeong'];
   return a;
 }
 
@@ -153,16 +143,9 @@ function render(slug, d, all, names, al) {
     const first = P.findIndex(p => has(p, keys));
     if (n) co.push([other, n, first < 0 ? 1e9 : first]);
   }
-  // 정대홍 교수는 이 명단에 페이지가 없으므로(프로젝트 규칙) 링크 없이 글자로 둡니다. 정대홍 쪽 기록은
-  // 홈페이지 논문 목록(content/publications)을 씁니다. 두 기록 중 큰 건수 (다른 연구자와 같은 산식).
-  if (!all['jeong-dae-hong']) {
-    const keys = (al['jeong-dae-hong'] || []).map(norm);
-    const n = Math.max(P.filter(p => has(p, keys)).length, JEONG.filter(p => has(p, myKeys)).length);
-    const first = P.findIndex(p => has(p, keys));
-    if (n) co.push(['jeong-dae-hong', n, first < 0 ? 1e9 : first]);
-  }
+  // 정대홍 교수와의 함께 등재는 세지 않습니다(정대홍 교수 결정, 2026-12-05). 정대홍 교수는 이 명단에 없습니다.
   co.sort((a, b) => b[1] - a[1] || a[2] - b[2]);
-  const coText = co.length ? co.map(([s, n]) => s === 'jeong-dae-hong' ? `정대홍 ${n}편` : `<a class="text-link" href="../${s}/analysis.html">${esc(names[s] || s)}</a> ${n}편`).join(' · ') : '확인된 공저 없음';
+  const coText = co.length ? co.map(([s, n]) => `<a class="text-link" href="../${s}/analysis.html">${esc(names[s] || s)}</a> ${n}편`).join(' · ') : '확인된 공저 없음';
   const comp = [['학술연구논문', N], ['저술·북 챕터', d.writings], ['특허', d.patents], ['박사학위논문', d.dissertations]].filter(x => x[1]);
   const compTotal = comp.reduce((a, b) => a + b[1], 0);
   const name = d.name;

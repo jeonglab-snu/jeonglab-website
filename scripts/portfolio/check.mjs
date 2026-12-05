@@ -3,6 +3,7 @@
 // 규칙 (README '연구자 포트폴리오' 절)
 //   1. 모든 HTML에 noindex,nofollow. 내부 링크는 상대 경로만. API 키·토큰을 넣지 않음.
 //   2. 정대홍 교수 본인 페이지·자료(jeong-dae-hong, OpenAlex A5006933139)는 넣지 않음. "정대홍"은 링크 없는 글자로만.
+//      서지 분석의 '함께 등재'에 정대홍 교수를 넣지 않음(2026-12-05 결정).
 //   3. 피인용: 확인한 수(0 포함)는 숫자 + 출처(citationDatabase) + 근거 주소, 확인 불가는 null 또는 "N.A.". 학위논문은 피인용 없음.
 //   4. 같은 논문이 한 연구자 목록에 두 번 나오면 안 됨: DOI, 같은 해의 같은 제목, 같은 해의 같은 권(호)·시작 쪽.
 //   5. 목록 파일(*-kci-publications.js)과 data/researchers.json 의 KCI 목록·피인용이 같아야 함.
@@ -30,6 +31,7 @@ for (const f of files) {
   // 다른 연구자 논문의 공저자 기록에 나오는 것은 괜찮고, 정대홍 교수 저자 ID로 모은 목록이 있으면 안 됩니다.
   if (/A5006933139/.test(f.endsWith('openalex-snapshot.js') ? Object.keys(JSON.parse(t.slice(t.indexOf('{', t.indexOf('=')), t.lastIndexOf('}') + 1)).works ?? {}).join(' ') : t.replace(/"author":\s*\{[^}]*\}/g, ''))) errors.push(`${r}: 정대홍 교수 OpenAlex 자료(A5006933139)가 들어 있습니다.`);
   if (/jeong-dae-hong/.test(t)) errors.push(`${r}: 정대홍 교수 페이지(jeong-dae-hong) 링크·이름이 있습니다.`);
+  if (f.endsWith('analysis.html') && /함께 등재된 관계는[^<]*?정대홍|정대홍(<\/a>)? \d+편/.test(t)) errors.push(`${r}: '정대홍과 함께 등재' 분석은 넣지 않습니다(정대홍 교수 결정, 2026-12-05).`);
   for (const m of t.matchAll(/<a\b[^>]*>((?:(?!<\/a>)[\s\S])*?)<\/a>/g)) if (m[1].includes('정대홍')) errors.push(`${r}: "정대홍"에 링크가 걸려 있습니다. 글자로만 두세요.`);
 }
 

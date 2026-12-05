@@ -9,12 +9,12 @@
 //   5. 목록 파일(*-kci-publications.js)과 data/researchers.json 의 KCI 목록·피인용이 같아야 함.
 //   6. 목록 카드: 연구자 수, KCI 건수, 연구자별 확인일(lastUpdatedAt), 상단 '최신 자료 반영'(asOf)이 데이터와 같아야 함.
 //   7. 목록 카드 '논문 키워드': data/research-categories.json 이 분류 규칙(research-categories.yaml)으로 다시 셌을 때와 같고,
-//      카드 표시가 그 파일과 같으며, KCI·해외 목록 논문이 모두 분류에 들어 있어야 함(빠지면 gen-categories.cjs 를 다시 돌림).
+//      카드 표시(키워드·국제학술지 논문 수)가 그 파일과 같으며, KCI·해외 목록 논문이 모두 분류에 들어 있어야 함(빠지면 gen-categories.cjs 를 다시 돌림).
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { portfolioDir, loadData, readBlocks, listFiles, norm, dupKeys } from './lib.mjs';
-const { loadRules, classify, cardHtml } = createRequire(import.meta.url)('./categories.cjs');
+const { loadRules, classify, cardHtml, intlHtml } = createRequire(import.meta.url)('./categories.cjs');
 
 const dir = portfolioDir();
 const errors = [];
@@ -107,9 +107,14 @@ for (const r of recs) {
     const n = catRules[s].categories?.length ?? 0;
     if (n < 3 || n > 5) errors.push(`research-categories.yaml: ${s} 카테고리는 3~5개입니다(지금 ${n}개).`);
     const again = classify(catRules[s], cat.papers.map((p) => p.title));
-    if (JSON.stringify(again) !== JSON.stringify(cat)) errors.push(`data/research-categories.json: ${s} 분류가 규칙과 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
+    const { international, ...catOnly } = cat;
+    if (JSON.stringify(again) !== JSON.stringify(catOnly)) errors.push(`data/research-categories.json: ${s} 분류가 규칙과 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
     if (card && /<div class="(?:fields|paper-topics)"/.test(card)) errors.push(`index.html: ${r.name} 카드에 예전 분야 태그가 남아 있습니다. 논문 키워드로 대체합니다.`);
     if (card && !card.includes(cardHtml(cat))) errors.push(`index.html: ${r.name} 카드의 논문 키워드가 data/research-categories.json 과 다릅니다.`);
+    const intlSource = Boolean(lf.intl) || /openalex-snapshot\.js/.test(fs.readFileSync(path.join(dir, 'researchers', s, 'index.html'), 'utf8'));
+    if (international === undefined) errors.push(`data/research-categories.json: ${s} 국제학술지 논문 수가 없습니다.`);
+    else if ((international === 'N.A.') === intlSource) errors.push(`${s}: 국제학술지 논문 수는 해외 목록을 실은 연구자만 숫자, 아니면 N.A.입니다(지금 ${international}).`);
+    else if (card && !card.includes(intlHtml(international))) errors.push(`index.html: ${r.name} 카드의 국제학술지 논문 수가 data/research-categories.json(${international})과 다릅니다.`);
     const titles = new Set(cat.papers.map((p) => norm(p.title)));
     const missing = shown.filter((p) => !titles.has(norm(p.title)));
     if (missing.length > Math.max(0, shown.length - cat.total)) errors.push(`${s}: 목록 논문 ${missing.length}건(예: "${missing[0].title.slice(0, 30)}")이 논문 키워드 분류에 없습니다. gen-categories.cjs 를 다시 실행하세요.`);

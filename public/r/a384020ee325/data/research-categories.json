@@ -191,7 +191,8 @@
      "화학 실험 개발·개선"
     ]
    }
-  ]
+  ],
+  "international": 1
  },
  "ha-minsu": {
   "total": 207,
@@ -1554,7 +1555,8 @@
      "진화·생명과학 개념"
     ]
    }
-  ]
+  ],
+  "international": 64
  },
  "hyesun-you": {
   "total": 28,
@@ -1755,7 +1757,8 @@
      "교사 전문성 개발"
     ]
    }
-  ]
+  ],
+  "international": 25
  },
  "kang-hunsik": {
   "total": 131,
@@ -2624,7 +2627,8 @@
      "개념 학습·다중 표상·비유"
     ]
    }
-  ]
+  ],
+  "international": 2
  },
  "kim-hyunjung": {
   "total": 34,
@@ -2865,7 +2869,8 @@
      "과학 교육과정·탐구 프로그램"
     ]
    }
-  ]
+  ],
+  "international": 2
  },
  "kim-minhwan": {
   "total": 23,
@@ -3037,7 +3042,8 @@
      "교육실습·예비교사 PCK"
     ]
    }
-  ]
+  ],
+  "international": "N.A."
  },
  "lee-gyeong-geon": {
   "total": 42,
@@ -3317,7 +3323,8 @@
      "과학 교육과정·역량"
     ]
    }
-  ]
+  ],
+  "international": 23
  },
  "park-chulkyu": {
   "total": 18,
@@ -3455,7 +3462,8 @@
      "과학 탐구·실험"
     ]
    }
-  ]
+  ],
+  "international": 4
  },
  "park-jihun": {
   "total": 31,
@@ -3677,7 +3685,8 @@
      "과학교사 전문성·교사 교육"
     ]
    }
-  ]
+  ],
+  "international": "N.A."
  },
  "shim-sooyean": {
   "total": 26,
@@ -3877,7 +3886,8 @@
      "교사학습공동체·교사 학습"
     ]
    }
-  ]
+  ],
+  "international": 10
  },
  "son-mi-hyun": {
   "total": 36,
@@ -4108,7 +4118,8 @@
      "STEAM·융합교육"
     ]
    }
-  ]
+  ],
+  "international": 5
  },
  "song-nayoon": {
   "total": 28,
@@ -4305,7 +4316,8 @@
      "예비교사·교수 전문성"
     ]
    }
-  ]
+  ],
+  "international": 0
  },
  "yoon-jihyun": {
   "total": 66,
@@ -4761,6 +4773,7 @@
      "교수학습 방법·평가"
     ]
    }
-  ]
+  ],
+  "international": 5
  }
 }

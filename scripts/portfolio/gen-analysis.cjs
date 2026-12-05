@@ -217,19 +217,22 @@ async function collectAll() {
 
 // 목록 카드의 '논문 키워드'와 data/research-categories.json 갱신
 function updateCategories(slugs, data, dir = OUT) {
-  const {loadRules, classify, cardHtml} = require('./categories.cjs');
+  const {loadRules, classify, cardHtml, intlHtml} = require('./categories.cjs');
   const rules = loadRules();
   const out = {};
   let html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
   for (const s of slugs) {
     if (!rules[s]) { console.warn(`논문 키워드 규칙 없음: ${s} (scripts/review/portfolio/research-categories.yaml 에 추가하세요)`); continue; }
     const r = classify(rules[s], data[s].papers.map(p => p.title));
+    const page = fs.readFileSync(path.join(BUILD, 'researchers', s, 'index.html'), 'utf8');
+    const intlSource = /src="[^"]*(?:-international-publications|openalex-snapshot)\.js"/.test(page);
+    r.international = intlSource ? data[s].papers.filter(p => (p.kind || '').includes('해외')).length : 'N.A.';
     out[s] = r;
     const re = new RegExp(`<article class="person-card"(?:(?!</article>)[\\s\\S])*?researchers/${s}/(?:(?!</article>)[\\s\\S])*?</article>`);
     const m = html.match(re);
     if (!m) { console.warn(`목록 카드 없음: ${s}`); continue; }
     // 예전 초록색 분야 태그(.fields)와 이전 키워드 줄을 지우고 새 키워드를 카드 끝에 넣음
-    const card = m[0].replace(/<div class="(?:fields|paper-topics)[^"]*"[^>]*>[\s\S]*?<\/div>\n?/g, '').replace(/\n?<\/article>$/, `\n${cardHtml(r)}\n</article>`);
+    const card = m[0].replace(/<span class="paper-count intl"[^>]*>[^<]*<\/span>/g, '').replace(/(<span class="paper-count">[^<]*<\/span>)/, `$1${intlHtml(r.international)}`).replace(/<div class="(?:fields|paper-topics)[^"]*"[^>]*>[\s\S]*?<\/div>\n?/g, '').replace(/\n?<\/article>$/, `\n${cardHtml(r)}\n</article>`);
     html = html.replace(m[0], card);
     for (const p of r.papers.filter(p => !p.categories.length)) console.log(`  기타(${s}): ${p.title}`);
   }

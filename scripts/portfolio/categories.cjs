@@ -39,4 +39,10 @@ const cardHtml = r => `<div class="fields paper-topics" aria-label="논문 키�
   (r.other ? `<span class="tag other">기타 <b>${r.other}</b></span>` : '') +
   `<span class="topics-total" title="한 논문이 여러 키워드에 겹쳐 셀 수 있습니다">전체 ${r.total}편 · 겹쳐 셈</span></div>`;
 
-module.exports = {loadRules, classify, cardHtml, normTitle};
+// 카드의 국제학술지 논문 수: 화면 목록에서 '해외 학술논문' 배지가 붙은 논문 수.
+// 기록 페이지가 해외 목록(*-international-publications.js·openalex-snapshot.js)을 싣지 않으면 조사하지 않은 것이므로 N.A.
+const intlHtml = n => n === 'N.A.'
+  ? `<span class="paper-count intl" title="국제학술지 논문은 조사하지 않았습니다">국제학술지 N.A.</span>`
+  : `<span class="paper-count intl">국제학술지 논문 ${n}건 확인</span>`;
+
+module.exports = {loadRules, classify, cardHtml, intlHtml, normTitle};

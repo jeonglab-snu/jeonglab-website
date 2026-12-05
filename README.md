@@ -138,3 +138,13 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
   - `sjr`, `sjr_quartile`: SCImago. 현재 SCImago가 자동 내려받기를 막아(403) 비어 있습니다. 받아지면 자동으로 채웁니다.
   - `jif`, `jif_year`, `note`: 직접 적는 칸(예: 도서관에서 확인한 공식 JCR IF). 스크립트가 바꾸지 않습니다.
 - 같은 작업에서 `scripts/suggest-selected.mjs`가 대표 논문 규칙으로 10편을 다시 계산해 `scripts/review/selected-suggestion.md`에 적습니다. 현재 대표 논문과 다르면 검토 이슈를 열고, 사이트는 바꾸지 않습니다.
+
+## 연구자 포트폴리오 (숨김 페이지, 2026-12-05)
+
+- 정대홍 교수가 조사한 다른 연구자 13명의 학술 실적 페이지입니다. `public/r/` 아래 폴더 하나에 정적 파일 그대로 들어 있고, 메뉴·사이트맵에 없으며 모든 HTML에 `noindex,nofollow`가 있어 검색엔진에 나오지 않습니다. 주소는 정대홍 교수만 압니다.
+- 주의: 공개 저장소 + GitHub Pages라서 **주소를 아는 사람은 누구나 볼 수 있고 저장소에서도 파일이 보입니다.** 비밀 자료는 넣지 않습니다.
+- 정대홍 교수 본인은 넣지 않습니다(본인 실적은 홈페이지 논문 페이지에 있음).
+- 원본은 이제 이 폴더입니다(처음 자료는 Claude 아티팩트 "연구자 학술 포트폴리오"에서 가져옴). 매월 1일 점검 때 함께 갱신합니다:
+  - 연구자별 `*-kci-publications.js`(KCI 국내 논문·피인용), `*-international-publications.js`(해외 논문), `openalex-snapshot.js`(OpenAlex 저자 ID별 논문 목록), `data/researchers.json`(소속·이메일·분야·asOf)를 새 자료로 고칩니다.
+  - 새 논문을 넣을 때 동명이인이 의심되면 넣지 말고 정대홍 교수에게 묻습니다. 이 폴더는 `npm run check` 대상이 아닙니다.
+  - 바꾼 연구자 카드의 "자료 확인·반영일"과 `index.html` 상단 "최신 자료 반영" 날짜를 고칩니다.

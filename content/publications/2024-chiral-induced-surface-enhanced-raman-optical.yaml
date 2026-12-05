@@ -8,7 +8,6 @@ area: raman
 lab_authors: ["dae-hong-jeong", "sung-gun-lee", "seongjun-kwak", "won-ki-son", "seonung-kim"]
 source: google-sites
 topics: ["seroa"]
-selected: true
 citations: 15
 citations_source: openalex
 citations_checked: "2026-12-03"

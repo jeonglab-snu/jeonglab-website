@@ -3,8 +3,8 @@ title_ko: "라만·플라즈모닉 분광 공동연구"
 title_en: "Raman and plasmonic spectroscopy collaborations"
 area: raman
 order: 17
-summary_ko: "탄소 나노소재, 이차전지, 포르피린, 나노-바이오, 광섬유 플라즈모닉 센서 등 다른 연구실과의 공동연구에서 라만·플라즈모닉 분광으로 소재의 구조와 변화를 분석해 왔습니다."
-summary_en: "In collaborations on carbon nanomaterials, batteries, porphyrins, nano-bio systems and fibre-optic plasmonic sensors, we analyse materials with Raman and plasmonic spectroscopy."
+summary_ko: "탄소 나노소재, 이차전지, 포르피린, 나노-바이오, 광섬유 플라즈모닉·FO-SERS 센서 등 다른 연구실과의 공동연구에서 라만·플라즈모닉 분광으로 소재의 구조와 변화를 분석해 왔습니다."
+summary_en: "In collaborations on carbon nanomaterials, batteries, porphyrins, nano-bio systems and fibre-optic plasmonic and SERS sensors, we analyse materials with Raman and plasmonic spectroscopy."
 image: "/images/research/raman-collab.svg"
 ---
 라만 분광은 시료를 파괴하지 않고 분자와 결정의 진동을 읽어, 소재의 구조, 결함, 도핑, 계면 변화를 빠르게 보여 줍니다. 금속 나노입자의 플라즈몬 공명은 주변의 아주 작은 변화를 빛의 색과 세기로 바꿔 줍니다. 우리 연구실은 이 두 도구로 여러 분야 연구실의 공동연구에 참여해 왔습니다. 우리가 주저자가 아닌 연구도 많지만, 어떤 연구에 라만·플라즈모닉 분광이 쓰일 수 있고 우리가 어떤 도움을 드릴 수 있는지 보여 주는 사례로 모았습니다.
@@ -25,6 +25,8 @@ image: "/images/research/raman-collab.svg"
 
 나노소재의 생물학적 영향은 크기, 표면 상태, 결함, 분산 상태에 따라 달라집니다. 은 나노입자의 항균 효과, 다중벽 탄소나노튜브의 폐·세포 독성, 금 나노입자-그래핀 산화물 시트를 이용한 줄기세포 연구, 자외선과 항생제의 복합 독성 연구에서 소재의 상태를 분광학적으로 확인하였습니다.
 
-### 광섬유 플라즈모닉 센서
+### 광섬유 플라즈모닉·FO-SERS 센서
 
-금 나노입자의 국소 표면 플라즈몬 공명(LSPR)은 주변 굴절률에 따라 달라져, 생체분자 결합을 표지 없이 실시간으로 측정할 수 있게 해 줍니다. MEMS·광학 연구실과 함께 광섬유 표면에 금 나노입자를 고정한 LSPR 센서, 미세유체 채널과 결합한 센서, 나노패턴 금 입자 칩을 개발하고 입자 크기와 밀도, 고정 안정성, 측정 프로토콜을 최적화하였습니다. 이 플랫폼은 'FO-SERS 광학계 디자인' 연구로 이어졌습니다.
+광섬유 끝단에 금 나노입자를 붙이면, 나노입자의 국소 표면 플라즈몬 공명(LSPR)이 주변 굴절률에 따라 달라지는 것을 이용해 생체분자 결합을 표지 없이 실시간으로 측정할 수 있습니다. MEMS·광학 연구실과 함께 광섬유 끝단 LSPR 센서, 미세유체 채널과 결합한 센서, 나노패턴 금 입자 칩을 개발하고 입자 크기와 밀도, 고정 안정성, 측정 프로토콜을 최적화하였습니다.
+
+같은 광섬유 끝단에서 표면 증강 라만 산란(FO-SERS)을 측정하면 넓은 범위를 원격으로 분석할 수 있고, LSPR과 SERS를 함께 측정할 수도 있습니다. 다만 광섬유 자체의 강한 라만 신호와 약한 SERS 수집 효율이 한계였습니다. 우리는 광섬유 끝면을 개질하여 광섬유 자체 신호는 낮추고 SERS 수집 효율은 높여 신호 대 잡음비를 개선하였고, 이를 통해 췌장암 바이오마커를 정량적으로 분석하였습니다.

@@ -43,7 +43,7 @@ jobs:
       - name: 시험 실행 결과 (저장하지 않음)
         if: inputs.dry_run
         run: |
-          git diff --stat
+          git diff --shortstat
           cat scripts/review/portfolio/openalex-log.txt
           cat scripts/review/portfolio/new-candidates.yaml
       - name: 변경 내용 저장

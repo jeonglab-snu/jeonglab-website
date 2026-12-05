@@ -174,7 +174,9 @@ data["asOf"] = DATE
 data["updateStatus"] = inp.get("statusText") or (
     f"{DATE} 월간 갱신: {len(recs)}명 KCI 국내 논문 피인용을 KCI 개별 서지 페이지에서 재확인, "
     "KCI 저자명 검색으로 신규 논문 보완, OpenAlex 피인용·ORCID 기록 대조 · KCI API 미사용")
-(DIST / "data/researchers.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+_old = (DIST / "data/researchers.json").read_text(encoding="utf-8")
+_indent = len(re.match(r" *", _old.split("\n")[1]).group(0)) or 1  # 기존 파일 들여쓰기를 따름 (지금은 1칸)
+(DIST / "data/researchers.json").write_text(json.dumps(data, ensure_ascii=False, indent=_indent) + ("\n" if _old.endswith("\n") else ""), encoding="utf-8")
 
 # display sync
 RESERVED = "월간 갱신 작업은 매월 1일 오전 9시(한국 시간)에 예약되어 있습니다."

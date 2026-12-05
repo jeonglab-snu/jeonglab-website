@@ -20,8 +20,12 @@ export const today = () => new Date().toISOString().slice(0, 10);
 export function loadData(dir) {
   return JSON.parse(fs.readFileSync(path.join(dir, 'data/researchers.json'), 'utf8'));
 }
+// 기존 파일의 들여쓰기·끝 줄바꿈을 그대로 따릅니다(지금은 1칸).
 export function saveData(dir, data) {
-  fs.writeFileSync(path.join(dir, 'data/researchers.json'), JSON.stringify(data, null, 2) + '\n');
+  const f = path.join(dir, 'data/researchers.json');
+  const old = fs.readFileSync(f, 'utf8');
+  const indent = (old.split('\n')[1]?.match(/^ +/) ?? [' '])[0].length;
+  fs.writeFileSync(f, JSON.stringify(data, null, indent) + (old.endsWith('\n') ? '\n' : ''));
 }
 
 // window.NAME = [ ... ]; 블록. 기존 Python 반영 스크립트와 같은 형식(들여쓰기 2칸)으로 다시 씁니다.

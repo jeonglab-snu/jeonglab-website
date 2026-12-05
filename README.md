@@ -127,5 +127,14 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
   3. 과학교육 연구(`area: education`) 피인용 상위 2편
   4. 과학 연구 중 최근 2편
   5. 과학교육 연구 중 최근 1편
-- 학술지 지표: 공식 JCR Impact Factor는 유료 데이터라 아직 모으지 않았습니다. 대신 OpenAlex의 학술지 2년 평균 피인용(`2yr_mean_citedness`)을 근사치로 씁니다. 사이트에는 표시하지 않습니다.
+- 학술지 지표: `content/site/journals.yaml`의 `if_estimate`(OpenAlex 2년 평균 피인용, 공식 JCR IF의 근사치)를 씁니다. 사이트에는 표시하지 않습니다.
 - 표시 순서: 최근 연도가 위로 옵니다.
+
+## 학술지 지표 표 (내부용, 2026-12-05)
+
+- `content/site/journals.yaml`: 논문 목록의 학술지마다 한 줄. 사이트에는 표시하지 않습니다.
+- 매월 `Monthly paper update`가 `scripts/update-journals.mjs`로 최신 값을 채웁니다.
+  - `if_estimate`: OpenAlex 2년 평균 피인용(공식 JCR IF의 근사치). 값이 없으면 null(N.A.), 주로 국내 학술지입니다.
+  - `sjr`, `sjr_quartile`: SCImago. 현재 SCImago가 자동 내려받기를 막아(403) 비어 있습니다. 받아지면 자동으로 채웁니다.
+  - `jif`, `jif_year`, `note`: 직접 적는 칸(예: 도서관에서 확인한 공식 JCR IF). 스크립트가 바꾸지 않습니다.
+- 같은 작업에서 `scripts/suggest-selected.mjs`가 대표 논문 규칙으로 10편을 다시 계산해 `scripts/review/selected-suggestion.md`에 적습니다. 현재 대표 논문과 다르면 검토 이슈를 열고, 사이트는 바꾸지 않습니다.

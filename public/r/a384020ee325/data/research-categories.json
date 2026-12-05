@@ -3043,7 +3043,7 @@
     ]
    }
   ],
-  "international": "N.A."
+  "international": 0
  },
  "lee-gyeong-geon": {
   "total": 42,
@@ -3686,7 +3686,7 @@
     ]
    }
   ],
-  "international": "N.A."
+  "international": 0
  },
  "shim-sooyean": {
   "total": 26,

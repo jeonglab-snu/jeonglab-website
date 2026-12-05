@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-02",
- "updateStatus": "2026-12-02 12월 갱신: 14명 KCI 국내 논문 피인용을 KCI 개별 서지 페이지에서 재확인, KCI 저자명 검색(2025~2026)으로 신규 논문 보완, OpenAlex 피인용·ORCID 기록 대조 · KCI API 미사용 · 하민수·심수연 추가(2026-12-02)",
+ "asOf": "2026-12-05",
+ "updateStatus": "2026-12-02 12월 갱신: 14명 KCI 국내 논문 피인용을 KCI 개별 서지 페이지에서 재확인, KCI 저자명 검색(2025~2026)으로 신규 논문 보완, OpenAlex 피인용·ORCID 기록 대조 · KCI API 미사용 · 하민수·심수연 추가(2026-12-02) · 김민환·박지훈 국제 학술지 검색(2026-12-05, 확인된 논문 없음)",
  "researchers": [
   {
    "slug": "ha-minsu",
@@ -6365,7 +6365,7 @@
     }
    ],
    "kciSupplementCount": 29,
-   "lastUpdatedAt": "2026-12-02",
+   "lastUpdatedAt": "2026-12-05",
    "dissertations": [],
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=%EB%B0%95%EC%A7%80%ED%9B%88",
@@ -6382,7 +6382,7 @@
     "source": "기관 프로필·KCI·학술지/출판사 서지",
     "url": "https://www.yes24.com/product/author/526028",
     "asOf": "2026-11-23",
-    "note": "KCI 웹에서 저자명·분야 키워드 검색과 개별 논문을 대조했습니다. KCI 저자 식별번호가 나뉜 기록도 소속·공동저자·연구 주제로 확인했습니다. 피인용 수는 2026-11-23에 KCI에서 확인한 값이며 검색 결과를 전수 목록으로 보장하지 않습니다."
+    "note": "KCI 웹에서 저자명·분야 키워드 검색과 개별 논문을 대조했습니다. KCI 저자 식별번호가 나뉜 기록도 소속·공동저자·연구 주제로 확인했습니다. 피인용 수는 2026-11-23에 KCI에서 확인한 값이며 검색 결과를 전수 목록으로 보장하지 않습니다. 국제 학술지 논문은 2026-12-05 OpenAlex·Crossref에서 저자명(JiHun Park 등)과 공동저자(남정희)로 찾았으나, KCI 등재 국내 학술지를 빼면 이 연구자의 논문을 확인하지 못했습니다(확인된 0건, 색인 범위 밖 논문이 있을 수 있음)."
    }
   },
   {
@@ -7995,7 +7995,7 @@
     }
    ],
    "kciSupplementCount": 22,
-   "lastUpdatedAt": "2026-12-02",
+   "lastUpdatedAt": "2026-12-05",
    "dissertations": [],
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=%EA%B9%80%EB%AF%BC%ED%99%98",
@@ -8012,7 +8012,7 @@
     "source": "기관 프로필·KCI·학술지/출판사 서지",
     "url": "https://education.jnu.ac.kr/education/15271/subview.do",
     "asOf": "2026-11-23",
-    "note": "KCI 웹에서 저자 김민환·키워드 과학교육 검색 결과 22건을 대조했습니다. KCI 저자 식별번호 CRT002371131에 해당하는 21건을 확인했고 동명이인 1건은 제외했습니다. 이 검색어에 잡히지 않은 기존 2018년 논문 1건도 개별 서지에서 확인했습니다. 피인용 횟수는 2026-11-23 KCI 화면에 표시된 값이며 이후 달라질 수 있습니다. 검색 조건이 제한되어 전수 목록은 아닙니다."
+    "note": "KCI 웹에서 저자 김민환·키워드 과학교육 검색 결과 22건을 대조했습니다. KCI 저자 식별번호 CRT002371131에 해당하는 21건을 확인했고 동명이인 1건은 제외했습니다. 이 검색어에 잡히지 않은 기존 2018년 논문 1건도 개별 서지에서 확인했습니다. 피인용 횟수는 2026-11-23 KCI 화면에 표시된 값이며 이후 달라질 수 있습니다. 검색 조건이 제한되어 전수 목록은 아닙니다. 국제 학술지 논문은 2026-12-05 OpenAlex·Crossref에서 저자명(Minhwan Kim 등)과 공동저자(노태희)로 찾았으나, KCI 등재 국내 학술지를 빼면 이 연구자의 논문을 확인하지 못했습니다(확인된 0건, 색인 범위 밖 논문이 있을 수 있음)."
    }
   },
   {

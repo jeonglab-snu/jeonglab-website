@@ -1,0 +1,211 @@
+window.KCI_PUBLICATIONS = [
+  {
+    "title": "학문으로서 과학교육학의 정체성 재음미 -예비 과학 교사 교육을 고려한 비판적 고찰-",
+    "authors": "오필석, 이경건, 하희수",
+    "year": 2026,
+    "venue": "한국과학교육학회지, 46(3), 473–486",
+    "doi": "",
+    "citations": 0,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003354533",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-02"
+  },
+  {
+    "title": "헤스 법칙 관련 실험 상황 해석 과정에서 나타나는 예비 화학 교사의 개념 자원 활성화 분석 -자원기반관점을 중심으로-",
+    "authors": "이가은, 정대홍, 손미현, 이경건",
+    "year": 2026,
+    "venue": "한국과학교육학회지, 46(4), 577–594",
+    "doi": "",
+    "citations": 0,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375274",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-02"
+  },
+  {
+    "title": "우리나라 국가 교육과정 문서상 교과 내용 체계표의 변천과 쟁점 -과학과 사례를 중심으로-",
+    "authors": "이경건",
+    "year": 2024,
+    "venue": "한국과학교육학회지, 44(1), 87–103",
+    "doi": "10.14697/jkase.2024.44.1.87",
+    "citations": 8,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003058582",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-02"
+  },
+  {
+    "title": "「현장과학교육」 학술지 연구논문 및 교육자료의 동향 분석",
+    "authors": "장원형, 이경건, 최민지, 안태수, 문선영, 홍훈기",
+    "year": 2023,
+    "venue": "현장과학교육, 17(1), 68–87",
+    "doi": "10.15737/ssj.17.1.202302.68",
+    "citations": 1,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938609",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-02"
+  },
+  {
+    "title": "폴라니의 인격적 지식 관점에서 바라본 과학적 실행 기반의 과학 교육의 당위성",
+    "authors": "이경건, 오필석",
+    "year": 2023,
+    "venue": "한국과학교육학회지, 43(5), 459–467",
+    "doi": "",
+    "citations": 2,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003012716",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-02"
+  },
+  {
+    "title": "21세기 과학 교육과정 개혁 논리로서의 과학적 소양 및 핵심 역량 담론 비교 연구",
+    "authors": "이경건, 홍훈기",
+    "year": 2022,
+    "venue": "한국과학교육학회지, 42(1), 1–18",
+    "doi": "",
+    "citations": 12,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002820780",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-02"
+  },
+  {
+    "title": "과학 학습 동기가 높은 학생이 과학 학업 성취도가 높아지는가, 또는 그 역인가? -양자가 지닌 교차지연 효과 및 이공계 진로 동기에 미치는 효과-",
+    "authors": "이경건, 문선영, 한문정, 홍훈기",
+    "year": 2022,
+    "venue": "한국과학교육학회지, 42(3), 371–381",
+    "doi": "",
+    "citations": 2,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002862167",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-02"
+  },
+  {
+    "title": "우리나라 예비 과학교사 교육 연구의 동향",
+    "authors": "이경건, 안태수, 문선영, 홍훈기",
+    "year": 2022,
+    "venue": "한국과학교육학회지, 42(1), 127–147",
+    "doi": "",
+    "citations": 10,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002820788",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-02"
+  },
+  {
+    "title": "COVID-19으로 인해 촉발된 원격 실험 수업에 대한 과학교육 전문가들의 인식",
+    "authors": "이경건, 홍훈기",
+    "year": 2021,
+    "venue": "한국과학교육학회지, 41(5), 391–400",
+    "doi": "",
+    "citations": 8,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002784167",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-02"
+  },
+  {
+    "title": "과학과 교육과정 지역화 정책에 대한 전문가 인식 탐색 -교육과정 편성⋅운영 지침 및 성취기준 개정을 중심으로-",
+    "authors": "천주영, 이경건, 홍훈기",
+    "year": 2021,
+    "venue": "한국과학교육학회지, 41(6), 483–499",
+    "doi": "",
+    "citations": 8,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002808970",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-02"
+  },
+  {
+    "title": "2015 개정 교육과정의 「과학탐구실험」이 고등학생의 과학 및 일반 핵심역량에 미치는 효과: 교수학습 방법을 중심으로",
+    "authors": "이경건, 김유정, 장원형 외 2명",
+    "year": 2020,
+    "venue": "교육과정평가연구, 23(3), 23–50",
+    "doi": "",
+    "citations": 14,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002618716",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-02"
+  },
+  {
+    "title": "인공지능 기반 자동평가의 현재와 미래: 서술형 문항에 관한 문헌 고찰과 그 너머",
+    "authors": "이경건, 하민수",
+    "year": 2020,
+    "venue": "교육공학연구, 36(2), 353–382",
+    "doi": "10.17232/KSET.36.2.353",
+    "citations": 33,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002597181",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-02"
+  },
+  {
+    "title": "Three dimensional visualization of hydrogen atomic orbitals using excel for school science education",
+    "authors": "G.-G. Lee, J. Park, S.-K. Lee, H.-G. Hong, H.S. Shim, M.-K. Shin",
+    "year": 2019,
+    "venue": "Journal of the Korean Chemical Society, 63(3), 220–226",
+    "doi": "10.5012/jkcs.2019.63.3.220",
+    "citations": 0,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002471401",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-02"
+  },
+  {
+    "title": "과학교과 역량의 다면적 이해와 쟁점의 탐색: 일반 핵심역량과의 관계를 고려하여",
+    "authors": "이경건, 신명경, 박정우, 이선경, 홍훈기, 심한수",
+    "year": 2019,
+    "venue": "과학교육연구지, 43(1), 94–118",
+    "doi": "10.21796/jse.2019.43.1.94",
+    "citations": 13,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002464449",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-02"
+  },
+  {
+    "title": "교사의 과정 중심 평가 역량(T-PEC) 진단도구 개발 및 타당화",
+    "authors": "김유정, 이경건, 장원형, 홍훈기",
+    "year": 2019,
+    "venue": "한국교원교육연구, 36(3), 99–121",
+    "doi": "10.24211/tjkte.2019.36.3.99",
+    "citations": 19,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002505128",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-02"
+  },
+  {
+    "title": "교사의 과정 중심 평가 역량에 관한 사례 연구 -중⋅고등학교 과학 교사 사례를 중심으로-",
+    "authors": "김유정, 이경건, 홍훈기",
+    "year": 2019,
+    "venue": "한국과학교육학회지, 39(6), 695–706",
+    "doi": "",
+    "citations": 11,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002552480",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-02"
+  },
+  {
+    "title": "전국과학전람회 출품작 분석을 통한 과학과 교육과정과 학생 과학탐구활동 간의 연계성 고찰",
+    "authors": "장원형, 이경건, 민소원, 홍훈기",
+    "year": 2019,
+    "venue": "현장과학교육, 13(2), 103–112",
+    "doi": "10.15737/ssj.13.2.201905.103",
+    "citations": 2,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002472659",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-02"
+  },
+  {
+    "title": "머신 러닝을 활용한 과학 논변 구성 요소 코딩 자동화 가능성 탐색 연구",
+    "authors": "이경건, 하희수, 홍훈기, 김희백",
+    "year": 2018,
+    "venue": "한국과학교육학회지, 38(2), 219–234",
+    "doi": "10.14697/jkase.2018.38.2.219",
+    "citations": 23,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002346352",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-02"
+  },
+  {
+    "title": "2015 개정 교육과정에서 도입한 ‘핵심 개념’의 의미 변화 과정 분석",
+    "authors": "이경건, 홍훈기",
+    "year": 2017,
+    "venue": "교육과정평가연구, 20(2), 1–30",
+    "doi": "10.22799/jce.2017.20.2.001",
+    "citations": 61,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002226754",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-02"
+  }
+];

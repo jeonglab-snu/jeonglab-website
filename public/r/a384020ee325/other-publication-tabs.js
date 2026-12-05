@@ -1,0 +1,126 @@
+(() => {
+  const section = document.querySelector('.publication-section[data-lead-profile]');
+  if (!section) return;
+
+  const slug = section.dataset.leadProfile;
+  const aliases = {
+    'shim-sooyean': ['심수연', 'Soo-Yean Shim', 'Sooyean Shim', 'Soo Yean Shim'],
+    'ha-minsu': ['하민수', 'Minsu Ha', 'Min Su Ha', 'Ha Minsu'],
+    'kang-hunsik': ['강훈식', 'Hunsik Kang', 'Hun Sik Kang'],
+    'song-nayoon': ['송나윤', 'Nayoon Song', 'Na Yoon Song'],
+    'yoon-jihyun': ['윤지현', 'Jihyun Yoon', 'Ji Hyun Yoon'],
+    'baek-jongho': ['백종호', 'Jongho Baek'],
+    'hyesun-you': ['유혜선', 'Hyesun You', 'Hye Sun You'],
+    'kim-hyunjung': ['김현정', 'Hyunjung Kim', 'Hyun Jung Kim'],
+    'kim-minhwan': ['김민환', 'Minhwan Kim', 'Min Hwan Kim'],
+    'lee-gyeong-geon': ['이경건', 'Gyeonggeon Lee', 'Gyeong-Geon Lee', 'Gyeong Geon Lee'],
+    'park-chulkyu': ['박철규', 'Chulkyu Park', 'Chul Kyu Park'],
+    'park-jihun': ['박지훈', 'Jihun Park', 'Ji Hun Park'],
+    'son-mi-hyun': ['손미현', 'Mihyun Son', 'Mi Hyun Son']
+  };
+  const normalizeName = value => String(value || '').toLocaleLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+  const ownNames = new Set((aliases[slug] || []).map(normalizeName));
+  const doiKey = value => String(value || '').replace(/^https?:\/\/(?:dx\.)?doi\.org\//i, '').trim().toLowerCase();
+  const titleKey = (title, year) => `${String(title || '').toLocaleLowerCase().replace(/[\s\p{P}]/gu, '')}|${year}`;
+  const recent = section.querySelector('#recent-papers');
+  const older = section.querySelector('#older-papers');
+  const allOutput = section.querySelector('[data-all-papers]');
+  const leadOutput = section.querySelector('[data-lead-papers]');
+  const tabs = [...section.querySelectorAll('.publication-tabs [role="tab"]')];
+  const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+  const indexedWorks = new Map();
+
+  const worksForCard = card => {
+    const doi = doiKey(card.querySelector('.doi-link')?.href);
+    const title = titleKey(card.querySelector('h3')?.textContent, card.querySelector('.paper-year')?.textContent);
+    return {doi, title, work: indexedWorks.get(doi) || indexedWorks.get(title)};
+  };
+  const addEvidence = (entry, role, label, url) => {
+    if (!/^https:\/\//.test(url || '')) return;
+    entry.roles.add(role);
+    entry.sources.set(url, label);
+  };
+  const rolesForCard = card => {
+    const entry = {roles: new Set(), sources: new Map()};
+    const {doi, title, work} = worksForCard(card);
+    const kci = (window.KCI_PUBLICATIONS || []).find(record =>
+      (doi && doiKey(record.doi) === doi) || titleKey(record.title, record.year) === title);
+    const firstName = String(card.querySelector('.paper-authors')?.textContent || '').split(/[,，、;]/)[0].replace(/\s+(?:et al\.|외)\s*$/i, '').trim();
+    const firstSource = kci?.url || (doi ? card.querySelector('.doi-link')?.href : '')
+      || (work?.id ? work.id.replace('https://openalex.org/', 'https://api.openalex.org/works/') : '');
+    if (ownNames.has(normalizeName(firstName))) addEvidence(entry, '제1저자', kci ? 'KCI' : '서지', firstSource);
+
+    const checked = window.PUBLICATION_CORRESPONDING_EVIDENCE?.[slug]?.[doi];
+    if (checked) addEvidence(entry, '교신저자', 'OpenAlex', `https://api.openalex.org/works/${checked}`);
+    if (work) {
+      const authorship = (work.authorships || []).find(item => ownNames.has(normalizeName(item.author?.display_name)));
+      const url = String(work.id || '').replace('https://openalex.org/', 'https://api.openalex.org/works/');
+      if (authorship?.is_corresponding === true) addEvidence(entry, '교신저자', 'OpenAlex', url);
+      if (authorship?.author_position === 'first') addEvidence(entry, '제1저자', 'OpenAlex', url);
+    }
+    return entry;
+  };
+  const cloneLeadCard = (card, entry) => {
+    const copy = card.cloneNode(true);
+    const footer = copy.querySelector('.paper-footer');
+    if (!footer) return copy;
+    for (const role of ['제1저자', '교신저자']) {
+      if (!entry.roles.has(role)) continue;
+      const badge = document.createElement('span');
+      badge.className = 'lead-role-badge';
+      badge.textContent = role;
+      footer.append(badge);
+    }
+    for (const [url, label] of entry.sources) {
+      const link = document.createElement('a');
+      link.className = 'role-evidence';
+      link.href = url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = `${label} 저자 정보`;
+      footer.append(link);
+    }
+    return copy;
+  };
+  const refresh = () => {
+    const cards = [...recent.querySelectorAll(':scope > .paper'), ...older.querySelectorAll(':scope > .paper')];
+    allOutput.replaceChildren(...cards.map(card => card.cloneNode(true)));
+    const leads = cards.flatMap(card => {
+      const entry = rolesForCard(card);
+      return entry.roles.size ? [cloneLeadCard(card, entry)] : [];
+    });
+    leadOutput.replaceChildren(...leads);
+    tabs[0].textContent = `최근 3년 (${recent.querySelectorAll(':scope > .paper').length}건)`;
+    tabs[1].textContent = `전체 논문 보기 (${cards.length}건)`;
+    tabs[2].textContent = `주저자 논문 보기 (${leads.length}건)`;
+  };
+  const selectTab = index => {
+    tabs.forEach((tab, i) => {
+      const selected = i === index;
+      tab.setAttribute('aria-selected', String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+      panels[i].hidden = !selected;
+    });
+  };
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => selectTab(index));
+    tab.addEventListener('keydown', event => {
+      const next = event.key === 'ArrowRight' ? (index + 1) % tabs.length
+        : event.key === 'ArrowLeft' ? (index + tabs.length - 1) % tabs.length
+        : event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 : null;
+      if (next === null) return;
+      event.preventDefault();
+      selectTab(next);
+      tabs[next].focus();
+    });
+  });
+  document.addEventListener('publications:rendered', event => {
+    indexedWorks.clear();
+    for (const work of event.detail?.sourceWorks || []) {
+      if (work.doi) indexedWorks.set(doiKey(work.doi), work);
+      indexedWorks.set(titleKey(work.display_name || work.title, work.publication_year), work);
+    }
+    refresh();
+  });
+  refresh();
+})();

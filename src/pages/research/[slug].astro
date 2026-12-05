@@ -16,11 +16,12 @@ const pubs = (await getCollection('publications', (p) => p.data.topics.some((t) 
   .sort((a, b) => b.data.year - a.data.year);
 // 공동연구 페이지: 논문의 collab 값에 따라 분야별로 나눠 보여 줍니다.
 const collabLabel = {
-  carbon: { ko: '탄소 나노소재·2D 소재', en: 'Carbon nanomaterials and 2D materials' },
+  // 최근 활동순 (Daehong, 2026-12-05): 마지막 논문 연도가 최근인 소주제가 위. 본문 순서와 맞출 것.
   energy: { ko: '이차전지·에너지 소재', en: 'Battery and energy materials' },
-  porphyrin: { ko: '포르피린 배열의 공명 라만·광물리', en: 'Resonance Raman and photophysics of porphyrin arrays' },
-  nanobio: { ko: '나노소재의 생물 영향', en: 'Biological effects of nanomaterials' },
   plasmonic: { ko: '광섬유 플라즈모닉·FO-SERS 센서', en: 'Fibre-optic plasmonic and SERS sensors' },
+  carbon: { ko: '탄소 나노소재·2D 소재', en: 'Carbon nanomaterials and 2D materials' },
+  nanobio: { ko: '나노소재의 생물 영향', en: 'Biological effects of nanomaterials' },
+  porphyrin: { ko: '포르피린 배열의 공명 라만·광물리', en: 'Resonance Raman and photophysics of porphyrin arrays' },
 } as const;
 const collabGroups = r.id === 'raman-collab'
   ? (Object.keys(collabLabel) as (keyof typeof collabLabel)[])

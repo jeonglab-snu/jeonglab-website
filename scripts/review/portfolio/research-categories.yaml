@@ -107,10 +107,8 @@ shim-sooyean:
       keywords: [모형, 모델링, 불확실성, uncertainty, 데이터]
 son-mi-hyun:
   categories:
-    - label: 데이터 기반 탐구·지식정보처리역량
-      keywords: [데이터, data, 지식정보, 탐구, inquiry]
-    - label: AI·디지털 리터러시
-      keywords: [인공지능, /\bai\b/, digital, 디지털, 리터러시, 온톨로지]
+    - label: 데이터·AI 기반 탐구와 디지털 역량
+      keywords: [데이터, data, 지식정보, 탐구, inquiry, 인공지능, /\bai\b/, digital, 디지털, 리터러시, 온톨로지]
     - label: STEAM·융합교육
       keywords: [steam, 융합, 시스템 사고]
     - label: 화학 실험·개념 설명

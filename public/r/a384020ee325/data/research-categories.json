@@ -3883,12 +3883,8 @@
   "total": 36,
   "categories": [
    {
-    "label": "데이터 기반 탐구·지식정보처리역량",
-    "count": 12
-   },
-   {
-    "label": "AI·디지털 리터러시",
-    "count": 8
+    "label": "데이터·AI 기반 탐구와 디지털 역량",
+    "count": 18
    },
    {
     "label": "STEAM·융합교육",
@@ -3908,7 +3904,7 @@
    {
     "title": "From Cognition to Embodiment to Partnership: A Developmental Framework for Human–AI Educational Relationships",
     "categories": [
-     "AI·디지털 리터러시"
+     "데이터·AI 기반 탐구와 디지털 역량"
     ]
    },
    {
@@ -3924,7 +3920,7 @@
    {
     "title": "AI 시대 중학교 과학영재에게 요구되는 핵심역량 탐색",
     "categories": [
-     "AI·디지털 리터러시"
+     "데이터·AI 기반 탐구와 디지털 역량"
     ]
    },
    {
@@ -3936,19 +3932,19 @@
    {
     "title": "과학 교과 온톨로지 개발과정에서 내용 전문가들이 겪는 어려움과 해결방안",
     "categories": [
-     "AI·디지털 리터러시"
+     "데이터·AI 기반 탐구와 디지털 역량"
     ]
    },
    {
     "title": "인공지능 활용 리버스 엔지니어링 수업 지원 웹 애플리케이션 개발",
     "categories": [
-     "AI·디지털 리터러시"
+     "데이터·AI 기반 탐구와 디지털 역량"
     ]
    },
    {
     "title": "Development of a digital literacy measurement tool for middle and high school students in the context of scientific practice",
     "categories": [
-     "AI·디지털 리터러시"
+     "데이터·AI 기반 탐구와 디지털 역량"
     ]
    },
    {
@@ -3964,8 +3960,7 @@
    {
     "title": "서지분석을 이용한 AI 리터러시, 디지털 리터러시, 데이터 리터러시, 지식정보처리역량의 연구 동향 및 관계 분석",
     "categories": [
-     "데이터 기반 탐구·지식정보처리역량",
-     "AI·디지털 리터러시"
+     "데이터·AI 기반 탐구와 디지털 역량"
     ]
    },
    {
@@ -3977,13 +3972,13 @@
    {
     "title": "환경과학 행위주체성 함양을 위한 데이터 기반 탐구프로그램 개발",
     "categories": [
-     "데이터 기반 탐구·지식정보처리역량"
+     "데이터·AI 기반 탐구와 디지털 역량"
     ]
    },
    {
     "title": "과학 교사의 인공지능 활용 역량과 디지털 역량에 대한 필요성과 활용 사례 분석",
     "categories": [
-     "AI·디지털 리터러시"
+     "데이터·AI 기반 탐구와 디지털 역량"
     ]
    },
    {
@@ -4001,19 +3996,19 @@
    {
     "title": "실제 데이터 분석 과정이 고등학생의 질문 생성에 미치는 영향",
     "categories": [
-     "데이터 기반 탐구·지식정보처리역량"
+     "데이터·AI 기반 탐구와 디지털 역량"
     ]
    },
    {
     "title": "지식정보처리역량 자가진단을 위한 측정도구 개발 및 타당화",
     "categories": [
-     "데이터 기반 탐구·지식정보처리역량"
+     "데이터·AI 기반 탐구와 디지털 역량"
     ]
    },
    {
     "title": "The Suitability and Characteristics Analysis of Key Science Inquiry Activities in the 2015 National Science Curriculum in Korea",
     "categories": [
-     "데이터 기반 탐구·지식정보처리역량"
+     "데이터·AI 기반 탐구와 디지털 역량"
     ]
    },
    {
@@ -4031,26 +4026,26 @@
    {
     "title": "정량적 반응 속도 측정 탐구 도구 개발 - 과산화 수소 반응을 이용하여",
     "categories": [
-     "데이터 기반 탐구·지식정보처리역량",
+     "데이터·AI 기반 탐구와 디지털 역량",
      "화학 실험·개념 설명"
     ]
    },
    {
     "title": "Development of Data-Driven Science Inquiry Model and Strategy for Cultivating Knowledge-Information-Processing Competency",
     "categories": [
-     "데이터 기반 탐구·지식정보처리역량"
+     "데이터·AI 기반 탐구와 디지털 역량"
     ]
    },
    {
     "title": "지식정보처리역량 함양을 위한 데이터 기반 과학탐구 모형 개발",
     "categories": [
-     "데이터 기반 탐구·지식정보처리역량"
+     "데이터·AI 기반 탐구와 디지털 역량"
     ]
    },
    {
     "title": "지식정보화 사회에서의 과학탐구 교육 방향성 탐색",
     "categories": [
-     "데이터 기반 탐구·지식정보처리역량"
+     "데이터·AI 기반 탐구와 디지털 역량"
     ]
    },
    {
@@ -4080,8 +4075,7 @@
    {
     "title": "어포던스 관점에서 살펴본 디지털 탐구도구의 역할과 특징: 과학탐구 활동 사례를 중심으로",
     "categories": [
-     "데이터 기반 탐구·지식정보처리역량",
-     "AI·디지털 리터러시"
+     "데이터·AI 기반 탐구와 디지털 역량"
     ]
    },
    {
@@ -4093,13 +4087,13 @@
    {
     "title": "지식정보처리역량 관점에서 중학생들의 과학탐구활동 어려움 분석",
     "categories": [
-     "데이터 기반 탐구·지식정보처리역량"
+     "데이터·AI 기반 탐구와 디지털 역량"
     ]
    },
    {
     "title": "지식정보처리역량에 대한 과학교사의 인식 조사",
     "categories": [
-     "데이터 기반 탐구·지식정보처리역량"
+     "데이터·AI 기반 탐구와 디지털 역량"
     ]
    },
    {

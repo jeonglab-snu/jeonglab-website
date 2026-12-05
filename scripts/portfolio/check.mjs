@@ -7,14 +7,14 @@
 //   3. 피인용: 확인한 수(0 포함)는 숫자 + 출처(citationDatabase) + 근거 주소, 확인 불가는 null 또는 "N.A.". 학위논문은 피인용 없음.
 //   4. 같은 논문이 한 연구자 목록에 두 번 나오면 안 됨: DOI, 같은 해의 같은 제목, 같은 해의 같은 권(호)·시작 쪽.
 //   5. 목록 파일(*-kci-publications.js)과 data/researchers.json 의 KCI 목록·피인용이 같아야 함.
-//   6. 목록 카드: 연구자 수, KCI 건수, 연구자별 확인일(lastUpdatedAt), 상단 '최신 자료 반영'(asOf)이 데이터와 같아야 함.
+//   6. 목록 카드: 연구자 수, 총 연구논문 수(7번), 연구자별 확인일(lastUpdatedAt), 상단 '최신 자료 반영'(asOf)이 데이터와 같아야 함.
 //   7. 목록 카드 '논문 키워드': data/research-categories.json 이 분류 규칙(research-categories.yaml)으로 다시 셌을 때와 같고,
 //      카드 표시(키워드·국제학술지 논문 수)가 그 파일과 같으며, KCI·해외 목록 논문이 모두 분류에 들어 있어야 함(빠지면 gen-categories.cjs 를 다시 돌림).
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { portfolioDir, loadData, readBlocks, listFiles, norm, dupKeys } from './lib.mjs';
-const { loadRules, classify, cardHtml, intlHtml } = createRequire(import.meta.url)('./categories.cjs');
+const { loadRules, classify, cardHtml, intlHtml, totalHtml } = createRequire(import.meta.url)('./categories.cjs');
 
 const dir = portfolioDir();
 const errors = [];
@@ -70,8 +70,7 @@ for (const r of recs) {
   const card = cards.find((c) => c.includes(`data-person="${r.name} `) || c.includes(`researchers/${s}/`));
   if (!card) errors.push(`index.html: ${r.name}(${s}) 카드가 없습니다.`);
   else {
-    const kciN = card.match(/KCI 논문 (\d+)건/);
-    if (kciN && Number(kciN[1]) !== (r.kciPublications ?? []).length) errors.push(`index.html: ${r.name} 카드의 KCI ${kciN[1]}건이 데이터 ${(r.kciPublications ?? []).length}건과 다릅니다.`);
+    if (/KCI 논문 \d+건/.test(card)) errors.push(`index.html: ${r.name} 카드에 예전 'KCI 논문 N건' 표기가 남아 있습니다. 총 연구논문 수로 바꿉니다.`);
     if (r.lastUpdatedAt && !card.includes(`datetime="${r.lastUpdatedAt}"`)) errors.push(`index.html: ${r.name} 카드의 확인일이 데이터 lastUpdatedAt(${r.lastUpdatedAt})과 다릅니다.`);
   }
   for (const d of r.dissertations ?? []) if ('citationCount' in d || 'citations' in d) errors.push(`${s}: 학위논문 "${d.title.slice(0, 30)}"에 피인용이 있습니다. 학위논문은 피인용을 조사하지 않습니다.`);
@@ -111,6 +110,7 @@ for (const r of recs) {
     if (JSON.stringify(again) !== JSON.stringify(catOnly)) errors.push(`data/research-categories.json: ${s} 분류가 규칙과 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
     if (card && /<div class="(?:fields|paper-topics)"/.test(card)) errors.push(`index.html: ${r.name} 카드에 예전 분야 태그가 남아 있습니다. 논문 키워드로 대체합니다.`);
     if (card && !card.includes(cardHtml(cat))) errors.push(`index.html: ${r.name} 카드의 논문 키워드가 data/research-categories.json 과 다릅니다.`);
+    if (card && !card.includes(totalHtml(cat.total))) errors.push(`index.html: ${r.name} 카드의 총 연구논문 수가 data/research-categories.json(${cat.total})과 다릅니다.`);
     const intlSource = Boolean(lf.intl) || /openalex-snapshot\.js/.test(fs.readFileSync(path.join(dir, 'researchers', s, 'index.html'), 'utf8'));
     if (international === undefined) errors.push(`data/research-categories.json: ${s} 국제학술지 논문 수가 없습니다.`);
     else if ((international === 'N.A.') === intlSource) errors.push(`${s}: 국제학술지 논문 수는 해외 목록을 실은 연구자만 숫자, 아니면 N.A.입니다(지금 ${international}).`);

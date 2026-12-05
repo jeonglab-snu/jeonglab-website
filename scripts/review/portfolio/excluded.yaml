@@ -27,3 +27,15 @@ excluded:
     title: "Analysis of Social Factors Affecting Gender Differences in Science-Related Attitudes"
     reason: "KCI 국문 논문 '과학 관련 태도의 성차와 관련된 사회적 요인 분석'(한국과학교육학회지 27(7), ART001112985)의 영문 기록. OpenAlex 쪽수(583)가 KCI(586)와 달라 자동 중복 판정에서 빠짐"
     decided: "2026-12-05"
+  - researcher: kim-minhwan
+    art: ART002163205
+    reason: "한국지구과학회지 2016 '국내 원자력 홍보관의 전시물 탐색 및 교육 활용 방안 모색' — 과학교육 분야지만 KCI 저자 식별번호(CRT001961067)·소속(조선대 과학교육학과)이 김민환(CRT002371131)과 달라 동명이인으로 보고 제외"
+    decided: "2026-12-05"
+  - researcher: son-mi-hyun
+    openalex: W3154496445
+    reason: "영문 기록 'Development of Data-Driven Science Inquiry Model and Strategy…'은 KCI 국문 논문 '지식정보처리역량 함양을 위한 데이터 기반 과학탐구 모형 개발'(한국과학교육학회지 40(6) 657)과 같은 논문 — 기록 페이지가 같은 해·권·시작 쪽으로 합침"
+    decided: "2026-12-05"
+  - researcher: hyesun-you
+    openalex: W3189331562
+    reason: "국문 기록 '혼합형 STEAM 초등교원연수성과…'(서지 없음)는 영문 기록 W2604605224(교원교육 30(3) 249, DOI 있음)와 같은 논문 — publications.js SAME_WORK_DUPLICATES로 뺌"
+    decided: "2026-12-05"

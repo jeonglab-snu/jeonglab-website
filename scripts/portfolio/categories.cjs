@@ -45,4 +45,7 @@ const intlHtml = n => n === 'N.A.'
   ? `<span class="paper-count intl" title="국제학술지 논문은 조사하지 않았습니다">국제학술지 N.A.</span>`
   : `<span class="paper-count intl">국제학술지 논문 ${n}건 확인</span>`;
 
-module.exports = {loadRules, classify, cardHtml, intlHtml, normTitle};
+// 카드 우상단 총 연구논문 수: 화면 목록(기록 페이지 '전체' 탭, KCI·해외 중복 제거)의 학술연구논문 수.
+const totalHtml = n => `<span class="paper-count total">연구논문 총 ${n}편</span>`;
+
+module.exports = {loadRules, classify, cardHtml, intlHtml, totalHtml, normTitle};

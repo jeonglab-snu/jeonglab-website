@@ -217,7 +217,7 @@ async function collectAll() {
 
 // 목록 카드의 '논문 키워드'와 data/research-categories.json 갱신
 function updateCategories(slugs, data, dir = OUT) {
-  const {loadRules, classify, cardHtml, intlHtml} = require('./categories.cjs');
+  const {loadRules, classify, cardHtml, intlHtml, totalHtml} = require('./categories.cjs');
   const rules = loadRules();
   const out = {};
   let html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
@@ -232,7 +232,8 @@ function updateCategories(slugs, data, dir = OUT) {
     const m = html.match(re);
     if (!m) { console.warn(`목록 카드 없음: ${s}`); continue; }
     // 예전 초록색 분야 태그(.fields)와 이전 키워드 줄을 지우고 새 키워드를 카드 끝에 넣음
-    const card = m[0].replace(/<span class="paper-count intl"[^>]*>[^<]*<\/span>/g, '').replace(/(<span class="paper-count">[^<]*<\/span>)/, `$1${intlHtml(r.international)}`).replace(/<div class="(?:fields|paper-topics)[^"]*"[^>]*>[\s\S]*?<\/div>\n?/g, '').replace(/\n?<\/article>$/, `\n${cardHtml(r)}\n</article>`);
+    // 우상단: 예전 'KCI 논문 N건 확인'·'Google Scholar 공개 목록' 표기를 총 연구논문 수로 바꾸고 그 아래 국제학술지 수
+    const card = m[0].replace(/<span class="paper-count intl"[^>]*>[^<]*<\/span>/g, '').replace(/<span class="paper-count(?: total)?">[^<]*<\/span>/, `${totalHtml(r.total)}${intlHtml(r.international)}`).replace(/<div class="(?:fields|paper-topics)[^"]*"[^>]*>[\s\S]*?<\/div>\n?/g, '').replace(/\n?<\/article>$/, `\n${cardHtml(r)}\n</article>`);
     html = html.replace(m[0], card);
     for (const p of r.papers.filter(p => !p.categories.length)) console.log(`  기타(${s}): ${p.title}`);
   }

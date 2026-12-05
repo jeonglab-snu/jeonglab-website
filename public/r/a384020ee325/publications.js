@@ -77,6 +77,8 @@
     authorsText: record.authors,
     primary_location: {source:{display_name:record.venue, type:'journal', listed_in:['KCI']}, landing_page_url:record.url}
   });
+  // 유혜선 2013 『교원교육』 30(3): 국문 제목 기록(W3189331562, 서지 없음)은 영문 기록(W2604605224, DOI 있음)과 같은 논문.
+  const SAME_WORK_DUPLICATES = new Set(['W3189331562']);
   const render = works => {
     const unique = new Map();
     for (const work of works) {
@@ -84,6 +86,25 @@
         || `${(work.title || '').toLocaleLowerCase().replace(/[\s\p{P}]/gu,'')}|${work.publication_year}`;
       if (!unique.has(key) || (work.citationDatabase === 'KCI' && unique.get(key).citationDatabase !== 'KCI')) unique.set(key, work);
     }
+    // 같은 논문이 국문(KCI)·영문(OpenAlex) 제목으로 따로 잡히는 경우: 같은 해·권·시작 쪽이면 하나로(KCI 우선).
+    const volPage = work => {
+      const b = work.biblio;
+      if (b?.volume && b?.first_page) return `${work.publication_year}|${b.volume}|${b.first_page}`;
+      const m = String(work.biblioText || '').match(/,\s*(\d+)(?:\([^)]*\))?,\s*(\d+)\s*[–-]/);
+      return m ? `${work.publication_year}|${m[1]}|${m[2]}` : '';
+    };
+    const byVolPage = new Map();
+    for (const [key, work] of [...unique]) {
+      const vp = isDomestic(work) ? volPage(work) : '';
+      if (!vp) continue;
+      const prev = byVolPage.get(vp);
+      if (!prev) { byVolPage.set(vp, key); continue; }
+      const keepNew = work.citationDatabase === 'KCI' && unique.get(prev).citationDatabase !== 'KCI';
+      unique.delete(keepNew ? prev : key);
+      if (keepNew) byVolPage.set(vp, key);
+    }
+    // 서지 정보가 없어 위 방법으로 못 합치는 국문·영문 중복 기록(사람이 확인한 것): OpenAlex 작업 ID로 뺌.
+    for (const [key, work] of [...unique]) if (SAME_WORK_DUPLICATES.has(String(work.id || '').replace('https://openalex.org/', ''))) unique.delete(key);
     const all = [...unique.values()].sort((a,b) => (b.publication_year || 0) - (a.publication_year || 0) || (a.title || '').localeCompare(b.title || ''));
     const cutoff = new Date().getFullYear() - 2;
     const recent = all.filter(work => Number(work.publication_year) >= cutoff);

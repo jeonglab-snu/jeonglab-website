@@ -168,6 +168,7 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
    - 해외 목록과 `data/researchers.json`에서 출처가 OpenAlex인 논문의 피인용을 DOI로 다시 받습니다(논문별 `citationCheckedAt`만 바뀜).
    - `openalex-snapshot.js`(OpenAlex 저자 ID로 목록을 보여 주는 연구자)를 다시 받습니다. 건수가 크게 줄면 바꾸지 않습니다.
    - `openalexAuthorId`가 있는 연구자의 OpenAlex 논문 중 목록에 없는 것을 `scripts/review/portfolio/new-candidates.yaml`에 적고 이슈로 알립니다(`likely`: ORCID 일치, `check`: 동명이인일 수 있음). 사이트에는 넣지 않습니다.
+   - Actions 탭에서 Run workflow로 언제든 실행할 수 있고, `dry_run`을 켜면 저장·이슈 없이 결과만 로그로 봅니다.
    - 검사·빌드를 통과하면 main에 커밋하고 배포가 이어집니다. 실패하면 기존 값을 두고 이슈로 알립니다. 기록은 `scripts/review/portfolio/openalex-log.txt`.
 2. **같은 날 09:47 (Claude 예약 작업)**: KCI 웹의 개별 서지 페이지에서 피인용·새 논문을 확인합니다(KCI API는 쓰지 않음). 1단계 후보도 검토합니다.
    - 입력 `scripts/review/portfolio/runs/<날짜>/kci-citations-<날짜>.json`, `update-input-<날짜>.json` → `python3 scripts/portfolio/apply_monthly.py <날짜>` (목록 js·researchers.json·카드 확인일을 함께 바꿈)

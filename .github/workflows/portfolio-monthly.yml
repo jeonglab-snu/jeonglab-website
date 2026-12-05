@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: '7 0 1 * *'
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '시험 실행: 저장·이슈 없이 결과만 로그로 보기'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -35,7 +40,14 @@ jobs:
         run: node scripts/portfolio/check.mjs
       - name: 빌드 확인
         run: npm run build
+      - name: 시험 실행 결과 (저장하지 않음)
+        if: inputs.dry_run
+        run: |
+          git diff --stat
+          cat scripts/review/portfolio/openalex-log.txt
+          cat scripts/review/portfolio/new-candidates.yaml
       - name: 변경 내용 저장
+        if: ${{ !inputs.dry_run }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -45,7 +57,7 @@ jobs:
           git pull --rebase origin main
           git push origin HEAD:main
       - name: 새 논문 후보 알림 이슈
-        if: steps.openalex.outputs.count != '' && steps.openalex.outputs.count != '0'
+        if: ${{ !inputs.dry_run && steps.openalex.outputs.count != '' && steps.openalex.outputs.count != '0' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -58,7 +70,7 @@ jobs:
 
           사이트는 바꾸지 않았습니다. 확인한 논문은 Claude 월간 갱신 때 목록에 넣고, 아닌 논문은 \`scripts/review/portfolio/excluded.yaml\`에 이유와 함께 적습니다."
       - name: OpenAlex 실패 알림 이슈
-        if: steps.openalex.outcome == 'failure'
+        if: ${{ !inputs.dry_run && steps.openalex.outcome == 'failure' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

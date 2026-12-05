@@ -22,7 +22,7 @@ const pubs = (await getCollection('publications', (p) => p.data.topics.some((t) 
     <h1 style="margin-top:12px"><T ko={r.data.title_ko} en={r.data.title_en} /></h1>
     <p><T ko={r.data.summary_ko} en={r.data.summary_en} /></p>
   </div>
-  {r.data.image && <img class="research-figure" src={url(r.data.image)} alt={r.data.title_ko} width="640" height="360" />}
+  {r.data.image && <img class="research-figure" src={url(r.data.image)} alt={r.data.image_alt ?? r.data.title_ko} width="640" height="360" />}
   <div class="prose"><Content /></div>
   {pubs.length > 0 && (
     <section class="section">

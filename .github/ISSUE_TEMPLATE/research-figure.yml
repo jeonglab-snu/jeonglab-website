@@ -1,0 +1,58 @@
+name: 연구 그림 바꾸기
+description: 연구 페이지의 주제별 대표 그림을 새 그림으로 바꾸거나 기본 그림으로 되돌립니다. 현재 구성원이 올리면 바로 반영됩니다.
+title: "[연구 그림] "
+labels: ["연구그림"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        바꿀 주제를 고르고 새 그림 파일(PNG 또는 JPG)을 **그림** 칸에 끌어다 놓으세요.
+        그림은 가로:세로 16:9로 자동으로 맞춰지고(남는 부분은 흰색), 크기도 자동으로 줄여 줍니다.
+        현재 그림의 원본(SVG)은 저장소의 `public/images/research/` 폴더에 있으니 내려받아 고쳐서 써도 됩니다.
+  - type: dropdown
+    id: topic
+    attributes:
+      label: 연구 주제
+      options:
+        - "sers-diagnostics | SERS 기반 진단 (면역분석·다중 분석)"
+        - "sers-nanoprobes | SERS 나노프로브 개발"
+        - "surface-chemistry | 표면 화학"
+        - "natural-dyes | 유기색료 분석 기술 개발"
+        - "seroa | 표면 증강 라만 광학 활성 (SEROA)"
+        - "fo-sers | FO-SERS 광학계 디자인"
+        - "sers-plant | 식물 연구"
+        - "lab-education | 화학 실험교육"
+        - "particle-concepts | 입자 개념과 모델링 학습"
+        - "science-inquiry | 과학 탐구와 데이터·디지털 기반 탐구"
+        - "competency-curriculum | 핵심역량과 교육과정"
+        - "steam-gifted | STEAM·융합·영재 교육"
+        - "raman-carbon | 탄소 나노소재·2D 소재의 라만 분석"
+        - "raman-energy | 이차전지·에너지 소재의 라만 분석"
+        - "raman-porphyrin | 포르피린 배열의 공명 라만·광물리"
+        - "raman-nanobio | 나노소재의 생물 영향 평가"
+        - "plasmonic-sensors | 광섬유 플라즈모닉 센서"
+    validations:
+      required: true
+  - type: textarea
+    id: image
+    attributes:
+      label: 그림
+      description: 그림 파일 한 장을 이 칸에 끌어다 놓으세요. 기본 그림으로 되돌릴 때는 비워 두세요.
+  - type: input
+    id: alt
+    attributes:
+      label: 그림 설명 (선택)
+      description: 화면 낭독기용 짧은 설명입니다. 비우면 주제 제목을 씁니다.
+  - type: checkboxes
+    id: reset
+    attributes:
+      label: 기본 그림으로 되돌리기
+      options:
+        - label: 올린 그림을 지우고 처음 제공된 기본 그림(SVG)으로 되돌립니다
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: 저작권 확인
+      options:
+        - label: 직접 만든 그림이거나, 사용 허락을 받은 그림입니다. 학술지에 실린 그림을 그대로 쓰지 않았습니다.
+          required: true

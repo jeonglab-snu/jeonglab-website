@@ -20,4 +20,6 @@ jobs:
         run: node scripts/check-people.mjs
       - name: 논문 목록 검사 (저자, 중복, 구성원 이름)
         run: node scripts/check-publications.mjs
+      - name: 연구 그림 양식 검사 (주제 목록)
+        run: node scripts/check-research-form.mjs
       - run: npm run build

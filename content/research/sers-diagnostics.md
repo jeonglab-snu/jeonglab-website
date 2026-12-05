@@ -5,6 +5,7 @@ area: raman
 order: 10
 summary_ko: "SERS 나노프로브로 PSA 등 질병 바이오마커를 고감도로 정량하는 면역분석, 측방유동 진단, 다중 인코딩 비드, 라만 내시경 진단을 개발합니다."
 summary_en: "Sensitive SERS immunoassays, lateral-flow tests, multiplex encoded beads and Raman endoscopy for disease biomarkers such as PSA."
+image: "/images/research/sers-diagnostics.svg"
 ---
 질병 진단에서는 혈액 속 극미량의 바이오마커를 넓은 농도 범위에서 정확히 측정하고, 여러 표지를 한 번에 확인하는 것이 중요합니다. 표면 증강 라만 산란(SERS)은 분자마다 고유한 좁은 스펙트럼 띠를 주기 때문에 높은 감도와 다중 분석에 유리합니다.
 

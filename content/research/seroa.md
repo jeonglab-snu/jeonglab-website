@@ -5,6 +5,7 @@ area: raman
 order: 14
 summary_ko: "좌·우 원편광에 따른 라만 신호 차이로 거울상 이성질체와 거대 분자의 미세 구조 변화를 측정합니다."
 summary_en: "Measuring chirality and subtle structural changes of macromolecules from circular-polarisation-resolved Raman signals."
+image: "/images/research/seroa.svg"
 ---
 라만 분광학은 분자의 진동 모드를 바탕으로 원자간 결합 정보를 제공합니다. 그러나 거울상 이성질체를 포함한 입체 이성질체에서는 원자간 결합 양상은 동일하기에 라만 신호의 차이점이 극히 미미합니다.
 

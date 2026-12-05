@@ -5,6 +5,7 @@ area: raman
 order: 12
 summary_ko: "금속 표면에 흡착한 분자의 구조와 광화학 반응을 SERS로 연구하고, 표면 리간드와 기판 개질로 분자를 선택적으로 포착하는 센서를 만듭니다."
 summary_en: "Studying the structure and photochemistry of molecules adsorbed on metal surfaces by SERS, and building sensors that capture target molecules through surface ligands and modified substrates."
+image: "/images/research/surface-chemistry.svg"
 ---
 금속 표면에 흡착하거나 결합한 분자는 자유로운 상태일 때와 다른 구조를 선호할 수 있습니다. 분자의 진동 정보를 주는 SERS를 이용하면 이러한 변화를 표면에서 직접 측정할 수 있습니다.
 

@@ -266,3 +266,8 @@ a.card:hover { border-color: #b7d7cc; transform: translateY(-2px); }
 .alumni-table col.c-status { width: 150px; }
 .alumni-table col.c-mail { width: 210px; }
 .alumni-table td { overflow-wrap: anywhere; }
+
+/* Research topic figures (graphical abstracts) */
+.card.has-img { padding-top: 0; overflow: hidden; }
+.card-img { display: block; width: calc(100% + 44px); max-width: none; height: auto; aspect-ratio: 16 / 9; margin: 0 -22px 16px; border-bottom: 1px solid var(--line); background: var(--paper); }
+.research-figure { display: block; width: 100%; max-width: 860px; height: auto; margin: 8px 0 28px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }

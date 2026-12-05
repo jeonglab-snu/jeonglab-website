@@ -5,6 +5,7 @@ area: raman
 order: 15
 summary_ko: "광섬유 끝면을 개질해 광섬유 자체 신호는 줄이고 SERS 수집 효율은 높여, 원격 정량 분석의 신호 대 잡음비를 개선합니다."
 summary_en: "Modifying fibre tips to suppress fibre background and raise SERS collection for remote quantitative sensing."
+image: "/images/research/fo-sers.svg"
 ---
 광섬유 기반 표면 증강 라만 산란(FO-SERS)을 이용하면 넓은 면적을 원격으로 신호를 얻을 수 있는 이점이 있습니다. 그러나 광섬유 자체의 강한 Raman 신호와 약한 SERS 신호 수집 효율로 인한 한계가 있습니다.
 

@@ -17,7 +17,8 @@ const areas = ['raman', 'education'] as const;
       <h2><T ko={areaLabel[a].ko} en={areaLabel[a].en} /></h2>
       <div class="grid two">
         {research.filter((r) => r.data.area === a).map((r) => (
-          <a class="card" href={url(`/research/${r.id}`)}>
+          <a class="card has-img" href={url(`/research/${r.id}`)}>
+            {r.data.image && <img class="card-img" src={url(r.data.image)} alt="" loading="lazy" width="640" height="360" />}
             <h3><T ko={r.data.title_ko} en={r.data.title_en} /></h3>
             <p><T ko={r.data.summary_ko} en={r.data.summary_en} /></p>
           </a>

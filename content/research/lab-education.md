@@ -5,6 +5,7 @@ area: education
 order: 20
 summary_ko: "교과서 실험의 문제를 찾아 개선하고, 센서·분광을 활용한 정량 실험을 개발하며, 실험 수업을 운영하는 교사의 전문성을 연구합니다."
 summary_en: "Diagnosing and improving textbook experiments, developing sensor- and spectroscopy-based quantitative labs, and studying teachers' expertise in running lab classes."
+image: "/images/research/lab-education.svg"
 ---
 화학은 실험으로 배우는 과목이지만, 학교 현장의 실험은 시간과 장비의 제약 속에서 기대와 다른 결과를 보이는 경우가 많습니다. 우리 연구실은 이 문제를 세 방향에서 다룹니다.
 

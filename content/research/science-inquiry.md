@@ -5,6 +5,7 @@ area: education
 order: 22
 summary_ko: "학교 과학 탐구 활동을 분석하고, 데이터·디지털 도구·시뮬레이션·AI를 활용한 탐구 모형과 수업을 개발합니다."
 summary_en: "Analysing school science inquiry and developing inquiry models and lessons that use data, digital tools, simulations and AI."
+image: "/images/research/science-inquiry.svg"
 ---
 과학 탐구는 질문을 세우고 증거를 모아 설명을 만드는 과정입니다. 우리는 가설 검증 학습 모형, 실제적 맥락의 탐구 학습, 교육과정의 핵심 탐구 활동을 분석하여 학교 과학 탐구가 나아갈 방향을 연구합니다.
 

@@ -64,7 +64,8 @@ const period = (p: P) => {
 
   <section class="section" data-psection>
     <h2><T ko={roleLabel.professor.ko} en={roleLabel.professor.en} /></h2>
-    <a data-search={searchOf(pi)} class="card person" href={url(`/people/${pi.id}`)} style="max-width:640px">
+    <a data-search={searchOf(pi)} class:list={['card person pi-card', { 'has-photo': pi.data.photo }]} href={url(`/people/${pi.id}`)} style="max-width:640px">
+      {pi.data.photo && <div class="avatar"><img src={url(pi.data.photo)} alt={pi.data.name_ko} /></div>}
       <div>
         <h3><T ko={`${pi.data.name_ko} 교수`} en={`Prof. ${pi.data.name_en}`} /></h3>
         <div class="sub"><T ko={pi.data.position_ko!} en={pi.data.position_en} /></div>

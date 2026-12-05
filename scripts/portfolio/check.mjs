@@ -105,7 +105,7 @@ for (const r of recs) {
   else if (!catRules[s]) errors.push(`research-categories.yaml: ${s} 규칙이 없습니다.`);
   else {
     const n = catRules[s].categories?.length ?? 0;
-    if (n < 3 || n > 4) errors.push(`research-categories.yaml: ${s} 카테고리는 3~4개입니다(지금 ${n}개).`);
+    if (n < 3 || n > 5) errors.push(`research-categories.yaml: ${s} 카테고리는 3~5개입니다(지금 ${n}개).`);
     const again = classify(catRules[s], cat.papers.map((p) => p.title));
     if (JSON.stringify(again) !== JSON.stringify(cat)) errors.push(`data/research-categories.json: ${s} 분류가 규칙과 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
     if (card && !card.includes(cardHtml(cat))) errors.push(`index.html: ${r.name} 카드의 논문 키워드가 data/research-categories.json 과 다릅니다.`);

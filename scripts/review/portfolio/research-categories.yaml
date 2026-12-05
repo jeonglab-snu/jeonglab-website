@@ -1,5 +1,5 @@
 # 연구자 카드의 '논문 키워드'(연구 분야 카테고리) 규칙. README '논문 키워드' 절 참고.
-# - 연구자마다 카테고리 3~4개. 근거는 화면 목록(KCI·해외, 중복 제거 후)에 실린 논문 제목.
+# - 연구자마다 카테고리 3~5개(기본 3~4개, '기타'가 많으면 하나 더). 근거는 화면 목록(KCI·해외, 중복 제거 후)에 실린 논문 제목.
 # - keywords: 제목에 들어 있으면 그 카테고리로 셈(대소문자 무시). /.../ 로 감싸면 정규식.
 # - 한 논문이 여러 카테고리에 걸리면 모두 셈(겹쳐 세기). 어디에도 안 걸리면 '기타'.
 # - overrides: 제목 앞부분 → 카테고리 목록(자동 분류 대신 사람이 정함, 빈 목록이면 기타).
@@ -23,6 +23,8 @@ ha-minsu:
       keywords: [편향, bias, overconfiden, 과신, 과잉, metacogn, 메타, meta-, confidence, 확신, 동기기반추론, 반회의, 규범, norm, 자기조절, certainty, 완벽주의]
     - label: 과학 학습 동기·태도·인식
       keywords: [인식, perception, 창의, creativ, 동기, motivation, 태도, attitude, 진로, career, 직업, 가치, value, 재미, 융합, convergence, 정체성, 감정, 정서, engagement, 흥미, orientation]
+    - label: 과학 탐구·수업·교육과정
+      keywords: [탐구, inquiry, 교육과정, curriculum, 수업, teaching, 문제해결, problem, 상호작용, interaction, 재해, disaster, 지진, earthquake, worksheet, 게이미피케이션, 실험, 연구실 문화, visual model, 교우관계, religiosity, 과학하기]
 kang-hunsik:
   categories:
     - label: 과학영재교육
@@ -133,3 +135,5 @@ yoon-jihyun:
       keywords: [예비, 교사, pck, 멘토링, 교육봉사, 임용, 강사, 교원, 교수자]
     - label: 교육과정·미래교육·STS
       keywords: [교육과정, 고교학점제, 미래교육, 교육 개혁, 마을교육, 지역사회, sts, 시민 참여, 사회적, 생태, 과학문화]
+    - label: 교수학습 방법·평가
+      keywords: [수업, 교수학습, 거꾸로, 교과서, 평가, 소집단, 석사학위과정, 실험, 학습]

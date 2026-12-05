@@ -16,7 +16,7 @@ body:
       options:
         - "sers-diagnostics | SERS 기반 진단 (면역분석·다중 분석)"
         - "sers-nanoprobes | SERS 나노프로브 개발"
-        - "surface-chemistry | 표면 화학"
+        - "surface-chemistry | 나노계면 분자 분광·센싱"
         - "natural-dyes | 유기색료 분석 기술 개발"
         - "seroa | 표면 증강 라만 광학 활성 (SEROA)"
         - "sers-plant | 식물 연구"

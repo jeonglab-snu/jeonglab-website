@@ -1,0 +1,7 @@
+{
+  "energy": { "ko": "이차전지·에너지 소재", "en": "Battery and energy materials" },
+  "plasmonic": { "ko": "광섬유 플라즈모닉·FO-SERS 센서", "en": "Fibre-optic plasmonic and SERS sensors" },
+  "carbon": { "ko": "탄소 나노소재·2D 소재", "en": "Carbon nanomaterials and 2D materials" },
+  "nanobio": { "ko": "나노소재의 생물 영향", "en": "Biological effects of nanomaterials" },
+  "porphyrin": { "ko": "포르피린 배열의 공명 라만·광물리", "en": "Resonance Raman and photophysics of porphyrin arrays" }
+}

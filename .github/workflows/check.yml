@@ -24,4 +24,6 @@ jobs:
         run: node scripts/portfolio/check.mjs
       - name: 연구 그림 양식 검사 (주제 목록)
         run: node scripts/check-research-form.mjs
+      - name: 공동연구 소주제 순서 검사 (최근 활동순)
+        run: node scripts/sort-collab-sections.mjs --check
       - run: npm run build

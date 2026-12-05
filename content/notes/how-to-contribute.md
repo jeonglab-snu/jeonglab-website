@@ -45,6 +45,8 @@ people: ["seongjun-kwak"]
 
 `content/publications/`에 `연도-제목-앞부분.yaml` 파일을 만들고 DOI와 분야만 적어도 됩니다. 자세한 필드는 저장소의 `CONTRIBUTING.md`를 참고하세요.
 
+공동연구 논문은 `topics`에 `raman-collab`을, `collab`에 소주제(`energy`, `plasmonic`, `carbon`, `nanobio`, `porphyrin`)를 적어 주세요. 공동연구 소주제는 **최근 활동순**으로 보입니다. 가장 최근 논문 연도가 늦은 소주제가 위로 가고, 같으면 논문이 많은 쪽이 위로 갑니다. 논문 목록은 자동으로 정렬되고, 본문 순서는 `node scripts/sort-collab-sections.mjs`로 맞춥니다(매월 자동 실행, PR에서는 검사).
+
 ## 노트 쓰기
 
 연구 해설, 실험 프로토콜, 장비 사용법, 세미나 정리 등 연구실의 지식을 `content/notes/`에 Markdown으로 쌓아 주세요. 수식, 표, 그림을 모두 쓸 수 있습니다.

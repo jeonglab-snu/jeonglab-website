@@ -1,7 +1,7 @@
 // OpenAlex에서 정대홍 교수(A5006933139, ORCID 0000-0001-7869-5648)의 논문 중
 // 사이트 목록(content/publications)에 아직 없는 것을 찾아
 // scripts/review/new-candidates.yaml 에 적습니다. 사이트에는 자동으로 넣지 않습니다.
-// 실행: node scripts/find-new-papers.mjs   (분기마다 GitHub Actions가 실행)
+// 실행: node scripts/find-new-papers.mjs   (매월 GitHub Actions가 실행)
 import fs from 'node:fs';
 import path from 'node:path';
 import yaml from 'js-yaml';

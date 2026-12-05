@@ -1,4 +1,4 @@
-// 학위 취득 확인 (S-Space). 분기마다 GitHub Actions가 실행합니다.
+// 학위 취득 확인 (S-Space). 매월 GitHub Actions가 실행합니다.
 //   node scripts/check-graduation.mjs
 // 규칙
 //   - 현재 박사과정·석사과정 구성원의 학위논문이 S-Space에 올라오면(지도교수 정대홍) 졸업으로 봅니다.

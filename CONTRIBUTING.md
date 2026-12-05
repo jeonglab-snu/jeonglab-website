@@ -40,7 +40,7 @@ GitHub 계정만 있으면 됩니다. 파일을 직접 고칠 필요가 없습�
 | 소식 올리기 (논문 게재, 수상, 학회, 행사) | 위의 **소식 올리기 양식**을 쓰는 것이 가장 쉽습니다. 직접 고칠 때는 `content/news/날짜-제목.md` | `templates/news.md` |
 | 논문 추가 | `content/publications/연도-제목.yaml` | `templates/publication.yaml` |
 | 입학 (구성원 추가) | `content/people/영문이름.yaml` | `templates/person.yaml` |
-| 졸업·떠남 | 본인 파일에서 `role: alumni`, `alumni_role`, `outcome`, `end`, `degrees`, `now` 수정 (분기 점검이 S-Space로 자동 처리하기도 함) | `templates/person.yaml` |
+| 졸업·떠남 | 본인 파일에서 `role: alumni`, `alumni_role`, `outcome`, `end`, `degrees`, `now` 수정 (매월 점검이 S-Space로 자동 처리하기도 함) | `templates/person.yaml` |
 | 노트 쓰기 | `content/notes/제목.md` | `templates/note.md` |
 | 사진 올리기 | `public/images/폴더/파일.jpg` (1MB 이하) | |
 

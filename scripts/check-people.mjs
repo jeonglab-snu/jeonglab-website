@@ -11,7 +11,11 @@ for (const { id, data: d } of loadPeopleFiles()) {
     if (!d.alumni_role) errors.push(`${id}: 동문은 alumni_role(phd, ms, postdoc, visiting, teacher, intern, staff, admin, undergrad, other)을 적어야 합니다.`);
     else if (d.alumni_role === 'other') warnings.push(`${id}: 연구실에서의 역할을 모릅니다 (alumni_role: other).`);
     if (d.outcome === 'graduated' && !(d.degrees ?? []).length) errors.push(`${id}: 졸업(outcome: graduated)인데 학력(degrees)이 없습니다.`);
-  } else {
+  }
+  // 박사 졸업생인데 석사 기록이 없으면 확인을 권합니다. 석사가 없거나 확인을 마쳤으면 degrees_checked: true.
+  if (d.alumni_role === 'phd' && !d.degrees_checked && !(d.degrees ?? []).some((g) => /^M\./.test(g.degree ?? '')))
+    warnings.push(`${id}: 박사 졸업생인데 석사 기록이 없습니다. 확인 후 degrees 에 넣거나 degrees_checked: true 를 적어 주세요.`);
+  if (d.role !== 'alumni') {
     if (!d.alumni_role) for (const k of ['outcome', 'end']) if (d[k]) errors.push(`${id}: ${k} 는 동문 기록(alumni_role)과 함께만 씁니다.`);
     if (d.alumni_role && d.outcome === 'graduated' && !(d.degrees ?? []).length) errors.push(`${id}: 졸업(outcome: graduated)인데 학력(degrees)이 없습니다.`);
   }

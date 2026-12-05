@@ -5,7 +5,7 @@ import yaml from 'js-yaml';
 
 export const peopleDir = path.join(process.cwd(), 'content/people');
 const ORDER = ['name_ko', 'name_en', 'aliases', 'role', 'alumni_role', 'outcome', 'position_ko', 'position_en', 'start', 'end',
-  'email', 'email_alt', 'github', 'phone_office', 'phone_lab', 'photo', 'orcid', 'links', 'interests_ko', 'interests_en', 'degrees', 'works', 'career', 'now', 'order'];
+  'email', 'email_alt', 'github', 'phone_office', 'phone_lab', 'photo', 'orcid', 'links', 'interests_ko', 'interests_en', 'degrees', 'degrees_checked', 'works', 'career', 'now', 'order'];
 
 export function loadPeopleFiles() {
   return fs.readdirSync(peopleDir).filter((f) => f.endsWith('.yaml')).sort()

@@ -24,6 +24,7 @@ const people = defineCollection({
     email: z.string().email().optional(),
     email_alt: z.string().email().optional(),
     github: z.string().optional(),
+    degrees_checked: z.boolean().optional(),
     phone_office: z.string().optional(),
     phone_lab: z.string().optional(),
     photo: z.string().optional(),

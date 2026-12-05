@@ -117,3 +117,10 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
 - 공개 저장소라서, 외부인이 보낸 Pull Request의 워크플로가 이 Mac에서 돌지 않도록 Settings → Actions → General → "Approval for running fork pull request workflows from contributors"를 **Require approval for all external contributors**로 두세요. 학생 소식은 이슈 양식으로 올리므로 영향이 없습니다.
 - 러너 상태: Settings → Actions → Runners 에서 Idle(초록)이면 정상입니다.
 
+## 대표 논문 규칙 (정대홍 교수 결정, 2026-12-05)
+
+- 대표 논문(`selected: true`)은 연구 페이지의 주제마다 1~2편을 **정대홍 교수가 직접 지정**합니다. 자동으로 바꾸지 않습니다.
+- Claude가 후보를 추천할 때는 **정대홍 교수가 교신저자이고 연구실 학생(재학생·동문)이 제1저자인 논문만** 올립니다.
+- 교신저자는 OpenAlex의 교신저자 표시로 확인하고, 표시가 없으면(주로 국내 학술지) 정대홍 교수가 마지막 저자인 경우를 "교신 추정"으로 구분해 보여 줍니다.
+- 새 논문이 들어오면 매달 점검 때 해당 주제의 후보에 더해 교수님께 알립니다.
+

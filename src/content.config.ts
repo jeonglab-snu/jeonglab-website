@@ -79,7 +79,7 @@ const research = defineCollection({
     summary_ko: z.string(),
     summary_en: z.string().optional(),
     image: z.string().optional(),
-    // 'collab': 공동연구에서 라만 분광이 쓰인 분야 (연구 페이지에서 별도 묶음으로 표시)
+    // 'collab': 라만·플라즈모닉 분광 공동연구 (연구 페이지에서 별도 묶음으로 표시)
     group: z.enum(['core', 'collab']).default('core'),
   }),
 });

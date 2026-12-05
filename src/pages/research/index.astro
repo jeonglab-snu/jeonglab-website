@@ -29,8 +29,8 @@ const collab = research.filter((r) => r.data.group === 'collab');
   ))}
   {collab.length > 0 && (
     <section class="section">
-      <h2><T ko="라만 분광 공동연구" en="Raman spectroscopy in collaborations" /></h2>
-      <p class="section-lead"><T ko="다른 연구실과의 공동연구에서 라만 분광으로 소재의 구조와 변화를 분석해 왔습니다. 어떤 연구에 라만 분광이 쓰일 수 있는지, 우리 연구실이 어떤 도움을 드릴 수 있는지 분야별로 모았습니다." en="In collaborations with other groups we have used Raman spectroscopy to analyse the structure and changes of materials. These pages show where Raman helps and how our lab can contribute." /></p>
+      <h2><T ko="라만·플라즈모닉 분광 공동연구" en="Raman and plasmonic spectroscopy collaborations" /></h2>
+      <p class="section-lead"><T ko="다른 연구실과의 공동연구에서 라만 분광과 플라즈모닉 분광으로 소재의 구조와 변화를 분석하고 센서를 만들어 왔습니다. 어떤 연구에 라만·플라즈모닉 분광이 쓰일 수 있는지, 우리 연구실이 어떤 도움을 드릴 수 있는지 분야별로 모았습니다." en="In collaborations with other groups we have used Raman and plasmonic spectroscopy to analyse materials and build sensors. These pages show where these methods help and how our lab can contribute." /></p>
       <div class="grid two">
         {collab.map((r) => (
           <a class="card has-img" href={url(`/research/${r.id}`)}>

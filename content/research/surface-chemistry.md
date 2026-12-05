@@ -1,6 +1,6 @@
 ---
-title_ko: "표면 화학"
-title_en: "Surface chemistry"
+title_ko: "나노계면 분자 분광·센싱"
+title_en: "Molecular spectroscopy and sensing at nano-interfaces"
 area: raman
 order: 12
 summary_ko: "금속 표면에 흡착한 분자의 구조와 광화학 반응을 SERS로 연구하고, 표면 리간드와 기판 개질로 분자를 선택적으로 포착하는 센서를 만듭니다."

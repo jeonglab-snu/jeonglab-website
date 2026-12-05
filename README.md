@@ -58,9 +58,9 @@ npm run build    # dist/ 에 사이트 생성
 
 `scripts/review/openalex-candidates.yaml`에는 OpenAlex에 정대홍 교수로 연결되었지만 기존 목록에 없던 논문 후보가 있었습니다. 그중 본인 논문으로 확인된 것은 2026-12-03에 목록에 옮겼고, 동명이인으로 확인되어 제외한 논문은 이 파일에 기록해 두었습니다.
 
-## 분기별 자동 점검
+## 매월 자동 점검
 
-3·6·9·12월 1일 오전 9시(한국 시간)에 GitHub Actions의 `Quarterly paper update`가 실행됩니다.
+매월 1일 오전 9시(한국 시간)에 GitHub Actions의 `Monthly paper update`가 실행됩니다.
 
 1. `scripts/update-citations.mjs`: 목록에 있는 논문의 OpenAlex 피인용 수를 새로 받아옵니다.
 2. `scripts/find-new-papers.mjs`: OpenAlex에서 사이트에 없는 새 논문을 찾아 `scripts/review/new-candidates.yaml`에 적고, 후보가 있으면 GitHub 이슈를 엽니다. 사이트에는 자동으로 넣지 않습니다.
@@ -71,7 +71,7 @@ npm run build    # dist/ 에 사이트 생성
 
 OpenAlex는 2026년부터 API 키가 있어야 넉넉히 쓸 수 있습니다. openalex.org 에서 무료 키를 받아 저장소 Settings → Secrets and variables → Actions 에 `OPENALEX_API_KEY`로 넣어 두세요. 키가 없거나 OpenAlex가 실패해도 다른 단계는 계속 진행하고 이슈로 알립니다.
 
-Actions 탭에서 `Quarterly paper update`를 골라 **Run workflow**를 누르면 언제든 바로 실행할 수 있습니다.
+Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면 언제든 바로 실행할 수 있습니다.
 
 ## 논문 목록 규칙 (자동 검사)
 
@@ -111,7 +111,7 @@ Actions 탭에서 `Quarterly paper update`를 골라 **Run workflow**를 누르�
 
 ## 연구실 Mac 러너 (self-hosted runner)
 
-- 분기 점검의 졸업 확인 작업(`quarterly.yml`의 `graduation`)만 이 Mac에서 돌립니다. 다른 작업은 GitHub 서버에서 돕니다.
+- 매월 점검의 졸업 확인 작업(`monthly.yml`의 `graduation`)만 이 Mac에서 돌립니다. 다른 작업은 GitHub 서버에서 돕니다.
 - 공개 저장소라서, 외부인이 보낸 Pull Request의 워크플로가 이 Mac에서 돌지 않도록 Settings → Actions → General → "Approval for running fork pull request workflows from contributors"를 **Require approval for all external contributors**로 두세요. 학생 소식은 이슈 양식으로 올리므로 영향이 없습니다.
 - 러너 상태: Settings → Actions → Runners 에서 Idle(초록)이면 정상입니다.
 

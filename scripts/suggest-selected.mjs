@@ -11,7 +11,8 @@ import { loadPubs, loadPeople, matchLab, splitAuthors } from './lib/pubs.mjs';
 const PI = 'A5006933139';
 const root = process.cwd();
 const outFile = path.join(root, 'scripts/review/selected-suggestion.md');
-const journals = yaml.load(fs.readFileSync(path.join(root, 'content/site/journals.yaml'), 'utf8'))?.journals ?? [];
+const jf = path.join(root, 'content/site/journals.yaml');
+const journals = fs.existsSync(jf) ? (yaml.load(fs.readFileSync(jf, 'utf8'))?.journals ?? []) : [];
 const ifOf = (venue) => journals.find((j) => (j.venues ?? []).includes(venue))?.if_estimate ?? 0;
 
 const people = loadPeople();
@@ -29,7 +30,7 @@ for (let i = 0; i < withDoi.length; i += 50) {
   const r = await openalex(`https://api.openalex.org/works?per-page=50&select=doi,authorships&filter=doi:${dois.join('|')}`);
   for (const w of r.results) {
     const flagged = w.authorships.filter((a) => a.is_corresponding);
-    if (flagged.length) corr.set(w.doi.replace('https://doi.org/', '').toLowerCase(), flagged.some((a) => a.author?.id?.endsWith(PI)));
+    if (flagged.length) corr.set(w.doi.replace('https://doi.org/', '').toLowerCase(), flagged.some((a) => a.author?.id?.endsWith(PI) || isPI(a.raw_author_name ?? '') || isPI(a.author?.display_name ?? '')));
   }
 }
 
@@ -51,7 +52,7 @@ const pick = (arr, n, why) => { let k = 0; for (const x of arr) { if (k === n) b
 const sci = elig.filter((x) => x.d.area !== 'education');
 const edu = elig.filter((x) => x.d.area === 'education');
 const byCit = (a, b) => b.cit - a.cit || b.d.year - a.d.year;
-const byRecent = (a, b) => b.d.year - a.d.year || a.p.name.localeCompare(b.p.name);
+const byRecent = (a, b) => b.d.year - a.d.year || b.cit - a.cit || a.p.name.localeCompare(b.p.name); // 같은 해면 피인용 많은 쪽
 pick([...sci].sort(byCit), 3, '과학 피인용');
 pick([...elig].sort((a, b) => b.if2 - a.if2 || b.cit - a.cit), 2, '학술지 지표');
 pick([...edu].sort(byCit), 2, '교육 피인용');

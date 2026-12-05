@@ -7,7 +7,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check": "node scripts/check-people.mjs && node scripts/check-publications.mjs",
+    "check": "node scripts/check-people.mjs && node scripts/check-publications.mjs && node scripts/portfolio/check.mjs",
+    "check:portfolio": "node scripts/portfolio/check.mjs",
     "check:graduation": "node scripts/check-graduation.mjs",
     "check:fix": "node scripts/check-publications.mjs --fix"
   },

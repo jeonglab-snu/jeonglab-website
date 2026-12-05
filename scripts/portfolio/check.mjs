@@ -1,0 +1,109 @@
+// 연구자 포트폴리오(숨김 페이지) 검사. 빌드·배포 전에 실행되며, 오류가 있으면 배포를 멈춥니다.
+//   node scripts/portfolio/check.mjs
+// 규칙 (README '연구자 포트폴리오' 절)
+//   1. 모든 HTML에 noindex,nofollow. 내부 링크는 상대 경로만. API 키·토큰을 넣지 않음.
+//   2. 정대홍 교수 본인 페이지·자료(jeong-dae-hong, OpenAlex A5006933139)는 넣지 않음. "정대홍"은 링크 없는 글자로만.
+//   3. 피인용: 확인한 수(0 포함)는 숫자 + 출처(citationDatabase) + 근거 주소, 확인 불가는 null 또는 "N.A.". 학위논문은 피인용 없음.
+//   4. 같은 논문이 한 연구자 목록에 두 번 나오면 안 됨: DOI, 같은 해의 같은 제목, 같은 해의 같은 권(호)·시작 쪽.
+//   5. 목록 파일(*-kci-publications.js)과 data/researchers.json 의 KCI 목록·피인용이 같아야 함.
+//   6. 목록 카드: 연구자 수, KCI 건수, 연구자별 확인일(lastUpdatedAt), 상단 '최신 자료 반영'(asOf)이 데이터와 같아야 함.
+import fs from 'node:fs';
+import path from 'node:path';
+import { portfolioDir, loadData, readBlocks, listFiles, norm, dupKeys } from './lib.mjs';
+
+const dir = portfolioDir();
+const errors = [];
+const warnings = [];
+const rel = (f) => path.relative(dir, f);
+const dot = (d) => d.replaceAll('-', '.');
+
+// 1·2. 파일 전체 검사
+const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]));
+const files = walk(dir);
+for (const f of files) {
+  if (!/\.(html|js|json|css)$/.test(f)) continue;
+  const t = fs.readFileSync(f, 'utf8');
+  const r = rel(f);
+  if (f.endsWith('.html') && !/<meta name="robots" content="noindex,nofollow">/.test(t)) errors.push(`${r}: noindex,nofollow 메타 태그가 없습니다.`);
+  for (const m of t.matchAll(/\b(?:href|src)="(\/(?!\/)[^"]*)"/g)) errors.push(`${r}: 절대 경로 ${m[1]} — 상대 경로로 바꾸세요.`);
+  if (/api[_-]?key\s*[=:]|\bsk-[A-Za-z0-9_-]{16,}|\bbearer\s+[A-Za-z0-9._-]{16,}|\bgh[pousr]_[A-Za-z0-9]{20,}/i.test(t)) errors.push(`${r}: API 키·토큰으로 보이는 문자열이 있습니다.`);
+  // 다른 연구자 논문의 공저자 기록에 나오는 것은 괜찮고, 정대홍 교수 저자 ID로 모은 목록이 있으면 안 됩니다.
+  if (/A5006933139/.test(f.endsWith('openalex-snapshot.js') ? Object.keys(JSON.parse(t.slice(t.indexOf('{', t.indexOf('=')), t.lastIndexOf('}') + 1)).works ?? {}).join(' ') : t.replace(/"author":\s*\{[^}]*\}/g, ''))) errors.push(`${r}: 정대홍 교수 OpenAlex 자료(A5006933139)가 들어 있습니다.`);
+  if (/jeong-dae-hong/.test(t)) errors.push(`${r}: 정대홍 교수 페이지(jeong-dae-hong) 링크·이름이 있습니다.`);
+  for (const m of t.matchAll(/<a\b[^>]*>((?:(?!<\/a>)[\s\S])*?)<\/a>/g)) if (m[1].includes('정대홍')) errors.push(`${r}: "정대홍"에 링크가 걸려 있습니다. 글자로만 두세요.`);
+}
+
+// 데이터
+const data = loadData(dir);
+const recs = data.researchers ?? [];
+const index = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
+const cards = [...index.matchAll(/<article class="person-card"[\s\S]*?<\/article>/g)].map((m) => m[0]);
+const countText = index.match(/(\d+)명 연구자/);
+if (!countText || Number(countText[1]) !== recs.length) errors.push(`index.html: 상단 연구자 수(${countText?.[1] ?? '없음'})가 데이터의 ${recs.length}명과 다릅니다.`);
+if (cards.length !== recs.length) errors.push(`index.html: 연구자 카드 ${cards.length}개, 데이터 ${recs.length}명.`);
+if (!index.includes(`최신 자료 반영 ${dot(data.asOf)}`)) errors.push(`index.html: '최신 자료 반영' 날짜가 데이터 asOf(${data.asOf})와 다릅니다.`);
+
+function checkCitation(where, p, kind) {
+  const c = p[kind === 'js' ? 'citations' : 'citationCount'];
+  if (c === null || c === undefined || c === 'N.A.') return;
+  const n = typeof c === 'string' && /^\d+$/.test(c) ? Number(c) : c;
+  if (!Number.isInteger(n) || n < 0) { errors.push(`${where}: 피인용 값 ${JSON.stringify(c)} — 0 이상의 정수 또는 "N.A."만 씁니다.`); return; }
+  if (!p.citationDatabase) errors.push(`${where}: 피인용 ${n}의 출처(citationDatabase)가 없습니다.`);
+  if (!(p.citationUrl || p.recordUrl || p.url)) errors.push(`${where}: 피인용 ${n}의 근거 주소(citationUrl·recordUrl·url)가 없습니다.`);
+}
+
+for (const r of recs) {
+  const s = r.slug;
+  if (s === 'jeong-dae-hong') { errors.push('data/researchers.json: 정대홍 교수 본인은 넣지 않습니다.'); continue; }
+  for (const f of ['index.html', 'analysis.html']) if (!fs.existsSync(path.join(dir, 'researchers', s, f))) errors.push(`researchers/${s}/${f} 가 없습니다.`);
+  if (!fs.existsSync(path.join(dir, 'researchers', s, 'index.html'))) continue;
+  const card = cards.find((c) => c.includes(`data-person="${r.name} `) || c.includes(`researchers/${s}/`));
+  if (!card) errors.push(`index.html: ${r.name}(${s}) 카드가 없습니다.`);
+  else {
+    const kciN = card.match(/KCI 논문 (\d+)건/);
+    if (kciN && Number(kciN[1]) !== (r.kciPublications ?? []).length) errors.push(`index.html: ${r.name} 카드의 KCI ${kciN[1]}건이 데이터 ${(r.kciPublications ?? []).length}건과 다릅니다.`);
+    if (r.lastUpdatedAt && !card.includes(`datetime="${r.lastUpdatedAt}"`)) errors.push(`index.html: ${r.name} 카드의 확인일이 데이터 lastUpdatedAt(${r.lastUpdatedAt})과 다릅니다.`);
+  }
+  for (const d of r.dissertations ?? []) if ('citationCount' in d || 'citations' in d) errors.push(`${s}: 학위논문 "${d.title.slice(0, 30)}"에 피인용이 있습니다. 학위논문은 피인용을 조사하지 않습니다.`);
+  (r.kciPublications ?? []).forEach((p, i) => checkCitation(`${s} researchers.json kciPublications[${i}]`, p, 'json'));
+  (r.publications ?? []).forEach((p, i) => checkCitation(`${s} researchers.json publications[${i}]`, p, 'json'));
+
+  // 화면 목록 (KCI + 해외)
+  const lf = listFiles(dir, s);
+  const shown = [];
+  for (const [label, file] of [['KCI', lf.kci], ['해외', lf.intl]]) {
+    if (!file) { if (label === 'KCI') errors.push(`researchers/${s}/index.html: KCI 목록 파일을 불러오지 않습니다.`); continue; }
+    const fp = path.join(dir, file);
+    if (!fs.existsSync(fp)) { errors.push(`${file} 가 없습니다.`); continue; }
+    const { blocks } = readBlocks(fp);
+    const arr = label === 'KCI' ? blocks.KCI_PUBLICATIONS : Object.entries(blocks).filter(([k]) => k.includes('INTERNATIONAL')).flatMap(([, v]) => v);
+    if (!arr) { errors.push(`${file}: window.KCI_PUBLICATIONS 목록을 읽지 못했습니다.`); continue; }
+    arr.forEach((p, i) => { checkCitation(`${file}[${i}]`, p, 'js'); shown.push({ ...p, _where: `${file}[${i}]` }); });
+    if (label === 'KCI') {
+      const json = new Map((r.kciPublications ?? []).map((p) => [norm(p.title), p]));
+      if (json.size !== arr.length) errors.push(`${s}: KCI 목록 ${arr.length}건, researchers.json ${(r.kciPublications ?? []).length}건 — 두 곳을 맞추세요.`);
+      for (const p of arr) {
+        const j = json.get(norm(p.title));
+        if (!j) errors.push(`${file}: "${p.title.slice(0, 40)}"가 researchers.json 에 없습니다.`);
+        else if ((j.citationCount ?? null) !== (p.citations ?? null)) errors.push(`${file}: "${p.title.slice(0, 40)}" 피인용 ${p.citations}, researchers.json ${j.citationCount}.`);
+      }
+    }
+  }
+  // 4. 중복
+  const seen = new Map();
+  for (const p of shown) {
+    for (const k of new Set(dupKeys(p))) {
+      const prev = seen.get(k);
+      if (prev && prev !== p._where) errors.push(`${s}: ${p._where} 과 ${prev} 가 같은 논문으로 보입니다 (${k.split(':')[0]} 일치). 하나로 합치세요.`);
+      else seen.set(k, p._where);
+    }
+  }
+}
+
+for (const w of warnings) console.warn('경고  ' + w);
+if (errors.length) {
+  for (const e of errors) console.error('오류  ' + e);
+  console.error(`\n연구자 포트폴리오: ${errors.length}건의 문제가 있습니다.`);
+  process.exit(1);
+}
+console.log(`연구자 포트폴리오 ${recs.length}명 검사 통과 (경고 ${warnings.length}건).`);

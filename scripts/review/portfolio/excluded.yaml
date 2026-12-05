@@ -1,0 +1,25 @@
+# 연구자 포트폴리오: 넣지 않기로 한 논문 (동명이인·유형 불일치 등).
+# 매월 후보 찾기(scripts/portfolio/update-openalex.mjs)와 Claude의 KCI 확인이 이 목록을 건너뜁니다.
+# 한 줄에 researcher(slug)와 doi·art(KCI ART 번호)·title 중 하나 이상, reason, decided(날짜)를 적습니다.
+# 동명이인이 의심되면 넣지 말고 정대홍 교수에게 확인한 뒤 여기에 적습니다.
+excluded:
+  - researcher: son-mi-hyun
+    art: ART003266183
+    reason: "KCI 소속 탄현중학교 — 경상국립대 손미현과 독립 신호 불일치, 동명이인으로 보고 제외"
+    decided: "2026-12-02"
+  - researcher: kim-hyunjung
+    art: ART003297682
+    reason: "소속 한국과학창의재단, ORCID 없음 — 공주대 김현정과 연결 근거 없음"
+    decided: "2026-12-02"
+  - researcher: kim-hyunjung
+    art: ART003325258
+    reason: "소속 신정초등학교 — 동명이인"
+    decided: "2026-12-02"
+  - researcher: lee-gyeong-geon
+    doi: "10.3390/systems13050339"
+    reason: "ORCID 연결은 있으나 소속(KPMG)·분야(지역화폐)가 불일치 — 검토 대기 (확인 전까지 넣지 않음)"
+    decided: "2026-12-02"
+  - researcher: baek-jongho
+    doi: "10.1016/j.image.2025.117376"
+    reason: "ORCID 연결 기록이나 분야(영상처리) 불일치 — 동명이인 가능성, 제외"
+    decided: "2026-12-02"

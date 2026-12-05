@@ -143,10 +143,33 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
 
 - 정대홍 교수가 조사한 다른 연구자 13명의 학술 실적 페이지입니다. `public/r/` 아래 폴더 하나에 정적 파일 그대로 들어 있고, 메뉴·사이트맵에 없으며 모든 HTML에 `noindex,nofollow`가 있어 검색엔진에 나오지 않습니다. 주소는 정대홍 교수만 압니다.
 - 주의: 공개 저장소 + GitHub Pages라서 **주소를 아는 사람은 누구나 볼 수 있고 저장소에서도 파일이 보입니다.** 비밀 자료는 넣지 않습니다.
-- 정대홍 교수 본인은 넣지 않습니다(본인 실적은 홈페이지 논문 페이지에 있음).
-- 원본은 이 폴더입니다(처음 자료는 Claude 아티팩트 "연구자 학술 포트폴리오"에서 가져옴). 갱신은 Claude 프로젝트 "연구자 포트폴리오 관리"가 매월 1일에 이 폴더를 직접 고쳐 main에 push합니다(연구실 매월 점검과 별도).
+- 정대홍 교수 본인은 넣지 않습니다(본인 실적은 홈페이지 논문 페이지에 있음). 다른 연구자 분석에 나오는 "정대홍"은 링크 없이 글자로만 둡니다.
+- 원본은 이 폴더입니다(처음 자료는 Claude 아티팩트 "연구자 학술 포트폴리오"에서 가져옴). 갱신은 Claude 프로젝트 "연구자 포트폴리오 관리"가 이 폴더를 직접 고쳐 main에 push합니다.
   - 연구자별 `*-kci-publications.js`(KCI 국내 논문·피인용), `*-international-publications.js`(해외 논문), `openalex-snapshot.js`(OpenAlex 저자 ID별 논문 목록), `data/researchers.json`(소속·이메일·분야·asOf), `researchers/<slug>/` 페이지를 고칩니다. 상대 경로만 씁니다.
-  - 정대홍 교수 본인(`jeong-dae-hong`, OpenAlex A5006933139)은 넣지 않습니다.
-  - 동명이인이 의심되는 논문은 넣지 말고 정대홍 교수에게 묻습니다. 이 폴더는 `npm run check` 대상이 아닙니다.
+  - 화면은 목록 js 파일을 씁니다. `data/researchers.json`의 KCI 목록·피인용은 목록 js와 같아야 합니다(검사가 확인).
+  - 동명이인이 의심되는 논문은 넣지 말고 정대홍 교수에게 묻습니다. 넣지 않기로 한 논문은 `scripts/review/portfolio/excluded.yaml`에 이유와 함께 적습니다.
   - 바꾼 연구자 카드의 "자료 확인·반영일"과 `index.html` 상단 "최신 자료 반영" 날짜를 고칩니다.
-  - 페이지 주소(폴더 이름)는 이슈·커밋 메시지·보고에 쓰지 않습니다.
+  - 페이지 주소(폴더 이름)는 이슈·커밋 메시지·보고에 쓰지 않습니다. 스크립트도 폴더 이름을 적지 않고 `public/r/` 아래에서 찾습니다.
+
+### 포트폴리오 자동 검사 (`scripts/portfolio/check.mjs`)
+
+`npm run check`, Pull Request 검사, 배포 때 함께 돌고, 어기면 배포가 멈춥니다.
+
+1. 모든 HTML에 `noindex,nofollow`, 내부 링크는 상대 경로, API 키·토큰 없음.
+2. 정대홍 교수 페이지(`jeong-dae-hong`)·OpenAlex 저자 목록(A5006933139)이 없고, "정대홍"에 링크가 없음.
+3. 피인용: 확인한 수(0 포함)는 0 이상의 정수 + 출처(`citationDatabase`) + 근거 주소. 확인 불가는 `null` 또는 `"N.A."`. 학위논문에는 피인용이 없음.
+4. 한 연구자의 화면 목록(KCI + 해외)에 같은 논문이 두 번 없음: DOI, 같은 해의 같은 제목, 같은 해의 같은 권(호)·시작 쪽.
+5. KCI 목록 js와 `data/researchers.json`의 KCI 목록·피인용이 같음.
+6. 상단 연구자 수, 카드 수, 카드의 KCI 건수와 확인일(`lastUpdatedAt`), 상단 "최신 자료 반영"(`asOf`)이 데이터와 같음.
+
+### 포트폴리오 매월 갱신
+
+1. **매월 1일 09:07 (GitHub Actions `Portfolio monthly update`)**: `scripts/portfolio/update-openalex.mjs`
+   - 해외 목록과 `data/researchers.json`에서 출처가 OpenAlex인 논문의 피인용을 DOI로 다시 받습니다(논문별 `citationCheckedAt`만 바뀜).
+   - `openalex-snapshot.js`(OpenAlex 저자 ID로 목록을 보여 주는 연구자)를 다시 받습니다. 건수가 크게 줄면 바꾸지 않습니다.
+   - `openalexAuthorId`가 있는 연구자의 OpenAlex 논문 중 목록에 없는 것을 `scripts/review/portfolio/new-candidates.yaml`에 적고 이슈로 알립니다(`likely`: ORCID 일치, `check`: 동명이인일 수 있음). 사이트에는 넣지 않습니다.
+   - 검사·빌드를 통과하면 main에 커밋하고 배포가 이어집니다. 실패하면 기존 값을 두고 이슈로 알립니다. 기록은 `scripts/review/portfolio/openalex-log.txt`.
+2. **같은 날 09:47 (Claude 예약 작업)**: KCI 웹의 개별 서지 페이지에서 피인용·새 논문을 확인합니다(KCI API는 쓰지 않음). 1단계 후보도 검토합니다.
+   - 입력 `scripts/review/portfolio/runs/<날짜>/kci-citations-<날짜>.json`, `update-input-<날짜>.json` → `python3 scripts/portfolio/apply_monthly.py <날짜>` (목록 js·researchers.json·카드 확인일을 함께 바꿈)
+   - `node scripts/portfolio/gen-analysis.cjs` 로 서지 분석 페이지를 다시 만듭니다(playwright 필요). 정대홍 교수와의 공저 건수는 홈페이지 논문 목록(`content/publications`)과 대조합니다.
+   - `node scripts/portfolio/check.mjs` → `npm run build` → main push → 배포 확인.

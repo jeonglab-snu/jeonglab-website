@@ -1,0 +1,70 @@
+// 연구자 포트폴리오(숨김 페이지) 스크립트가 함께 쓰는 도구.
+// 폴더 이름은 코드에 적지 않고, public/r/ 아래에서 data/researchers.json 이 있는 폴더를 찾습니다.
+import fs from 'node:fs';
+import path from 'node:path';
+
+export const root = process.cwd();
+export const reviewDir = path.join(root, 'scripts/review/portfolio');
+
+export function portfolioDir() {
+  const base = path.join(root, 'public/r');
+  const dirs = fs.existsSync(base)
+    ? fs.readdirSync(base).filter((d) => fs.existsSync(path.join(base, d, 'data/researchers.json')))
+    : [];
+  if (dirs.length !== 1) throw new Error(`public/r/ 아래 포트폴리오 폴더를 하나로 특정하지 못했습니다 (${dirs.length}개).`);
+  return path.join(base, dirs[0]);
+}
+
+export const today = () => new Date().toISOString().slice(0, 10);
+
+export function loadData(dir) {
+  return JSON.parse(fs.readFileSync(path.join(dir, 'data/researchers.json'), 'utf8'));
+}
+export function saveData(dir, data) {
+  fs.writeFileSync(path.join(dir, 'data/researchers.json'), JSON.stringify(data, null, 2) + '\n');
+}
+
+// window.NAME = [ ... ]; 블록. 기존 Python 반영 스크립트와 같은 형식(들여쓰기 2칸)으로 다시 씁니다.
+const BLOCK = /(window\.(\w+)\s*=\s*)(\[\]|\[[\s\S]*?\n\]);/g;
+export function readBlocks(file) {
+  const text = fs.readFileSync(file, 'utf8');
+  const blocks = {};
+  for (const m of text.matchAll(BLOCK)) blocks[m[2]] = JSON.parse(m[3]);
+  return { text, blocks };
+}
+export function writeBlocks(file, text, blocks) {
+  const out = text.replace(BLOCK, (all, head, name) => head + (blocks[name].length ? JSON.stringify(blocks[name], null, 2) : '[]') + ';');
+  if (out !== text) fs.writeFileSync(file, out);
+  return out !== text;
+}
+
+// 연구자 상세 페이지가 불러오는 KCI·해외 목록 파일 (script 태그에서 찾음).
+export function listFiles(dir, slug) {
+  const html = fs.readFileSync(path.join(dir, 'researchers', slug, 'index.html'), 'utf8');
+  const srcs = [...html.matchAll(/<script src="([^"]+)"/g)].map((m) => path.basename(m[1]));
+  return {
+    kci: srcs.find((s) => s.endsWith('kci-publications.js')),
+    intl: srcs.find((s) => s.endsWith('international-publications.js')),
+    openalexAuthor: (html.match(/data-openalex-author="([^"]+)"/) ?? [])[1] ?? null,
+  };
+}
+
+export const norm = (s) => (s ?? '').toString().toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+export const artOf = (url) => ((url ?? '').match(/ART\d+/) ?? [])[0] ?? null;
+
+// 권(호)·시작 쪽: "한국과학교육학회지, 46(3), 473–486", "…, 16(2), pp.129~145", "IJSE, 44(11), 1–20"
+export function volPage(venue) {
+  const m = (venue ?? '').toString().match(/(\d+)\s*\(\s*([\d\-–/ ]+?)\s*\)\s*,\s*(?:pp?\.\s*)?([A-Za-z]?\d+)\s*[–~\-]/);
+  return m ? `${m[1]}(${m[2]}):${m[3]}` : null;
+}
+
+// 같은 논문 판정: DOI, 같은 해의 같은 제목, 같은 해의 같은 권(호)·시작 쪽 (홈페이지 논문 목록과 같은 규칙).
+export function dupKeys(p) {
+  const keys = [];
+  const doi = (p.doi ?? '').toString().toLowerCase().replace(/^https?:\/\/(dx\.)?doi\.org\//, '').trim();
+  if (doi) keys.push('doi:' + doi);
+  if (p.title) keys.push(`title:${p.year}:${norm(p.title)}`);
+  const vp = volPage(p.venue);
+  if (vp && p.year) keys.push(`vp:${p.year}:${vp}`);
+  return keys;
+}

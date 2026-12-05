@@ -156,6 +156,9 @@ a.card:hover { border-color: #b7d7cc; transform: translateY(-2px); }
 .person.has-photo { display: grid; grid-template-columns: 64px 1fr; gap: 14px; align-items: start; }
 .avatar { width: 64px; height: 64px; border-radius: 16px; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; font-size: 24px; font-weight: 700; overflow: hidden; }
 .avatar img { width: 100%; height: 100%; object-fit: cover; object-position: center 18%; }
+.people-cards .person.has-photo { grid-template-columns: 60px minmax(0, 1fr); gap: 12px; }
+.people-cards .person .avatar { width: 60px; height: 75px; border-radius: 10px; }
+@media (max-width: 640px) { .people-cards .person.has-photo { grid-template-columns: minmax(0, 1fr); gap: 10px; } }
 .person.pi-card.has-photo { grid-template-columns: 96px 1fr; gap: 20px; align-items: center; }
 .pi-card .avatar { width: 96px; height: 120px; border-radius: 14px; }
 .person h3 { margin: 0 0 2px; font-size: 17px; }

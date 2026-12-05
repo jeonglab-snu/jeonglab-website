@@ -1,0 +1,36 @@
+name: 내 사진 넣기
+description: 구성원 페이지의 내 카드에 사진을 넣거나 바꾸거나 지웁니다. 사진은 넣고 싶은 사람만 넣으면 됩니다.
+title: "[구성원 사진] "
+labels: ["구성원사진"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **이름**을 적고 사진 파일(JPG 또는 PNG) 한 장을 **사진** 칸에 끌어다 놓으세요.
+        사진은 세로 4:5 비율로 가운데를 맞춰 잘리고, 크기도 자동으로 줄여 줍니다. 얼굴이 가운데 오는 상반신 사진이 가장 잘 나옵니다.
+        구성원 파일에 GitHub 아이디가 등록된 본인이 올리면 바로 반영되고, 그 밖에는 교수님이 확인한 뒤 반영됩니다.
+  - type: input
+    id: name
+    attributes:
+      label: 이름
+      description: 구성원 페이지에 나오는 한글 이름 그대로 적어 주세요 (예. 홍길동).
+    validations:
+      required: true
+  - type: textarea
+    id: image
+    attributes:
+      label: 사진
+      description: 사진 파일 한 장을 이 칸에 끌어다 놓으세요. 사진을 지울 때는 비워 두세요.
+  - type: checkboxes
+    id: remove
+    attributes:
+      label: 사진 지우기
+      options:
+        - label: 지금 올라가 있는 내 사진을 지웁니다
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: 공개 동의
+      options:
+        - label: 본인 사진이며, 연구실 홈페이지에 공개되는 것에 동의합니다.
+          required: true

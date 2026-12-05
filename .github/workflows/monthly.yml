@@ -36,13 +36,15 @@ jobs:
         run: node scripts/check-people.mjs
       - name: 구성원 이름 다시 채우기 + 논문 목록 검사
         run: node scripts/check-publications.mjs --fix
+      - name: 공동연구 소주제 순서 맞추기 (최근 활동순)
+        run: node scripts/sort-collab-sections.mjs
       - name: 빌드 확인
         run: npm run build
       - name: 변경 내용 저장
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content/publications content/people scripts/review
+          git add content/publications content/people content/research scripts/review
           if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
           git commit -m "Monthly update: citations, new paper candidates ($(date -u +%F))"
           git push

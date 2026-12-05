@@ -1,0 +1,1624 @@
+# 학술지 지표 표 (내부용, 사이트에 표시하지 않음)
+# scripts/update-journals.mjs 가 매월 자동으로 채웁니다(Monthly paper update).
+# - if_estimate: OpenAlex 2년 평균 피인용. 공식 JCR Impact Factor의 근사치입니다.
+# - sjr, sjr_quartile: SCImago Journal Rank. sjr_year는 SCImago 자료의 기준 연도입니다.
+# - jif, jif_year, note: 직접 적는 칸입니다(예: 도서관에서 확인한 공식 JCR IF). 스크립트가 바꾸지 않습니다.
+# - 빈 값(null)은 자료가 없는 것입니다(N.A.). 주로 DOI가 없는 국내 학술지입니다.
+journals:
+  - name: School Science Journal
+    venues:
+      - 현장과학교육
+    openalex: S2764542932
+    issn:
+      - 2093-7407
+    papers: 35
+    if_estimate: null
+    h_index: 4
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Journal of The Korean Association For Science Education
+    venues:
+      - 한국과학교육학회지
+    openalex: S2764638547
+    issn:
+      - 1226-5187
+      - 2288-8489
+    papers: 18
+    if_estimate: null
+    h_index: 19
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: RSC Advances
+    venues:
+      - RSC Advances
+    openalex: S2481244646
+    issn:
+      - 2046-2069
+    papers: 9
+    if_estimate: 7.04
+    h_index: 307
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Journal of the Korean Chemical Society
+    venues:
+      - Journal of the Korean Chemical Society
+      - 대한화학회지
+    openalex: S129278335
+    issn:
+      - 1017-2548
+      - 2234-8530
+    papers: 8
+    if_estimate: null
+    h_index: 29
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Scientific Reports
+    venues:
+      - Scientific Reports
+    openalex: S196734849
+    issn:
+      - 2045-2322
+    papers: 7
+    if_estimate: 6.64
+    h_index: 494
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: ACS Applied Materials & Interfaces
+    venues:
+      - ACS Applied Materials & Interfaces
+    openalex: S164001016
+    issn:
+      - 1944-8244
+      - 1944-8252
+    papers: 6
+    if_estimate: 8.3
+    h_index: 388
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Journal of Industrial and Engineering Chemistry
+    venues:
+      - Journal of Industrial and Engineering Chemistry
+    openalex: S145420111
+    issn:
+      - 1226-086X
+      - 1876-794X
+    papers: 6
+    if_estimate: 7.52
+    h_index: 182
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: The Journal of Physical Chemistry B
+    venues:
+      - The Journal of Physical Chemistry B
+    openalex: S185621672
+    issn:
+      - 1520-5207
+      - 1520-6106
+    papers: 6
+    if_estimate: 3.4
+    h_index: 480
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Nanomaterials
+    venues:
+      - Nanomaterials
+    openalex: S2764646681
+    issn:
+      - 2079-4991
+    papers: 5
+    if_estimate: 5.78
+    h_index: 225
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Bulletin of the Korean Chemical Society
+    venues:
+      - Bulletin of the Korean Chemical Society
+    openalex: S77209346
+    issn:
+      - 0253-2964
+      - 1229-5949
+    papers: 4
+    if_estimate: 2.49
+    h_index: 74
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Journal of Raman Spectroscopy
+    venues:
+      - Journal of Raman Spectroscopy
+    openalex: S4206644
+    issn:
+      - 0377-0486
+      - 1097-4555
+    papers: 4
+    if_estimate: 2.15
+    h_index: 169
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Korean Association For Learner-Centered Curriculum And Instruction
+    venues:
+      - 학습자중심교과교육연구
+    openalex: S2764402380
+    issn:
+      - 1598-2106
+      - 2671-776X
+    papers: 4
+    if_estimate: 0.22
+    h_index: 15
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Physical Chemistry Chemical Physics
+    venues:
+      - Physical Chemistry Chemical Physics
+    openalex: S181332294
+    issn:
+      - 1463-9076
+      - 1463-9084
+    papers: 4
+    if_estimate: 3.15
+    h_index: 348
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Sensors and Actuators B Chemical
+    venues:
+      - Sensors and Actuators B Chemical
+    openalex: S98455728
+    issn:
+      - 0925-4005
+      - 1873-3077
+    papers: 4
+    if_estimate: 8.65
+    h_index: 289
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: ACS Applied Nano Materials
+    venues:
+      - ACS Applied Nano Materials
+    openalex: S4210191493
+    issn:
+      - 2574-0970
+    papers: 3
+    if_estimate: 6.17
+    h_index: 130
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Analytical Chemistry
+    venues:
+      - Analytical Chemistry
+      - Analytical chemistry
+    openalex: S191963794
+    issn:
+      - 0003-2700
+      - 1520-6882
+    papers: 3
+    if_estimate: 7.48
+    h_index: 511
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Chemical Communications
+    venues:
+      - Chemical Communications
+    openalex: S152760256
+    issn:
+      - 1359-7345
+      - 1364-548X
+    papers: 3
+    if_estimate: 4.11
+    h_index: 419
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Journal of Nanoscience and Nanotechnology
+    venues:
+      - Journal of Nanoscience and Nanotechnology
+    openalex: S133947007
+    issn:
+      - 1533-4880
+      - 1533-4899
+    papers: 3
+    if_estimate: null
+    h_index: 140
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Journal of the American Chemical Society
+    venues:
+      - Journal of the American Chemical Society
+    openalex: S111155417
+    issn:
+      - 0002-7863
+      - 1520-5126
+      - 1943-2984
+    papers: 3
+    if_estimate: 17.73
+    h_index: 946
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Langmuir
+    venues:
+      - Langmuir
+    openalex: S75741262
+    issn:
+      - 0743-7463
+      - 1520-5827
+    papers: 3
+    if_estimate: 4.69
+    h_index: 461
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Nanoscale
+    venues:
+      - Nanoscale
+    openalex: S23181512
+    issn:
+      - 2040-3364
+      - 2040-3372
+    papers: 3
+    if_estimate: 5.34
+    h_index: 344
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Small
+    venues:
+      - Small
+    openalex: S94619837
+    issn:
+      - 1613-6810
+      - 1613-6829
+    papers: 3
+    if_estimate: 10.88
+    h_index: 364
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: The Journal of Physical Chemistry A
+    venues:
+      - The Journal of Physical Chemistry A
+    openalex: S146709414
+    issn:
+      - 1089-5639
+      - 1520-5215
+    papers: 3
+    if_estimate: 3
+    h_index: 304
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: ACS Sensors
+    venues:
+      - ACS Sensors
+      - ACS sensors
+    openalex: S2764631046
+    issn:
+      - 2379-3694
+    papers: 2
+    if_estimate: 11.2
+    h_index: 164
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Advanced Functional Materials
+    venues:
+      - Advanced Functional Materials
+    openalex: S135204980
+    issn:
+      - 1616-301X
+      - 1616-3028
+    papers: 2
+    if_estimate: 18.55
+    h_index: 501
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: AIP Advances
+    venues:
+      - AIP Advances
+    openalex: S189917590
+    issn:
+      - 2158-3226
+    papers: 2
+    if_estimate: 2.27
+    h_index: 111
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Angewandte Chemie International Edition
+    venues:
+      - Angewandte Chemie International Edition
+    openalex: S67393510
+    issn:
+      - 1433-7851
+      - 1521-3773
+    papers: 2
+    if_estimate: 16.64
+    h_index: 760
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Applied Physics Letters
+    venues:
+      - Applied Physics Letters
+    openalex: S105243760
+    issn:
+      - 0003-6951
+      - 1077-3118
+      - 1520-8842
+    papers: 2
+    if_estimate: 4.11
+    h_index: 595
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: BioChip Journal
+    venues:
+      - BioChip Journal
+    openalex: S134953222
+    issn:
+      - 1976-0280
+      - 2092-7843
+    papers: 2
+    if_estimate: 7.42
+    h_index: 49
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Biomaterials
+    venues:
+      - Biomaterials
+    openalex: S163807576
+    issn:
+      - 0142-9612
+      - 1878-5905
+    papers: 2
+    if_estimate: 13.96
+    h_index: 525
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Chemistry of Materials
+    venues:
+      - Chemistry of Materials
+    openalex: S66104727
+    issn:
+      - 0897-4756
+      - 1520-5002
+    papers: 2
+    if_estimate: 7.16
+    h_index: 499
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Dyes and Pigments
+    venues:
+      - Dyes and Pigments
+    openalex: S137084839
+    issn:
+      - 0143-7208
+      - 1873-3743
+    papers: 2
+    if_estimate: 4.08
+    h_index: 169
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Journal of Alloys and Compounds
+    venues:
+      - Journal of Alloys and Compounds
+    openalex: S67716761
+    issn:
+      - 0925-8388
+      - 1873-4669
+    papers: 2
+    if_estimate: 7.04
+    h_index: 282
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Journal of Nanobiotechnology
+    venues:
+      - Journal of Nanobiotechnology
+    openalex: S41231013
+    issn:
+      - 1477-3155
+    papers: 2
+    if_estimate: 16.49
+    h_index: 185
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Rapid Communication in Photoscience
+    venues:
+      - Rapid Communication in Photoscience
+    openalex: S2764912531
+    issn:
+      - 2234-8182
+      - 2288-4564
+    papers: 2
+    if_estimate: null
+    h_index: 6
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Sensors
+    venues:
+      - Sensors
+    openalex: S101949793
+    issn:
+      - 1424-8220
+    papers: 2
+    if_estimate: 6.88
+    h_index: 385
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: The Journal of Chemical Physics
+    venues:
+      - The Journal of Chemical Physics
+      - The Journal of chemical physics
+    openalex: S77047749
+    issn:
+      - 0021-9606
+      - 1089-7690
+      - 1520-9032
+    papers: 2
+    if_estimate: 4.15
+    h_index: 751
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: ACS Nano
+    venues:
+      - ACS Nano
+    openalex: S145476921
+    issn:
+      - 1936-0851
+      - 1936-086X
+    papers: 1
+    if_estimate: 17.72
+    h_index: 589
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: ACS Synthetic Biology
+    venues:
+      - ACS Synthetic Biology
+    openalex: S54167817
+    issn:
+      - 2161-5063
+    papers: 1
+    if_estimate: 5.01
+    h_index: 138
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Advanced Energy Materials
+    venues:
+      - Advanced Energy Materials
+    openalex: S2502627819
+    issn:
+      - 1614-6832
+      - 1614-6840
+    papers: 1
+    if_estimate: 20.55
+    h_index: 428
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Advanced Healthcare Materials
+    venues:
+      - Advanced healthcare materials
+    openalex: S2500736452
+    issn:
+      - 2192-2640
+      - 2192-2659
+    papers: 1
+    if_estimate: 9.84
+    h_index: 204
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Advanced Materials
+    venues:
+      - Advanced Materials
+    openalex: S99352657
+    issn:
+      - 0935-9648
+      - 1521-4095
+    papers: 1
+    if_estimate: 26.17
+    h_index: 776
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Advanced Science
+    venues:
+      - Advanced Science
+    openalex: S2737737698
+    issn:
+      - 2198-3844
+    papers: 1
+    if_estimate: 13.56
+    h_index: 297
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Analytical Biochemistry
+    venues:
+      - Analytical biochemistry
+    openalex: S7858788
+    issn:
+      - 0003-2697
+      - 1096-0309
+    papers: 1
+    if_estimate: 3.41
+    h_index: 422
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Applied Surface Science
+    venues:
+      - Applied Surface Science
+    openalex: S42323631
+    issn:
+      - 0169-4332
+      - 1873-5584
+    papers: 1
+    if_estimate: 6.81
+    h_index: 291
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Asia-Pacific Science Education
+    venues:
+      - Asia-Pacific Science Education
+    openalex: S4210212740
+    issn:
+      - 2364-1177
+    papers: 1
+    if_estimate: 4.3
+    h_index: 30
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Bioconjugate Chemistry
+    venues:
+      - Bioconjugate chemistry
+    openalex: S155115410
+    issn:
+      - 1043-1802
+      - 1520-4812
+    papers: 1
+    if_estimate: 4.45
+    h_index: 240
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Biosensors and Bioelectronics
+    venues:
+      - Biosensors and Bioelectronics
+    openalex: S156181945
+    issn:
+      - 0956-5663
+      - 1873-4235
+    papers: 1
+    if_estimate: 11.61
+    h_index: 302
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Chemical Physics Letters
+    venues:
+      - Chemical Physics Letters
+    openalex: S44567922
+    issn:
+      - 0009-2614
+      - 1873-4448
+    papers: 1
+    if_estimate: 2.71
+    h_index: 363
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Chemical Research in Toxicology
+    venues:
+      - Chemical Research in Toxicology
+    openalex: S152840809
+    issn:
+      - 0893-228X
+      - 1520-5010
+    papers: 1
+    if_estimate: 4.4
+    h_index: 226
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Chemistry - A European Journal
+    venues:
+      - Chemistry - A European Journal
+    openalex: S68911691
+    issn:
+      - 0947-6539
+      - 1521-3765
+    papers: 1
+    if_estimate: 3.36
+    h_index: 322
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Chemometrics and Intelligent Laboratory Systems
+    venues:
+      - Chemometrics and Intelligent Laboratory Systems
+    openalex: S69755223
+    issn:
+      - 0169-7439
+      - 1873-3239
+    papers: 1
+    if_estimate: 4.61
+    h_index: 189
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Current Applied Physics
+    venues:
+      - Current Applied Physics
+    openalex: null
+    issn: []
+    papers: 1
+    if_estimate: null
+    h_index: null
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: null
+  - name: Ecotoxicology
+    venues:
+      - Ecotoxicology
+    openalex: S71291874
+    issn:
+      - 0963-9292
+      - 1573-3017
+    papers: 1
+    if_estimate: 3.38
+    h_index: 144
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Education innovation series
+    venues:
+      - 'Authentic Problem Solving and Learning in the 21st Century: Perspectives from Singapore and Beyond'
+    openalex: S4210186186
+    issn:
+      - 2211-4874
+      - 2211-4882
+    papers: 1
+    if_estimate: 0.7
+    h_index: 21
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Educational Technology International
+    venues:
+      - Educational Technology International
+    openalex: null
+    issn: []
+    papers: 1
+    if_estimate: null
+    h_index: null
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: null
+  - name: European Journal of Nanomedicine
+    venues:
+      - European Journal of Nanomedicine
+    openalex: S46726892
+    issn:
+      - 1662-596X
+      - 1662-5986
+    papers: 1
+    if_estimate: null
+    h_index: 27
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: IEEE Sensors Journal
+    venues:
+      - IEEE Sensors Journal
+    openalex: S189694085
+    issn:
+      - 1530-437X
+      - 1558-1748
+      - 2379-9153
+    papers: 1
+    if_estimate: 5.29
+    h_index: 222
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: International Journal of Molecular Sciences
+    venues:
+      - International Journal of Molecular Sciences
+    openalex: S10623703
+    issn:
+      - 1422-0067
+      - 1661-6596
+    papers: 1
+    if_estimate: 7.09
+    h_index: 480
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Israel Journal of Chemistry
+    venues:
+      - Israel Journal of Chemistry
+    openalex: S195061198
+    issn:
+      - 0021-2148
+      - 1869-5868
+    papers: 1
+    if_estimate: 1.83
+    h_index: 102
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Journal of Biomedical Optics
+    venues:
+      - Journal of Biomedical Optics
+    openalex: S117354312
+    issn:
+      - 1083-3668
+      - 1560-2281
+    papers: 1
+    if_estimate: 4.4
+    h_index: 193
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Journal of Chemical Education
+    venues:
+      - Journal of Chemical Education
+    openalex: S105208853
+    issn:
+      - 0021-9584
+      - 1938-1328
+    papers: 1
+    if_estimate: 4.27
+    h_index: 193
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Journal of Colloid and Interface Science
+    venues:
+      - Journal of colloid and interface science
+    openalex: S204609040
+    issn:
+      - 0021-9797
+      - 1095-7103
+    papers: 1
+    if_estimate: 9.9
+    h_index: 385
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Journal of Combinatorial Chemistry
+    venues:
+      - Journal of Combinatorial Chemistry
+    openalex: S4210175341
+    issn:
+      - 1520-4766
+      - 1520-4774
+    papers: 1
+    if_estimate: null
+    h_index: 89
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Journal of Materials Chemistry A
+    venues:
+      - Journal of Materials Chemistry A
+    openalex: S2764437742
+    issn:
+      - 2050-7496
+      - 2050-7488
+    papers: 1
+    if_estimate: 9.2
+    h_index: 374
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Journal of Materials Chemistry B
+    venues:
+      - Journal of Materials Chemistry B
+    openalex: S2479884170
+    issn:
+      - 2050-750X
+      - 2050-7518
+    papers: 1
+    if_estimate: 5.8
+    h_index: 191
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Journal of Nanomaterials
+    venues:
+      - Journal of Nanomaterials
+    openalex: S66990431
+    issn:
+      - 1687-4110
+      - 1687-4129
+    papers: 1
+    if_estimate: 5.09
+    h_index: 143
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Journal of Photochemistry and Photobiology A Chemistry
+    venues:
+      - Journal of Photochemistry and Photobiology A Chemistry
+    openalex: S102276873
+    issn:
+      - 1010-6030
+      - 1873-2666
+    papers: 1
+    if_estimate: 4.9
+    h_index: 208
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Journal of Toxicology and Environmental Health
+    venues:
+      - Journal of Toxicology and Environmental Health
+    openalex: S85071590
+    issn:
+      - 0098-4108
+      - 1087-2620
+    papers: 1
+    if_estimate: 3.07
+    h_index: 145
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: JSAP-OSA Joint Symposia
+    venues:
+      - JSAP-OSA Joint Symposia
+    openalex: null
+    issn: []
+    papers: 1
+    if_estimate: null
+    h_index: null
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: null
+  - name: Materials Research Bulletin
+    venues:
+      - Materials Research Bulletin
+    openalex: S138530117
+    issn:
+      - 0025-5408
+      - 1873-4227
+    papers: 1
+    if_estimate: 6.1
+    h_index: 191
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Measurement Science and Technology
+    venues:
+      - Measurement Science and Technology
+    openalex: S109302362
+    issn:
+      - 0957-0233
+      - 1361-6501
+    papers: 1
+    if_estimate: 3.89
+    h_index: 191
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Molecules
+    venues:
+      - Molecules
+    openalex: S108911230
+    issn:
+      - 1420-3049
+      - 1433-1373
+    papers: 1
+    if_estimate: 6.6
+    h_index: 388
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Nano Research
+    venues:
+      - Nano Research
+    openalex: S173461644
+    issn:
+      - 1998-0000
+      - 1998-0124
+    papers: 1
+    if_estimate: 8.91
+    h_index: 205
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Nanomedicine
+    venues:
+      - Nanomedicine
+    openalex: S4210216406
+    issn:
+      - 1743-5889
+      - 1748-6963
+    papers: 1
+    if_estimate: 4.63
+    h_index: 170
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Nanomedicine Nanotechnology Biology and Medicine
+    venues:
+      - 'Nanomedicine: Nanotechnology, Biology and Medicine'
+    openalex: S80729884
+    issn:
+      - 1549-9634
+      - 1549-9642
+    papers: 1
+    if_estimate: 4.62
+    h_index: 183
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Nanotechnology
+    venues:
+      - Nanotechnology
+    openalex: S206811868
+    issn:
+      - 0957-4484
+      - 1361-6528
+    papers: 1
+    if_estimate: 3.11
+    h_index: 266
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Nature Communications
+    venues:
+      - Nature Communications
+    openalex: S64187185
+    issn:
+      - 2041-1723
+    papers: 1
+    if_estimate: 20.7
+    h_index: 795
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Nature Nanotechnology
+    venues:
+      - Nature Nanotechnology
+    openalex: S7822423
+    issn:
+      - 1748-3387
+      - 1748-3395
+    papers: 1
+    if_estimate: 28.93
+    h_index: 526
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: New Journal of Chemistry
+    venues:
+      - New Journal of Chemistry
+    openalex: S36793815
+    issn:
+      - 0398-9836
+      - 1144-0546
+      - 1369-9261
+    papers: 1
+    if_estimate: 2.64
+    h_index: 169
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Optical Engineering
+    venues:
+      - Optical Engineering
+    openalex: S175543413
+    issn:
+      - 0091-3286
+      - 1560-2303
+    papers: 1
+    if_estimate: 1.28
+    h_index: 163
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Optical Fiber Technology
+    venues:
+      - Optical Fiber Technology
+    openalex: S71855865
+    issn:
+      - 1068-5200
+      - 1095-9912
+    papers: 1
+    if_estimate: 3.09
+    h_index: 89
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Optics & Laser Technology
+    venues:
+      - Optics & Laser Technology
+    openalex: S112574528
+    issn:
+      - 0030-3992
+      - 0374-3926
+      - 1878-7371
+      - 1879-2545
+    papers: 1
+    if_estimate: 5.68
+    h_index: 147
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Optics Express
+    venues:
+      - Optics Express
+    openalex: S178776955
+    issn:
+      - 1094-4087
+    papers: 1
+    if_estimate: 3.92
+    h_index: 370
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: physica status solidi (a)
+    venues:
+      - physica status solidi (a)
+    openalex: S4210228582
+    issn:
+      - 0031-8965
+      - 1521-396X
+      - 1862-6300
+      - 1862-6319
+    papers: 1
+    if_estimate: 1.89
+    h_index: 163
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: PLoS ONE
+    venues:
+      - Plos one
+    openalex: S202381698
+    issn:
+      - 1932-6203
+    papers: 1
+    if_estimate: 4.42
+    h_index: 661
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Review of Scientific Instruments
+    venues:
+      - Review of Scientific Instruments
+    openalex: S31010182
+    issn:
+      - 0034-6748
+      - 1089-7623
+      - 1527-2400
+    papers: 1
+    if_estimate: 1.9
+    h_index: 275
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Smart Materials and Structures
+    venues:
+      - Smart Materials and Structures
+    openalex: S11146949
+    issn:
+      - 0964-1726
+      - 1361-665X
+    papers: 1
+    if_estimate: 4.09
+    h_index: 206
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Solar Energy
+    venues:
+      - Solar Energy
+    openalex: S5745031
+    issn:
+      - 0038-092X
+      - 1471-1257
+    papers: 1
+    if_estimate: 9.44
+    h_index: 316
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Springer eBooks
+    venues:
+      - Springer, Berlin, Heidelberg
+    openalex: S4306463937
+    issn: []
+    papers: 1
+    if_estimate: 0.55
+    h_index: 1065
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: Synthetic Metals
+    venues:
+      - Synthetic Metals
+    openalex: S171076697
+    issn:
+      - 0379-6779
+      - 1879-3290
+    papers: 1
+    if_estimate: 4.87
+    h_index: 205
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: The Journal of Physical Chemistry
+    venues:
+      - The Journal of Physical Chemistry
+    openalex: S24459064
+    issn:
+      - 0022-3654
+      - 1541-5740
+    papers: 1
+    if_estimate: null
+    h_index: 442
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: The Journal of Physical Chemistry C
+    venues:
+      - The Journal of Physical Chemistry C
+    openalex: S95739953
+    issn:
+      - 1932-7447
+      - 1932-7455
+    papers: 1
+    if_estimate: 3.58
+    h_index: 394
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: '2026-12-05'
+  - name: 교육학연구
+    venues:
+      - 교육학연구
+    openalex: null
+    issn: []
+    papers: 1
+    if_estimate: null
+    h_index: null
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: null
+  - name: 인공지능연구 논문지
+    venues:
+      - 인공지능연구 논문지
+    openalex: null
+    issn: []
+    papers: 1
+    if_estimate: null
+    h_index: null
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: null
+  - name: 현장수업연구 (Journal of Field-based Lesson Study)
+    venues:
+      - 현장수업연구 (Journal of Field-based Lesson Study)
+    openalex: null
+    issn: []
+    papers: 1
+    if_estimate: null
+    h_index: null
+    sjr: null
+    sjr_quartile: null
+    sjr_year: null
+    jif: null
+    jif_year: null
+    note: null
+    checked: null

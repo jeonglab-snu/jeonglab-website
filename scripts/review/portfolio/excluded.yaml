@@ -1,0 +1,41 @@
+# 연구자 포트폴리오: 넣지 않기로 한 논문 (동명이인·유형 불일치 등).
+# 매월 후보 찾기(scripts/portfolio/update-openalex.mjs)와 Claude의 KCI 확인이 이 목록을 건너뜁니다.
+# 한 줄에 researcher(slug)와 doi·art(KCI ART 번호)·title 중 하나 이상, reason, decided(날짜)를 적습니다.
+# 동명이인이 의심되면 넣지 말고 정대홍 교수에게 확인한 뒤 여기에 적습니다.
+excluded:
+  - researcher: son-mi-hyun
+    art: ART003266183
+    reason: "KCI 소속 탄현중학교 — 경상국립대 손미현과 독립 신호 불일치, 동명이인으로 보고 제외"
+    decided: "2026-12-02"
+  - researcher: kim-hyunjung
+    art: ART003297682
+    reason: "소속 한국과학창의재단, ORCID 없음 — 공주대 김현정과 연결 근거 없음"
+    decided: "2026-12-02"
+  - researcher: kim-hyunjung
+    art: ART003325258
+    reason: "소속 신정초등학교 — 동명이인"
+    decided: "2026-12-02"
+  - researcher: lee-gyeong-geon
+    doi: "10.3390/systems13050339"
+    reason: "ORCID 연결은 있으나 소속(KPMG)·분야(지역화폐)가 불일치 — 검토 대기 (확인 전까지 넣지 않음)"
+    decided: "2026-12-02"
+  - researcher: baek-jongho
+    doi: "10.1016/j.image.2025.117376"
+    reason: "ORCID 연결 기록이나 분야(영상처리) 불일치 — 동명이인 가능성, 제외"
+    decided: "2026-12-02"
+  - researcher: ha-minsu
+    title: "Analysis of Social Factors Affecting Gender Differences in Science-Related Attitudes"
+    reason: "KCI 국문 논문 '과학 관련 태도의 성차와 관련된 사회적 요인 분석'(한국과학교육학회지 27(7), ART001112985)의 영문 기록. OpenAlex 쪽수(583)가 KCI(586)와 달라 자동 중복 판정에서 빠짐"
+    decided: "2026-12-05"
+  - researcher: kim-minhwan
+    art: ART002163205
+    reason: "한국지구과학회지 2016 '국내 원자력 홍보관의 전시물 탐색 및 교육 활용 방안 모색' — 과학교육 분야지만 KCI 저자 식별번호(CRT001961067)·소속(조선대 과학교육학과)이 김민환(CRT002371131)과 달라 동명이인으로 보고 제외"
+    decided: "2026-12-05"
+  - researcher: son-mi-hyun
+    openalex: W3154496445
+    reason: "영문 기록 'Development of Data-Driven Science Inquiry Model and Strategy…'은 KCI 국문 논문 '지식정보처리역량 함양을 위한 데이터 기반 과학탐구 모형 개발'(한국과학교육학회지 40(6) 657)과 같은 논문 — 기록 페이지가 같은 해·권·시작 쪽으로 합침"
+    decided: "2026-12-05"
+  - researcher: hyesun-you
+    openalex: W3189331562
+    reason: "국문 기록 '혼합형 STEAM 초등교원연수성과…'(서지 없음)는 영문 기록 W2604605224(교원교육 30(3) 249, DOI 있음)와 같은 논문 — publications.js SAME_WORK_DUPLICATES로 뺌"
+    decided: "2026-12-05"

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   # Pushes made by the monthly job do not trigger 'push', so deploy after it.
   workflow_run:
-    workflows: [Monthly paper update, News from issue]
+    workflows: [Monthly paper update, Portfolio monthly update, News from issue]
     types: [completed]
 
 permissions:
@@ -35,6 +35,8 @@ jobs:
         run: node scripts/check-people.mjs
       - name: 논문 목록 검사 (저자, 중복, 구성원 이름)
         run: node scripts/check-publications.mjs
+      - name: 연구자 포트폴리오 검사 (noindex, 피인용 표기, 중복, 목록·데이터 일치)
+        run: node scripts/portfolio/check.mjs
       - run: npm run build
         env:
           SITE_ORIGIN: ${{ steps.pages.outputs.origin }}

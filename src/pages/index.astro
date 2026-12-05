@@ -10,7 +10,7 @@ const research = (await getCollection('research')).sort((a, b) => a.data.order -
 const pubs = await getCollection('publications');
 const people = await getCollection('people');
 const news = (await getCollection('news')).sort((a, b) => +b.data.date - +a.data.date).slice(0, 5);
-const selected = pubs.filter((p) => p.data.selected).sort((a, b) => b.data.year - a.data.year).slice(0, 4);
+const selected = pubs.filter((p) => p.data.selected).sort((a, b) => b.data.year - a.data.year || (b.data.citations ?? 0) - (a.data.citations ?? 0));
 const members = people.filter((p) => !['alumni', 'professor'].includes(p.data.role)).length;
 const alumni = people.filter((p) => p.data.role === 'alumni' || p.data.alumni_role).length;
 ---

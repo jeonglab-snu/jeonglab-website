@@ -1,0 +1,25 @@
+/* 추가 페이지(서지 분석)와 탭 동작을 위한 보조 스타일.
+   원본 styles.css는 손대지 않았고, 여기에 없는 클래스는 모두 원본 정의를 따른다. */
+.publication-tabs button{font:inherit;cursor:pointer}
+.analysis-link{display:inline-block;margin-left:10px;font-size:13px}
+.an-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:14px 0}
+.an-card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.an-card .k{font-size:11px;color:var(--muted);letter-spacing:.02em}
+.an-card .v{font-size:24px;letter-spacing:-.02em;color:var(--navy);font-variant-numeric:tabular-nums}
+.an-card .n{font-size:11.5px;color:var(--muted)}
+.an-row{display:grid;grid-template-columns:minmax(120px,200px) 1fr 54px;gap:10px;align-items:center;
+ font-size:13px;margin:5px 0}
+.an-bar{height:9px;border-radius:3px;display:inline-block;vertical-align:middle}
+.an-num{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted);font-size:12px}
+.an-table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--white)}
+.an-table th,.an-table td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.an-table th{font-size:12.5px;color:#3d4957;background:var(--paper)}
+.an-table td.num,.an-table th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.an-wrap{border:1px solid var(--line);border-radius:14px;overflow:auto;background:var(--white)}
+.an-note{border-left:3px solid var(--green);background:var(--mint);padding:11px 15px;margin:16px 0;
+ font-size:13px;border-radius:0 10px 10px 0}
+.an-chart{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:10px 0}
+/* 목록 카드 '논문 키워드': 원래 초록색 분야 태그(.fields) 자리에 키워드별 논문 편수(겹쳐 세기). 생성: scripts/portfolio/gen-categories.cjs */
+.paper-topics{align-items:center}
+.paper-topics .tag b{margin-left:5px;font-weight:800;font-variant-numeric:tabular-nums}
+.paper-topics .topics-total{font-size:11px;color:var(--muted);margin-left:2px}

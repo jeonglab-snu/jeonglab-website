@@ -88,6 +88,12 @@ main { min-height: 60vh; padding-bottom: 72px; }
 .grid { display: grid; gap: 16px; }
 .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.grid.four { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.people-cards .person { padding: 14px 16px; }
+.people-cards .person h3 { font-size: 16px; }
+.people-cards .mail { overflow-wrap: anywhere; }
+@media (max-width: 960px) { .grid.four { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 720px) { .grid.four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; transition: border-color .2s, transform .2s; }
 a.card { color: inherit; text-decoration: none; display: block; }
 a.card.person { display: grid; }
@@ -149,7 +155,12 @@ a.card:hover { border-color: #b7d7cc; transform: translateY(-2px); }
 .person { display: block; }
 .person.has-photo { display: grid; grid-template-columns: 64px 1fr; gap: 14px; align-items: start; }
 .avatar { width: 64px; height: 64px; border-radius: 16px; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; font-size: 24px; font-weight: 700; overflow: hidden; }
-.avatar img { width: 100%; height: 100%; object-fit: cover; }
+.avatar img { width: 100%; height: 100%; object-fit: cover; object-position: center 18%; }
+.people-cards .person.has-photo { grid-template-columns: 60px minmax(0, 1fr); gap: 12px; }
+.people-cards .person .avatar { width: 60px; height: 75px; border-radius: 10px; }
+@media (max-width: 640px) { .people-cards .person.has-photo { grid-template-columns: minmax(0, 1fr); gap: 10px; } }
+.person.pi-card.has-photo { grid-template-columns: 96px 1fr; gap: 20px; align-items: center; }
+.pi-card .avatar { width: 96px; height: 120px; border-radius: 14px; }
 .person h3 { margin: 0 0 2px; font-size: 17px; }
 .person .sub { color: var(--muted); font-size: 13px; }
 .person .mail { font-size: 13px; }
@@ -158,8 +169,12 @@ a.card:hover { border-color: #b7d7cc; transform: translateY(-2px); }
 .alumni-table th { font-size: 12px; color: var(--muted); font-weight: 600; letter-spacing: .04em; }
 .table-wrap { overflow-x: auto; }
 .profile { padding: 48px 0 24px; }
-.profile.has-photo { display: grid; grid-template-columns: 120px 1fr; gap: 28px; align-items: start; }
-.profile .avatar { width: 120px; height: 120px; font-size: 44px; border-radius: 24px; }
+.profile.has-photo { display: grid; grid-template-columns: 180px 1fr; gap: 32px; align-items: start; }
+.profile .avatar { width: 180px; height: 225px; font-size: 44px; border-radius: 20px; box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.06); }
+@media (max-width: 640px) {
+  .profile.has-photo { grid-template-columns: 1fr; gap: 20px; }
+  .profile .avatar { width: 144px; height: 180px; }
+}
 .kv { display: grid; grid-template-columns: 160px 1fr; gap: 6px 16px; font-size: 15px; }
 .kv dt { color: var(--muted); }
 .kv dd { margin: 0; }

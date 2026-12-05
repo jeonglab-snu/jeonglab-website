@@ -20,6 +20,8 @@ jobs:
         run: node scripts/check-people.mjs
       - name: 논문 목록 검사 (저자, 중복, 구성원 이름)
         run: node scripts/check-publications.mjs
+      - name: 연구자 포트폴리오 검사 (noindex, 피인용 표기, 중복, 목록·데이터 일치)
+        run: node scripts/portfolio/check.mjs
       - name: 연구 그림 양식 검사 (주제 목록)
         run: node scripts/check-research-form.mjs
       - name: 공동연구 소주제 순서 검사 (최근 활동순)

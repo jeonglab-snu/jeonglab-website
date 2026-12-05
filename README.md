@@ -93,6 +93,8 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
 - 구성원 명단은 정대홍 교수가 확인한 것입니다. 새 사람이나 역할을 알 수 없는 사람은 목록으로 정리해 정대홍 교수에게 묻고, 추측해서 넣지 않습니다. (S-Space에만 있는 지도 학생 9명은 일부러 넣지 않았습니다.)
 - 현재 구성원 카드에는 역할 배지와 성(姓) 글자 아이콘을 넣지 않습니다. 사진이 있을 때만 사진을 보여 줍니다. 역할 배지는 동문 표의 "상태" 칸에만 씁니다.
 - 동문은 "동문 (Alumni)"으로 부르고 `alumni_role`별 표로 나눕니다. 모든 표는 열 너비를 같게 맞춥니다.
+- 학력에는 이 연구실(정대홍 교수 지도)에서 받은 학위만 적습니다. 다른 연구실·학교 석사나 석박사 통합과정이면 석사를 적지 않고 `degrees_checked: true`로 확인했다고 표시합니다(검사 경고가 사라짐).
+- 학위논문 찾는 순서 (정대홍 교수 결정, 2026-12-05): ① S-Space(지도교수 정대홍 확인) → ② 서울대 중앙도서관 학위논문 검색(Primo, 브라우저로: `https://snu-primo.hosted.exlibrisgroup.com/primo-explore/search?query=any,contains,<이름 또는 제목>&vid=82SNU`, 결과의 "학위논문" 항목) → ③ RISS. 도서관 검색은 2026-12-05 임민아 석사논문으로 시험해 찾을 수 있음을 확인했습니다. 셋 다 없으면 추측하지 않고 교수님께 묻습니다.
 - 졸업(학위 취득)은 S-Space 학위논문(지도교수 정대홍)으로 확인하고 학력에 논문 제목과 주소를 넣습니다. S-Space에 없으면 RISS에서 찾아 dCollection 주소를 씁니다.
 - 대표 연구 칸
   - 파견교사: 서울대 과학교육연구소(serc.snu.ac.kr) 과학교육연구 DB > 우수교사위탁연수개발자료의 **개인 연구 보고서 제목만** 적고, 파견 연도를 함께 적습니다.
@@ -115,3 +117,73 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
 - 공개 저장소라서, 외부인이 보낸 Pull Request의 워크플로가 이 Mac에서 돌지 않도록 Settings → Actions → General → "Approval for running fork pull request workflows from contributors"를 **Require approval for all external contributors**로 두세요. 학생 소식은 이슈 양식으로 올리므로 영향이 없습니다.
 - 러너 상태: Settings → Actions → Runners 에서 Idle(초록)이면 정상입니다.
 
+## 대표 논문 규칙 (정대홍 교수 결정, 2026-12-05)
+
+- 대표 논문(`selected: true`)은 **10편**입니다. Claude가 아래 규칙으로 고른 뒤 **정대홍 교수가 확인하면** 반영합니다.
+- 대상: **정대홍 교수가 교신저자이고 연구실 학생(재학생·동문)이 제1저자인 논문만.** 공동연구 논문(연구 주제 `raman-collab`)은 제외합니다. 교신저자는 OpenAlex 교신저자 표시로 확인하고, 표시가 없으면(주로 국내 학술지) 마지막 저자인 경우를 "교신 추정"으로 봅니다.
+- 고르는 순서(앞에서 이미 뽑힌 논문은 건너뛰고 다음 논문을 뽑음; 2026-12-05 수정):
+  1. 과학 연구(`area: raman`) 피인용 상위 3편
+  2. 학술지 지표 상위 2편 (같으면 피인용 많은 쪽)
+  3. 과학교육 연구(`area: education`) 피인용 상위 2편
+  4. 과학 연구 중 최근 2편
+  5. 과학교육 연구 중 최근 1편
+- 학술지 지표: `content/site/journals.yaml`의 `if_estimate`(OpenAlex 2년 평균 피인용, 공식 JCR IF의 근사치)를 씁니다. 사이트에는 표시하지 않습니다.
+- 표시 순서: 최근 연도가 위로 옵니다.
+
+## 학술지 지표 표 (내부용, 2026-12-05)
+
+- `content/site/journals.yaml`: 논문 목록의 학술지마다 한 줄. 사이트에는 표시하지 않습니다.
+- 매월 `Monthly paper update`가 `scripts/update-journals.mjs`로 최신 값을 채웁니다.
+  - `if_estimate`: OpenAlex 2년 평균 피인용(공식 JCR IF의 근사치). 값이 없으면 null(N.A.), 주로 국내 학술지입니다.
+  - `sjr`, `sjr_quartile`: SCImago. 현재 SCImago가 자동 내려받기를 막아(403) 비어 있습니다. 받아지면 자동으로 채웁니다.
+  - `jif`, `jif_year`, `note`: 직접 적는 칸(예: 도서관에서 확인한 공식 JCR IF). 스크립트가 바꾸지 않습니다.
+- 같은 작업에서 `scripts/suggest-selected.mjs`가 대표 논문 규칙으로 10편을 다시 계산해 `scripts/review/selected-suggestion.md`에 적습니다. 현재 대표 논문과 다르면 검토 이슈를 열고, 사이트는 바꾸지 않습니다.
+
+## 연구자 포트폴리오 (숨김 페이지, 2026-12-05)
+
+- 정대홍 교수가 조사한 다른 연구자 13명의 학술 실적 페이지입니다. `public/r/` 아래 폴더 하나에 정적 파일 그대로 들어 있고, 메뉴·사이트맵에 없으며 모든 HTML에 `noindex,nofollow`가 있어 검색엔진에 나오지 않습니다. 주소는 정대홍 교수만 압니다.
+- 주의: 공개 저장소 + GitHub Pages라서 **주소를 아는 사람은 누구나 볼 수 있고 저장소에서도 파일이 보입니다.** 비밀 자료는 넣지 않습니다.
+- 정대홍 교수 본인은 넣지 않습니다(본인 실적은 홈페이지 논문 페이지에 있음). 다른 연구자 분석에 나오는 "정대홍"은 링크 없이 글자로만 둡니다.
+- 원본은 이 폴더입니다(처음 자료는 Claude 아티팩트 "연구자 학술 포트폴리오"에서 가져옴). 갱신은 Claude 프로젝트 "연구자 포트폴리오 관리"가 이 폴더를 직접 고쳐 main에 push합니다.
+  - 연구자별 `*-kci-publications.js`(KCI 국내 논문·피인용), `*-international-publications.js`(해외 논문), `openalex-snapshot.js`(OpenAlex 저자 ID별 논문 목록), `data/researchers.json`(소속·이메일·분야·asOf), `researchers/<slug>/` 페이지를 고칩니다. 상대 경로만 씁니다.
+  - 화면은 목록 js 파일을 씁니다. `data/researchers.json`의 KCI 목록·피인용은 목록 js와 같아야 합니다(검사가 확인).
+  - 동명이인이 의심되는 논문은 넣지 말고 정대홍 교수에게 묻습니다. 넣지 않기로 한 논문은 `scripts/review/portfolio/excluded.yaml`에 이유와 함께 적습니다.
+  - 바꾼 연구자 카드의 "자료 확인·반영일"과 `index.html` 상단 "최신 자료 반영" 날짜를 고칩니다.
+  - 페이지 주소(폴더 이름)는 이슈·커밋 메시지·보고에 쓰지 않습니다. 스크립트도 폴더 이름을 적지 않고 `public/r/` 아래에서 찾습니다.
+
+### 포트폴리오 자동 검사 (`scripts/portfolio/check.mjs`)
+
+`npm run check`, Pull Request 검사, 배포 때 함께 돌고, 어기면 배포가 멈춥니다.
+
+1. 모든 HTML에 `noindex,nofollow`, 내부 링크는 상대 경로, API 키·토큰 없음.
+2. 정대홍 교수 페이지(`jeong-dae-hong`)·OpenAlex 저자 목록(A5006933139)이 없고, "정대홍"에 링크가 없음. 서지 분석의 '함께 등재'에 정대홍 교수가 없음.
+3. 피인용: 확인한 수(0 포함)는 0 이상의 정수 + 출처(`citationDatabase`) + 근거 주소. 확인 불가는 `null` 또는 `"N.A."`. 학위논문에는 피인용이 없음.
+4. 한 연구자의 화면 목록(KCI + 해외)에 같은 논문이 두 번 없음: DOI, 같은 해의 같은 제목, 같은 해의 같은 권(호)·시작 쪽.
+5. KCI 목록 js와 `data/researchers.json`의 KCI 목록·피인용이 같음.
+6. 상단 연구자 수, 카드 수, 카드의 확인일(`lastUpdatedAt`), 상단 "최신 자료 반영"(`asOf`)이 데이터와 같음.
+7. 카드의 '논문 키워드', 총 연구논문 수, 국제학술지 논문 수: `data/research-categories.json`이 분류 규칙으로 다시 센 결과와 같고, 카드 표시가 그 파일과 같으며, 목록 논문이 모두 분류에 들어 있음. 연구자마다 카테고리 3~5개.
+
+### 논문 키워드 (목록 카드의 연구 분야 카테고리, 2026-12-05)
+
+홈페이지가 논문마다 연구 주제(`topics`)를 붙여 주제별로 모으는 방식을 연구자별로 적용한 것입니다(정대홍 교수 승인, 2026-12-05).
+
+- **카테고리**: 연구자마다 따로 3~4개, '기타'가 많으면 하나 더(하민수·윤지현 5개, 2026-12-05 승인). 그 연구자의 화면 목록(기록 페이지 '전체' 탭, KCI·해외·OpenAlex 목록을 중복 없이 합친 것)의 논문 제목에서 되풀이되는 주제로 정했습니다. 카드의 초록색 분야 태그 자리를 이 키워드·편수가 대신합니다(예전 프로필 기준 태그는 카드에서 뺌, `data/researchers.json`의 `fields`는 남겨 둠. 정대홍 교수 요청 2026-12-05).
+- **분류 근거**: 논문 제목. 규칙은 `scripts/review/portfolio/research-categories.yaml`에 카테고리별 제목 키워드로 적습니다(대소문자 무시, `/.../`는 정규식). 자동 분류가 틀린 논문은 같은 파일 `overrides`에 제목 앞부분 → 카테고리 목록으로 직접 정합니다.
+- **산식**: 카테고리 편수 = 그 카테고리 키워드가 제목에 하나라도 들어 있는 논문 수. **한 논문이 여러 카테고리에 겹쳐 셀 수 있어서**(정대홍 교수 결정, 2026-12-05) 카테고리 편수의 합은 전체 편수와 다를 수 있습니다. 어느 카테고리에도 안 걸린 논문은 '기타'로 세고, 1편 이상일 때만 카드에 보입니다. 키워드 태그 끝에 '전체 N편 · 겹쳐 셈'(화면 목록 논문 수)을 함께 적습니다.
+- **갱신**: `node scripts/portfolio/gen-analysis.cjs`가 서지 분석과 함께 카드 키워드를 다시 셉니다. 키워드만 다시 셀 때는 `node scripts/portfolio/gen-categories.cjs`(playwright 필요). 실행 로그의 `기타(...)` 줄은 규칙에 안 걸린 새 논문이니, 맞는 카테고리가 있으면 키워드나 `overrides`를 추가하고 다시 실행합니다. 결과는 `index.html` 카드와 `data/research-categories.json`(논문별 분류)에 저장됩니다.
+- 연구자를 추가하면 yaml에 그 연구자 규칙을 먼저 넣습니다(없으면 검사가 멈춤).
+- **총 연구논문 수**(카드 우상단 '연구논문 총 N편', 2026-12-05 정대홍 교수 요청으로 예전 'KCI 논문 N건 확인' 표기를 대체): 화면 목록(기록 페이지 '전체' 탭, KCI·해외·OpenAlex 중복 제거)의 학술연구논문 수 = 키워드의 '전체 N편'과 같은 값. 곧 KCI 국내 논문 + 국제학술지 논문이며, 겹치는 논문은 한 번만 셉니다. 겹침은 기록 페이지(`publications.js`)가 DOI·제목, 그리고 국내 논문은 같은 해·권·시작 쪽으로 합치고(국문 KCI 기록과 영문 OpenAlex 기록), 서지가 없어 못 합치는 국문·영문 쌍은 `SAME_WORK_DUPLICATES`에 OpenAlex 작업 ID를 적어 뺍니다.
+- **국제학술지 논문 수**(총 연구논문 수 아래, 2026-12-05 요청): 화면 목록에서 '해외 학술논문' 배지가 붙은 논문 수(중복 제거 후, OpenAlex 스냅샷 포함). 기록 페이지가 해외 목록(`*-international-publications.js`·`openalex-snapshot.js`)을 싣지 않은 연구자는 조사하지 않은 것이므로 0이 아니라 `N.A.`로 적습니다(빈 해외 목록 파일을 실은 연구자는 확인된 0). 같은 생성기가 함께 세어 `data/research-categories.json`의 `international`에 저장하고, 검사가 카드와 맞는지 확인합니다.
+
+### 포트폴리오 매월 갱신
+
+1. **매월 1일 09:07 (GitHub Actions `Portfolio monthly update`)**: `scripts/portfolio/update-openalex.mjs`
+   - 해외 목록과 `data/researchers.json`에서 출처가 OpenAlex인 논문의 피인용을 DOI로 다시 받습니다(논문별 `citationCheckedAt`만 바뀜).
+   - `openalex-snapshot.js`(OpenAlex 저자 ID로 목록을 보여 주는 연구자)를 다시 받습니다. 건수가 크게 줄면 바꾸지 않습니다.
+   - `openalexAuthorId`가 있는 연구자의 OpenAlex 논문 중 목록에 없는 것을 `scripts/review/portfolio/new-candidates.yaml`에 적고 이슈로 알립니다(`likely`: ORCID 일치, `check`: 동명이인일 수 있음). 사이트에는 넣지 않습니다.
+   - Actions 탭에서 Run workflow로 언제든 실행할 수 있고, `dry_run`을 켜면 저장·이슈 없이 결과만 로그로 봅니다.
+   - 검사·빌드를 통과하면 main에 커밋하고 배포가 이어집니다. 실패하면 기존 값을 두고 이슈로 알립니다. 기록은 `scripts/review/portfolio/openalex-log.txt`.
+2. **같은 날 09:47 (Claude 예약 작업)**: KCI 웹의 개별 서지 페이지에서 피인용·새 논문을 확인합니다(KCI API는 쓰지 않음). 1단계 후보도 검토합니다.
+   - 입력 `scripts/review/portfolio/runs/<날짜>/kci-citations-<날짜>.json`, `update-input-<날짜>.json` → `python3 scripts/portfolio/apply_monthly.py <날짜>` (목록 js·researchers.json·카드 확인일을 함께 바꿈)
+   - `node scripts/portfolio/gen-analysis.cjs` 로 서지 분석 페이지와 카드의 논문 키워드를 다시 만듭니다(playwright 필요, 로그의 `기타(...)` 논문 검토). '함께 등재'는 명단 13명 사이만 세고, 정대홍 교수와의 함께 등재는 넣지 않습니다(정대홍 교수 결정, 2026-12-05).
+   - `node scripts/portfolio/check.mjs` → `npm run build` → main push → 배포 확인.

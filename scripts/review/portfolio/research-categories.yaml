@@ -1,0 +1,137 @@
+# 연구자 카드의 '논문 키워드'(연구 분야 카테고리) 규칙. README '논문 키워드' 절 참고.
+# - 연구자마다 카테고리 3~5개(기본 3~4개, '기타'가 많으면 하나 더). 근거는 화면 목록(KCI·해외, 중복 제거 후)에 실린 논문 제목.
+# - keywords: 제목에 들어 있으면 그 카테고리로 셈(대소문자 무시). /.../ 로 감싸면 정규식.
+# - 한 논문이 여러 카테고리에 걸리면 모두 셈(겹쳐 세기). 어디에도 안 걸리면 '기타'.
+# - overrides: 제목 앞부분 → 카테고리 목록(자동 분류 대신 사람이 정함, 빈 목록이면 기타).
+baek-jongho:
+  categories:
+    - label: 학업성취도·평가
+      keywords: [평가, 성취, 응답 특성, 이해 특성]
+    - label: 탐구 수업·교사 교육
+      keywords: [교사, 탐구, 수업, 교수ㆍ학습]
+    - label: 화학 실험 개발·개선
+      keywords: [실험, 반응속도, 불꽃]
+    - label: 문제 해결·과학적 추론
+      keywords: [문제, 추론, 융합, doing science]
+ha-minsu:
+  categories:
+    - label: 평가·AI 자동채점
+      keywords: [자동, 채점, 인공지능, machine, automated, scoring, generative ai, 평가, assess, concept inventor, evaluation, rubric, feedback, 피드백, 검사도구, 검사 도구, 측정 도구, 측정도구, 측정 문항, 진단, 타당, validat, psychometric, instrument, 문항, literacy, competenc, 역량, 추론 능력, 탐구 기능]
+    - label: 진화·생명과학 개념
+      keywords: [진화, evolution, natural selection, 자연선택, 유전, genetic, 생태, ecolog, 생물, biolog, 생명, 광합성, species, 종내변이, race, 오개념, trait, 세균, 양서류, 잎 분류, darwin]
+    - label: 인지편향·메타인지
+      keywords: [편향, bias, overconfiden, 과신, 과잉, metacogn, 메타, meta-, confidence, 확신, 동기기반추론, 반회의, 규범, norm, 자기조절, certainty, 완벽주의]
+    - label: 과학 학습 동기·태도·인식
+      keywords: [인식, perception, 창의, creativ, 동기, motivation, 태도, attitude, 진로, career, 직업, 가치, value, 재미, 융합, convergence, 정체성, 감정, 정서, engagement, 흥미, orientation]
+    - label: 과학 탐구·수업·교육과정
+      keywords: [탐구, inquiry, 교육과정, curriculum, 수업, teaching, 문제해결, problem, 상호작용, interaction, 재해, disaster, 지진, earthquake, worksheet, 게이미피케이션, 실험, 연구실 문화, visual model, 교우관계, religiosity, 과학하기]
+kang-hunsik:
+  categories:
+    - label: 과학영재교육
+      keywords: [영재]
+    - label: 창의성·과학 정의적 영역
+      keywords: [창의, 유머, 상상화, 동시, 과학티콘, 인포그래픽, 열정, 긍정경험, 긍정 경험, 정의적, 태도, 흥미, 이미지]
+    - label: 개념 학습·다중 표상·비유
+      keywords: [개념, conceptual change, 인식론적, 그리기, 질문, 표상, 비유, 인지갈등, 변칙, 오류, 문제 해결, 해결자, 학습발달, 문항 반응]
+    - label: 교사 전문성·PCK
+      keywords: [pck, 교과교육학, 교사, teacher, 멘토링, 코티칭, 반성, 교수 지향, 평가]
+hyesun-you:
+  categories:
+    - label: 학제간 과학 학습·탄소 순환
+      keywords: [interdisciplinary, carbon, sustainability, connections across]
+    - label: 평가 도구 개발·타당화
+      keywords: [assessment, assessing, validat, measur, rasch, item response, rubric]
+    - label: AI·머신러닝·데이터 분석
+      keywords: [machine learning, gpt, ensemble, topic modeling, predict, bayesian, multilevel, text analysis, pisa]
+    - label: 교사 전문성 개발
+      keywords: [professional development, teacher, 교원, teaching practices, lesson planning]
+kim-hyunjung:
+  categories:
+    - label: 학업성취·국제 비교(PISA)
+      keywords: [pisa, 성취, achievement, 국제 비교, 비교 연구, japanese, 수학능력, 고도영재]
+    - label: 예비교사 교육·교육실습
+      keywords: [예비, 현장실습, practicum, pre-servi, 교육봉사, 교사]
+    - label: 과학 교육과정·탐구 프로그램
+      keywords: [교육과정, 탐구, 고교학점제, 통합과학, 프로그램, 교수법, 수행평가, camp]
+    - label: 과학 정의적 영역·태도
+      keywords: [태도, 긍정경험, 정의적, affective, non-cognitive, 불안, 문화소양, 직업, 역량]
+kim-minhwan:
+  categories:
+    - label: 과학의 본성(NOS) 수업
+      keywords: [nos, 과학의 본성, 역사 속]
+    - label: 교육실습·예비교사 PCK
+      keywords: [pck, 교육실습, 예비, 반성, chat, 활동이론]
+    - label: 교과서·자기 평가
+      keywords: [교과서, 자기 평가, 평가]
+    - label: 비유 활용 수업
+      keywords: [비유]
+lee-gyeong-geon:
+  categories:
+    - label: AI·자동채점
+      keywords: [artificial, /\bai\b/, gpt, llm, language model, 인공지능, 머신 러닝, scoring, multimodal, chatgpt]
+    - label: 과학 교육과정·역량
+      keywords: [교육과정, curriculum, 역량, competenc, 소양, literacy, 핵심 개념, 성취기준, 과학탐구활동]
+    - label: 과학교육학 이론·교사 교육
+      keywords: [교사, teacher, 과학교육학, epistemic, 인격적, comenius, 동향, 자원기반]
+    - label: 원격·협력 학습과 동기
+      keywords: [remote, 원격, laboratory, collaborative, cooperative, 협력, 동기, motivation, achievement, 성취, flipped, blended]
+park-chulkyu:
+  categories:
+    - label: 화학 개념·입자적 설명
+      keywords: [개념, 보일, 충돌, 표면장력, surface tension, 끓는점, 입자, conception, 물질의 구성]
+    - label: 과학 탐구·실험
+      keywords: [탐구, 실험, 측정 장치]
+    - label: AI·디지털 교육
+      keywords: [인공지능, /\bai\b/, ai-mediated, 증강현실, 시뮬레이션, 플립러닝, 디지털]
+    - label: 교육과정·평가·과학자 교육
+      keywords: [교육과정, 성취기준, 성적, 거버넌스, sommerfeld, 자유학기제]
+park-jihun:
+  categories:
+    - label: 논의·협력 기반 과학 수업
+      keywords: [논의, 협력적, coproc, 읽기, 학생주도, argument]
+    - label: 과학교사 전문성·교사 교육
+      keywords: [교사, 교수효능감, 교수 효능감, 임용, 대학원생]
+    - label: 화학교육·교과서·시험 분석
+      keywords: [화학, 교과서, 수학능력]
+    - label: 과학 탐구·영재
+      keywords: [탐구, 영재, 과학고]
+shim-sooyean:
+  categories:
+    - label: 교사학습공동체·교사 학습
+      keywords: [교사학습공동체, 학습공동체, plc, professional learning, 전문적 학습, 전문적학습, collective inquiry, teacher, 교사, edtpa, clinical, teaching]
+    - label: 과학 논변·소집단 담화
+      keywords: [논변, argument, 담화, discussion, 소집단, small group, t-chart, sensemaking, ssi]
+    - label: 인식론적 프레이밍·행위주체성
+      keywords: [프레이밍, framing, 행위주체성, agency, 인식론, epistem, 정체성]
+    - label: 모형 구성·불확실성
+      keywords: [모형, 모델링, 불확실성, uncertainty, 데이터]
+son-mi-hyun:
+  categories:
+    - label: 데이터·AI 기반 탐구와 디지털 역량
+      keywords: [데이터, data, 지식정보, 탐구, inquiry, 인공지능, /\bai\b/, digital, 디지털, 리터러시, 온톨로지]
+    - label: STEAM·융합교육
+      keywords: [steam, 융합, 시스템 사고]
+    - label: 화학 실험·개념 설명
+      keywords: [실험, 반응 속도, 끓, 입자, 헤스, 화학, 초발수, nature of science]
+song-nayoon:
+  categories:
+    - label: 교사 노티싱·교육적 추론
+      keywords: [노티싱, noticing, 교육적 추론, 대응, 질문]
+    - label: 교사용 지도서·교과서 분석
+      keywords: [지도서, 교과서]
+    - label: 예비교사·교수 전문성
+      keywords: [예비, 교수, pck, core, 수업 설계, 교수 설계, 수업 계획, 강의]
+    - label: 증강현실·소집단 학습
+      keywords: [증강현실, 소집단]
+yoon-jihyun:
+  categories:
+    - label: 메이커·디자인씽킹
+      keywords: [메이커, maker, 디자인, design, 아두이노, arduino, 리빙랩, prototype]
+    - label: 창의성·과학영재
+      keywords: [창의, 영재, 역발상, creativ, 공감, empathy, idea]
+    - label: 과학교사 교육·PCK
+      keywords: [예비, 교사, pck, 멘토링, 교육봉사, 임용, 강사, 교원, 교수자]
+    - label: 교육과정·미래교육·STS
+      keywords: [교육과정, 고교학점제, 미래교육, 교육 개혁, 마을교육, 지역사회, sts, 시민 참여, 사회적, 생태, 과학문화]
+    - label: 교수학습 방법·평가
+      keywords: [수업, 교수학습, 거꾸로, 교과서, 평가, 소집단, 석사학위과정, 실험, 학습]

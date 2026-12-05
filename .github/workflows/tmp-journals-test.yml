@@ -1,0 +1,26 @@
+name: tmp journals test
+on:
+  push:
+    branches: [journal-metrics]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22.23
+          cache: npm
+      - run: npm ci
+      - run: node scripts/update-journals.mjs
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+      - run: node scripts/suggest-selected.mjs
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: out
+          path: |
+            content/site/journals.yaml
+            scripts/review/selected-suggestion.md

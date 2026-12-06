@@ -159,8 +159,8 @@ function render(slug, d, all, names, al) {
 <title>${esc(name)} 서지 분석</title></head><body>
 <div class="site-shell">
 <header class="topbar">
-<a class="brand" href="../../index.html" aria-label="연구자 학술 포트폴리오 홈">
-<span class="brand-mark">R</span><span><strong>RESEARCH RECORD</strong><small>ACADEMIC PORTFOLIO</small></span></a>
+<div class="brand">
+<span class="brand-mark">R</span><span><strong>RESEARCH RECORD</strong><small>ACADEMIC PORTFOLIO</small></span></div>
 </header>
 <main><a class="back-link" href="index.html">← ${esc(name)} 연구자 기록</a>
 ${d.head}

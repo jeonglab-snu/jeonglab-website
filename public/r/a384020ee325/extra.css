@@ -26,3 +26,4 @@
 /* 기록 페이지 머리의 서지 분석 버튼(2026-12-06: 위쪽 작은 링크만으로는 잘 안 보임) */
 .profile-contact a.analysis-cta{margin-top:6px;padding:8px 15px;border-radius:999px;background:var(--mint,#c9f0de);color:#0f1b2d;font-weight:700}
 .profile-contact a.analysis-cta:hover{background:#fff;color:#0f1b2d}
+main>.analysis-link:first-child{margin-left:0}

@@ -34,6 +34,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <meta property="og:site_name" content={site.name_en} />
   <meta name="theme-color" content="#ffffff" />
   <link rel="icon" href={url("/favicon.svg")} type="image/svg+xml" />
+  <link rel="icon" href={url("/favicon-32.png")} type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href={url("/apple-touch-icon.png")} />
   <link rel="sitemap" href={url("/sitemap-index.xml")} />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -47,7 +49,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <header class="topbar">
     <div class="shell topbar-inner">
       <a class="brand" href={url("/")}>
-        <span class="brand-mark" aria-hidden="true">J</span>
+        <img class="brand-mark" src={url("/logo-mark.svg")} alt="" width="23" height="46" />
         <span class="brand-text"><strong>JEONG LAB</strong><small>SEOUL NATIONAL UNIVERSITY</small></span>
       </a>
       <nav class="nav" aria-label="Main">

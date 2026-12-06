@@ -162,8 +162,7 @@ function render(slug, d, all, names, al) {
 <div class="brand">
 <span class="brand-mark">R</span><span><strong>RESEARCH RECORD</strong><small>ACADEMIC PORTFOLIO</small></span></div>
 </header>
-<main><a class="back-link" href="index.html">← ${esc(name)} 연구자 기록</a>
-${d.head}
+<main>${d.head}
 ${d.meta}
 <section class="detail-section">
 <div class="section-head"><h2>서지 분석</h2><p>기록 페이지의 ${N}건을 집계했습니다</p></div>

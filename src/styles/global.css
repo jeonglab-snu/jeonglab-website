@@ -48,7 +48,7 @@ html[data-lang='ko'] .en, html[data-lang='en'] .ko { display: none !important; }
 .topbar { position: sticky; top: 0; z-index: 5; background: rgba(255,255,255,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
 .topbar-inner { height: 72px; display: flex; align-items: center; gap: 24px; }
 .brand { display: flex; align-items: center; gap: 12px; color: var(--navy); text-decoration: none !important; }
-.brand-mark { width: 36px; height: 36px; display: grid; place-items: center; background: var(--navy); color: #fff; border-radius: 10px; font-weight: 700; font-size: 18px; }
+.brand-mark { height: 38px; width: auto; display: block; flex: none; }
 .brand-text strong, .brand-text small { display: block; line-height: 1.2; letter-spacing: .12em; }
 .brand-text strong { font-size: 13px; }
 .brand-text small { font-size: 9.5px; color: var(--muted); margin-top: 3px; }

@@ -68,7 +68,7 @@ async function collect(page, slug) {
     const count = sel => document.querySelectorAll(sel).length;
     return {
       name: document.querySelector('.detail-head h1')?.textContent.trim(),
-      head: document.querySelector('section.detail-head')?.outerHTML.replace(/<a class="analysis-link[^>]*>.*?<\/a>/, ''),
+      head: document.querySelector('section.detail-head')?.outerHTML.replace(/<a class="analysis-link[^>]*>.*?<\/a>/g, '').replace(/<a class="analysis-cta"[^>]*>.*?<\/a>/g, '<a class="analysis-cta" href="index.html">연구자 기록 보기 →</a>'),
       meta: document.querySelector('section.meta-grid')?.outerHTML,
       papers, lead,
       writings: count('.writing-section .writing-card'),

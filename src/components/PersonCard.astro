@@ -6,11 +6,15 @@ import T from './T.astro';
 interface Props { person: CollectionEntry<'people'>; }
 const { person } = Astro.props;
 const d = person.data;
+// 구성원 전용 연구 포트폴리오: 비공개 저장소라 등록된 GitHub 계정만 열람 가능
+const portfolio = d.portfolio ? `https://github.com/jeonglab-snu/jeonglab-portfolios/blob/main/people/${person.id}.md` : null;
 ---
 <div class:list={['card person', { 'has-photo': d.photo }]}>
   {d.photo && <div class="avatar"><img src={url(d.photo)} alt={d.name_ko} loading="lazy" /></div>}
   <div>
-    <h3><T ko={d.name_ko} en={d.name_en} /></h3>
+    <h3>{portfolio
+      ? <a class="portfolio-link" href={portfolio} target="_blank" rel="noopener" title="연구 포트폴리오 (구성원 전용, GitHub 로그인 필요)"><T ko={d.name_ko} en={d.name_en} /></a>
+      : <T ko={d.name_ko} en={d.name_en} />}</h3>
     <div class="sub">
       <span class="ko">{d.name_en}</span><span class="en">{d.name_ko}</span>
       {d.position_ko && <> · <T ko={d.position_ko} en={d.position_en} /></>}

@@ -9,6 +9,7 @@ position_en: "Korea Institute for Curriculum and Evaluation (KICE)"
 start: "2026"
 email: "mondeng@hotmail.com"
 github: "baekjh1228"
+portfolio: true
 degrees:
   - degree: "Ph.D."
     date: "2014-08"

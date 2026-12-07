@@ -96,7 +96,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh issue create --title "KCI 조회 실패 ($(date -u +%F))" \
-            --body "KCI OpenAPI로 국내 논문 피인용 수를 받아오지 못했습니다(Actions 로그의 'KCI' 단계 참고). 저장소 Settings → Secrets and variables → Actions 에 KCI_API_KEY 가 있는지 확인해 주세요. 다른 단계는 그대로 진행했고, 같은 날 Claude 예약 작업이 KCI 사이트에서 직접 확인합니다."
+            --body "KCI OpenAPI로 국내 논문 피인용 수를 받아오지 못했습니다(Actions 로그의 'KCI' 단계 참고). 저장소 Settings → Secrets and variables → Actions 에 KCI_API_KEY 가 있는지 확인해 주세요. 다른 단계는 그대로 진행했습니다."
       - name: 대표 논문 변경 검토 이슈
         if: steps.selected.outcome == 'success' && steps.selected.outputs.changed == '1'
         env:

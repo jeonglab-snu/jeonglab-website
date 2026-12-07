@@ -5,7 +5,8 @@ import sitemap from '@astrojs/sitemap';
 // In GitHub Actions, actions/configure-pages tells us where the site is served:
 // https://jeonglab-snu.github.io/jeonglab-website/ before the custom domain is set,
 // https://jeonglab.snu.ac.kr/ after. Locally both default to the custom domain.
-const site = process.env.SITE_ORIGIN || 'https://jeonglab.snu.ac.kr';
+// Pages reports http:// until HTTPS is enforced; the site is always served over https.
+const site = (process.env.SITE_ORIGIN || 'https://jeonglab.snu.ac.kr').replace(/^http:\/\//, 'https://');
 const base = process.env.SITE_BASE_PATH || '/';
 const to = (p) => base.replace(/\/$/, '') + p;
 

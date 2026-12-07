@@ -49,7 +49,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh issue comment ${{ github.event.issue.number }} --repo ${{ github.repository }} --body "홈페이지에 올렸습니다 (사진 ${{ steps.news.outputs.photos }}장, \`${{ steps.news.outputs.file }}\`). 몇 분 뒤 https://jeonglab-snu.github.io/jeonglab-website/news 에서 볼 수 있습니다."
+          gh issue comment ${{ github.event.issue.number }} --repo ${{ github.repository }} --body "홈페이지에 올렸습니다 (사진 ${{ steps.news.outputs.photos }}장, \`${{ steps.news.outputs.file }}\`). 몇 분 뒤 https://jeonglab.snu.ac.kr/news 에서 볼 수 있습니다."
           gh issue close ${{ github.event.issue.number }} --repo ${{ github.repository }}
       - name: Waiting for approval
         if: steps.news.outputs.skipped == '1'

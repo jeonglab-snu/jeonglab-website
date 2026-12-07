@@ -63,11 +63,12 @@ npm run build    # dist/ 에 사이트 생성
 매월 1일 오전 9시(한국 시간)에 GitHub Actions의 `Monthly paper update`가 실행됩니다.
 
 1. `scripts/update-citations.mjs`: 목록에 있는 논문의 OpenAlex 피인용 수를 새로 받아옵니다.
-2. `scripts/find-new-papers.mjs`: OpenAlex에서 사이트에 없는 새 논문을 찾아 `scripts/review/new-candidates.yaml`에 적고, 후보가 있으면 GitHub 이슈를 엽니다. 사이트에는 자동으로 넣지 않습니다.
-3. `scripts/check-graduation.mjs`: 현재 박사·석사과정 구성원의 학위논문이 S-Space(지도교수 정대홍)에 올라왔는지 확인합니다. 있으면 동문으로 옮기고(`role: alumni`, `alumni_role`, `outcome: graduated`, `end`, 학력에 논문 주소) 이슈로 알립니다. 석사 후 박사과정에 진학했다면 `role: phd`로 직접 고쳐 주세요. GitHub 서버에서는 S-Space에 접속되지 않아, 이 단계만 연구실 Mac(항상 켜 둔 self-hosted runner, 라벨 `self-hosted, macOS`)에서 따로 돌립니다(2026-12-04 시험 통과). Mac이 꺼져 있거나 S-Space에 접속하지 못하면 아무것도 바꾸지 않고, 같은 날 Claude 예약 작업이 브라우저로 대신 확인합니다.
-4. 같은 날 오전 Claude 예약 작업이 후보를 검토해 확실한 논문은 추가하고, 동명이인이 의심되는 논문은 확인을 요청합니다. Google Scholar 숫자(`content/site/site.yaml`의 `scholar:`)도 이때 Chrome 확장으로 다시 읽습니다. 컴퓨터가 꺼져 있으면 Scholar 갱신만 건너뜁니다.
+2. `scripts/update-kci.mjs`: KCI OpenAPI(저장소 Secrets의 `KCI_API_KEY`)로 KCI에 '정대홍' 저자로 있는 논문을 모두 받아, 사이트 목록과 맞는 논문의 KCI 피인용 수(KCI 등재지 안의 피인용)를 갱신하고, DOI·주소가 없는 논문에는 KCI 서지 주소를 채웁니다. 사이트에 없는 KCI 논문은 `scripts/review/kci-candidates.yaml`에 적고 이슈를 엽니다(사이트에는 넣지 않음). 동명이인 논문은 `scripts/review/kci-excluded.yaml`에 적어 두면 다시 후보에 오르지 않습니다. 피인용 수는 OpenAlex 값과 KCI 값 중 큰 쪽을 씁니다(두 스크립트 모두 상대 값보다 클 때만 바꿈).
+3. `scripts/find-new-papers.mjs`: OpenAlex에서 사이트에 없는 새 논문을 찾아 `scripts/review/new-candidates.yaml`에 적고, 후보가 있으면 GitHub 이슈를 엽니다. 사이트에는 자동으로 넣지 않습니다.
+4. `scripts/check-graduation.mjs`: 현재 박사·석사과정 구성원의 학위논문이 S-Space(지도교수 정대홍)에 올라왔는지 확인합니다. 있으면 동문으로 옮기고(`role: alumni`, `alumni_role`, `outcome: graduated`, `end`, 학력에 논문 주소) 이슈로 알립니다. 석사 후 박사과정에 진학했다면 `role: phd`로 직접 고쳐 주세요. GitHub 서버에서는 S-Space에 접속되지 않아, 이 단계만 연구실 Mac(항상 켜 둔 self-hosted runner, 라벨 `self-hosted, macOS`)에서 따로 돌립니다(2026-12-04 시험 통과). Mac이 꺼져 있거나 S-Space에 접속하지 못하면 아무것도 바꾸지 않고, 같은 날 Claude 예약 작업이 브라우저로 대신 확인합니다.
+5. 같은 날 오전 Claude 예약 작업이 후보를 검토해 확실한 논문은 추가하고, 동명이인이 의심되는 논문은 확인을 요청합니다. Google Scholar 숫자(`content/site/site.yaml`의 `scholar:`)도 이때 Chrome 확장으로 다시 읽습니다. 컴퓨터가 꺼져 있으면 Scholar 갱신만 건너뜁니다.
 
-국내 논문: DOI가 있는 국내 학술지(현장과학교육, 한국과학교육학회지, 대한화학회지 등)는 OpenAlex로 1·2단계에서 함께 처리됩니다. DOI가 없는 KCI 전용 논문과 KCI 피인용 수는 4단계의 Claude 예약 작업이 KCI 사이트를 직접 확인합니다. (KCI 상세검색에서 저자 `AU:정대홍`, 최신순. 송대빈·임기현 공저의 농업기계 논문, 식품영양 논문은 동명이인입니다.)
+국내 논문: DOI가 있는 국내 학술지(현장과학교육, 한국과학교육학회지, 대한화학회지 등)는 OpenAlex로 1·2단계에서 함께 처리됩니다. DOI가 없는 KCI 전용 논문과 KCI 피인용 수는 2단계(KCI OpenAPI)가 처리합니다. KCI 키가 없거나 KCI 접속이 실패하면 이슈로 알리고, 5단계의 Claude 예약 작업이 KCI 사이트를 직접 확인합니다. (KCI 상세검색에서 저자 `AU:정대홍`, 최신순. 송대빈·임기현 공저의 농업기계 논문, 식품영양 논문은 동명이인입니다.)
 
 OpenAlex는 2026년부터 API 키가 있어야 넉넉히 쓸 수 있습니다. openalex.org 에서 무료 키를 받아 저장소 Settings → Secrets and variables → Actions 에 `OPENALEX_API_KEY`로 넣어 두세요. 키가 없거나 OpenAlex가 실패해도 다른 단계는 계속 진행하고 이슈로 알립니다.
 

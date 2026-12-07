@@ -1,5 +1,6 @@
 // 논문 피인용 수를 OpenAlex에서 다시 받아 content/publications/*.yaml 에 기록합니다.
-// DOI가 있는 논문만 갱신하며, KCI·직접 입력 값은 건드리지 않습니다.
+// DOI가 있는 논문만 갱신합니다. 직접 입력·Scholar 값은 건드리지 않고,
+// KCI 값(update-kci.mjs)은 OpenAlex 값이 더 클 때만 OpenAlex로 바꿉니다(두 값 중 큰 쪽을 씀).
 // 실행: node scripts/update-citations.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -12,7 +13,7 @@ const files = fs.readdirSync(dir).filter((f) => f.endsWith('.yaml'));
 const items = files
   .map((f) => ({ f, text: fs.readFileSync(path.join(dir, f), 'utf8') }))
   .map((x) => ({ ...x, data: yaml.load(x.text) }))
-  .filter((x) => x.data.doi && (!x.data.citations_source || x.data.citations_source === 'openalex'));
+  .filter((x) => x.data.doi && (!x.data.citations_source || ['openalex', 'kci'].includes(x.data.citations_source)));
 
 const counts = new Map();
 for (let i = 0; i < items.length; i += 50) {
@@ -25,6 +26,7 @@ let changed = 0;
 for (const x of items) {
   const n = counts.get(x.data.doi.toLowerCase());
   if (n === undefined) continue;
+  if (x.data.citations_source === 'kci' && n <= (x.data.citations ?? 0)) continue;
   const fields = { citations: n, citations_source: 'openalex', citations_checked: today };
   let text = x.text;
   for (const [k, v] of Object.entries(fields)) {

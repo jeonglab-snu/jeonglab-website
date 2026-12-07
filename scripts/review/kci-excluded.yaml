@@ -1,0 +1,43 @@
+# KCI 저자 "정대홍" 검색에 나오지만 정대홍 교수 논문이 아닌 것 (동명이인). README 국내 논문 절 참고.
+# update-kci.mjs 는 이 목록의 kci_id 를 신규 후보에서 뺍니다.
+excluded:
+  - kci_id: ART001028273
+    year: 2006
+    title: "흐름주입식 바이오센서용 기질용액 자동희석 장치 개발"
+    reason: "동명이인 (송대빈 공저 농업기계, 경상대학교)"
+  - kci_id: ART001077292
+    year: 2007
+    title: "소형 판막 펌프를 이용한 기질용액 채취 및 여과 자동화 장치의 성능검증"
+    reason: "동명이인 (송대빈 공저 농업기계, 경상대학교)"
+  - kci_id: ART002375609
+    year: 2018
+    title: "농업폐기물 열풍 건조장치 개발"
+    reason: "동명이인 (송대빈 공저 농업기계, 엔디티엔지니어링(주))"
+  - kci_id: ART002423310
+    year: 2018
+    title: "음식물·농업폐기물 열분해장치 개발"
+    reason: "동명이인 (송대빈 공저 농업기계, 엔디티엔지니어링(주))"
+  - kci_id: ART002515612
+    year: 2019
+    title: "소각장 폐열을 활용한 농업폐기물 열풍 건조장치 개발"
+    reason: "동명이인 (송대빈 공저 농업기계, 엔디티엔지니어링(주))"
+  - kci_id: ART002489219
+    year: 2019
+    title: "Developing Heated Air Dryer for Food Waste Using Steam Generated from Incineration Plant"
+    reason: "동명이인 (송대빈 공저 농업기계, 엔디티엔지니어링 (주))"
+  - kci_id: ART002628200
+    year: 2020
+    title: "Analysis of Drying Characteristics and Cost of High-Capacity Vacuum-Drying Food Waste Disposal System Using Steam"
+    reason: "동명이인 (송대빈 공저 농업기계, 엔디티엔지니어링 (주))"
+  - kci_id: ART002600662
+    year: 2020
+    title: "Drying Characteristics and Energy Analysis of Food Waste Dryer using Steam from Incineration Plant"
+    reason: "동명이인 (송대빈 공저 농업기계, 엔디티엔지니어링 (주))"
+  - kci_id: ART002729933
+    year: 2021
+    title: "Analysis of Drying Performance and Cost of Large-Capacity Sewage Sludge Dryer"
+    reason: "동명이인 (송대빈 공저 농업기계, NDT Engineering Co., Ltd.)"
+  - kci_id: ART002823130
+    year: 2022
+    title: "들깨종자의 부위별 향기성분"
+    reason: "동명이인 (식품영양, 보성코퍼레이션)"

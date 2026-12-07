@@ -26,6 +26,12 @@ jobs:
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: node scripts/update-citations.mjs
+      - name: 국내 논문 피인용 수 갱신·신규 후보 찾기 (KCI)
+        id: kci
+        continue-on-error: true
+        env:
+          KCI_API_KEY: ${{ secrets.KCI_API_KEY }}
+        run: node scripts/update-kci.mjs
       - name: 신규 논문 후보 찾기 (OpenAlex)
         id: find
         continue-on-error: true
@@ -71,6 +77,26 @@ jobs:
           - confidence: check → 동명이인일 수 있어 확인 필요
 
           확인한 논문은 \`content/publications/\`로 옮기고, 아닌 논문은 \`scripts/review/openalex-candidates.yaml\`의 excluded에 적어 주세요."
+      - name: KCI 신규 후보 알림 이슈
+        if: steps.kci.outcome == 'success' && steps.kci.outputs.count != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create \
+            --title "KCI 신규 논문 후보 ${{ steps.kci.outputs.count }}편 검토 ($(date -u +%F))" \
+            --body "KCI에서 사이트에 없는 국내 논문 후보 ${{ steps.kci.outputs.count }}편을 찾았습니다. 목록: \`scripts/review/kci-candidates.yaml\`
+
+          - confidence: likely → 정대홍 교수 소속이 서울대이거나 연구실 구성원이 공저자
+          - confidence: check → 동명이인일 수 있어 확인 필요
+
+          확인한 논문은 \`content/publications/\`로 옮기고, 아닌 논문은 \`scripts/review/kci-excluded.yaml\`에 kci_id와 함께 적어 주세요."
+      - name: KCI 실패 알림 이슈
+        if: steps.kci.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "KCI 조회 실패 ($(date -u +%F))" \
+            --body "KCI OpenAPI로 국내 논문 피인용 수를 받아오지 못했습니다(Actions 로그의 'KCI' 단계 참고). 저장소 Settings → Secrets and variables → Actions 에 KCI_API_KEY 가 있는지 확인해 주세요. 다른 단계는 그대로 진행했고, 같은 날 Claude 예약 작업이 KCI 사이트에서 직접 확인합니다."
       - name: 대표 논문 변경 검토 이슈
         if: steps.selected.outcome == 'success' && steps.selected.outputs.changed == '1'
         env:

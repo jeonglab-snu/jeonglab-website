@@ -5,7 +5,7 @@ import Base from '../../layouts/Base.astro';
 import T from '../../components/T.astro';
 import PersonCard from '../../components/PersonCard.astro';
 import RoleBadge from '../../components/RoleBadge.astro';
-import { roleLabel, ym } from '../../lib/data';
+import { roleLabel, ym, portfolioUrl } from '../../lib/data';
 
 const people = await getCollection('people');
 const pi = people.find((p) => p.data.role === 'professor')!;
@@ -99,7 +99,7 @@ const period = (p: P) => {
                 const s = status(p);
                 return (
                   <tr data-search={searchOf(p, `동문 alumni ${s.ko} ${s.en}`)}>
-                    <td><strong>{p.data.name_ko}</strong>{p.data.name_en && <><br /><span class="count">{p.data.name_en}</span></>}</td>
+                    <td><strong>{portfolioUrl(p) ? <a class="portfolio-link" href={portfolioUrl(p)} target="_blank" rel="noopener" title="연구 실적 포트폴리오 (새 탭)">{p.data.name_ko}</a> : p.data.name_ko}</strong>{p.data.name_en && <><br /><span class="count">{p.data.name_en}</span></>}</td>
                     <td>
                       {s.ko && <RoleBadge role={p.data.alumni_role ?? 'other'} label={s} />}
                       {p.data.degrees.map((d) => <div class="count">{d.degree} {ym(d.date)}</div>)}

@@ -55,6 +55,7 @@ const alumni = people.filter((p) => p.data.role === 'alumni' || p.data.alumni_ro
 
   <section class="section">
     <div class="section-head"><h2><T ko="대표 논문" en="Selected publications" /></h2><a class="more" href={url("/publications")}><T ko="전체 논문 →" en="All publications →" /></a></div>
-    {selected.map((p) => <PubItem pub={p} />)}
+    {selected.map((p) => <PubItem pub={p} showIF />)}
+    <p class="if-note"><T ko="IF≈ 는 OpenAlex 학술지 2년 평균 피인용으로 계산한 근사치이며, 공식 JCR Impact Factor와 다를 수 있습니다." en="IF≈ is the journal's 2-year mean citedness from OpenAlex, an approximation of the JCR Impact Factor." /></p>
   </section>
 </Base>

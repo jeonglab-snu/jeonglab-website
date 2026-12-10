@@ -84,9 +84,9 @@ journals:
     sjr: null
     sjr_quartile: null
     sjr_year: null
-    jif: null
-    jif_year: null
-    note: null
+    jif: 4.9
+    jif_year: 2025
+    note: 'JCR 2025 (bioxbio.com, 2026-12-10 확인)'
     checked: '2026-12-05'
   - name: ACS Applied Materials & Interfaces
     venues:
@@ -407,9 +407,9 @@ journals:
     sjr: null
     sjr_quartile: null
     sjr_year: null
-    jif: null
-    jif_year: null
-    note: null
+    jif: 9.9
+    jif_year: 2025
+    note: 'JCR 2025 (정대홍 교수 확인, 2026-12-10)'
     checked: '2026-12-05'
   - name: Advanced Functional Materials
     venues:
@@ -543,9 +543,9 @@ journals:
     sjr: null
     sjr_quartile: null
     sjr_year: null
-    jif: null
-    jif_year: null
-    note: null
+    jif: 3.9
+    jif_year: 2025
+    note: 'JCR 2025 (bioxbio.com, 2026-12-10 확인)'
     checked: '2026-12-05'
   - name: Journal of Alloys and Compounds
     venues:
@@ -728,9 +728,9 @@ journals:
     sjr: null
     sjr_quartile: null
     sjr_year: null
-    jif: null
-    jif_year: null
-    note: null
+    jif: 14.1
+    jif_year: 2025
+    note: 'JCR 2025 (정대홍 교수 확인, 2026-12-10)'
     checked: '2026-12-05'
   - name: Analytical Biochemistry
     venues:
@@ -1047,9 +1047,9 @@ journals:
     sjr: null
     sjr_quartile: null
     sjr_year: null
-    jif: null
-    jif_year: null
-    note: null
+    jif: 3.0
+    jif_year: 2025
+    note: 'JCR 2025 (bioxbio.com, 2026-12-10 확인)'
     checked: '2026-12-05'
   - name: Journal of Colloid and Interface Science
     venues:
@@ -1333,9 +1333,9 @@ journals:
     sjr: null
     sjr_quartile: null
     sjr_year: null
-    jif: null
-    jif_year: null
-    note: null
+    jif: 37.5
+    jif_year: 2025
+    note: 'JCR 2025 (bioxbio.com, 2026-12-10 확인)'
     checked: '2026-12-05'
   - name: New Journal of Chemistry
     venues:
@@ -1573,9 +1573,9 @@ journals:
     sjr: null
     sjr_quartile: null
     sjr_year: null
-    jif: null
-    jif_year: null
-    note: null
+    jif: 3.4
+    jif_year: 2025
+    note: 'JCR 2025 (bioxbio.com, 2026-12-10 확인)'
     checked: '2026-12-05'
   - name: 교육학연구
     venues:

@@ -1,17 +1,19 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import { getEntries } from 'astro:content';
-import { areaLabel } from '../lib/data';
+import { areaLabel, journalIF } from '../lib/data';
 import T from './T.astro';
 
-interface Props { pub: CollectionEntry<'publications'>; showYear?: boolean; }
-const { pub, showYear = true } = Astro.props;
+interface Props { pub: CollectionEntry<'publications'>; showYear?: boolean; showIF?: boolean; }
+// showIF: 대표 논문 목록(첫 화면)에서만 켭니다. 전체 논문 목록에는 IF를 보여 주지 않습니다.
+const { pub, showYear = true, showIF = false } = Astro.props;
 const d = pub.data;
 const lab = await getEntries(d.lab_authors);
 // Names to bold in the author list (English, aliases, Korean).
 const labNames = new Set(lab.flatMap((p) => [p.data.name_en, p.data.name_ko, ...p.data.aliases]).filter(Boolean) as string[]);
 const authors = (d.authors ?? '').split(/,\s*/).filter(Boolean);
 const link = d.doi ? `https://doi.org/${d.doi}` : d.url;
+const jif = showIF ? journalIF(d.venue) : null;
 const search = [d.title, d.venue, d.authors, d.year].join(' ').toLowerCase();
 ---
 <article class:list={["pub", { "no-year": !showYear }]} data-area={d.area} data-search={search}>
@@ -27,6 +29,9 @@ const search = [d.title, d.venue, d.authors, d.year].join(' ').toLowerCase();
     <div class="pub-links">
       <span class:list={['tag', d.area]}><T ko={areaLabel[d.area].ko} en={areaLabel[d.area].en} /></span>
       {d.selected && <span class="tag muted"><T ko="대표 논문" en="Selected" /></span>}
+      {jif && (jif.official
+        ? <span class="if" title={`Journal Impact Factor (Clarivate JCR${jif.year ? ' ' + jif.year : ''})`}>IF {jif.value.toFixed(1)}{jif.year && ` (${jif.year})`}</span>
+        : <span class="if" title="OpenAlex 2년 평균 피인용 (공식 JCR IF의 근사치) / OpenAlex 2-year mean citedness, an approximation of the JCR IF">IF≈{jif.value.toFixed(1)}</span>)}
       {d.doi && <a href={link}>DOI {d.doi}</a>}
       {typeof d.citations === 'number' && d.citations > 0 && <span class="cites" title={`${d.citations_source ?? ''} ${d.citations_checked ?? ''}`.trim()}><T ko={`피인용 ${d.citations}`} en={`Cited ${d.citations}`} /></span>}
       {!d.doi && d.url && <a href={d.url}><T ko="원문" en="Link" /></a>}

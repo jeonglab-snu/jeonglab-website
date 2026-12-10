@@ -222,6 +222,8 @@ a.card:hover { border-color: #b7d7cc; transform: translateY(-2px); }
 .view-tabs button { border: 0; background: transparent; padding: 8px 16px; border-radius: 9px; font-family: inherit; font-size: 14px; font-weight: 600; color: var(--muted); cursor: pointer; }
 .view-tabs button[aria-selected="true"] { background: #fff; color: var(--navy); box-shadow: 0 1px 3px rgba(15,39,66,.12); }
 .pub-links .cites { font-size: 13px; color: var(--muted); }
+.pub-links .if { font-size: 13px; font-weight: 600; color: var(--ink); }
+.if-note { font-size: 12.5px; color: var(--muted); margin-top: 12px; }
 .an { margin-top: 8px; }
 .an-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 28px; }
 .an-card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }

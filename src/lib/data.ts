@@ -14,6 +14,19 @@ export const site = read('site.yaml') as {
 export const patents = read('patents.yaml') as { as_of: string; items: any[] };
 export const books = read('books.yaml') as { as_of: string; korean: any[]; chapters: any[] };
 
+// 학술지 지표(content/site/journals.yaml). 대표 논문 목록에서만 보여 줍니다.
+// 공식 JCR IF(jif)를 직접 적어 두었으면 그 값을, 없으면 OpenAlex 2년 평균 피인용(if_estimate, 근사치)을 씁니다.
+const normVenue = (s: string) => (s ?? '').toLowerCase().replace(/[^0-9a-z가-힣]/g, '');
+const journalByVenue = new Map<string, any>();
+for (const j of (read('journals.yaml')?.journals ?? []) as any[]) for (const v of j.venues ?? []) journalByVenue.set(normVenue(v), j);
+export function journalIF(venue: string): { value: number; official: boolean; year?: number } | null {
+  const j = journalByVenue.get(normVenue(venue));
+  if (!j) return null;
+  if (typeof j.jif === 'number') return { value: j.jif, official: true, year: j.jif_year ?? undefined };
+  if (typeof j.if_estimate === 'number') return { value: j.if_estimate, official: false };
+  return null;
+}
+
 export const areaLabel = {
   raman: { ko: '라만 분광·나노소재', en: 'Raman spectroscopy & nanomaterials' },
   education: { ko: '과학교육·화학 실험', en: 'Science education & chemistry labs' },

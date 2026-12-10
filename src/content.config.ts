@@ -24,7 +24,7 @@ const people = defineCollection({
     email: z.string().email().optional(),
     email_alt: z.string().email().optional(),
     github: z.string().optional(),
-    portfolio: z.boolean().optional(), // 구성원 전용 연구 포트폴리오(비공개 저장소) 링크
+    portfolio: z.boolean().optional(), // 박사과정·박사 졸업생 외에 포트폴리오 링크를 줄 때
     degrees_checked: z.boolean().optional(),
     phone_office: z.string().optional(),
     phone_lab: z.string().optional(),

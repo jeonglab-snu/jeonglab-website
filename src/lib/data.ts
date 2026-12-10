@@ -50,3 +50,12 @@ export const roleShort: Record<string, { ko: string; en: string }> = {
 
 export const ym = (s?: string) => (s ? s.replace('-', '.') : '');
 export const fmtDate = (d: Date) => `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
+
+// 연구 실적 포트폴리오 (Daehong 2026-12-10): 박사과정·박사 졸업생 전원 + portfolio: true 인 사람.
+// 누구나 열람 가능, 검색엔진 비노출(noindex). 페이지는 jeonglab-portfolios 저장소에서 만들어짐.
+export const PORTFOLIO_BASE = 'https://jeonglab-portfolios.jeonglab-snu.workers.dev';
+export function portfolioUrl(p: { id: string; data: { role?: string; alumni_role?: string; portfolio?: boolean } }): string | null {
+  const d = p.data;
+  if (d.role === 'professor') return null;
+  return d.portfolio || d.role === 'phd' || d.alumni_role === 'phd' ? `${PORTFOLIO_BASE}/${p.id}/` : null;
+}

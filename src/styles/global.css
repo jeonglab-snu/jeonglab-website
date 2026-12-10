@@ -289,5 +289,5 @@ a.card:hover { border-color: #b7d7cc; transform: translateY(-2px); }
 .pub-group { margin-top: 28px; }
 .pub-group h3 { font-size: 18px; margin-bottom: 8px; }
 .pub-group h3 .muted { color: var(--muted); font-weight: 500; font-size: 15px; }
-.person h3 a.portfolio-link { color: inherit; text-decoration: underline dotted; text-underline-offset: 3px; }
-.person h3 a.portfolio-link:hover { color: var(--accent, #2563eb); }
+.person h3 a.portfolio-link, .alumni-table a.portfolio-link { color: inherit; text-decoration: underline dotted; text-underline-offset: 3px; }
+.person h3 a.portfolio-link:hover, .alumni-table a.portfolio-link:hover { color: var(--accent, #2563eb); }

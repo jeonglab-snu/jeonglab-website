@@ -407,9 +407,9 @@ journals:
     sjr: null
     sjr_quartile: null
     sjr_year: null
-    jif: null
-    jif_year: null
-    note: null
+    jif: 9.9
+    jif_year: 2025
+    note: 'JCR 2025 (정대홍 교수 확인, 2026-12-10)'
     checked: '2026-12-05'
   - name: Advanced Functional Materials
     venues:
@@ -728,9 +728,9 @@ journals:
     sjr: null
     sjr_quartile: null
     sjr_year: null
-    jif: null
-    jif_year: null
-    note: null
+    jif: 14.1
+    jif_year: 2025
+    note: 'JCR 2025 (정대홍 교수 확인, 2026-12-10)'
     checked: '2026-12-05'
   - name: Analytical Biochemistry
     venues:

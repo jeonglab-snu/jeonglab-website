@@ -1,0 +1,4176 @@
+{
+ "name": "박진균",
+ "checkedAt": "2026-12-16",
+ "total": 94,
+ "records": [
+  {
+   "id": "ART001756413",
+   "title": "Cavernous Hemangioma of the Ilium Mimicking Aggressive Malignant Bone Tumor with Increased Activity on 18F-FDG PET/CT",
+   "title_en": "Cavernous Hemangioma of the Ilium Mimicking Aggressive Malignant Bone Tumor with Increased Activity on 18F-FDG PET/CT",
+   "journal": "Korean Journal of Radiology",
+   "year": 2013,
+   "volume": "14",
+   "issue": "2",
+   "fpage": "294",
+   "lpage": "298",
+   "biblio": "14(2), 294–298",
+   "doi": "10.3348/kjr.2013.14.2.294",
+   "authors": [
+    {
+     "name": "고석완",
+     "affiliation": "동아병원",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 5,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001756413"
+  },
+  {
+   "id": "ART001199739",
+   "title": "원자력발전소 비상직무에 대한 인적수행도 분석",
+   "title_en": "Human Performance Analysis of Emergency Tasks in Nuclear Power Plants",
+   "journal": "대한인간공학회지",
+   "year": 2002,
+   "volume": "21",
+   "issue": "3",
+   "fpage": "13",
+   "lpage": "24",
+   "biblio": "21(3), 13–24",
+   "doi": "",
+   "authors": [
+    {
+     "name": "정원대",
+     "affiliation": "한국원자력연구소",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구소",
+     "english": ""
+    },
+    {
+     "name": "김재환",
+     "affiliation": "한국원자력연구소",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001199739"
+  },
+  {
+   "id": "ART002212274",
+   "title": "텍스트마이닝을 이용한 윤동주 연구의 개체계량학적 분석",
+   "title_en": "Entitymetrics Analysis of the Research Works of Dong-ju Yun using Textmining",
+   "journal": "한국비블리아학회지",
+   "year": 2017,
+   "volume": "28",
+   "issue": "1",
+   "fpage": "191",
+   "lpage": "207",
+   "biblio": "28(1), 191–207",
+   "doi": "10.14699/kbiblia.2017.28.1.191",
+   "authors": [
+    {
+     "name": "박진균",
+     "affiliation": "연세대학교 문헌정보학과",
+     "english": ""
+    },
+    {
+     "name": "김택윤",
+     "affiliation": "연세대학교 문헌정보학과",
+     "english": ""
+    },
+    {
+     "name": "송민",
+     "affiliation": "연세대학교",
+     "english": "Min Song"
+    }
+   ],
+   "citations_kci": 11,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002212274"
+  },
+  {
+   "id": "ART000854197",
+   "title": "안정화된 만성 정신분열병 환자에서 주관적 삶의 질에 미치는 Haloperidol과 Risperidone의 영향",
+   "title_en": "Effects of Haloperidol and Risperidone on the Subjective Quality of Life in Stable Chronic Schizophrenic Patients",
+   "journal": "신경정신의학",
+   "year": 2002,
+   "volume": "41",
+   "issue": "1",
+   "fpage": "",
+   "lpage": "",
+   "biblio": "41(1)",
+   "doi": "",
+   "authors": [
+    {
+     "name": "민성길",
+     "affiliation": "연세대학교",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "연세대학교",
+     "english": ""
+    },
+    {
+     "name": "서신영",
+     "affiliation": "포천중문의과대학교",
+     "english": ""
+    },
+    {
+     "name": "김동기",
+     "affiliation": "서울대학교병원",
+     "english": ""
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000854197"
+  },
+  {
+   "id": "ART001612166",
+   "title": "수직다관절 로봇의 중력보상장치 최적설계",
+   "title_en": "Optimal Design of Passive Gravity Compensation System for Articulated Robots",
+   "journal": "대한기계학회논문집 A",
+   "year": 2012,
+   "volume": "36",
+   "issue": "1",
+   "fpage": "103",
+   "lpage": "108",
+   "biblio": "36(1), 103–108",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박진균",
+     "affiliation": "현대중공업 기술개발본부 기계전기연구소",
+     "english": ""
+    },
+    {
+     "name": "이재영",
+     "affiliation": "현대중공업 기술개발본부 기계전기연구소",
+     "english": ""
+    },
+    {
+     "name": "김상현",
+     "affiliation": "현대중공업 기술개발본부 기계전기연구소",
+     "english": ""
+    },
+    {
+     "name": "김성락",
+     "affiliation": "현대중공업",
+     "english": ""
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001612166"
+  },
+  {
+   "id": "ART001367087",
+   "title": "비외상성 전십자인대의 비후",
+   "title_en": "Non-traumatic Thickening of the Anterior Cruciate Ligament",
+   "journal": "대한영상의학회지",
+   "year": 2009,
+   "volume": "61",
+   "issue": "2",
+   "fpage": "117",
+   "lpage": "121",
+   "biblio": "61(2), 117–121",
+   "doi": "",
+   "authors": [
+    {
+     "name": "오현준",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "송상국",
+     "affiliation": "전남대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001367087"
+  },
+  {
+   "id": "ART001192014",
+   "title": "사상체질론의 정신의학적 타당성에 대한 연구",
+   "title_en": "A Study on Psychiatric Validity of Sa-sang Constitution Theory",
+   "journal": "신경정신의학",
+   "year": 2001,
+   "volume": "40",
+   "issue": "3",
+   "fpage": "396",
+   "lpage": "406",
+   "biblio": "40(3), 396–406",
+   "doi": "",
+   "authors": [
+    {
+     "name": "민성길",
+     "affiliation": "연세대학교",
+     "english": "Sung Kil Min"
+    },
+    {
+     "name": "김동기",
+     "affiliation": "서울대학교병원",
+     "english": "Dong Ki Kim"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "연세대학교",
+     "english": ""
+    },
+    {
+     "name": "전세일",
+     "affiliation": "연세대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 12,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001192014"
+  },
+  {
+   "id": "ART001152516",
+   "title": "＂한국판 학령전기 기질성격검사(K-psTCI)＂의 신뢰도 및 타당도 검사",
+   "title_en": "Reliability and Validity of the KOREAN VERSION of the Preschool Temperament and Character Inventory(K-psTCI)",
+   "journal": "신경정신의학",
+   "year": 2004,
+   "volume": "43",
+   "issue": "4",
+   "fpage": "425",
+   "lpage": "434",
+   "biblio": "43(4), 425–434",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박진균",
+     "affiliation": "건양대학교",
+     "english": ""
+    },
+    {
+     "name": "김지웅",
+     "affiliation": "건양대학교",
+     "english": "Ji-Woong Kim"
+    },
+    {
+     "name": "기선완",
+     "affiliation": "건양대학교",
+     "english": ""
+    },
+    {
+     "name": "신의진",
+     "affiliation": "연세대학교",
+     "english": "YEE-JIN SHIN"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001152516"
+  },
+  {
+   "id": "ART001992387",
+   "title": "췌장 낭성 병변의 평가에 있어 다중검출 전산화단층촬영과 자기공명영상의 유용성 비교",
+   "title_en": "Comparative Diagnostic Performance of Multidetector Computed Tomography and MRI for Characterization of Pancreatic Cystic Lesions",
+   "journal": "대한영상의학회지",
+   "year": 2015,
+   "volume": "72",
+   "issue": "6",
+   "fpage": "373",
+   "lpage": "380",
+   "biblio": "72(6), 373–380",
+   "doi": "10.3348/jksr.2015.72.6.373",
+   "authors": [
+    {
+     "name": "문성민",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "정용연",
+     "affiliation": "전남대학교",
+     "english": "Yong Yeon Jeong"
+    },
+    {
+     "name": "신상수",
+     "affiliation": "전남대학교",
+     "english": "Shin Sang Soo"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001992387"
+  },
+  {
+   "id": "ART001327760",
+   "title": "체중과 골밀도 -역학적 근거의 정리-",
+   "title_en": "Weight and Bone Mineral Density - The Summary of Epidemiological Evidence -",
+   "journal": "Korean Journal of Family Medicine",
+   "year": 2009,
+   "volume": "30",
+   "issue": "3",
+   "fpage": "167",
+   "lpage": "174",
+   "biblio": "30(3), 167–174",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박현아",
+     "affiliation": "인제대학교",
+     "english": "Hyun Ah Park"
+    },
+    {
+     "name": "김혜진",
+     "affiliation": "인제대학교",
+     "english": ""
+    },
+    {
+     "name": "김태준",
+     "affiliation": "미즈메디병원",
+     "english": ""
+    },
+    {
+     "name": "박진주",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "존스홉킨스대학",
+     "english": ""
+    }
+   ],
+   "citations_kci": 10,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001327760"
+  },
+  {
+   "id": "ART001385789",
+   "title": "전립선에 발생한 전이성 골육종 - 증례 보고 -",
+   "title_en": "Metastatic Osteosarcoma to the Prostate - A Case Report -",
+   "journal": "Journal of Pathology and Translational Medicine",
+   "year": 2009,
+   "volume": "43",
+   "issue": "5",
+   "fpage": "475",
+   "lpage": "477",
+   "biblio": "43(5), 475–477",
+   "doi": "",
+   "authors": [
+    {
+     "name": "서형연",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "이재혁",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "박창수",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "정성택",
+     "affiliation": "전남대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001385789"
+  },
+  {
+   "id": "ART001630059",
+   "title": "월경전 불쾌기분장애 환자에서 증상과 기질과의 관련성",
+   "title_en": "",
+   "journal": "정신신체의학",
+   "year": 2006,
+   "volume": "14",
+   "issue": "1",
+   "fpage": "39",
+   "lpage": "46",
+   "biblio": "14(1), 39–46",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김성은",
+     "affiliation": "건양대학교",
+     "english": ""
+    },
+    {
+     "name": "이정현",
+     "affiliation": "마음과마음정신과의원",
+     "english": ""
+    },
+    {
+     "name": "김덕만",
+     "affiliation": "연세 필 정신과",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "건양대학교",
+     "english": ""
+    },
+    {
+     "name": "기선완",
+     "affiliation": "건양대학교",
+     "english": ""
+    },
+    {
+     "name": "김지웅",
+     "affiliation": "건양대학교",
+     "english": "Ji-Woong Kim"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001630059"
+  },
+  {
+   "id": "ART001712899",
+   "title": "위상최적화를 이용한 수직 다관절 로봇의 경량 설계",
+   "title_en": "Lightweight Design of a Vertical Articulated Robot Using Topology Optimization",
+   "journal": "대한기계학회논문집 A",
+   "year": 2012,
+   "volume": "36",
+   "issue": "12",
+   "fpage": "1683",
+   "lpage": "1688",
+   "biblio": "36(12), 1683–1688",
+   "doi": "",
+   "authors": [
+    {
+     "name": "홍성기",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "홍정기",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "김태현",
+     "affiliation": "현대중공업(주)",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "현대중공업",
+     "english": ""
+    },
+    {
+     "name": "김상현",
+     "affiliation": "현대중공업",
+     "english": ""
+    },
+    {
+     "name": "장강원",
+     "affiliation": "세종대학교",
+     "english": "Gang-Won Jang"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001712899"
+  },
+  {
+   "id": "ART002153713",
+   "title": "장관골에 발생한 골내지방종의 영상의학적 소견",
+   "title_en": "Radiologic Findings of Intraosseous Lipoma of Long Bones",
+   "journal": "대한영상의학회지",
+   "year": 2016,
+   "volume": "75",
+   "issue": "4",
+   "fpage": "313",
+   "lpage": "321",
+   "biblio": "75(4), 313–321",
+   "doi": "10.3348/jksr.2016.75.4.313",
+   "authors": [
+    {
+     "name": "김주원",
+     "affiliation": "화순전남대학교",
+     "english": ""
+    },
+    {
+     "name": "김신중",
+     "affiliation": "전남대학교",
+     "english": "Shin Jung Kim"
+    },
+    {
+     "name": "김고은",
+     "affiliation": "전남대학교",
+     "english": "Goeun Kim"
+    },
+    {
+     "name": "기소연",
+     "affiliation": "화순전남대학교",
+     "english": ""
+    },
+    {
+     "name": "이승진",
+     "affiliation": "빛고을전남대학교",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002153713"
+  },
+  {
+   "id": "ART001418175",
+   "title": "장딴지근 내에 발생한 결절종 1예",
+   "title_en": "Intramuscular Ganglion Cyst of the Gastrocnemius Muscle",
+   "journal": "대한피부과학회지",
+   "year": 2010,
+   "volume": "48",
+   "issue": "1",
+   "fpage": "56",
+   "lpage": "59",
+   "biblio": "48(1), 56–59",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박재정",
+     "affiliation": "전남의대",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "이지범",
+     "affiliation": "전남대학교 의과대학 피부과학교실",
+     "english": ""
+    },
+    {
+     "name": "김성진",
+     "affiliation": "전남대학교 의과대학 피부과학교실",
+     "english": ""
+    },
+    {
+     "name": "이승철",
+     "affiliation": "전남대학교 의과대학 피부과학교실",
+     "english": ""
+    },
+    {
+     "name": "원영호",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "윤숙정",
+     "affiliation": "전남대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001418175"
+  },
+  {
+   "id": "ART002200834",
+   "title": "치상돌기 골절이 없는 외상성 환추축추 후방전위에 관한 증례 보고와 문헌고찰",
+   "title_en": "Traumatic Posterior Atlantoaxial Dislocation without Fracture of the Odontoid Process: A Case Report and Literature Review",
+   "journal": "대한영상의학회지",
+   "year": 2017,
+   "volume": "76",
+   "issue": "3",
+   "fpage": "233",
+   "lpage": "236",
+   "biblio": "76(3), 233–236",
+   "doi": "10.3348/jksr.2017.76.3.233",
+   "authors": [
+    {
+     "name": "김용균",
+     "affiliation": "전남대학교병원",
+     "english": "Yong Kyun Kim"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "정현녕",
+     "affiliation": "전남대학교",
+     "english": "Hyun Nyeong Jung"
+    },
+    {
+     "name": "김주원",
+     "affiliation": "화순전남대학교병원",
+     "english": "Ju Won Kim"
+    },
+    {
+     "name": "이승진",
+     "affiliation": "화순전남대학교병원",
+     "english": "Lee Seungjin"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002200834"
+  },
+  {
+   "id": "ART000889044",
+   "title": "장골 병적 골절에서 자기공명영상의 유용성",
+   "title_en": "Usefulness of MR Imaging in Pathologic Fracture of Long Bone",
+   "journal": "대한영상의학회지",
+   "year": 2002,
+   "volume": "47",
+   "issue": "2",
+   "fpage": "221",
+   "lpage": "225",
+   "biblio": "47(2), 221–225",
+   "doi": "",
+   "authors": [
+    {
+     "name": "임효순",
+     "affiliation": "전남대학교",
+     "english": "Hyo Soon Lim"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "송재민",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "정태웅",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "윤웅",
+     "affiliation": "전남대학교",
+     "english": "Yoon Woong"
+    },
+    {
+     "name": "강형근",
+     "affiliation": "전남대학교",
+     "english": "Heoung Keun Kang"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000889044"
+  },
+  {
+   "id": "ART001000698",
+   "title": "객혈 환자 치료를 위한 기관지동맥 및 비기관지 체동맥 색전술: 젤폼 단독 사용의 유용성",
+   "title_en": "Bronchial Artery and Non-bronchial Systemic Artery Embolization for the Treatment in Patients with Hemoptysis: Analysis of Efficacy of Gelfoam Single Use",
+   "journal": "대한영상의학회지",
+   "year": 2003,
+   "volume": "49",
+   "issue": "1",
+   "fpage": "15",
+   "lpage": "22",
+   "biblio": "49(1), 15–22",
+   "doi": "",
+   "authors": [
+    {
+     "name": "정석균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "김재규",
+     "affiliation": "전남대학교",
+     "english": "KImJaekyu"
+    },
+    {
+     "name": "윤웅",
+     "affiliation": "전남대학교",
+     "english": "윤  웅"
+    },
+    {
+     "name": "김윤현",
+     "affiliation": "전남대학교",
+     "english": "Kim Yun-hyeon"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "강형근",
+     "affiliation": "전남대학교",
+     "english": "Heoung Keun Kang"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001000698"
+  },
+  {
+   "id": "ART001121643",
+   "title": "악성 고립성 폐결절: 역동적 조영증강 전산화단층촬영에서의 조영증강 형태와 조직병리 소견에 관한 연구",
+   "title_en": "Malignant Solitary Pulmonary Nodule: Enhancement Patterns on Contrast-enhanced Dynamic CT with the Histopathologic Evaluation",
+   "journal": "대한영상의학회지",
+   "year": 2006,
+   "volume": "55",
+   "issue": "2",
+   "fpage": "137",
+   "lpage": "142",
+   "biblio": "55(2), 137–142",
+   "doi": "",
+   "authors": [
+    {
+     "name": "조영민",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "김윤현",
+     "affiliation": "전남대학교",
+     "english": "Kim Yun-hyeon"
+    },
+    {
+     "name": "선현주",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "김재규",
+     "affiliation": "전남대학교",
+     "english": "KImJaekyu"
+    },
+    {
+     "name": "정광우",
+     "affiliation": "전남대학교",
+     "english": "Gwang Woo Jeong"
+    },
+    {
+     "name": "강형근",
+     "affiliation": "전남대학교",
+     "english": "Heoung Keun Kang"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001121643"
+  },
+  {
+   "id": "ART001046970",
+   "title": "18게이지 자동생검총을 이용한 전산화단층촬영 유도하 경피적 폐조직 절단생검: 진단적 유용성과 안전성에 관한 고찰",
+   "title_en": "CT-guided Transthoracic Needle Biopsy with an 18-Guage Automated Cutting Needle: Diagnostic benefits and safety",
+   "journal": "대한영상의학회지",
+   "year": 2007,
+   "volume": "56",
+   "issue": "4",
+   "fpage": "339",
+   "lpage": "347",
+   "biblio": "56(4), 339–347",
+   "doi": "",
+   "authors": [
+    {
+     "name": "양희선",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "김윤현",
+     "affiliation": "전남대학교",
+     "english": "Kim Yun-hyeon"
+    },
+    {
+     "name": "선현주",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "윤웅",
+     "affiliation": "전남대학교",
+     "english": "윤  웅"
+    },
+    {
+     "name": "김재규",
+     "affiliation": "전남대학교",
+     "english": "KImJaekyu"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "강형근",
+     "affiliation": "전남대학교",
+     "english": "Heoung Keun Kang"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001046970"
+  },
+  {
+   "id": "ART001576270",
+   "title": "심장 CT를 위한 Iopamidol 조영제(Pamiray^®370)의 유용성",
+   "title_en": "Clinical Utility of Iopamidol (Pamiray^®370) for Cardiac CT",
+   "journal": "대한영상의학회지",
+   "year": 2011,
+   "volume": "65",
+   "issue": "1",
+   "fpage": "27",
+   "lpage": "33",
+   "biblio": "65(1), 27–33",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김목희",
+     "affiliation": "전남대학교병원",
+     "english": ""
+    },
+    {
+     "name": "최송",
+     "affiliation": "화순전남대학교병원",
+     "english": ""
+    },
+    {
+     "name": "선현주",
+     "affiliation": "전남대학교병원",
+     "english": ""
+    },
+    {
+     "name": "김윤현",
+     "affiliation": "전남대학교",
+     "english": "Kim Yun-hyeon"
+    },
+    {
+     "name": "김재규",
+     "affiliation": "전남대학교병원",
+     "english": "KImJaekyu"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교병원",
+     "english": ""
+    },
+    {
+     "name": "강형근",
+     "affiliation": "전남대학교",
+     "english": "Heoung Keun Kang"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001576270"
+  },
+  {
+   "id": "ART001418750",
+   "title": "관상동맥 석회반: 관상동맥CT혈관촬영술에서 관상동맥협착의 과대평가에 미치는 요인 평가",
+   "title_en": "Calcified Plaque of Coronary Artery: Factors Influencing Overestimation of Coronary Artery Stenosis on Coronary CT Angiography",
+   "journal": "대한영상의학회지",
+   "year": 2010,
+   "volume": "62",
+   "issue": "2",
+   "fpage": "105",
+   "lpage": "112",
+   "biblio": "62(2), 105–112",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김목희",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "고준석",
+     "affiliation": "광주보훈병원",
+     "english": ""
+    },
+    {
+     "name": "김윤현",
+     "affiliation": "전남대학교",
+     "english": "Kim Yun-hyeon"
+    },
+    {
+     "name": "최송",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "선현주",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "정광우",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "강형근",
+     "affiliation": "전남대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001418750"
+  },
+  {
+   "id": "ART001000697",
+   "title": "급성 허혈성 뇌경색 환자에서 관류 전산화단층촬영의 유용성",
+   "title_en": "The Usefulness of Perfusion CT in Acute Cerebral Ischemic Infarction",
+   "journal": "대한영상의학회지",
+   "year": 2003,
+   "volume": "49",
+   "issue": "1",
+   "fpage": "7",
+   "lpage": "14",
+   "biblio": "49(1), 7–14",
+   "doi": "",
+   "authors": [
+    {
+     "name": "최준호",
+     "affiliation": "전남대학교",
+     "english": "Joon-Ho Choi"
+    },
+    {
+     "name": "서정진",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "김재규",
+     "affiliation": "전남대학교",
+     "english": "KImJaekyu"
+    },
+    {
+     "name": "정태웅",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "정용연",
+     "affiliation": "전남대학교",
+     "english": "Yong Yeon Jeong"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "강형근",
+     "affiliation": "전남대학교",
+     "english": "Heoung Keun Kang"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001000697"
+  },
+  {
+   "id": "ART001568237",
+   "title": "초음파 유도하 핵생검시 관상피내암 저평가율",
+   "title_en": "Underestimation of Ductal Carcinoma In situ on Sonographically Guided Core Needle Biopsy of the Breast",
+   "journal": "ULTRASONOGRAPHY",
+   "year": 2011,
+   "volume": "30",
+   "issue": "2",
+   "fpage": "133",
+   "lpage": "139",
+   "biblio": "30(2), 133–139",
+   "doi": "",
+   "authors": [
+    {
+     "name": "정혜두",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "임효순",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "정세희",
+     "affiliation": "전남대학교 병원",
+     "english": ""
+    },
+    {
+     "name": "정수진",
+     "affiliation": "전남대학교 병원",
+     "english": ""
+    },
+    {
+     "name": "선현주",
+     "affiliation": "전남대학교병원",
+     "english": ""
+    },
+    {
+     "name": "김진웅",
+     "affiliation": "전남대학교 병원",
+     "english": "Jin Woong Kim"
+    },
+    {
+     "name": "윤정한",
+     "affiliation": "전남대학교",
+     "english": "Yoon， Junghan"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "강형근",
+     "affiliation": "전남대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001568237"
+  },
+  {
+   "id": "ART001000838",
+   "title": "간동맥 Multidetector-row CT 혈관조영술: 고식적 혈관조영술과 비교",
+   "title_en": "Multidetector-row CT Angiography of Hepatic Artery: Comparison with Conventional Angiography",
+   "journal": "대한영상의학회지",
+   "year": 2003,
+   "volume": "48",
+   "issue": "3",
+   "fpage": "241",
+   "lpage": "247",
+   "biblio": "48(3), 241–247",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김진웅",
+     "affiliation": "전남대학교",
+     "english": "Jin Woong Kim"
+    },
+    {
+     "name": "정용연",
+     "affiliation": "전남대학교",
+     "english": "Yong Yeon Jeong"
+    },
+    {
+     "name": "윤웅",
+     "affiliation": "전남대학교",
+     "english": "윤  웅"
+    },
+    {
+     "name": "김재규",
+     "affiliation": "전남대학교",
+     "english": "KImJaekyu"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "서정진",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "강형근",
+     "affiliation": "전남대학교",
+     "english": "Heoung Keun Kang"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001000838"
+  },
+  {
+   "id": "ART001661938",
+   "title": "Factors Related to Body Mass Index and Body Mass Index Change in Korean Children: Preliminary Results from the Obesity and Metabolic Disorders Cohort in Childhood",
+   "title_en": "Factors Related to Body Mass Index and Body Mass Index Change in Korean Children: Preliminary Results from the Obesity and Metabolic Disorders Cohort in Childhood",
+   "journal": "Korean Journal of Family Medicine",
+   "year": 2012,
+   "volume": "33",
+   "issue": "3",
+   "fpage": "134",
+   "lpage": "143",
+   "biblio": "33(3), 134–143",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이현혜",
+     "affiliation": "인제대학교",
+     "english": ""
+    },
+    {
+     "name": "박현아",
+     "affiliation": "인제대학교",
+     "english": "Hyun Ah Park"
+    },
+    {
+     "name": "강재헌",
+     "affiliation": "인제대학교",
+     "english": "Jae-Heon Kang"
+    },
+    {
+     "name": "조영규",
+     "affiliation": "인제대학교부속서울백병원",
+     "english": "Younggyu Cho"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "서울대병원",
+     "english": ""
+    },
+    {
+     "name": "이란",
+     "affiliation": "건국대학교",
+     "english": "Ran Lee"
+    },
+    {
+     "name": "윤지예",
+     "affiliation": "인제대학교",
+     "english": ""
+    },
+    {
+     "name": "김옥현",
+     "affiliation": "인제대 임상영양연구소",
+     "english": ""
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001661938"
+  },
+  {
+   "id": "ART001121369",
+   "title": "난소 낭성 종양에서 확산강조 자기공명영상을 이용한 현성 확산계수의 유용성",
+   "title_en": "Usefulness of Apparent Diffusion Coefficient in Ovarian Cystic Tumors Using Diffusion-Weighted Magnetic Resonance Imaging",
+   "journal": "대한영상의학회지",
+   "year": 2005,
+   "volume": "52",
+   "issue": "3",
+   "fpage": "191",
+   "lpage": "197",
+   "biblio": "52(3), 191–197",
+   "doi": "",
+   "authors": [
+    {
+     "name": "허숙희",
+     "affiliation": "전남대학교병원",
+     "english": ""
+    },
+    {
+     "name": "정용연",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "송상국",
+     "affiliation": "전남대학교병원",
+     "english": ""
+    },
+    {
+     "name": "김진웅",
+     "affiliation": "전남대학교병원",
+     "english": ""
+    },
+    {
+     "name": "서정진",
+     "affiliation": "전남대학교병원",
+     "english": ""
+    },
+    {
+     "name": "김형중",
+     "affiliation": "경희대학교",
+     "english": ""
+    },
+    {
+     "name": "정광우",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "강형근",
+     "affiliation": "전남대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001121369"
+  },
+  {
+   "id": "ART001195029",
+   "title": "장골동맥 폐색 환자에서 금속 스텐트 삽입: 장기 개통율과 재발 관련 인자",
+   "title_en": "Metallic Stent Implantation in Patients with Iliac Artery Occlusion: Long-term Patency Rate and Factors Related to Recurrence",
+   "journal": "대한영상의학회지",
+   "year": 2003,
+   "volume": "49",
+   "issue": "3",
+   "fpage": "173",
+   "lpage": "179",
+   "biblio": "49(3), 173–179",
+   "doi": "",
+   "authors": [
+    {
+     "name": "정석균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "김재규",
+     "affiliation": "전남대학교",
+     "english": "KImJaekyu"
+    },
+    {
+     "name": "윤웅",
+     "affiliation": "전남대학교",
+     "english": "윤  웅"
+    },
+    {
+     "name": "김정",
+     "affiliation": "전남대학교",
+     "english": "김  정"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "강형근",
+     "affiliation": "전남대학교",
+     "english": "Heoung Keun Kang"
+    },
+    {
+     "name": "최수진나",
+     "affiliation": "전남대학교",
+     "english": "Soo Jin Na Choi"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001195029"
+  },
+  {
+   "id": "ART001122046",
+   "title": "Gd-BOPTA 조영증강 자기공명영상에서 간의 조영증강 양상: 경변성 간과 정상 간의 비교",
+   "title_en": "Hepatic Enhancement on Gd-BOPTA-enhanced MR Imaging: Comparison between Cirrhotic and Normal Livers",
+   "journal": "대한영상의학회지",
+   "year": 2004,
+   "volume": "50",
+   "issue": "1",
+   "fpage": "47",
+   "lpage": "54",
+   "biblio": "50(1), 47–54",
+   "doi": "",
+   "authors": [
+    {
+     "name": "신상수",
+     "affiliation": "전남대학교",
+     "english": "Shin Sang Soo"
+    },
+    {
+     "name": "정용연",
+     "affiliation": "전남대학교",
+     "english": "Yong Yeon Jeong"
+    },
+    {
+     "name": "강형근",
+     "affiliation": "전남대학교",
+     "english": "Heoung Keun Kang"
+    },
+    {
+     "name": "임효순",
+     "affiliation": "전남대학교",
+     "english": "Hyo Soon Lim"
+    },
+    {
+     "name": "윤웅",
+     "affiliation": "전남대학교",
+     "english": "윤  웅"
+    },
+    {
+     "name": "서정진",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001122046"
+  },
+  {
+   "id": "ART000880713",
+   "title": "초급성 허혈성 뇌졸중 환자에서 유로키나제를 이용한 국소적 동맥내 혈전용해술의 임상결과에 영향을 미치는 요인",
+   "title_en": "Influential Factors of Clinical Outcome of Local Intra-Arterial Thrombolysis using Urokinase in Patients with Hyperacute Ischemic Stroke",
+   "journal": "대한영상의학회지",
+   "year": 2002,
+   "volume": "47",
+   "issue": "4",
+   "fpage": "343",
+   "lpage": "350",
+   "biblio": "47(4), 343–350",
+   "doi": "",
+   "authors": [
+    {
+     "name": "송재민",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "윤웅",
+     "affiliation": "전남대학교",
+     "english": "Yoon Woong"
+    },
+    {
+     "name": "김재규",
+     "affiliation": "전남대학교",
+     "english": "KImJaekyu"
+    },
+    {
+     "name": "서정진",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "허숙희",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "정용연",
+     "affiliation": "전남대학교",
+     "english": "Yong Yeon Jeong"
+    },
+    {
+     "name": "강형근",
+     "affiliation": "전남대학교",
+     "english": "Heoung Keun Kang"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000880713"
+  },
+  {
+   "id": "ART001468493",
+   "title": "면역적합성 환자에서 비결핵 항산균 폐질환: 흉부 전산화단층촬영에서의 다양한 영상 소견",
+   "title_en": "Nontuberculous Mycobacterial (NTM) Disease in Immunocompetent Patients: Expanding Image Findings on Chest CT",
+   "journal": "대한영상의학회지",
+   "year": 2010,
+   "volume": "63",
+   "issue": "2",
+   "fpage": "137",
+   "lpage": "144",
+   "biblio": "63(2), 137–144",
+   "doi": "",
+   "authors": [
+    {
+     "name": "신효현",
+     "affiliation": "전남대학교",
+     "english": "Hyo Hyun Shin"
+    },
+    {
+     "name": "선현주",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "김목희",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "최송",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "송상국",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "신상수",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "김윤현",
+     "affiliation": "전남대학교",
+     "english": "Kim Yun-hyeon"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001468493"
+  },
+  {
+   "id": "ART001515390",
+   "title": "Invasive Cribriform Carcinoma of the Breast: A Case Report",
+   "title_en": "Invasive Cribriform Carcinoma of the Breast: A Case Report",
+   "journal": "대한영상의학회지",
+   "year": 2011,
+   "volume": "64",
+   "issue": "1",
+   "fpage": "83",
+   "lpage": "86",
+   "biblio": "64(1), 83–86",
+   "doi": "",
+   "authors": [
+    {
+     "name": "허태욱",
+     "affiliation": "전남대학교병원",
+     "english": ""
+    },
+    {
+     "name": "임효순",
+     "affiliation": "화순전남대학교병원",
+     "english": "Hyo Soon Lim"
+    },
+    {
+     "name": "이지신",
+     "affiliation": "화순전남대학교병원",
+     "english": "Ji Shin Lee"
+    },
+    {
+     "name": "박민호",
+     "affiliation": "화순전남대학교병원",
+     "english": "Min Ho Park"
+    },
+    {
+     "name": "정수진",
+     "affiliation": "화순전남대학교병원",
+     "english": ""
+    },
+    {
+     "name": "김진웅",
+     "affiliation": "화순전남대학교병원",
+     "english": "KIM JIN WOONG"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교병원",
+     "english": ""
+    },
+    {
+     "name": "강형근",
+     "affiliation": "화순전남대학교병원",
+     "english": "Heoung Keun Kang"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001515390"
+  },
+  {
+   "id": "ART001121741",
+   "title": "초선택 동맥색전술을 이용한 위장관출혈의 치료",
+   "title_en": "Superselective Transarterial Embolization for the Management of Acute Gastrointestinal Bleeding",
+   "journal": "대한영상의학회지",
+   "year": 2006,
+   "volume": "54",
+   "issue": "3",
+   "fpage": "167",
+   "lpage": "173",
+   "biblio": "54(3), 167–173",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이인경",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "김영민",
+     "affiliation": "전남대학교",
+     "english": "KIM， YOUNGMIN"
+    },
+    {
+     "name": "김정",
+     "affiliation": "전남대학교",
+     "english": "김  정"
+    },
+    {
+     "name": "신상수",
+     "affiliation": "전남대학교",
+     "english": "Shin Sang Soo"
+    },
+    {
+     "name": "윤웅",
+     "affiliation": "전남대학교",
+     "english": "윤  웅"
+    },
+    {
+     "name": "김재규",
+     "affiliation": "전남대학교",
+     "english": "KImJaekyu"
+    },
+    {
+     "name": "조철균",
+     "affiliation": "전남대학교",
+     "english": "Cho， CholKyoon"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "강형근",
+     "affiliation": "전남대학교",
+     "english": "Heoung Keun Kang"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001121741"
+  },
+  {
+   "id": "ART001008770",
+   "title": "토끼 기관지내에 투여한 조영제가 폐실질에 미치는 병리조직학적 영향",
+   "title_en": "The Histopathologic Reaction of Rabbit Lungs after Intrabronchial Application of Contrast Agents",
+   "journal": "대한영상의학회지",
+   "year": 2006,
+   "volume": "54",
+   "issue": "5",
+   "fpage": "367",
+   "lpage": "375",
+   "biblio": "54(5), 367–375",
+   "doi": "",
+   "authors": [
+    {
+     "name": "임효순",
+     "affiliation": "전남대학교",
+     "english": "Hyo Soon Lim"
+    },
+    {
+     "name": "장남규",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "신상수",
+     "affiliation": "전남대학교",
+     "english": "Shin Sang Soo"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "강형근",
+     "affiliation": "전남대학교",
+     "english": "Heoung Keun Kang"
+    },
+    {
+     "name": "김재규",
+     "affiliation": "전남대학교",
+     "english": "KImJaekyu"
+    },
+    {
+     "name": "신옥란",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "오정원",
+     "affiliation": "전남대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001008770"
+  },
+  {
+   "id": "ART001121731",
+   "title": "뇌동맥류에서 용적묘사 기법을 이용한 3차원 전산화단층혈관조영술: 3차원 디지털감산혈관조영술과 비교",
+   "title_en": "Three-Dimensional Computed Tomographic Angiography with Volume Rendering Technique in the Evaluation of Intracranial Aneurysms: Comparison with Three-Dimensional Digital Subtraction Angiography",
+   "journal": "대한영상의학회지",
+   "year": 2004,
+   "volume": "50",
+   "issue": "6",
+   "fpage": "407",
+   "lpage": "414",
+   "biblio": "50(6), 407–414",
+   "doi": "",
+   "authors": [
+    {
+     "name": "신옥란",
+     "affiliation": "중국연변종양병원",
+     "english": ""
+    },
+    {
+     "name": "서정진",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "이은주",
+     "affiliation": "전남대학교",
+     "english": "LEE EUN JOO"
+    },
+    {
+     "name": "윤웅",
+     "affiliation": "전남대학교",
+     "english": "윤  웅"
+    },
+    {
+     "name": "정용연",
+     "affiliation": "전남대학교",
+     "english": "Yong Yeon Jeong"
+    },
+    {
+     "name": "정태웅",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "김재규",
+     "affiliation": "전남대학교",
+     "english": "KImJaekyu"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "강형근",
+     "affiliation": "전남대학교",
+     "english": "Heoung Keun Kang"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001121731"
+  },
+  {
+   "id": "ART001285019",
+   "title": "주의력결핍 과잉행동장애 아동에서 틱 장애 동반 여부에 따른 확산 텐서 영상 비교 연구",
+   "title_en": "Comparison of Diffusion Tensor Imaging in Attention Deficit Hyperactivity Disorder Boys with or without Comorbid Tic Disorders",
+   "journal": "신경정신의학",
+   "year": 2008,
+   "volume": "47",
+   "issue": "5",
+   "fpage": "493",
+   "lpage": "502",
+   "biblio": "47(5), 493–502",
+   "doi": "",
+   "authors": [
+    {
+     "name": "최지욱",
+     "affiliation": "가톨릭대학교",
+     "english": ""
+    },
+    {
+     "name": "임명호",
+     "affiliation": "단국대학교",
+     "english": "Myung Ho Lim"
+    },
+    {
+     "name": "이창화",
+     "affiliation": "을지대학교",
+     "english": "LEE CHANG HWA"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "건양대학교",
+     "english": ""
+    },
+    {
+     "name": "손정우",
+     "affiliation": "충북대학교",
+     "english": "Son, Jung-woo"
+    },
+    {
+     "name": "심세훈",
+     "affiliation": "순천향대학교",
+     "english": "Sehoon Shim"
+    },
+    {
+     "name": "유인규",
+     "affiliation": "을지대학교",
+     "english": "Yu In Kyu"
+    },
+    {
+     "name": "강현수",
+     "affiliation": "을지대학교",
+     "english": ""
+    },
+    {
+     "name": "정범석",
+     "affiliation": "한국과학기술원",
+     "english": ""
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001285019"
+  },
+  {
+   "id": "ART002173551",
+   "title": "Giant Cell Tumor with Secondary Aneurysmal Bone Cyst Shows Heterogeneous Metabolic Pattern on 18F-FDG PET/CT: A Case Report",
+   "title_en": "Giant Cell Tumor with Secondary Aneurysmal Bone Cyst Shows Heterogeneous Metabolic Pattern on 18F-FDG PET/CT: A Case Report",
+   "journal": "Nuclear Medicine and Molecular Imaging",
+   "year": 2016,
+   "volume": "50",
+   "issue": "4",
+   "fpage": "348",
+   "lpage": "352",
+   "biblio": "50(4), 348–352",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박희정",
+     "affiliation": "화순전남대학교병원",
+     "english": "Park Hee Jeong"
+    },
+    {
+     "name": "권성영",
+     "affiliation": "화순전남대학교병원",
+     "english": "KWON, SEONG-YOUNG"
+    },
+    {
+     "name": "조상건",
+     "affiliation": "전남대학교병원",
+     "english": "Cho, Sang-Geon"
+    },
+    {
+     "name": "김자혜",
+     "affiliation": "전남대학교병원",
+     "english": "Jahae Kim"
+    },
+    {
+     "name": "송호천",
+     "affiliation": "전남대학교병원",
+     "english": "Song Ho-Chun"
+    },
+    {
+     "name": "김성순",
+     "affiliation": "전남대학교병원",
+     "english": "Sung Sun Kim"
+    },
+    {
+     "name": "윤연홍",
+     "affiliation": "전남대학교 화순병원 방사선과",
+     "english": "Yeon Hong Yoon"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002173551"
+  },
+  {
+   "id": "ART002890239",
+   "title": "Determining the complexity level of proceduralized tasks in a digitalized main control room using the TACOM measure",
+   "title_en": "Determining the complexity level of proceduralized tasks in a digitalized main control room using the TACOM measure",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2022,
+   "volume": "54",
+   "issue": "11",
+   "fpage": "4170",
+   "lpage": "4180",
+   "biblio": "54(11), 4170–4180",
+   "doi": "10.1016/j.net.2022.06.018",
+   "authors": [
+    {
+     "name": "장인석",
+     "affiliation": "한국원자력연구원",
+     "english": "Inseok Jang"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 2,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002890239"
+  },
+  {
+   "id": "ART001536739",
+   "title": "Gender Difference in the Level of HDL Cholesterol in Korean Adults",
+   "title_en": "Gender Difference in the Level of HDL Cholesterol in Korean Adults",
+   "journal": "Korean Journal of Family Medicine",
+   "year": 2011,
+   "volume": "32",
+   "issue": "3",
+   "fpage": "179",
+   "lpage": "181",
+   "biblio": "32(3), 179–181",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김혜진",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "박현아",
+     "affiliation": "인제대학교",
+     "english": "Hyun Ah Park"
+    },
+    {
+     "name": "조영규",
+     "affiliation": "인제대학교부속서울백병원",
+     "english": "Younggyu Cho"
+    },
+    {
+     "name": "강재헌",
+     "affiliation": "인제대학교",
+     "english": "Jae-Heon Kang"
+    },
+    {
+     "name": "김경우",
+     "affiliation": "을지대학교",
+     "english": ""
+    },
+    {
+     "name": "강주호",
+     "affiliation": "인제대학교",
+     "english": ""
+    },
+    {
+     "name": "김누리",
+     "affiliation": "인제대학교",
+     "english": ""
+    },
+    {
+     "name": "정원진",
+     "affiliation": "인제대학교",
+     "english": ""
+    },
+    {
+     "name": "김철환",
+     "affiliation": "인제대학원대학교",
+     "english": "Kim Cheol Hwan"
+    },
+    {
+     "name": "황동희",
+     "affiliation": "인제대학교",
+     "english": "Dong Hee Whang"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "존스홉킨스대학",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001536739"
+  },
+  {
+   "id": "ART003325090",
+   "title": "STPA-based approach to identifying extraneous errors of commission in FOAK advanced reactors",
+   "title_en": "STPA-based approach to identifying extraneous errors of commission in FOAK advanced reactors",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2026,
+   "volume": "58",
+   "issue": "5",
+   "fpage": "",
+   "lpage": "",
+   "biblio": "58(5)",
+   "doi": "10.1016/j.net.2026.104130",
+   "authors": [
+    {
+     "name": "신성민",
+     "affiliation": "한국원자력연구원",
+     "english": "Sung Min Shin"
+    },
+    {
+     "name": "김요찬",
+     "affiliation": "한국원자력연구원",
+     "english": "Yochan Kim"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    },
+    {
+     "name": "박진희",
+     "affiliation": "한국원자력연구원",
+     "english": "Jin Hee Park"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003325090"
+  },
+  {
+   "id": "ART003210288",
+   "title": "From visual representation to signal flow connection: A new modeling approach for STAMP",
+   "title_en": "From visual representation to signal flow connection: A new modeling approach for STAMP",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2025,
+   "volume": "57",
+   "issue": "8",
+   "fpage": "1",
+   "lpage": "11",
+   "biblio": "57(8), 1–11",
+   "doi": "10.1016/j.net.2025.103602",
+   "authors": [
+    {
+     "name": "신성민",
+     "affiliation": "한국원자력연구원",
+     "english": "Sung-Min Shin"
+    },
+    {
+     "name": "강성우",
+     "affiliation": "한국원자력연구원",
+     "english": "Seong Woo Kang"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 1,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003210288"
+  },
+  {
+   "id": "ART002841703",
+   "title": "Empirical estimation of human error probabilities based on the complexity of proceduralized tasks in an analog environment",
+   "title_en": "Empirical estimation of human error probabilities based on the complexity of proceduralized tasks in an analog environment",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2022,
+   "volume": "54",
+   "issue": "6",
+   "fpage": "2037",
+   "lpage": "2047",
+   "biblio": "54(6), 2037–2047",
+   "doi": "10.1016/j.net.2021.12.025",
+   "authors": [
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    },
+    {
+     "name": "김희은",
+     "affiliation": "한국원자력연구원",
+     "english": "Hee Eun Kim"
+    },
+    {
+     "name": "장인석",
+     "affiliation": "한국원자력연구원",
+     "english": "Inseok Jang"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 10,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002841703"
+  },
+  {
+   "id": "ART001121739",
+   "title": "햇살모양의 골막반응을 동반한 골 전이암",
+   "title_en": "Metastatic Bone Tumors with Sunburst Periosteal Reaction",
+   "journal": "대한영상의학회지",
+   "year": 2005,
+   "volume": "52",
+   "issue": "6",
+   "fpage": "419",
+   "lpage": "425",
+   "biblio": "52(6), 419–425",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이경규",
+     "affiliation": "한림대학교",
+     "english": "Gyung Kyu Lee"
+    },
+    {
+     "name": "정혜원",
+     "affiliation": "성균관대학교",
+     "english": ""
+    },
+    {
+     "name": "강흥식",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "전남대학교",
+     "english": ""
+    },
+    {
+     "name": "조길호",
+     "affiliation": "영남대학교",
+     "english": "Cho，Kil-Ho"
+    },
+    {
+     "name": "이영환",
+     "affiliation": "대구가톨릭대학교",
+     "english": ""
+    },
+    {
+     "name": "이성문",
+     "affiliation": "계명대학교",
+     "english": ""
+    },
+    {
+     "name": "이종민",
+     "affiliation": "경북대학교",
+     "english": "Jongmin Lee"
+    },
+    {
+     "name": "박정미",
+     "affiliation": "가톨릭대학교",
+     "english": "Jung Mee Park"
+    },
+    {
+     "name": "강익원",
+     "affiliation": "한림대학교",
+     "english": ""
+    },
+    {
+     "name": "이일성",
+     "affiliation": "한림대학교",
+     "english": "LEE EIL SEONG"
+    },
+    {
+     "name": "황대현",
+     "affiliation": "한림대학교",
+     "english": ""
+    },
+    {
+     "name": "민선정",
+     "affiliation": "한림대학교",
+     "english": ""
+    },
+    {
+     "name": "서경진",
+     "affiliation": "단국대학교",
+     "english": "Kyung Jin Suh"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001121739"
+  },
+  {
+   "id": "ART003298980",
+   "title": "Lewis acid‐activated ambiphilic reactivity on N‐furan‐2‐ethynylanilines toward the synthesis of cyclopenta[ b ]indoles",
+   "title_en": "Lewis acid-activated ambiphilic reactivity on N-furan-2-ethynylanilines toward the synthesis cyclopenta[b]indoles",
+   "journal": "Bulletin of the Korean Chemical Society",
+   "year": 2026,
+   "volume": "47",
+   "issue": "1",
+   "fpage": "50",
+   "lpage": "54",
+   "biblio": "47(1), 50–54",
+   "doi": "10.1002/bkcs.70095",
+   "authors": [],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003298980"
+  },
+  {
+   "id": "ART003118072",
+   "title": "A time-reliability correlation for estimating the diagnosis error probability of a nuclear power plant with up-to-date Human–Machine interfaces",
+   "title_en": "A time-reliability correlation for estimating the diagnosis error probability of a nuclear power plant with up-to-date Human–Machine interfaces",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2024,
+   "volume": "56",
+   "issue": "10",
+   "fpage": "4087",
+   "lpage": "4096",
+   "biblio": "56(10), 4087–4096",
+   "doi": "10.1016/j.net.2024.05.011",
+   "authors": [
+    {
+     "name": "정원대",
+     "affiliation": "한국원자력연구원",
+     "english": "JUNG WON DEA"
+    },
+    {
+     "name": "김요찬",
+     "affiliation": "한국원자력연구원",
+     "english": "Yochan Kim"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 2,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003118072"
+  },
+  {
+   "id": "ART003210295",
+   "title": "SAMG-based human reliability analysis method in support of level 2 PSA. Part II: Methodology and application",
+   "title_en": "SAMG-based human reliability analysis method in support of level 2 PSA. Part II: Methodology and application",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2025,
+   "volume": "57",
+   "issue": "8",
+   "fpage": "1",
+   "lpage": "17",
+   "biblio": "57(8), 1–17",
+   "doi": "10.1016/j.net.2025.103578",
+   "authors": [
+    {
+     "name": "김재환",
+     "affiliation": "한국원자력연구원",
+     "english": "Jaewhan Kim"
+    },
+    {
+     "name": "조재현",
+     "affiliation": "중앙대학교",
+     "english": "Jaehyun Cho"
+    },
+    {
+     "name": "박수용",
+     "affiliation": "한국원자력연구원",
+     "english": "Sooyong Park"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 1,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003210295"
+  },
+  {
+   "id": "ART003172220",
+   "title": "Identifying a probe to visualize the variability of operating teams for supporting the human reliability analysis of nuclear power plants: An explanatory study",
+   "title_en": "Identifying a probe to visualize the variability of operating teams for supporting the human reliability analysis of nuclear power plants: An explanatory study",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2025,
+   "volume": "57",
+   "issue": "2",
+   "fpage": "1",
+   "lpage": "10",
+   "biblio": "57(2), 1–10",
+   "doi": "10.1016/j.net.2024.08.062",
+   "authors": [
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    },
+    {
+     "name": "Vechgama Wasin",
+     "affiliation": "한국원자력연구원",
+     "english": "Wasin Vechgama"
+    },
+    {
+     "name": "신승기",
+     "affiliation": "한국원자력연구원",
+     "english": "Seung Ki Shin"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 4,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003172220"
+  },
+  {
+   "id": "ART003173754",
+   "title": "Scrutinizing the effect of task complexity on operators’ task performance time in a digitalized main control room of a nuclear power plant",
+   "title_en": "Scrutinizing the effect of task complexity on operators’ task performance time in a digitalized main control room of a nuclear power plant",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2025,
+   "volume": "57",
+   "issue": "3",
+   "fpage": "1",
+   "lpage": "7",
+   "biblio": "57(3), 1–7",
+   "doi": "10.1016/j.net.2024.10.016",
+   "authors": [
+    {
+     "name": "장인석",
+     "affiliation": "한국원자력연구원",
+     "english": "Inseok Jang"
+    },
+    {
+     "name": "김요찬",
+     "affiliation": "한국원자력연구원",
+     "english": "Yochan Kim"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 3,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003173754"
+  },
+  {
+   "id": "ART003118458",
+   "title": "Supramolecular chemistry for the incorporation of multi‐guest molecules into two‐dimensional metal hydroxide hosts",
+   "title_en": "Supramolecular chemistry for the incorporation of multi‐guest molecules into two‐dimensional metal hydroxide hosts",
+   "journal": "Bulletin of the Korean Chemical Society",
+   "year": 2024,
+   "volume": "45",
+   "issue": "9",
+   "fpage": "724",
+   "lpage": "737",
+   "biblio": "45(9), 724–737",
+   "doi": "10.1002/bkcs.12895",
+   "authors": [
+    {
+     "name": "김태호",
+     "affiliation": "Department of Energy and Materials Engineering Dongguk University  Seoul Republic of Korea",
+     "english": "Kim Taeho"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "Department of Chemistry Hankuk University of Foreign Studies  Yongin Gyeonggi‐do Republic of Korea",
+     "english": "Park， Jin Kuen"
+    },
+    {
+     "name": "오제민",
+     "affiliation": "Department of Energy and Materials Engineering Dongguk University  Seoul Republic of Korea",
+     "english": "Jae-Min Oh"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 1,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003118458"
+  },
+  {
+   "id": "ART003191542",
+   "title": "SAMG-based human reliability analysis method in support of Level 2 PSA. Part I: Table-top eXercise experiments",
+   "title_en": "SAMG-based human reliability analysis method in support of Level 2 PSA. Part I: Table-top eXercise experiments",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2025,
+   "volume": "57",
+   "issue": "5",
+   "fpage": "1",
+   "lpage": "12",
+   "biblio": "57(5), 1–12",
+   "doi": "10.1016/j.net.2024.103375",
+   "authors": [
+    {
+     "name": "김재환",
+     "affiliation": "한국원자력연구원",
+     "english": "Jaewhan Kim"
+    },
+    {
+     "name": "조재현",
+     "affiliation": "중앙대학교",
+     "english": "Jaehyun Cho"
+    },
+    {
+     "name": "박수용",
+     "affiliation": "Cooperative of Professional Nuclear Engineers",
+     "english": "Sooyong Park"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003191542"
+  },
+  {
+   "id": "ART003304443",
+   "title": "학교 청력검사에 활용 가능한 휴대용 태블릿 기반 청각 선별기기의 효과성 평가",
+   "title_en": "Assessing the Effectiveness of a Tablet-Based Hearing Screening Device for School Hearing Screening",
+   "journal": "대한이비인후-두경부외과학회지",
+   "year": 2026,
+   "volume": "69",
+   "issue": "2",
+   "fpage": "86",
+   "lpage": "94",
+   "biblio": "69(2), 86–94",
+   "doi": "10.3342/kjorl-hns.2025.00332",
+   "authors": [
+    {
+     "name": "유채연",
+     "affiliation": "서울대학교 의과대학 서울대학교병원 이비인후과학교실",
+     "english": "Chae-Yeon Yu"
+    },
+    {
+     "name": "박무균",
+     "affiliation": "서울대학교 의과대학 서울대학교병원 이비인후과학교실",
+     "english": "Moo Kyun Park"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "디만트 코리아",
+     "english": "Jin Gyun Park"
+    },
+    {
+     "name": "강창욱",
+     "affiliation": "강남대학교 특수교육재활연구소",
+     "english": "Chang Wook Kang"
+    },
+    {
+     "name": "목진경",
+     "affiliation": "다이어텍 코리아",
+     "english": "Jin Kyung Mok"
+    },
+    {
+     "name": "서명환",
+     "affiliation": "서울대학교 의과대학 서울대학교병원 이비인후과학교실",
+     "english": "Myung-Whan Suh"
+    },
+    {
+     "name": "이준호",
+     "affiliation": "서울대학교 의과대학 서울대학교병원 이비인후과학교실",
+     "english": "Jun Ho Lee"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003304443"
+  },
+  {
+   "id": "ART002969213",
+   "title": "Intrinsic contracture of the hands in sarcoid myopathy",
+   "title_en": "Intrinsic contracture of the hands in sarcoid myopathy",
+   "journal": "대한류마티스학회지",
+   "year": 2023,
+   "volume": "30",
+   "issue": "3",
+   "fpage": "204",
+   "lpage": "207",
+   "biblio": "30(3), 204–207",
+   "doi": "10.4078/jrd.2023.0007",
+   "authors": [
+    {
+     "name": "Siew Khei Liew",
+     "affiliation": "Department of Orthopedic Surgery, Faculty of Medicine and Health Sciences, University Putra Malaysia, Selangor, Malaysia",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "서울대학교",
+     "english": "Jin Kyun Park"
+    },
+    {
+     "name": "공현식",
+     "affiliation": "서울대학교",
+     "english": "Hyun Sik Gong"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 1,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002969213"
+  },
+  {
+   "id": "ART003085913",
+   "title": "무인운전 경전철 관제사의 직무부하 평가에 관한 연구",
+   "title_en": "UTO Traffic Controller Task Load Assessment",
+   "journal": "한국철도학회논문집",
+   "year": 2024,
+   "volume": "27",
+   "issue": "6",
+   "fpage": "503",
+   "lpage": "510",
+   "biblio": "27(6), 503–510",
+   "doi": "10.7782/jksr.2024.27.6.503",
+   "authors": [
+    {
+     "name": "곽상록",
+     "affiliation": "한국교통대학교",
+     "english": "Sanglog Kwak"
+    },
+    {
+     "name": "김상암",
+     "affiliation": "한국철도기술연구원",
+     "english": "Sangahm Kim"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    },
+    {
+     "name": "정원대",
+     "affiliation": "한국원자력연구원",
+     "english": "Wondae Jung"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003085913"
+  },
+  {
+   "id": "ART002890523",
+   "title": "Musculoskeletal Pain and the Prevalence of Rheumatoid Arthritis in Breast Cancer Patients During Cancer Treatment: A Retrospective Study",
+   "title_en": "Musculoskeletal Pain and the Prevalence of Rheumatoid Arthritis in Breast Cancer Patients During Cancer Treatment: A Retrospective Study",
+   "journal": "Journal of Breast Cancer",
+   "year": 2022,
+   "volume": "25",
+   "issue": "5",
+   "fpage": "404",
+   "lpage": "414",
+   "biblio": "25(5), 404–414",
+   "doi": "10.4048/jbc.2022.25.e40",
+   "authors": [
+    {
+     "name": "김주연",
+     "affiliation": "Division of Rheumatology, Department of Internal Medicine, Seoul National University Hospital and Seoul National University College of Medicine, Seoul, Korea.",
+     "english": "Ju Yeon Kim"
+    },
+    {
+     "name": "김민정",
+     "affiliation": "Division of Rheumatology, Seoul Metropolitan Government-Seoul National University Boramae Medical Center, Seoul, Korea.",
+     "english": "Min Jung Kim"
+    },
+    {
+     "name": "이은봉",
+     "affiliation": "Division of Rheumatology, Department of Internal Medicine, Seoul National University Hospital and Seoul National University College of Medicine, Seoul, Korea.",
+     "english": "Eun Bong Lee"
+    },
+    {
+     "name": "김태용",
+     "affiliation": "Cancer Research Institute, Seoul National University, Seoul, Korea.Department of Internal Medicine, Seoul National University Hospital, Seoul, Korea.",
+     "english": "Tae-Yong Kim"
+    },
+    {
+     "name": "이경훈",
+     "affiliation": "Cancer Research Institute, Seoul National University, Seoul, Korea.Department of Internal Medicine, Seoul National University Hospital, Seoul, Korea.",
+     "english": "Kyung-Hun Lee"
+    },
+    {
+     "name": "임석아",
+     "affiliation": "Cancer Research Institute, Seoul National University, Seoul, Korea.Department of Internal Medicine, Seoul National University Hospital, Seoul, Korea.",
+     "english": "Seock-Ah Im"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "Division of Rheumatology, Department of Internal Medicine, Seoul National University Hospital and Seoul National University College of Medicine, Seoul, Korea.",
+     "english": "Jin Kyun Park"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 5,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002890523"
+  },
+  {
+   "id": "ART002832086",
+   "title": "SACADA and HuREX: Part 1. the use of SACADA and HuREX systems to collect human reliability data",
+   "title_en": "SACADA and HuREX: Part 1. the use of SACADA and HuREX systems to collect human reliability data",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2022,
+   "volume": "54",
+   "issue": "5",
+   "fpage": "1686",
+   "lpage": "1697",
+   "biblio": "54(5), 1686–1697",
+   "doi": "10.1016/j.net.2021.10.037",
+   "authors": [
+    {
+     "name": "Yung Hsien James Chang",
+     "affiliation": "Nuclear Regulatory Commission, USA",
+     "english": ""
+    },
+    {
+     "name": "김요찬",
+     "affiliation": "한국원자력연구원",
+     "english": "Yochan Kim"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    },
+    {
+     "name": "Lawrence Criscione",
+     "affiliation": "Nuclear Regulatory Commission, USA",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 16,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002832086"
+  },
+  {
+   "id": "ART003129478",
+   "title": "Development of a human reliability analysis framework for nominal human error probability estimate of the TRIGA research reactor in Thailand",
+   "title_en": "Development of a human reliability analysis framework for nominal human error probability estimate of the TRIGA research reactor in Thailand",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2024,
+   "volume": "56",
+   "issue": "11",
+   "fpage": "4578",
+   "lpage": "4586",
+   "biblio": "56(11), 4578–4586",
+   "doi": "10.1016/j.net.2024.06.020",
+   "authors": [
+    {
+     "name": "Vechgama Wasin",
+     "affiliation": "",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    },
+    {
+     "name": "Wetchagarun Saensuk",
+     "affiliation": "Thailand Institute of Nuclear Technology (Public Organization)",
+     "english": ""
+    },
+    {
+     "name": "Pechrak Anantachai",
+     "affiliation": "Thailand Institute of Nuclear Technology (Public Organization)",
+     "english": ""
+    },
+    {
+     "name": "Silva Kampanart",
+     "affiliation": "National Energy Technology Center, National Science and Technology Development Agency",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 5,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003129478"
+  },
+  {
+   "id": "ART002813470",
+   "title": "SACADA and HuREX part 2: The use of SACADA and HuREX data to estimate human error probabilities",
+   "title_en": "SACADA and HuREX part 2: The use of SACADA and HuREX data to estimate human error probabilities",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2022,
+   "volume": "54",
+   "issue": "3",
+   "fpage": "896",
+   "lpage": "908",
+   "biblio": "54(3), 896–908",
+   "doi": "10.1016/j.net.2021.09.003",
+   "authors": [
+    {
+     "name": "김요찬",
+     "affiliation": "한국원자력연구원",
+     "english": "Yochan Kim"
+    },
+    {
+     "name": "Yung Hsien James Chan",
+     "affiliation": "U.S. Nuclear Regulatory Commission",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    },
+    {
+     "name": "Lawrence Criscione",
+     "affiliation": "U.S. Nuclear Regulatory Commission",
+     "english": ""
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 16,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002813470"
+  },
+  {
+   "id": "ART002841597",
+   "title": "Factors Influencing Hearing Aid Satisfaction in South Korea",
+   "title_en": "Factors Influencing Hearing Aid Satisfaction in South Korea",
+   "journal": "Yonsei Medical Journal",
+   "year": 2022,
+   "volume": "63",
+   "issue": "6",
+   "fpage": "570",
+   "lpage": "577",
+   "biblio": "63(6), 570–577",
+   "doi": "10.3349/ymj.2022.63.6.570",
+   "authors": [
+    {
+     "name": "조영상",
+     "affiliation": "삼성서울병원",
+     "english": "Cho Young Sang"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 9,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002841597"
+  },
+  {
+   "id": "ART002907864",
+   "title": "Physicians' Agreement on and Implementation of the 2019 European Alliance of Associations for Rheumatology Vaccination Guideline: An International Survey",
+   "title_en": "Physicians' Agreement on and Implementation of the 2019 European Alliance of Associations for Rheumatology Vaccination Guideline: An International Survey",
+   "journal": "대한류마티스학회지",
+   "year": 2023,
+   "volume": "30",
+   "issue": "1",
+   "fpage": "18",
+   "lpage": "25",
+   "biblio": "30(1), 18–25",
+   "doi": "10.4078/jrd.22.0012",
+   "authors": [
+    {
+     "name": "Seo Philip",
+     "affiliation": "Division of Rheumatology, Johns Hopkins University School of Medicine, Baltimore, MD, USA",
+     "english": ""
+    },
+    {
+     "name": "Winthrop Kevin",
+     "affiliation": "Division of Infectious Diseases, Oregon Health and Science University, Portland, OR, USA",
+     "english": ""
+    },
+    {
+     "name": "Sawalha Amr Hakam",
+     "affiliation": "Division of Rheumatology, Department of Pediatrics, and Division of Rheumatology and Clinical Immunology, Department of Medicine, and Lupus Center of Excellence, University of Pittsburgh School of Medicine, Pittsburgh, PA, USA",
+     "english": ""
+    },
+    {
+     "name": "최세림",
+     "affiliation": "Division of Rheumatology, Department of Internal Medicine, Seoul National University College of Medicine, Seoul, Korea",
+     "english": "Choi Serim"
+    },
+    {
+     "name": "황우창",
+     "affiliation": "Department of Pre-Medicine, College of Medicine and Hanyang Institute of Bioscience and Biotechnology, Hanyang University, Seoul, Korea",
+     "english": "Woochang Hwang"
+    },
+    {
+     "name": "박현아",
+     "affiliation": "Department of Family Medicine, Inje University Seoul Paik Hospital, Seoul, Korea",
+     "english": "Park Hyun Ah"
+    },
+    {
+     "name": "Lee Eun Bong",
+     "affiliation": "Division of Rheumatology, Department of Internal Medicine, Seoul National University College of Medicine, Seoul, Korea.",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "Division of Rheumatology, Department of Internal Medicine, Seoul National University College of Medicine, Seoul, Korea.",
+     "english": "Jin Kyun Park"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 2,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002907864"
+  },
+  {
+   "id": "ART003062917",
+   "title": "Successful treatment of hemophagocytic lymphohistiocytosis in a patient with systemic lupus erythematosus with ruxolitinib: a case report",
+   "title_en": "Successful treatment of hemophagocytic lymphohistiocytosis in a patient with systemic lupus erythematosus with ruxolitinib: a case report",
+   "journal": "대한류마티스학회지",
+   "year": 2024,
+   "volume": "31",
+   "issue": "2",
+   "fpage": "125",
+   "lpage": "129",
+   "biblio": "31(2), 125–129",
+   "doi": "10.4078/jrd.2023.0027",
+   "authors": [
+    {
+     "name": "Jung Ji In",
+     "affiliation": "Division of Rheumatology, Department of Internal Medicine, Seoul National University Hospital, Seoul, Korea",
+     "english": ""
+    },
+    {
+     "name": "Kim Ju Yeon",
+     "affiliation": "Division of Rheumatology, Department of Internal Medicine, Seoul National University Hospital, Seoul, Korea.",
+     "english": ""
+    },
+    {
+     "name": "Kim Mi Hyeon",
+     "affiliation": "Division of Rheumatology, Department of Internal Medicine, Hallym University Dongtan Sacred Heart Hospital, Hwaseong, Korea",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "서울대학교",
+     "english": "Jin Kyun Park"
+    },
+    {
+     "name": "이은영",
+     "affiliation": "Division of Rheumatology, Department of Internal Medicine, Seoul National University Hospital, Seoul, Korea.",
+     "english": "Eun Young Lee"
+    },
+    {
+     "name": "Lee Eun Bong",
+     "affiliation": "Division of Rheumatology, Department of Internal Medicine, Seoul National University Hospital, Seoul, Korea.",
+     "english": ""
+    },
+    {
+     "name": "박준원",
+     "affiliation": "서울대학교병원",
+     "english": "Jun Won Park"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 6,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003062917"
+  },
+  {
+   "id": "ART002930937",
+   "title": "The First Korean Case of VEXAS Syndrome Caused by a UBA1 Somatic Variant",
+   "title_en": "The First Korean Case of VEXAS Syndrome Caused by a UBA1 Somatic Variant",
+   "journal": "Annals of Laboratory Medicine",
+   "year": 2023,
+   "volume": "43",
+   "issue": "2",
+   "fpage": "217",
+   "lpage": "220",
+   "biblio": "43(2), 217–220",
+   "doi": "10.3343/alm.2023.43.2.217",
+   "authors": [],
+   "citations_kci": 1,
+   "citations_wos": 10,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002930937"
+  },
+  {
+   "id": "ART002106544",
+   "title": "Syntheses of Porous Organic Polymers via Cobalt-catalyzed Acetylene Trimerization and Their Gas Adsorption Properties",
+   "title_en": "Syntheses of Porous Organic Polymers via Cobalt-catalyzed Acetylene Trimerization and Their Gas Adsorption Properties",
+   "journal": "Bulletin of the Korean Chemical Society",
+   "year": 2016,
+   "volume": "37",
+   "issue": "5",
+   "fpage": "617",
+   "lpage": "618",
+   "biblio": "37(5), 617–618",
+   "doi": "10.1002/bkcs.10742",
+   "authors": [
+    {
+     "name": "박진균",
+     "affiliation": "한국외국어대학교",
+     "english": "Park， Jin Kuen"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 2,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002106544"
+  },
+  {
+   "id": "ART002196111",
+   "title": "The Triazine-based Porous Organic Polymer: Novel Synthetic Strategy for High Specific Surface Area",
+   "title_en": "The Triazine-based Porous Organic Polymer: Novel Synthetic Strategy for High Specific Surface Area",
+   "journal": "Bulletin of the Korean Chemical Society",
+   "year": 2017,
+   "volume": "38",
+   "issue": "2",
+   "fpage": "153",
+   "lpage": "154",
+   "biblio": "38(2), 153–154",
+   "doi": "10.1002/bkcs.11061",
+   "authors": [
+    {
+     "name": "박진균",
+     "affiliation": "한국외국어대학교",
+     "english": "Park， Jin Kuen"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 10,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002196111"
+  },
+  {
+   "id": "ART002010186",
+   "title": "Charge Transport Behavior of Benzodithiophene–Diketopyrrololpyrrole-based Conjugated Polymer in Organic Field-Effect Transistors",
+   "title_en": "Charge Transport Behavior of Benzodithiophene–Diketopyrrololpyrrole-based Conjugated Polymer in Organic Field-Effect Transistors",
+   "journal": "Bulletin of the Korean Chemical Society",
+   "year": 2015,
+   "volume": "36",
+   "issue": "7",
+   "fpage": "1749",
+   "lpage": "1750",
+   "biblio": "36(7), 1749–1750",
+   "doi": "10.1002/bkcs.10369",
+   "authors": [
+    {
+     "name": "박진균",
+     "affiliation": "한국외국어대학교",
+     "english": "Park， Jin Kuen"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 2,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002010186"
+  },
+  {
+   "id": "ART001682424",
+   "title": "암진단 병력에 따른 주요 암 검진율",
+   "title_en": "Screening Rates of Major Cancers after a Cancer Diagnosis in Adults in Korea",
+   "journal": "Korean Journal of Health Promotion",
+   "year": 2012,
+   "volume": "12",
+   "issue": "2",
+   "fpage": "67",
+   "lpage": "74",
+   "biblio": "12(2), 67–74",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박진균",
+     "affiliation": "서울대병원",
+     "english": "Jin Kyun Park"
+    },
+    {
+     "name": "박현아",
+     "affiliation": "인제대학교",
+     "english": "Hyun Ah Park"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001682424"
+  },
+  {
+   "id": "ART002726132",
+   "title": "Chronic Painless Parotid Swelling",
+   "title_en": "Chronic Painless Parotid Swelling",
+   "journal": "대한류마티스학회지",
+   "year": 2021,
+   "volume": "28",
+   "issue": "3",
+   "fpage": "171",
+   "lpage": "172",
+   "biblio": "28(3), 171–172",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김주연",
+     "affiliation": "서울대학교 의과대학 내과학교실",
+     "english": "Ju Yeon Kim"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002726132"
+  },
+  {
+   "id": "ART001099339",
+   "title": "A DATABASE FOR HUMAN PERFORMANCE UNDERSIMULATED EMERGENCIES OF NUCLEAR POWERPLANTS",
+   "title_en": "A DATABASE FOR HUMAN PERFORMANCE UNDERSIMULATED EMERGENCIES OF NUCLEAR POWERPLANTS",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2005,
+   "volume": "37",
+   "issue": "5",
+   "fpage": "491",
+   "lpage": "502",
+   "biblio": "37(5), 491–502",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    },
+    {
+     "name": "정원대",
+     "affiliation": "한국원자력연구원",
+     "english": "JUNG WON DEA"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001099339"
+  },
+  {
+   "id": "ART001482084",
+   "title": "코사인 유사도를 이용한 원자력발전소 운전원 커뮤니케이션 품질 평가 프레임워크",
+   "title_en": "A Framework to Evaluate Communication Quality of Operators in Nuclear Power Plants Using Cosine Similarity",
+   "journal": "한국컴퓨터정보학회논문지",
+   "year": 2010,
+   "volume": "15",
+   "issue": "9",
+   "fpage": "165",
+   "lpage": "172",
+   "biblio": "15(9), 165–172",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김승환",
+     "affiliation": "한국원자력연구원",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    },
+    {
+     "name": "한상용",
+     "affiliation": "중앙대학교",
+     "english": "HanSangyong"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001482084"
+  },
+  {
+   "id": "ART001990574",
+   "title": "Synthesis of thiazolium salts and their screening for catalytic activity",
+   "title_en": "Synthesis of thiazolium salts and their screening for catalytic activity",
+   "journal": "Bulletin of the Korean Chemical Society",
+   "year": 2015,
+   "volume": "36",
+   "issue": "5",
+   "fpage": "1311",
+   "lpage": "1315",
+   "biblio": "36(5), 1311–1315",
+   "doi": "10.1002/bkcs.10249",
+   "authors": [
+    {
+     "name": "이슬기",
+     "affiliation": "부산대학교",
+     "english": "LEE SEUL KI"
+    },
+    {
+     "name": "김도중",
+     "affiliation": "부산대학교",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "부산대학교",
+     "english": "Jin Kyoon Park"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 1,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001990574"
+  },
+  {
+   "id": "ART001132365",
+   "title": "원자력발전소에서의 작업복잡도를 평가하기 위한 퍼지기반 작업복잡도 지수의 개발",
+   "title_en": "Fuzzy Linguistic Approach for Evaluating Task Complexity in Nuclear Power Plant",
+   "journal": "한국안전학회지",
+   "year": 2005,
+   "volume": "20",
+   "issue": "1",
+   "fpage": "126",
+   "lpage": "132",
+   "biblio": "20(1), 126–132",
+   "doi": "",
+   "authors": [
+    {
+     "name": "정광태",
+     "affiliation": "한국기술교육대학교",
+     "english": "Jung, Kwang Tae"
+    },
+    {
+     "name": "정원대",
+     "affiliation": "한국원자력연구원",
+     "english": "JUNG WON DEA"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001132365"
+  },
+  {
+   "id": "ART002360870",
+   "title": "Suggestions of HRA Method Improvement for the Practical Assessment of Human Reliability",
+   "title_en": "Suggestions of HRA Method Improvement for the Practical Assessment of Human Reliability",
+   "journal": "대한인간공학회지",
+   "year": 2018,
+   "volume": "37",
+   "issue": "3",
+   "fpage": "229",
+   "lpage": "241",
+   "biblio": "37(3), 229–241",
+   "doi": "10.5143/jesk.2018.37.3.229",
+   "authors": [
+    {
+     "name": "김요찬",
+     "affiliation": "한국원자력연구원",
+     "english": "Yochan Kim"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002360870"
+  },
+  {
+   "id": "ART002042594",
+   "title": "Tumor Necrosis Factor-α Gene Signature Is Absent in Peripheral Blood Mononuclear Cells of Patients with Granulomatosis Polyangiitis",
+   "title_en": "Tumor Necrosis Factor-α Gene Signature Is Absent in Peripheral Blood Mononuclear Cells of Patients with Granulomatosis Polyangiitis",
+   "journal": "대한류마티스학회지",
+   "year": 2015,
+   "volume": "22",
+   "issue": "5",
+   "fpage": "293",
+   "lpage": "297",
+   "biblio": "22(5), 293–297",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Maximilian F Koenig",
+     "affiliation": "Johns Hopkins University School of Medicine",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "서울대학",
+     "english": "Jin Kyun Park"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002042594"
+  },
+  {
+   "id": "ART001386350",
+   "title": "KTX 운전직무에 대한 복잡도 평가 - 타당성 연구",
+   "title_en": "A Study on the Feasibility of Evaluating the Complexity ofKTX Driving Tasks",
+   "journal": "한국철도학회논문집",
+   "year": 2009,
+   "volume": "12",
+   "issue": "5",
+   "fpage": "744",
+   "lpage": "750",
+   "biblio": "12(5), 744–750",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    },
+    {
+     "name": "정원대",
+     "affiliation": "한국원자력연구원",
+     "english": "JUNG WON DEA"
+    },
+    {
+     "name": "장승철",
+     "affiliation": "한국원자력연구원",
+     "english": "Seungcheol Jang"
+    },
+    {
+     "name": "고종현",
+     "affiliation": "한국수력원자력",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001386350"
+  },
+  {
+   "id": "ART002156323",
+   "title": "Transient Diagnosis and Prognosis for Secondary System in Nuclear Power Plants",
+   "title_en": "Transient Diagnosis and Prognosis for Secondary System in Nuclear Power Plants",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2016,
+   "volume": "48",
+   "issue": "5",
+   "fpage": "1184",
+   "lpage": "1191",
+   "biblio": "48(5), 1184–1191",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박상준",
+     "affiliation": "한국원자력연구원",
+     "english": "Park SangJoon"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    },
+    {
+     "name": "허균영",
+     "affiliation": "경희대학교",
+     "english": "Heo Gyunyoung"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002156323"
+  },
+  {
+   "id": "ART002592371",
+   "title": "The effect of communication quality on team performance in digital main control room operations",
+   "title_en": "The effect of communication quality on team performance in digital main control room operations",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2020,
+   "volume": "52",
+   "issue": "6",
+   "fpage": "1180",
+   "lpage": "1187",
+   "biblio": "52(6), 1180–1187",
+   "doi": "10.1016/j.net.2019.11.030",
+   "authors": [
+    {
+     "name": "김형준",
+     "affiliation": "울산과학기술원",
+     "english": "KimHyungJun"
+    },
+    {
+     "name": "김승환",
+     "affiliation": "한국원자력연구원",
+     "english": "Seunghwan Kim"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    },
+    {
+     "name": "이은찬",
+     "affiliation": "한국수력원자력",
+     "english": "Lee Eun-Chan"
+    },
+    {
+     "name": "이승준",
+     "affiliation": "울산과학기술원",
+     "english": "Seung Jun Lee"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 12,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002592371"
+  },
+  {
+   "id": "ART001153001",
+   "title": "알코올 금단 증상의 치료에서 Topiramate의 효과 및 안전성",
+   "title_en": "The Efficacy and Safety of Topiramate in the Treatment of Alcohol Withdrawal",
+   "journal": "신경정신의학",
+   "year": 2005,
+   "volume": "44",
+   "issue": "3",
+   "fpage": "328",
+   "lpage": "333",
+   "biblio": "44(3), 328–333",
+   "doi": "",
+   "authors": [
+    {
+     "name": "최은애",
+     "affiliation": "건양대학교",
+     "english": "최 은 애"
+    },
+    {
+     "name": "기선완",
+     "affiliation": "건양대학교",
+     "english": "기 선 완"
+    },
+    {
+     "name": "김성은",
+     "affiliation": "건양대학교",
+     "english": "김 성 은"
+    },
+    {
+     "name": "김지웅",
+     "affiliation": "건양대학교",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "건양대학교",
+     "english": "박 진 균"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001153001"
+  },
+  {
+   "id": "ART002061962",
+   "title": "루푸스 장염 치료 중 발생한 소장 천공을 동반한 허헐성장염 1예",
+   "title_en": "A Case of Ischemic Enteritis with Small Bowel Perforation during Management of Lupus Enteritis",
+   "journal": "대한류마티스학회지",
+   "year": 2015,
+   "volume": "22",
+   "issue": "6",
+   "fpage": "378",
+   "lpage": "381",
+   "biblio": "22(6), 378–381",
+   "doi": "",
+   "authors": [
+    {
+     "name": "주상현",
+     "affiliation": "서울대학교",
+     "english": "Sanghyun Joo"
+    },
+    {
+     "name": "이재명",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "서울대학교",
+     "english": "Jin Kyun Park"
+    },
+    {
+     "name": "이은영",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "이은봉",
+     "affiliation": "서울대학교",
+     "english": "Eun Bong Lee"
+    },
+    {
+     "name": "송영욱",
+     "affiliation": "서울대학교",
+     "english": "Song, Yeongwook"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002061962"
+  },
+  {
+   "id": "ART001761509",
+   "title": "Measuring the Influence of Task Complexity on Human Error Probability: An Empirical Evaluation",
+   "title_en": "Measuring the Influence of Task Complexity on Human Error Probability: An Empirical Evaluation",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2013,
+   "volume": "45",
+   "issue": "2",
+   "fpage": "151",
+   "lpage": "164",
+   "biblio": "45(2), 151–164",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Luca Podofillini",
+     "affiliation": "PSI",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    },
+    {
+     "name": "Vinh N. Dang",
+     "affiliation": "Paul Scherrer Institute",
+     "english": ""
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 25,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001761509"
+  },
+  {
+   "id": "ART002080180",
+   "title": "Measuring Situation Awareness of Operating Team in Different Main Control Room Environments of Nuclear Power Plants",
+   "title_en": "Measuring Situation Awareness of Operating Team in Different Main Control Room Environments of Nuclear Power Plants",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2016,
+   "volume": "48",
+   "issue": "1",
+   "fpage": "153",
+   "lpage": "163",
+   "biblio": "48(1), 153–163",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Seung Woo Lee",
+     "affiliation": "Korea Advanced Institute of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "김아름",
+     "affiliation": "한국과학기술원",
+     "english": "Kim, Ar Ryum"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    },
+    {
+     "name": "강현국",
+     "affiliation": "한국과학기술원",
+     "english": "Hyun Gook Kang"
+    },
+    {
+     "name": "성풍현",
+     "affiliation": "한국과학기술원",
+     "english": "Poong-Hyun Seong"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002080180"
+  },
+  {
+   "id": "ART002486358",
+   "title": "Remaining and emerging issues pertaining to the human reliability analysis of domestic Korean nuclear power plants",
+   "title_en": "Remaining and emerging issues pertaining to the human reliability analysis of domestic Korean nuclear power plants",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2019,
+   "volume": "51",
+   "issue": "5",
+   "fpage": "1297",
+   "lpage": "1306",
+   "biblio": "51(5), 1297–1306",
+   "doi": "10.1016/j.net.2019.02.015",
+   "authors": [
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    },
+    {
+     "name": "전호준",
+     "affiliation": "한국수력원자력(주) 한수원중앙연구원",
+     "english": "Hojun Jeon"
+    },
+    {
+     "name": "김재환",
+     "affiliation": "한국원자력연구원",
+     "english": "Jaewhan Kim"
+    },
+    {
+     "name": "김남철",
+     "affiliation": "한국전력공사",
+     "english": "Namcheol Kim"
+    },
+    {
+     "name": "박성규",
+     "affiliation": "Atomic Creative Technology",
+     "english": "Seong Kyu Park"
+    },
+    {
+     "name": "이승우",
+     "affiliation": "한국원자력안전기술원",
+     "english": "Seung Woo Lee"
+    },
+    {
+     "name": "이용석",
+     "affiliation": "(주)미래와도전",
+     "english": "Lee Yong Suk"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 6,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002486358"
+  },
+  {
+   "id": "ART002438165",
+   "title": "Clinical characteristics associated with occurrence and poor prognosis of interstitial lung disease in rheumatoid arthritis",
+   "title_en": "Clinical characteristics associated with occurrence and poor prognosis of interstitial lung disease in rheumatoid arthritis",
+   "journal": "The Korean Journal of Internal Medicine",
+   "year": 2019,
+   "volume": "34",
+   "issue": "2",
+   "fpage": "434",
+   "lpage": "441",
+   "biblio": "34(2), 434–441",
+   "doi": "10.3904/kjim.2016.349",
+   "authors": [
+    {
+     "name": "양지애",
+     "affiliation": "서울대학교",
+     "english": "Ji Ae Yang"
+    },
+    {
+     "name": "이정석",
+     "affiliation": "서울대학교",
+     "english": "Jeong Seok Lee"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "서울대학교",
+     "english": "Jin Kyun Park"
+    },
+    {
+     "name": "이은봉",
+     "affiliation": "서울대학교",
+     "english": "Eun Bong Lee"
+    },
+    {
+     "name": "송영욱",
+     "affiliation": "서울대학교",
+     "english": "Song, Yeongwook"
+    },
+    {
+     "name": "이은영",
+     "affiliation": "서울대학교",
+     "english": "Eun Young Lee"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 36,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002438165"
+  },
+  {
+   "id": "ART002346077",
+   "title": "Development of simulation-based testing environment for safety-critical software",
+   "title_en": "Development of simulation-based testing environment for safety-critical software",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2018,
+   "volume": "50",
+   "issue": "4",
+   "fpage": "570",
+   "lpage": "581",
+   "biblio": "50(4), 570–581",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이상훈",
+     "affiliation": "Rensselaer Polytechnic Institute",
+     "english": "Sang Hun Lee"
+    },
+    {
+     "name": "이승준",
+     "affiliation": "울산과학기술원",
+     "english": "Seung Jun Lee"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    },
+    {
+     "name": "이은찬",
+     "affiliation": "한국수력원자력",
+     "english": "Lee Eun-Chan"
+    },
+    {
+     "name": "Hyun Gook Kang",
+     "affiliation": "Rensselaer Polytechnic Institute",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 5,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002346077"
+  },
+  {
+   "id": "ART002771098",
+   "title": "Recent research towards integrated deterministic-probabilistic safety assessment in Korea",
+   "title_en": "Recent research towards integrated deterministic-probabilistic safety assessment in Korea",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2021,
+   "volume": "53",
+   "issue": "11",
+   "fpage": "3465",
+   "lpage": "3473",
+   "biblio": "53(11), 3465–3473",
+   "doi": "10.1016/j.net.2021.05.015",
+   "authors": [
+    {
+     "name": "허균영",
+     "affiliation": "경희대학교",
+     "english": "Heo Gyunyoung"
+    },
+    {
+     "name": "백세진",
+     "affiliation": "경희대학교",
+     "english": "SeJinBaek"
+    },
+    {
+     "name": "권도훈",
+     "affiliation": "경희대학교",
+     "english": "KWONDOHUN"
+    },
+    {
+     "name": "김현민",
+     "affiliation": "한국원자력연구원",
+     "english": "Hyeonmin Kim"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 22,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002771098"
+  },
+  {
+   "id": "ART002099580",
+   "title": "Dermatomyositis in a Patient with Cholangiocarcinoma Detected by an [18F]-Fluorodeoxyglucose Positron Emission Tomography–Computed Tomography Scan",
+   "title_en": "Dermatomyositis in a Patient with Cholangiocarcinoma Detected by an [18F]-Fluorodeoxyglucose Positron Emission Tomography–Computed Tomography Scan",
+   "journal": "Cancer Research and Treatment",
+   "year": 2016,
+   "volume": "48",
+   "issue": "2",
+   "fpage": "848",
+   "lpage": "852",
+   "biblio": "48(2), 848–852",
+   "doi": "",
+   "authors": [
+    {
+     "name": "서경진",
+     "affiliation": "서울대학교병원",
+     "english": "Koung Jin Suh"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "서울대학교병원",
+     "english": "Jin Kyun Park"
+    },
+    {
+     "name": "조승철",
+     "affiliation": "서울대학교병원",
+     "english": "Seongcheol Cho"
+    },
+    {
+     "name": "박현경",
+     "affiliation": "서울대학교병원",
+     "english": "Hyunkyung Park"
+    },
+    {
+     "name": "백해운",
+     "affiliation": "서울대학교병원",
+     "english": "Hae Woon Baek"
+    },
+    {
+     "name": "이경분",
+     "affiliation": "서울대학교병원",
+     "english": "Kyoungbun Lee"
+    },
+    {
+     "name": "이동수",
+     "affiliation": "서울대학교",
+     "english": "Lee, Dong Soo"
+    },
+    {
+     "name": "이경훈",
+     "affiliation": "서울대학교",
+     "english": "Kyunghoon Lee"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 4,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002099580"
+  },
+  {
+   "id": "ART002254718",
+   "title": "Risk of Herpes Zoster in Patients with Rheumatoid Arthritis Undergoing Biologic Disease-Modifying Therapy",
+   "title_en": "Risk of Herpes Zoster in Patients with Rheumatoid Arthritis Undergoing Biologic Disease-Modifying Therapy",
+   "journal": "대한류마티스학회지",
+   "year": 2017,
+   "volume": "24",
+   "issue": "4",
+   "fpage": "220",
+   "lpage": "226",
+   "biblio": "24(4), 220–226",
+   "doi": "",
+   "authors": [
+    {
+     "name": "권현미",
+     "affiliation": "서울대학교",
+     "english": "Hyun Mi Kwon"
+    },
+    {
+     "name": "이상진",
+     "affiliation": "서울대학교",
+     "english": "Sang Jin Lee"
+    },
+    {
+     "name": "양지애",
+     "affiliation": "서울대학교",
+     "english": "Ji Ae Yang"
+    },
+    {
+     "name": "최윤희",
+     "affiliation": "서울대학교",
+     "english": "Yunhee Choi"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "서울대학교병원",
+     "english": "Jin Kyun Park"
+    },
+    {
+     "name": "이은영",
+     "affiliation": "서울대학교",
+     "english": "Eun Young Lee"
+    },
+    {
+     "name": "송영욱",
+     "affiliation": "서울대학교",
+     "english": "Song, Yeongwook"
+    },
+    {
+     "name": "이은봉",
+     "affiliation": "서울대학교",
+     "english": "Eun Bong Lee"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002254718"
+  },
+  {
+   "id": "ART002682302",
+   "title": "An algorithm for evaluating time-related human reliability using instrumentation cues and procedure cues",
+   "title_en": "An algorithm for evaluating time-related human reliability using instrumentation cues and procedure cues",
+   "journal": "Nuclear Engineering and Technology",
+   "year": 2021,
+   "volume": "53",
+   "issue": "2",
+   "fpage": "368",
+   "lpage": "375",
+   "biblio": "53(2), 368–375",
+   "doi": "10.1016/j.net.2020.08.015",
+   "authors": [
+    {
+     "name": "김요찬",
+     "affiliation": "한국원자력연구원",
+     "english": "Yochan Kim"
+    },
+    {
+     "name": "김재환",
+     "affiliation": "한국원자력연구원",
+     "english": "Jaewhan Kim"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국원자력연구원",
+     "english": "Jinkyun Park"
+    },
+    {
+     "name": "최선영",
+     "affiliation": "한국원자력연구원",
+     "english": "Sunyeong Choi"
+    },
+    {
+     "name": "김승환",
+     "affiliation": "한국원자력연구원",
+     "english": "Seunghwan Kim"
+    },
+    {
+     "name": "정원대",
+     "affiliation": "한국원자력연구원",
+     "english": "JUNG WON DEA"
+    },
+    {
+     "name": "김희은",
+     "affiliation": "한국원자력연구원",
+     "english": "Hee Eun Kim"
+    },
+    {
+     "name": "신승기",
+     "affiliation": "한국원자력연구원",
+     "english": "Seung Ki Shin"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 4,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002682302"
+  },
+  {
+   "id": "ART002019380",
+   "title": "Appearance of Psoriasis after Tumor Necrosis Factor-α Blocker and Use of Ustekinumab or Tocilizumab for Refractory Monoarthritis",
+   "title_en": "Appearance of Psoriasis after Tumor Necrosis Factor-α Blocker and Use of Ustekinumab or Tocilizumab for Refractory Monoarthritis",
+   "journal": "대한류마티스학회지",
+   "year": 2015,
+   "volume": "22",
+   "issue": "4",
+   "fpage": "263",
+   "lpage": "268",
+   "biblio": "22(4), 263–268",
+   "doi": "",
+   "authors": [
+    {
+     "name": "문진영",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "곽낙원",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "임진아",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "고동진",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "이재현",
+     "affiliation": "서울대학교",
+     "english": "Jaehyun Lee"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "서울대학교",
+     "english": "Jin Kyun Park"
+    },
+    {
+     "name": "이은봉",
+     "affiliation": "서울대학교",
+     "english": "Eun Bong Lee"
+    },
+    {
+     "name": "송영욱",
+     "affiliation": "서울대학교",
+     "english": "Song, Yeongwook"
+    },
+    {
+     "name": "윤재일",
+     "affiliation": "국립중앙의료원",
+     "english": "Jai Il Youn"
+    },
+    {
+     "name": "이은영",
+     "affiliation": "서울대학교",
+     "english": "Eun Young Lee"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002019380"
+  },
+  {
+   "id": "ART001874431",
+   "title": "Clinical factors and treatment outcomes associated with failure in the detection of urate crystal in patients with acute gouty arthritis",
+   "title_en": "Clinical factors and treatment outcomes associated with failure in the detection of urate crystal in patients with acute gouty arthritis",
+   "journal": "The Korean Journal of Internal Medicine",
+   "year": 2014,
+   "volume": "29",
+   "issue": "3",
+   "fpage": "361",
+   "lpage": "369",
+   "biblio": "29(3), 361–369",
+   "doi": "10.3904/kjim.2014.29.3.361",
+   "authors": [
+    {
+     "name": "박준원",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "고동진",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "유종진",
+     "affiliation": "분당서울대학교병원",
+     "english": ""
+    },
+    {
+     "name": "장성혜",
+     "affiliation": "서울대학교",
+     "english": "Sung Hae Chang"
+    },
+    {
+     "name": "조현정",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "강은하",
+     "affiliation": "서울대학교",
+     "english": "Eun Ha Kang"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "서울대학교병원",
+     "english": "Jin Kyun Park"
+    },
+    {
+     "name": "송영욱",
+     "affiliation": "서울대학교",
+     "english": "Song, Yeongwook"
+    },
+    {
+     "name": "이윤종",
+     "affiliation": "서울대학교",
+     "english": "Lee Yun Jong"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 10,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001874431"
+  },
+  {
+   "id": "ART002699357",
+   "title": "Inorganic-Polymer Core-Shell with Gadolinium Complex for Switching on/off CT/MRI Dual Detection System of Cancer Cells upon pH Change",
+   "title_en": "Inorganic-Polymer Core-Shell with Gadolinium Complex for Switching on/off CT/MRI Dual Detection System of Cancer Cells upon pH Change",
+   "journal": "Journal of Industrial and Engineering Chemistry",
+   "year": 2021,
+   "volume": "95",
+   "issue": "",
+   "fpage": "28",
+   "lpage": "36",
+   "biblio": "95, 28–36",
+   "doi": "10.1016/j.jiec.2020.12.002",
+   "authors": [
+    {
+     "name": "윤소연",
+     "affiliation": "한국외국어대학교",
+     "english": "So Yeon Yun"
+    },
+    {
+     "name": "서동주",
+     "affiliation": "한국외국어대학교",
+     "english": "Dongju Seo"
+    },
+    {
+     "name": "Hyoung-Jun Kim",
+     "affiliation": "Cheorwon Plasma Research Institute",
+     "english": ""
+    },
+    {
+     "name": "정도각",
+     "affiliation": "동국대학교",
+     "english": "Do-Gak， JEUNG"
+    },
+    {
+     "name": "정영규",
+     "affiliation": "한국생산기술연구원",
+     "english": "Young Kyu Jeong"
+    },
+    {
+     "name": "오재민",
+     "affiliation": "동국대학교",
+     "english": "Jae-Min Oh"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국외국어대학교",
+     "english": "Park， Jin Kuen"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 8,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002699357"
+  },
+  {
+   "id": "ART002284547",
+   "title": "Elderly Patients Exhibit Stronger Inflammatory Responses during Gout Attacks",
+   "title_en": "Elderly Patients Exhibit Stronger Inflammatory Responses during Gout Attacks",
+   "journal": "Journal of Korean Medical Science",
+   "year": 2017,
+   "volume": "32",
+   "issue": "12",
+   "fpage": "1967",
+   "lpage": "1973",
+   "biblio": "32(12), 1967–1973",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이재현",
+     "affiliation": "서울대학교병원",
+     "english": ""
+    },
+    {
+     "name": "양지애",
+     "affiliation": "서울대학교병원",
+     "english": ""
+    },
+    {
+     "name": "신기철",
+     "affiliation": "서울대학교 보라매병원",
+     "english": "Kichul Shin"
+    },
+    {
+     "name": "이가혜",
+     "affiliation": "서울대학교(연건캠퍼스) 의학연구원",
+     "english": "Lee Gahye"
+    },
+    {
+     "name": "이원우",
+     "affiliation": "서울대학교",
+     "english": "Won-Woo Lee"
+    },
+    {
+     "name": "이은영",
+     "affiliation": "서울대학교",
+     "english": "Eun Young Lee"
+    },
+    {
+     "name": "송영욱",
+     "affiliation": "서울대학교",
+     "english": "Song, Yeongwook"
+    },
+    {
+     "name": "이은봉",
+     "affiliation": "서울대학교",
+     "english": "Eun Bong Lee"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "서울대학교병원",
+     "english": "Jin Kyun Park"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 9,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002284547"
+  },
+  {
+   "id": "ART002626581",
+   "title": "Silver nanoplate-pillared mesoporous nano-clays for surface enhanced raman scattering",
+   "title_en": "Silver nanoplate-pillared mesoporous nano-clays for surface enhanced raman scattering",
+   "journal": "Journal of Industrial and Engineering Chemistry",
+   "year": 2020,
+   "volume": "89",
+   "issue": "",
+   "fpage": "250",
+   "lpage": "256",
+   "biblio": "89, 250–256",
+   "doi": "10.1016/j.jiec.2020.05.021",
+   "authors": [
+    {
+     "name": "Gyeong-Hyeon Gwak",
+     "affiliation": "Pohang University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Tetsuo Yamaguchi",
+     "affiliation": "Dongguk University-Seoul",
+     "english": ""
+    },
+    {
+     "name": "Min-Kyu Kim",
+     "affiliation": "University of South Australia",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "한국외국어대학교",
+     "english": "Park， Jin Kuen"
+    },
+    {
+     "name": "Jae-Min Oh",
+     "affiliation": "Dongguk University-Seoul",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 5,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002626581"
+  },
+  {
+   "id": "ART002089475",
+   "title": "Elevated Erythrocyte Sedimentation Rate Is Predictive of Interstitial Lung Disease and Mortality in Dermatomyositis: a Korean Retrospective Cohort Study",
+   "title_en": "Elevated Erythrocyte Sedimentation Rate Is Predictive of Interstitial Lung Disease and Mortality in Dermatomyositis: a Korean Retrospective Cohort Study",
+   "journal": "Journal of Korean Medical Science",
+   "year": 2016,
+   "volume": "31",
+   "issue": "3",
+   "fpage": "389",
+   "lpage": "396",
+   "biblio": "31(3), 389–396",
+   "doi": "",
+   "authors": [
+    {
+     "name": "고동진",
+     "affiliation": "서울대학교병원",
+     "english": ""
+    },
+    {
+     "name": "이은영",
+     "affiliation": "서울대학교",
+     "english": "Eun Young Lee"
+    },
+    {
+     "name": "이은봉",
+     "affiliation": "서울대학교",
+     "english": "Eun Bong Lee"
+    },
+    {
+     "name": "송영욱",
+     "affiliation": "서울대학교",
+     "english": "Song, Yeongwook"
+    },
+    {
+     "name": "Maximilian Ferdinand Konig University School of Medicine",
+     "affiliation": "Johns Hopkins",
+     "english": ""
+    },
+    {
+     "name": "박진균",
+     "affiliation": "서울대학교병원",
+     "english": "Jin Kyun Park"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 14,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002089475"
+  },
+  {
+   "id": "ART001817326",
+   "title": "불응성 염증성 근병증 환자에 대한 Rituximab 치료",
+   "title_en": "Rituximab Treatment for the Patients with Refractory Inflammatory Myopathy",
+   "journal": "대한류마티스학회지",
+   "year": 2013,
+   "volume": "20",
+   "issue": "5",
+   "fpage": "303",
+   "lpage": "309",
+   "biblio": "20(5), 303–309",
+   "doi": "",
+   "authors": [
+    {
+     "name": "양지애",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "이상진",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "박준원",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "권현미",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "문진영",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "고동진",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "장성혜",
+     "affiliation": "서울대학교",
+     "english": "Sung Hae Chang"
+    },
+    {
+     "name": "박진균",
+     "affiliation": "서울대학교",
+     "english": "Jin Kyun Park"
+    },
+    {
+     "name": "이은봉",
+     "affiliation": "서울대학교",
+     "english": "Eun Bong Lee"
+    },
+    {
+     "name": "송영욱",
+     "affiliation": "서울대학교",
+     "english": "Song, Yeongwook"
+    },
+    {
+     "name": "이은영",
+     "affiliation": "서울대학교",
+     "english": "Eun Young Lee"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001817326"
+  },
+  {
+   "id": "ART002472002",
+   "title": "Performance of the 2015 American College of Rheumatology/European League against Rheumatism Classification Criteria for Gout in Korean Patients with Acute Arthritis",
+   "title_en": "Performance of the 2015 American College of Rheumatology/European League against Rheumatism Classification Criteria for Gout in Korean Patients with Acute Arthritis",
+   "journal": "Journal of Korean Medical Science",
+   "year": 2019,
+   "volume": "34",
+   "issue": "22",
+   "fpage": "1",
+   "lpage": "10",
+   "biblio": "34(22), 1–10",
+   "doi": "",
+   "authors": [],
+   "citations_kci": 0,
+   "citations_wos": 5,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002472002"
+  }
+ ]
+}

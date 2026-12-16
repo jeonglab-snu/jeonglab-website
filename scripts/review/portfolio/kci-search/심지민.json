@@ -1,0 +1,1584 @@
+{
+ "name": "심지민",
+ "checkedAt": "2026-12-16",
+ "total": 44,
+ "records": [
+  {
+   "id": "ART003402279",
+   "title": "공간 풍압분포를 고려한 단동형 및 연동형 비가림시설의 구조해석",
+   "title_en": "Structural Analysis of Single- and Multi-Span Rain-Shelter Structures under Spatial Wind Pressure Distributions",
+   "journal": "생물환경조절학회지",
+   "year": 2026,
+   "volume": "35",
+   "issue": "4",
+   "fpage": "405",
+   "lpage": "419",
+   "biblio": "35(4), 405–419",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김동수",
+     "affiliation": "서울대학교",
+     "english": "KIM Dongsu"
+    },
+    {
+     "name": "서병훈",
+     "affiliation": "서울대학교",
+     "english": "Seo Byunghun"
+    },
+    {
+     "name": "서예진",
+     "affiliation": "서울대학교",
+     "english": "SEO YEJIN"
+    },
+    {
+     "name": "김동우",
+     "affiliation": "서울대학교",
+     "english": "Kim Dong Woo"
+    },
+    {
+     "name": "조예림",
+     "affiliation": "서울대학교",
+     "english": "Cho Yerim"
+    },
+    {
+     "name": "심지민",
+     "affiliation": "서울대학교 지역시스템공학전공",
+     "english": ""
+    },
+    {
+     "name": "김민재",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "최원",
+     "affiliation": "서울대학교",
+     "english": "CHOI WON"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003402279"
+  },
+  {
+   "id": "ART003414659",
+   "title": "미국 소비자의 태국음식 인식과 행동의도에 관한 연구 - 가격공정성, 주관적 규범 및 영양가치를 중심으로 -",
+   "title_en": "A Study on U.S. Consumers’ Perceptions of Thai Cuisine and Behavioral Intentions: Focusing on Price Fairness, Subjective Norms, and Nutritional Value",
+   "journal": "지역산업연구",
+   "year": 2026,
+   "volume": "49",
+   "issue": "4",
+   "fpage": "73",
+   "lpage": "88",
+   "biblio": "49(4), 73–88",
+   "doi": "",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "양희원",
+     "affiliation": "강원대학교",
+     "english": "Yang, Hee-Won"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003414659"
+  },
+  {
+   "id": "ART003410561",
+   "title": "e-learning의 정서적 몰입, 태도, 행동의도 간의 관계와 강사의 인기도와 콘텐츠 다양성의 조절효과: 성인학습자를 중심으로",
+   "title_en": "Relationships among Emotional Engagement, Attitude, and Behavioral Intention in E-Learning: The Moderating Roles of Instructor Popularity and Content Diversity in Adult Education",
+   "journal": "기업경영리뷰",
+   "year": 2026,
+   "volume": "17",
+   "issue": "4",
+   "fpage": "99",
+   "lpage": "122",
+   "biblio": "17(4), 99–122",
+   "doi": "",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "양희원",
+     "affiliation": "강원대학교",
+     "english": "Yang, Hee-Won"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410561"
+  },
+  {
+   "id": "ART003308015",
+   "title": "반려동물 콘텐츠 소비의 동기와 인식 변화: 반려인과 비반려인의 비교",
+   "title_en": "Motivational Structures and Perceptual Differences in Pet Content Consumption: A Comparison between Pet Owners and Non-owners",
+   "journal": "MICE관광연구",
+   "year": 2026,
+   "volume": "26",
+   "issue": "1",
+   "fpage": "161",
+   "lpage": "179",
+   "biblio": "26(1), 161–179",
+   "doi": "",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, Won Seok"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308015"
+  },
+  {
+   "id": "ART003362151",
+   "title": "음식배달앱 이용자들의 리뷰정보, 금전적 위험, 지속이용의도의 관계에 관한 연구 - 챗봇상담의 리뷰정보의 금전적 위험에 관한 조절효과 -",
+   "title_en": "A Study for the Relationships among Review Information, Monetary Risk, and Continuous Usage Intention of Food Delivery Apps - The Moderating Roles of Chatbot Consultation on the Effect of Review Information and Monetary Risk -",
+   "journal": "호텔리조트연구",
+   "year": 2026,
+   "volume": "25",
+   "issue": "3",
+   "fpage": "387",
+   "lpage": "402",
+   "biblio": "25(3), 387–402",
+   "doi": "",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, Won Seok"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003362151"
+  },
+  {
+   "id": "ART003381581",
+   "title": "샌드위치 전문점의 맛, 브랜드 신뢰, 브랜드 충성도의 관계와 온도의 조절효과: 써브웨이 사례를 중심으로",
+   "title_en": "The relationships among taste, brand trust, and brand loyalty in sandwich restaurants: The moderating effect of food temperature with a focus on Subway",
+   "journal": "MICE관광연구",
+   "year": 2026,
+   "volume": "26",
+   "issue": "3",
+   "fpage": "187",
+   "lpage": "205",
+   "biblio": "26(3), 187–205",
+   "doi": "",
+   "authors": [
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, Won Seok"
+    },
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003381581"
+  },
+  {
+   "id": "ART003403882",
+   "title": "가상가치평가법을 활용한 청송군 약수의 보전가치 추정 연구",
+   "title_en": "Estimating the Conservation Value of Cheongsong-gun’s Mineral Springs Using the Contingent Valuation Method",
+   "journal": "호텔리조트연구",
+   "year": 2026,
+   "volume": "25",
+   "issue": "5",
+   "fpage": "299",
+   "lpage": "316",
+   "biblio": "25(5), 299–316",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김서윤",
+     "affiliation": "경기대학교 관광문화대학",
+     "english": "Kim, Seo-Yun"
+    },
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, Won Seok"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003403882"
+  },
+  {
+   "id": "ART003350807",
+   "title": "에어비엔비 소비자들의 가격 정보, 태도, 구전 간의 관계: 리뷰 정보의 조절효과",
+   "title_en": "The relationships among price information, attitude, and word-of-mouth: The moderating role of review information in the context of Airbnb",
+   "journal": "관광연구저널",
+   "year": 2026,
+   "volume": "40",
+   "issue": "3",
+   "fpage": "61",
+   "lpage": "73",
+   "biblio": "40(3), 61–73",
+   "doi": "10.21298/ijthr.2026.6.40.3.61",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "이재석",
+     "affiliation": "강원대학교",
+     "english": "Jaeseok Lee"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003350807"
+  },
+  {
+   "id": "ART003343272",
+   "title": "음식배달앱 수수료 부담, 신뢰, 지속이용의도의 관계에 관한 연구: 위생의 조절효과",
+   "title_en": "A Study on the Relationship Among Food Delivery App Commission Burden, Trust, and Continuance Intention: The Moderating Role of Hygiene",
+   "journal": "기업경영리뷰",
+   "year": 2026,
+   "volume": "17",
+   "issue": "2",
+   "fpage": "159",
+   "lpage": "174",
+   "biblio": "17(2), 159–174",
+   "doi": "",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, Won Seok"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003343272"
+  },
+  {
+   "id": "ART003333443",
+   "title": "2차데이터 분석을 통한 고등학생들의 삶의 질의 결정요인에 관한 탐구",
+   "title_en": "Exploration for the Determinants of Quality of Life for High School Students using Archival Data Analysis",
+   "journal": "호텔리조트연구",
+   "year": 2026,
+   "volume": "25",
+   "issue": "2",
+   "fpage": "327",
+   "lpage": "342",
+   "biblio": "25(2), 327–342",
+   "doi": "",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, Won Seok"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333443"
+  },
+  {
+   "id": "ART003333989",
+   "title": "샌드위치 소비자의 영양가치, 브랜드 태도, 브랜드 충성도 간의 관계 분석: 영양정보 공개, 메뉴 다양성, 성별의 조절효과",
+   "title_en": "Investigation of the Relationship between Nutritional Value, Brand Attitude, and the Brand Loyalty of Sandwich Consumers: Moderating Roles of Nutrition Disclosure, Menu Variety, and Sex",
+   "journal": "무역연구",
+   "year": 2026,
+   "volume": "22",
+   "issue": "2",
+   "fpage": "433",
+   "lpage": "449",
+   "biblio": "22(2), 433–449",
+   "doi": "",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    },
+    {
+     "name": "양희원",
+     "affiliation": "강원대학교",
+     "english": "Hee-Won Yang"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333989"
+  },
+  {
+   "id": "ART003336527",
+   "title": "대학생 도전정신, 교우관계만족, 학교만족의 관계와  교내축제와 진로개발프로그램 참여의 조절효과:  한국교육종단연구 데이터를 중심으로",
+   "title_en": "Relationships Between University Students’ Grit, Peer  Relationship Satisfaction, and School Satisfaction:  Moderating Roles of Participation in Campus Festivals and  Career Development Programs Using Korean Education  Longitudinal Study Data",
+   "journal": "공공정책연구(구 법정리뷰)",
+   "year": 2026,
+   "volume": "43",
+   "issue": "1",
+   "fpage": "1",
+   "lpage": "21",
+   "biblio": "43(1), 1–21",
+   "doi": "",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, Won Seok"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003336527"
+  },
+  {
+   "id": "ART003310082",
+   "title": "운동용 스마트 워치 이용자들의 개인정보위험, 유용성, 태도의 관계에 관한 탐구:이용기간과 게이미피케이션의 조절효과에 관한 탐구",
+   "title_en": "Exploration of the Relationships Among Privacy Risk, Perceived Usefulness, and Attitude of Smartwatch Users for Exercise: Moderating Effects of Usage Duration and Gamification",
+   "journal": "기업경영리뷰",
+   "year": 2026,
+   "volume": "17",
+   "issue": "1",
+   "fpage": "51",
+   "lpage": "68",
+   "biblio": "17(1), 51–68",
+   "doi": "",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교 관광개발학부",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003310082"
+  },
+  {
+   "id": "ART003312044",
+   "title": "반려동물 서비스 인식에 대한 질적사례연구 - 반려견 보호자 사례를 중심으로 -",
+   "title_en": "A Qualitative Case Study on the Perception of Pet Services - Focusing on the Cases of Dog Owners -",
+   "journal": "호텔리조트연구",
+   "year": 2026,
+   "volume": "25",
+   "issue": "1",
+   "fpage": "227",
+   "lpage": "243",
+   "biblio": "25(1), 227–243",
+   "doi": "",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, Won Seok"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003312044"
+  },
+  {
+   "id": "ART003380460",
+   "title": "베이비 붐 세대의 삶의 만족도, 주관적 건강, 외식비용, 레저비용, 운동참여의 관계 - 레저비용의 조절효과 -",
+   "title_en": "Relationships among Life Satisfaction, Subjective Health, Dining-out Cost, Leisure Cost, and Physical Activity among the Baby Boomers - The Moderating Role of Leisure Cost -",
+   "journal": "호텔리조트연구",
+   "year": 2026,
+   "volume": "25",
+   "issue": "4",
+   "fpage": "359",
+   "lpage": "379",
+   "biblio": "25(4), 359–379",
+   "doi": "",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, Won Seok"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003380460"
+  },
+  {
+   "id": "ART003359705",
+   "title": "Relationship Between Fatigue, Attitude, and Continuance Intention of Food Delivery App: Moderating Impacts of Sex and Food Unhealthiness Using Involvement Theory",
+   "title_en": "Relationship Between Fatigue, Attitude, and Continuance Intention of Food Delivery App: Moderating Impacts of Sex and Food Unhealthiness Using Involvement Theory",
+   "journal": "아태비즈니스연구",
+   "year": 2026,
+   "volume": "17",
+   "issue": "2",
+   "fpage": "77",
+   "lpage": "93",
+   "biblio": "17(2), 77–93",
+   "doi": "10.32599/apjb.17.2.202606.77",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, Won Seok"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003359705"
+  },
+  {
+   "id": "ART003325419",
+   "title": "Application of the Technology Acceptance Model to the Users’ Perception of Smartwatch for Exercise Purposes: Focusing on the Role of Recording",
+   "title_en": "Application of the Technology Acceptance Model to the Users’ Perception of Smartwatch for Exercise Purposes: Focusing on the Role of Recording",
+   "journal": "아태비즈니스연구",
+   "year": 2026,
+   "volume": "17",
+   "issue": "1",
+   "fpage": "69",
+   "lpage": "83",
+   "biblio": "17(1), 69–83",
+   "doi": "10.32599/apjb.17.1.202603.69",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Won Seok Lee"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003325419"
+  },
+  {
+   "id": "ART003399883",
+   "title": "운동목적 스마트 워치 활용에서 가격공정성, 태도, 행동의도의 관계: 개인맞춤의 조절효과",
+   "title_en": "The relationship among price fairness, attitude, and behavioral intention in the use of smartwatches for exercise: The moderating effect of customization",
+   "journal": "관광연구저널",
+   "year": 2026,
+   "volume": "40",
+   "issue": "5",
+   "fpage": "175",
+   "lpage": "186",
+   "biblio": "40(5), 175–186",
+   "doi": "10.21298/ijthr.2026.10.40.5.175",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "이재석",
+     "affiliation": "강원대학교",
+     "english": "Jaeseok Lee"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003399883"
+  },
+  {
+   "id": "ART002922024",
+   "title": "농식품 수요체계에 있어 가구원 수 변화가 소비지출에 미친 영향",
+   "title_en": "Household Size and Consumption Behavior in the Korean Food Demand System",
+   "journal": "농촌경제",
+   "year": 2022,
+   "volume": "45",
+   "issue": "4",
+   "fpage": "1",
+   "lpage": "29",
+   "biblio": "45(4), 1–29",
+   "doi": "10.36464/jrd.2022.45.4.001",
+   "authors": [
+    {
+     "name": "권오상",
+     "affiliation": "서울대학교",
+     "english": "Oh-Sang Kwon"
+    },
+    {
+     "name": "심지민",
+     "affiliation": "서울대학교",
+     "english": "JIMIN SHIM"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002922024"
+  },
+  {
+   "id": "ART003192952",
+   "title": "생산자 작목 선택에 있어 기후조건의 영향",
+   "title_en": "The Impact of Climate on Crop Selection in Korea",
+   "journal": "농업경제연구",
+   "year": 2025,
+   "volume": "66",
+   "issue": "1",
+   "fpage": "87",
+   "lpage": "114",
+   "biblio": "66(1), 87–114",
+   "doi": "10.24997/kjae.2025.66.1.87",
+   "authors": [
+    {
+     "name": "권오상",
+     "affiliation": "서울대학교",
+     "english": "Oh-Sang Kwon"
+    },
+    {
+     "name": "심지민",
+     "affiliation": "서울대학교",
+     "english": "Jimin Shim"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003192952"
+  },
+  {
+   "id": "ART002869678",
+   "title": "고령화 패널 자료를 이용한 노인 지출의 삶의 만족과 주관적 건강에 미치는 영향: 외식, 문화생활, 여행을 중심으로",
+   "title_en": "Effect of Senior Citizen Expenditure on Life Satisfaction and Subjective Health Using Korean Longitudinal Study Aging Data: Focusing on Eating Out, Cultural Life, and Trav",
+   "journal": "MICE관광연구",
+   "year": 2022,
+   "volume": "22",
+   "issue": "3",
+   "fpage": "43",
+   "lpage": "60",
+   "biblio": "22(3), 43–60",
+   "doi": "",
+   "authors": [
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    },
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, Won Seok"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002869678"
+  },
+  {
+   "id": "ART002815962",
+   "title": "2차 데이터를 이용한 주관적 건강도의 문화생활과 삶의 질에 대한 매개효과",
+   "title_en": "Mediation Effect of Subjective Health between Cultural Activity and Quality of Life Using Archival Data",
+   "journal": "MICE관광연구",
+   "year": 2022,
+   "volume": "22",
+   "issue": "1",
+   "fpage": "7",
+   "lpage": "20",
+   "biblio": "22(1), 7–20",
+   "doi": "",
+   "authors": [
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    },
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "송명근",
+     "affiliation": "동아대학교",
+     "english": "Song, Myungkeun"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002815962"
+  },
+  {
+   "id": "ART003342202",
+   "title": "반려동물 동반 관광에서 기억에 남는 관광경험(MTE) 형성을 위한 전략적 환경요인 분석: A’WOT 접근",
+   "title_en": "Strategic Environmental Factors for Memorable Tourism Experiences Formation in Pet-Accompanying Tourism: An A’WOT Approach",
+   "journal": "MICE관광연구",
+   "year": 2026,
+   "volume": "26",
+   "issue": "2",
+   "fpage": "135",
+   "lpage": "154",
+   "biblio": "26(2), 135–154",
+   "doi": "",
+   "authors": [
+    {
+     "name": "심다솔",
+     "affiliation": "경기대학교",
+     "english": ""
+    },
+    {
+     "name": "김서윤",
+     "affiliation": "경기대학교",
+     "english": ""
+    },
+    {
+     "name": "박수지",
+     "affiliation": "경기대학교(서울)",
+     "english": "Park Su Ji"
+    },
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003342202"
+  },
+  {
+   "id": "ART003085154",
+   "title": "마약 관광 인식 및 감정에 관한 질적 연구: 장기체류관광객 사례를 중심으로",
+   "title_en": "A Study on the perception of drug tourism and emotions: The case of long-stay tourists",
+   "journal": "MICE관광연구",
+   "year": 2024,
+   "volume": "24",
+   "issue": "2",
+   "fpage": "267",
+   "lpage": "282",
+   "biblio": "24(2), 267–282",
+   "doi": "",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교 관광개발학과",
+     "english": "Shim, Jimin"
+    },
+    {
+     "name": "송명근",
+     "affiliation": "동아대학교 관광경영학과",
+     "english": "Song, Myungkeun"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교 관광경영학과",
+     "english": "Moon, Joonho"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003085154"
+  },
+  {
+   "id": "ART002865483",
+   "title": "선택실험법을 이용한 어촌 관광 선택 요인에 대한 탐구",
+   "title_en": "Exploration for the Determinants of Sea Village Tour Using Choice Experiment",
+   "journal": "관광레저연구",
+   "year": 2022,
+   "volume": "34",
+   "issue": "7",
+   "fpage": "23",
+   "lpage": "39",
+   "biblio": "34(7), 23–39",
+   "doi": "",
+   "authors": [
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, Won Seok"
+    },
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002865483"
+  },
+  {
+   "id": "ART002900650",
+   "title": "패스트푸드 전문점 키오스크 이용객들의 충성도에 대한 탐구",
+   "title_en": "Exploration on Loyalty of Kiosk Users in the Area of Fast Food",
+   "journal": "MICE관광연구",
+   "year": 2022,
+   "volume": "22",
+   "issue": "4",
+   "fpage": "65",
+   "lpage": "79",
+   "biblio": "22(4), 65–79",
+   "doi": "",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교",
+     "english": "Shim， Ji-min"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, Won Seok"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002900650"
+  },
+  {
+   "id": "ART002884464",
+   "title": "제주도 해산물의 지불의도에 대한 선행요인들에 관한 탐구",
+   "title_en": "Exploration for the Antecedents of Willingness to Pay for Jeju Island Sea Food",
+   "journal": "관광레저연구",
+   "year": 2022,
+   "volume": "34",
+   "issue": "9",
+   "fpage": "363",
+   "lpage": "379",
+   "biblio": "34(9), 363–379",
+   "doi": "",
+   "authors": [
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, Won Seok"
+    },
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002884464"
+  },
+  {
+   "id": "ART003289759",
+   "title": "마약이 합법인 관광지에서의 금전적 위험과 태도와 행동의도의 관계에 관한 탐구 - 경고메시지의 조절효과 -",
+   "title_en": "Investigating the Relationship Between Monetary Risk, Attitudes, and Behavioral Intentions in Travel Destinations with Legalized Drugs - The Moderating Role of Warning Messages -",
+   "journal": "호텔리조트연구",
+   "year": 2025,
+   "volume": "24",
+   "issue": "6",
+   "fpage": "219",
+   "lpage": "235",
+   "biblio": "24(6), 219–235",
+   "doi": "10.62532/khrc.2025.12.24.6.219",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim, Jimin"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Moon, Joonho"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, WonSeok"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003289759"
+  },
+  {
+   "id": "ART003223090",
+   "title": "휴대형 심전도 분석 소프트웨어 사용자 인터페이스의 위험 기반 휴리스틱 평가 프레임워크 제안",
+   "title_en": "Proposal of Risk-based a User Interface Heuristic Evaluation Framework for Portable ECG Analysis Software",
+   "journal": "KFDC규제과학회지",
+   "year": 2025,
+   "volume": "20",
+   "issue": "1",
+   "fpage": "69",
+   "lpage": "78",
+   "biblio": "20(1), 69–78",
+   "doi": "10.23049/fdcrs.2025.20.1.069",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "동국대학교",
+     "english": "Ji-Min Sim"
+    },
+    {
+     "name": "김성민",
+     "affiliation": "동국대학교",
+     "english": "Sung-Min Kim"
+    },
+    {
+     "name": "권지연",
+     "affiliation": "동국대학교",
+     "english": "Ji-Yean Kwon"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003223090"
+  },
+  {
+   "id": "ART003263230",
+   "title": "인천지역 장애인들의 삶의 만족도에 영향을 주는 요인 연구 - 보유자산의 조절효과를 중심으로 -",
+   "title_en": "A Study on Factors Influencing Life Satisfaction of People with Disabilities in Incheon - Focusing on the Moderating Effect of Personal Assets -",
+   "journal": "호텔리조트연구",
+   "year": 2025,
+   "volume": "24",
+   "issue": "5",
+   "fpage": "335",
+   "lpage": "352",
+   "biblio": "24(5), 335–352",
+   "doi": "10.62532/khrc.2025.10.24.5.335",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim, Jimin"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Moon, Joonho"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, Won Seok"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003263230"
+  },
+  {
+   "id": "ART003315991",
+   "title": "DTW-KNN 알고리즘을 이용한 저수지 제체 붕괴 유출 수문곡선 예측 기법",
+   "title_en": "Prediction of Reservoir Embankment-Breach Outflow Hydrographs Using the DTW-KNN Algorithm",
+   "journal": "한국농공학회논문집",
+   "year": 2026,
+   "volume": "68",
+   "issue": "2",
+   "fpage": "65",
+   "lpage": "75",
+   "biblio": "68(2), 65–75",
+   "doi": "10.5389/ksae.2026.68.2.065",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "서울대학교",
+     "english": "Shim, Jimin"
+    },
+    {
+     "name": "이종혁",
+     "affiliation": "경북대학교",
+     "english": "Lee Jong Hyuk"
+    },
+    {
+     "name": "서병훈",
+     "affiliation": "서울대학교",
+     "english": "Seo Byunghun"
+    },
+    {
+     "name": "김동우",
+     "affiliation": "서울대학교 생태조경·지역시스템공학부",
+     "english": "Kim, Dongwoo"
+    },
+    {
+     "name": "조예림",
+     "affiliation": "서울대학교 생태조경·지역시스템공학부",
+     "english": "Jo, Yerim"
+    },
+    {
+     "name": "최원",
+     "affiliation": "서울대학교",
+     "english": "CHOI WON"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003315991"
+  },
+  {
+   "id": "ART003061899",
+   "title": "정보화기기 활용이 국내 축산농가 총판매금액에 미치는 영향 분석",
+   "title_en": "A Study on Effects of Adopting ICT in Livestock Farm Management on Farm Sales Revenue",
+   "journal": "농촌계획",
+   "year": 2024,
+   "volume": "30",
+   "issue": "1",
+   "fpage": "81",
+   "lpage": "97",
+   "biblio": "30(1), 81–97",
+   "doi": "10.7851/ksrp.2024.30.1.081",
+   "authors": [
+    {
+     "name": "정한나",
+     "affiliation": "서울대학교 농경제사회학부 농업·자원경제학전공 및 글로벌 스마트팜 융합전공 석사과정",
+     "english": "Hanna Jeong"
+    },
+    {
+     "name": "심지민",
+     "affiliation": "서울대학교",
+     "english": "Jimin Shim"
+    },
+    {
+     "name": "임예린",
+     "affiliation": "서울대학교",
+     "english": "Yerin Lim"
+    },
+    {
+     "name": "이종욱",
+     "affiliation": "서울대학교",
+     "english": "Jongwook Lee"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003061899"
+  },
+  {
+   "id": "ART003019270",
+   "title": "도·농간 노인여가 불균형 완화를 위한 전략적 연구",
+   "title_en": "A Strategic Study on the Mitigation of the Unbalance of Leisure for the Elderly between Urban and Rural Areas",
+   "journal": "MICE관광연구",
+   "year": 2023,
+   "volume": "23",
+   "issue": "4",
+   "fpage": "21",
+   "lpage": "40",
+   "biblio": "23(4), 21–40",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, Won Seok"
+    },
+    {
+     "name": "박수지",
+     "affiliation": "경기대학교(서울)",
+     "english": "Park Su Ji"
+    },
+    {
+     "name": "윤지민",
+     "affiliation": "경기대학교",
+     "english": "Yoon, Ji-Min"
+    },
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003019270"
+  },
+  {
+   "id": "ART003315988",
+   "title": "농촌 유역 포인트 클라우드 의미론적 분할에서의 클래스불균형 대응을 위한 손실 재가중 기법 연구",
+   "title_en": "Addressing Class Imbalance in Semantic Segmentation of Rural Watershed Point Clouds Using Loss Re-Weighting",
+   "journal": "한국농공학회논문집",
+   "year": 2026,
+   "volume": "68",
+   "issue": "2",
+   "fpage": "33",
+   "lpage": "44",
+   "biblio": "68(2), 33–44",
+   "doi": "10.5389/ksae.2026.68.2.033",
+   "authors": [
+    {
+     "name": "김민재",
+     "affiliation": "서울대학교",
+     "english": "Kim, Minjae"
+    },
+    {
+     "name": "이종혁",
+     "affiliation": "서울대학교",
+     "english": "Lee Jong Hyuk"
+    },
+    {
+     "name": "서병훈",
+     "affiliation": "서울대학교",
+     "english": "Seo Byunghun"
+    },
+    {
+     "name": "김동수",
+     "affiliation": "서울대학교",
+     "english": "KIM Dongsu"
+    },
+    {
+     "name": "서예진",
+     "affiliation": "서울대학교",
+     "english": "SEO YEJIN"
+    },
+    {
+     "name": "김동우",
+     "affiliation": "서울대학교",
+     "english": "Kim Dong Woo"
+    },
+    {
+     "name": "조예림",
+     "affiliation": "서울대학교 생태조경·지역시스템공학부",
+     "english": "Jo, Yerim"
+    },
+    {
+     "name": "심지민",
+     "affiliation": "서울대학교",
+     "english": "JIMIN SHIM"
+    },
+    {
+     "name": "최원",
+     "affiliation": "서울대학교",
+     "english": "CHOI WON"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003315988"
+  },
+  {
+   "id": "ART003042011",
+   "title": "쌀 농가의 가루쌀 전환 수용가격 분석",
+   "title_en": "Price Conditions for Korean Rice Producers to Adopt Floury Rice Varieties",
+   "journal": "농업경제연구",
+   "year": 2023,
+   "volume": "64",
+   "issue": "4",
+   "fpage": "73",
+   "lpage": "96",
+   "biblio": "64(4), 73–96",
+   "doi": "10.24997/kjae.2023.64.4.73",
+   "authors": [
+    {
+     "name": "권오상",
+     "affiliation": "서울대학교",
+     "english": "Kwon, Oh Sang"
+    },
+    {
+     "name": "이승호",
+     "affiliation": "서울대학교",
+     "english": "Seoung-Ho Lee"
+    },
+    {
+     "name": "유도일",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Do-il"
+    },
+    {
+     "name": "김미석",
+     "affiliation": "서울대학교",
+     "english": "Kim, Mi-seok"
+    },
+    {
+     "name": "심지민",
+     "affiliation": "서울대학교",
+     "english": "JIMIN SHIM"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003042011"
+  },
+  {
+   "id": "ART002653496",
+   "title": "DINESERV를 이용한 치킨전문점 충성도의 선행요인들에 대한 탐구",
+   "title_en": "Exploration for the Antecedents of Chicken Store Loyalty using DINESERV",
+   "journal": "관광레저연구",
+   "year": 2020,
+   "volume": "32",
+   "issue": "11",
+   "fpage": "251",
+   "lpage": "266",
+   "biblio": "32(11), 251–266",
+   "doi": "",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교 여가관광개발학과",
+     "english": "Shim JiMin"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, Won Seok"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002653496"
+  },
+  {
+   "id": "ART002736488",
+   "title": "DINESERV를 이용한 빙수 전문점 재방문 의도 결정요인에 대한 탐구: 설빙사례를 중심으로",
+   "title_en": "Exploration for the Determinants of Ice Flake Store Revisit Intention Using DINESERV: Case of Sulbing",
+   "journal": "관광레저연구",
+   "year": 2021,
+   "volume": "33",
+   "issue": "6",
+   "fpage": "253",
+   "lpage": "268",
+   "biblio": "33(6), 253–268",
+   "doi": "",
+   "authors": [
+    {
+     "name": "송명근",
+     "affiliation": "동아대학교",
+     "english": "Song, Myungkeun"
+    },
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교",
+     "english": "Shim， Ji-min"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002736488"
+  },
+  {
+   "id": "ART002674890",
+   "title": "대졸자 직업 이동 경로조사를 이용한 외식숙박업 종사자들의 주관적 건강도의 결정요인",
+   "title_en": "Determinants of subjective healthiness for the employee of lodging and food service business using Graduate Occupational Mobility Survey",
+   "journal": "관광레저연구",
+   "year": 2020,
+   "volume": "32",
+   "issue": "12",
+   "fpage": "213",
+   "lpage": "225",
+   "biblio": "32(12), 213–225",
+   "doi": "",
+   "authors": [
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교 여가관광개발학과",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, Won Seok"
+    },
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002674890"
+  },
+  {
+   "id": "ART002714017",
+   "title": "커피전문점 지불의도에 대한 건강도, 방역인식, 친환경인식의 영향",
+   "title_en": "Effect of Healthiness, Quarantine, Eco-friendly Perception on Coffee Store Willingness to Pay",
+   "journal": "관광레저연구",
+   "year": 2021,
+   "volume": "33",
+   "issue": "4",
+   "fpage": "331",
+   "lpage": "344",
+   "biblio": "33(4), 331–344",
+   "doi": "",
+   "authors": [
+    {
+     "name": "문준호",
+     "affiliation": "강원대학교",
+     "english": "Joonho Moon"
+    },
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교",
+     "english": "Shim， Ji-min․Song"
+    },
+    {
+     "name": "송명근",
+     "affiliation": "동아대학교",
+     "english": "Song, Myungkeun"
+    }
+   ],
+   "citations_kci": 11,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002714017"
+  },
+  {
+   "id": "ART002723017",
+   "title": "유사브랜드를 활용한 장소브랜딩에 따른 장소이미지와 방문의도의 차이 검증",
+   "title_en": "The Verification of Difference Between Place Image and Visit Intention According to Place Branding Using Me Too Brands",
+   "journal": "관광레저연구",
+   "year": 2021,
+   "volume": "33",
+   "issue": "5",
+   "fpage": "63",
+   "lpage": "83",
+   "biblio": "33(5), 63–83",
+   "doi": "",
+   "authors": [
+    {
+     "name": "황영택",
+     "affiliation": "경기대학교 여가관광개발학과",
+     "english": "Hwang, Young-Taek"
+    },
+    {
+     "name": "이원석",
+     "affiliation": "경기대학교",
+     "english": "Lee, Won Seok"
+    },
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교(서울)",
+     "english": "Shim Ji Min"
+    },
+    {
+     "name": "정준우",
+     "affiliation": "경기대학교 여가관광개발학과",
+     "english": "Jung, Junwoo"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002723017"
+  },
+  {
+   "id": "ART002406832",
+   "title": "Investigation of capsule hotel choice attributes: using choice experiment method",
+   "title_en": "Investigation of capsule hotel choice attributes: using choice experiment method",
+   "journal": "관광경영연구",
+   "year": 2018,
+   "volume": "22",
+   "issue": "6",
+   "fpage": "137",
+   "lpage": "153",
+   "biblio": "22(6), 137–153",
+   "doi": "10.18604/tmro.2018.22.6.8",
+   "authors": [
+    {
+     "name": "이병철",
+     "affiliation": "경기대학교",
+     "english": "BYEONG CHEOL LEE"
+    },
+    {
+     "name": "변효정",
+     "affiliation": "경기대학교",
+     "english": "Byun, Hyo Jeong"
+    },
+    {
+     "name": "이호방",
+     "affiliation": "경기대학교 대학원 관광이벤트국제회의학과",
+     "english": "Ho-bang Lee"
+    },
+    {
+     "name": "심지민",
+     "affiliation": "경기대학교 여가관광개발학과",
+     "english": "Shim JiMin"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002406832"
+  },
+  {
+   "id": "ART003168990",
+   "title": "데노수맙 투약 후 발생한 SDRIFE (symmetric drug-related intertriginous and flexural exanthema) 1예",
+   "title_en": "A case of SDRIFE (symmetric drug-related intertriginous and flexural exanthema) associated with denosumab",
+   "journal": "Allergy Asthma & Respiratory Disease",
+   "year": 2025,
+   "volume": "13",
+   "issue": "1",
+   "fpage": "39",
+   "lpage": "43",
+   "biblio": "13(1), 39–43",
+   "doi": "10.4168/aard.2025.13.1.39",
+   "authors": [
+    {
+     "name": "심지수",
+     "affiliation": "이화여자대학교 의과대학 내과학교실",
+     "english": "Ji-Su Shim"
+    },
+    {
+     "name": "안경민",
+     "affiliation": "이화여자대학교 의과대학 내과학교실",
+     "english": "Kyung-Min Ahn"
+    },
+    {
+     "name": "김민혜",
+     "affiliation": "이화여자대학교 의과대학 내과학교실",
+     "english": "Min-Hye Kim"
+    },
+    {
+     "name": "조영주",
+     "affiliation": "이화여자대학교 의과대학 내과학교실",
+     "english": "Young-Joo Cho"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003168990"
+  },
+  {
+   "id": "ART001983178",
+   "title": "A Case of Childhood Typhoid Fever Complicated with Acute Nephritis",
+   "title_en": "A Case of Childhood Typhoid Fever Complicated with Acute Nephritis",
+   "journal": "Pediatric Infection and Vaccine",
+   "year": 2015,
+   "volume": "22",
+   "issue": "1",
+   "fpage": "36",
+   "lpage": "39",
+   "biblio": "22(1), 36–39",
+   "doi": "",
+   "authors": [
+    {
+     "name": "오은민",
+     "affiliation": "고려대학교",
+     "english": ""
+    },
+    {
+     "name": "심지현",
+     "affiliation": "고려대학교",
+     "english": ""
+    },
+    {
+     "name": "황지현",
+     "affiliation": "고려대학교",
+     "english": ""
+    },
+    {
+     "name": "임형은",
+     "affiliation": "고려대학교",
+     "english": "Hyung Eun Yim"
+    },
+    {
+     "name": "김윤경",
+     "affiliation": "고려대학교",
+     "english": "Yun Kyung Kim"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001983178"
+  },
+  {
+   "id": "ART001480716",
+   "title": "Targeted Ultrasound Imaging of Apoptosis with Annexin A5 Microbubbles in Acute Doxorubicin-Induced Cardiotoxicity",
+   "title_en": "Targeted Ultrasound Imaging of Apoptosis with Annexin A5 Microbubbles in Acute Doxorubicin-Induced Cardiotoxicity",
+   "journal": "Journal of Cardiovascular Imaging",
+   "year": 2010,
+   "volume": "18",
+   "issue": "3",
+   "fpage": "91",
+   "lpage": "97",
+   "biblio": "18(3), 91–97",
+   "doi": "",
+   "authors": [
+    {
+     "name": "민필기",
+     "affiliation": "연세대학교",
+     "english": "Pil-Ki Min"
+    },
+    {
+     "name": "정남식",
+     "affiliation": "연세대학교",
+     "english": "Namsik Chung"
+    },
+    {
+     "name": "강수정",
+     "affiliation": "차의과학대학교",
+     "english": "Kang Soo Jung"
+    },
+    {
+     "name": "홍성유",
+     "affiliation": "차의과대학교",
+     "english": ""
+    },
+    {
+     "name": "황기철",
+     "affiliation": "연세대학교",
+     "english": ""
+    },
+    {
+     "name": "정광회",
+     "affiliation": "차의과학대학교",
+     "english": ""
+    },
+    {
+     "name": "심지영",
+     "affiliation": "연세대학교",
+     "english": "Chi Young Shim"
+    },
+    {
+     "name": "임세중",
+     "affiliation": "연세대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001480716"
+  }
+ ]
+}

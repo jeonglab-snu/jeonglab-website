@@ -1,0 +1,1967 @@
+# 연구자 포트폴리오 OpenAlex 새 논문 후보 (2026-12-16). 사이트에는 아직 넣지 않았습니다.
+# likely: 논문의 저자 ORCID가 연구자 ORCID와 같음. check: ORCID로 확인되지 않음 — 동명이인일 수 있어 정대홍 교수 확인 필요.
+# 확인한 논문은 해외 목록과 data/researchers.json 에 함께 넣고, 아닌 논문은 excluded.yaml 에 이유와 함께 적습니다.
+# snapshot_new: OpenAlex 저자 ID로 목록을 보여 주는 연구자에게 이번에 새로 나타난 논문 (화면에 자동 반영됨, 확인용).
+candidates: []
+snapshot_new:
+  - researcher: A5006933139
+    title: Structural and electrochemical properties of Mn-based DRX cathodes via metal composition control
+    year: 2026
+    doi: 10.1039/d6ra01437b
+    openalex: https://openalex.org/W7207753792
+  - researcher: A5006933139
+    title: Composition Engineering of Mn-Based Disordered Rocksalt for Understanding Electrode Degradation Behavior
+    year: 2026
+    doi: 10.1021/acsami.6c16379
+    openalex: https://openalex.org/W7213624185
+  - researcher: A5006933139
+    title: Robust preprocessing and peak extraction method for machine learning-based classification of surface-enhanced Raman spectroscopy
+    year: 2026
+    doi: 10.1016/j.chemolab.2026.105902
+    openalex: https://openalex.org/W7213229001
+  - researcher: A5006933139
+    title: Identifying Lithium Percolation Network Connectivity Induced by Fluorination in Mn-Based Disordered Rocksalt Cathodes
+    year: 2026
+    doi: 10.1021/acs.chemmater.6c00779
+    openalex: https://openalex.org/W7169777541
+  - researcher: A5006933139
+    title: Molecular affinity–driven SERS detection of natural dyes using metal coordination
+    year: 2026
+    doi: 10.1016/j.dyepig.2026.113786
+    openalex: https://openalex.org/W7153438672
+  - researcher: A5006933139
+    title: Moisture‐Tolerant, Lithiophilic Artificial Solid Electrolyte Interphase Enables Ambient‐Processable Lithium Metal Anodes
+    year: 2025
+    doi: 10.1002/aenm.202505981
+    openalex: https://openalex.org/W4416732768
+  - researcher: A5006933139
+    title: Unraveling Two Distinct Spectral Features in the SERS Spectrum of Dopamine
+    year: 2025
+    doi: 10.1021/acs.jpcc.5c04222
+    openalex: https://openalex.org/W4414172682
+  - researcher: A5006933139
+    title: One-Step Synthesis of Roughened Ag Nanoshells with Internal Standards for Label-Free SERS Detection of Environmental Contaminants
+    year: 2025
+    doi: 10.1021/acsanm.5c02071
+    openalex: https://openalex.org/W4412391183
+  - researcher: A5006933139
+    title: Conformational Equilibrium of Cysteamine on Silver Metal Surface Studied by Surface‐Enhanced Raman Scattering
+    year: 2025
+    doi: 10.1002/jrs.6843
+    openalex: https://openalex.org/W4410825190
+  - researcher: A5006933139
+    title: Synthesis of Porous Au-Shell-Coated Silica Nanoparticles (SiO 2 @Au@AuPS) under Mild Conditions for Photothermal Therapy and Chemotherapy of Cancer Cells
+    year: 2025
+    doi: 10.1021/acsanm.4c06900
+    openalex: https://openalex.org/W4406864986
+  - researcher: A5006933139
+    title: Optimized amounts of excess Li in cation-disordered rocksalt cathodes assisted by carbon nanotubes
+    year: 2025
+    doi: 10.1039/d5ta02962g
+    openalex: https://openalex.org/W4412637905
+  - researcher: A5006933139
+    title: Chiral-Induced Surface-Enhanced Raman Optical Activity on a Single-Particle Substrate
+    year: 2024
+    doi: 10.1021/acs.analchem.4c00772
+    openalex: https://openalex.org/W4399359636
+  - researcher: A5006933139
+    title: SERS detection of dopamine using metal-chelated Ag nanoshell
+    year: 2024
+    doi: 10.1039/d4ra00476k
+    openalex: https://openalex.org/W4396533500
+  - researcher: A5006933139
+    title: Mercury Ion-Responsive Coalescence of Silver Nanoparticles on a Silica Nanoparticle Core for Surface-Enhanced Raman Scattering Sensing
+    year: 2023
+    doi: 10.1021/acsanm.3c04843
+    openalex: https://openalex.org/W4389330136
+  - researcher: A5006933139
+    title: SERS detection of shikonin dye by metal-coordinated tethering on gold nanofilm
+    year: 2023
+    doi: 10.1016/j.dyepig.2023.111296
+    openalex: https://openalex.org/W4362640042
+  - researcher: A5006933139
+    title: Enhancement of the signal-to-noise ratio in fiber-optics based SERS detection by rough-cutting the end surface
+    year: 2023
+    doi: 10.1364/oe.485021
+    openalex: https://openalex.org/W4327983503
+  - researcher: A5006933139
+    title: In vivo surface-enhanced Raman scattering nanosensor for the real-time monitoring of multiple stress signalling molecules in plants
+    year: 2022
+    doi: 10.1038/s41565-022-01274-2
+    openalex: https://openalex.org/W4311675337
+  - researcher: A5006933139
+    title: The Suitability and Characteristics Analysis of Key Science Inquiry Activities in the 2015 National Science Curriculum in Korea
+    year: 2022
+    doi: 10.1163/23641177-bja10043
+    openalex: https://openalex.org/W4293062426
+  - researcher: A5006933139
+    title: Highly sensitive near-infrared SERS nanoprobes for in vivo imaging using gold-assembled silica nanoparticles with controllable nanogaps
+    year: 2022
+    doi: 10.1186/s12951-022-01327-7
+    openalex: https://openalex.org/W4221090520
+  - researcher: A5006933139
+    title: Iridium-cobalt mixed oxide electrode for efficient chlorine evolution in dilute chloride solutions
+    year: 2022
+    doi: 10.1016/j.jiec.2022.01.033
+    openalex: https://openalex.org/W4210464764
+  - researcher: A5006933139
+    title: Lateral Flow Immunoassay with Quantum-Dot-Embedded Silica Nanoparticles for Prostate-Specific Antigen Detection
+    year: 2021
+    doi: 10.3390/nano12010033
+    openalex: https://openalex.org/W4200624871
+  - researcher: A5006933139
+    title: Design and validation of fiber optic localized surface plasmon resonance sensor for thyroglobulin immunoassay with high sensitivity and rapid detection
+    year: 2021
+    doi: 10.1038/s41598-021-95375-y
+    openalex: https://openalex.org/W3192835091
+  - researcher: A5006933139
+    title: Silver-Assembled Silica Nanoparticles in Lateral Flow Immunoassay for Visual Inspection of Prostate-Specific Antigen
+    year: 2021
+    doi: 10.3390/s21124099
+    openalex: https://openalex.org/W3169279321
+  - researcher: A5006933139
+    title: Recent Advances in Surface-Enhanced Raman Scattering Magnetic Plasmonic Particles for Bioapplications
+    year: 2021
+    doi: 10.3390/nano11051215
+    openalex: https://openalex.org/W3159718682
+  - researcher: A5006933139
+    title: High-throughput multiplex analysis method based on Fluorescence–SERS quantum Dot-Embedded silver bumpy nanoprobes
+    year: 2021
+    doi: 10.1016/j.apsusc.2021.149787
+    openalex: https://openalex.org/W3153201833
+  - researcher: A5006933139
+    title: Au–Ag assembled on silica nanoprobes for visual semiquantitative detection of prostate-specific antigen
+    year: 2021
+    doi: 10.1186/s12951-021-00817-4
+    openalex: https://openalex.org/W3134422311
+  - researcher: A5006933139
+    title: Template-Assisted Plasmonic Nanogap Shells for Highly Enhanced Detection of Cancer Biomarkers
+    year: 2021
+    doi: 10.3390/ijms22041752
+    openalex: https://openalex.org/W3129100200
+  - researcher: A5006933139
+    title: Surface Modification of a Stable CdSeZnS/ZnS Alloy Quantum Dot for Immunoassay
+    year: 2020
+    doi: 10.1155/2020/4937049
+    openalex: https://openalex.org/W3093461832
+  - researcher: A5006933139
+    title: Enzyme-amplified SERS immunoassay with Ag-Au bimetallic SERS hot spots
+    year: 2020
+    doi: 10.1007/s12274-020-3014-3
+    openalex: https://openalex.org/W3086561286
+  - researcher: A5006933139
+    title: Comparison of measurement protocol for biosensors using fiber optic localized surface plasmon resonance sensor
+    year: 2020
+    doi: 10.1016/j.yofte.2020.102324
+    openalex: https://openalex.org/W3046902338
+  - researcher: A5006933139
+    title: Sensitive detection of virus with broad dynamic range based on highly bright quantum dot-embedded nanoprobe and magnetic beads
+    year: 2020
+    doi: 10.1016/j.jiec.2020.07.030
+    openalex: https://openalex.org/W3046180121
+  - researcher: A5006933139
+    title: The Effect of Modeling Activities Using Smart Device in the Class of Middle School on the Molecular Movement and Phase Change
+    year: 2020
+    doi: 10.22251/jlcci.2020.20.3.21
+    openalex: https://openalex.org/W3006887070
+  - researcher: A5006933139
+    title: Development of Data-Driven Science Inquiry Model and Strategy for Cultivating Knowledge-Information-Processing Competency
+    year: 2020
+    doi: 10.14697/jkase.2020.40.6.657
+    openalex: https://openalex.org/W3154496445
+  - researcher: A5006933139
+    title: Graphical and SERS dual-modal identifier for encoding OBOC library
+    year: 2019
+    doi: 10.1016/j.snb.2019.127211
+    openalex: https://openalex.org/W2979207588
+  - researcher: A5006933139
+    title: Characterization and validation of multimodal annihilation-gamma/near-infrared/visible laparoscopic system
+    year: 2019
+    doi: 10.1117/1.jbo.24.9.096008
+    openalex: https://openalex.org/W2975138558
+  - researcher: A5006933139
+    title: A study on the Direction of Integrated Education through Integrated Case Analysis
+    year: 2019
+    doi: 10.22251/jlcci.2019.19.11.889
+    openalex: https://openalex.org/W2950932341
+  - researcher: A5006933139
+    title: 'Construction of Learning Progression for the Modeling Activities in Science Education: Focused on the Molecular Movement and Phase Change'
+    year: 2019
+    doi: 10.22251/jlcci.2019.19.10.21
+    openalex: https://openalex.org/W2950030144
+  - researcher: A5006933139
+    title: Size-controllable and uniform gold bumpy nanocubes for single-particle-level surface-enhanced Raman scattering sensitivity
+    year: 2019
+    doi: 10.1039/c9cp00138g
+    openalex: https://openalex.org/W2922023016
+  - researcher: A5006933139
+    title: Reaction Kinetics‐Mediated Control over Silver Nanogap Shells as Surface‐Enhanced Raman Scattering Nanoprobes for Detection of Alzheimer's Disease Biomarkers
+    year: 2019
+    doi: 10.1002/smll.201900613
+    openalex: https://openalex.org/W2937601339
+  - researcher: A5006933139
+    title: Two-dimensional SERS encoding method for on-bead peptide sequencing in high-throughput bioanalysis
+    year: 2019
+    doi: 10.1039/c8cc10224d
+    openalex: https://openalex.org/W2913604082
+  - researcher: A5006933139
+    title: Improved stability of gold nanoparticles on the optical fiber and their application to refractive index sensor based on localized surface plasmon resonance
+    year: 2019
+    doi: 10.1016/j.optlastec.2019.02.002
+    openalex: https://openalex.org/W2911894106
+  - researcher: A5006933139
+    title: Effect of Alkylamines on Morphology Control of Silver Nanoshells for Highly Enhanced Raman Scattering
+    year: 2019
+    doi: 10.1021/acsami.8b15674
+    openalex: https://openalex.org/W2912667040
+  - researcher: A5006933139
+    title: Fabrication of Remarkably Bright QD Densely‐Embedded Silica Nanoparticle
+    year: 2019
+    doi: 10.1002/bkcs.11629
+    openalex: https://openalex.org/W2911042374
+  - researcher: A5006933139
+    title: Development Worksheet and Rubric for System Thinking Assesment -Focused on the Earth System Unit in ‘Integrated Science’
+    year: 2019
+    doi: 10.15737/ssj.13.1.201902.78
+    openalex: https://openalex.org/W2967174137
+  - researcher: A5006933139
+    title: Trends of Core Competence-related Research on Science Education in Korea
+    year: 2019
+    doi: 10.15737/ssj.13.4.201911.359
+    openalex: https://openalex.org/W2996161792
+  - researcher: A5006933139
+    title: 'Limits of STEAM Education and its Improvement Alternative : Based on the Viewpoints of STEAM Expert Teachers'
+    year: 2019
+    doi: 10.14697/jkase.2019.39.5.573
+    openalex: https://openalex.org/W2998009321
+  - researcher: A5006933139
+    title: Gold-silver bimetallic nanoparticles with a Raman labeling chemical assembled on silica nanoparticles as an internal-standard-containing nanoprobe
+    year: 2018
+    doi: 10.1016/j.jallcom.2018.11.270
+    openalex: https://openalex.org/W2901094728
+  - researcher: A5006933139
+    title: Multilayer Ag-Embedded Silica Nanostructure as a Surface-Enhanced Raman Scattering-Based Chemical Sensor with Dual-Function Internal Standards
+    year: 2018
+    doi: 10.1021/acsami.8b12640
+    openalex: https://openalex.org/W2899470780
+  - researcher: A5006933139
+    title: Localized surface plasmon resonance biosensor using nanopatterned gold particles on the surface of an optical fiber
+    year: 2018
+    doi: 10.1016/j.snb.2018.10.059
+    openalex: https://openalex.org/W2897458263
+  - researcher: A5006933139
+    title: 중학교 교과서에 도입된 용해도 측정 실험의 한계점 분석 및 대체 실험 제안
+    year: 2018
+    doi: ''
+    openalex: https://openalex.org/W3182747730
+  - researcher: A5006933139
+    title: Assembly of Plasmonic and Magnetic Nanoparticles with Fluorescent Silica Shell Layer for Tri-functional SERS-Magnetic-Fluorescence Probes and Its Bioapplications
+    year: 2018
+    doi: 10.1038/s41598-018-32044-7
+    openalex: https://openalex.org/W2889653641
+  - researcher: A5006933139
+    title: Real-time detection of prostate-specific antigens using a highly reliable fiber-optic localized surface plasmon resonance sensor combined with micro fluidic channel
+    year: 2018
+    doi: 10.1016/j.snb.2018.07.007
+    openalex: https://openalex.org/W2811491635
+  - researcher: A5006933139
+    title: Enzyme-catalyzed Ag Growth on Au Nanoparticle-assembled Structure for Highly Sensitive Colorimetric Immunoassay
+    year: 2018
+    doi: 10.1038/s41598-018-24664-w
+    openalex: https://openalex.org/W2807067628
+  - researcher: A5006933139
+    title: Au ion-mediated self-assembled tyrosine-rich peptide nanostructure embedded with gold nanoparticle satellites
+    year: 2018
+    doi: 10.1016/j.jiec.2018.04.007
+    openalex: https://openalex.org/W2797230003
+  - researcher: A5006933139
+    title: Subnanomolar Sensitivity of Filter Paper-Based SERS Sensor for Pesticide Detection by Hydrophobicity Change of Paper Surface
+    year: 2018
+    doi: 10.1021/acssensors.7b00782
+    openalex: https://openalex.org/W2777410013
+  - researcher: A5006933139
+    title: A Study of Science Teachers’ Perception on Knowledge Information Processing Competency
+    year: 2018
+    doi: 10.14697/jkase.2018.38.5.693
+    openalex: https://openalex.org/W2903930499
+  - researcher: A5006933139
+    title: Limit Analysis of Solubility Measurement in Middle School Textbooks and Proposal of Alternate Method
+    year: 2018
+    doi: 10.15737/ssj.12.3.201810.367
+    openalex: https://openalex.org/W2912184862
+  - researcher: A5006933139
+    title: Role and Characteristics of Digital Inquiry Instruments in Respect of Affordance :Focused on Science Inquiry Activity
+    year: 2018
+    doi: 10.15737/ssj.12.2.201806.274
+    openalex: https://openalex.org/W2950482468
+  - researcher: A5006933139
+    title: Development of Experiment Materials for Superhydrophobic Effect of Lotus Leaf Structure
+    year: 2018
+    doi: 10.15737/ssj.12.3.201810.291
+    openalex: https://openalex.org/W2952912640
+  - researcher: A5006933139
+    title: Review of Recent Studies on Chemical Experiments and Suggestions for their Implementation in School Education
+    year: 2018
+    doi: 10.15737/ssj.12.4.201812.399
+    openalex: https://openalex.org/W2966775676
+  - researcher: A5006933139
+    title: Observation on Nonideality of Boiling Point Elevation and Microscopic Model
+    year: 2018
+    doi: 10.15737/ssj.12.2.201806.226
+    openalex: https://openalex.org/W2968887452
+  - researcher: A5006933139
+    title: Analysis of Middle School Students’ Difficulties in Science Inquiry Activity in View of Knowledge and Information Processing Competence
+    year: 2018
+    doi: 10.14697/jkase.2018.38.3.441
+    openalex: https://openalex.org/W2990293700
+  - researcher: A5006933139
+    title: 'The Difference of Gestures between Scientists and Middle School Students in Scientific Discourse: Focus on Molecular Movement and the Change in State of Material'
+    year: 2018
+    doi: 10.14697/jkase.2018.38.2.273
+    openalex: https://openalex.org/W3041576616
+  - researcher: A5006933139
+    title: Ultrasensitive NIR‐SERRS Probes with Multiplexed Ratiometric Quantification for In Vivo Antibody Leads Validation
+    year: 2017
+    doi: 10.1002/adhm.201700870
+    openalex: https://openalex.org/W2775654853
+  - researcher: A5006933139
+    title: Electrical and thermoelectric transport by variable range hopping in reduced graphene oxide
+    year: 2017
+    doi: 10.1063/1.4987021
+    openalex: https://openalex.org/W2766278400
+  - researcher: A5006933139
+    title: Endoscopic imaging using surface-enhanced Raman scattering
+    year: 2017
+    doi: 10.1515/ejnm-2017-0005
+    openalex: https://openalex.org/W2756436508
+  - researcher: A5006933139
+    title: A dual modal silver bumpy nanoprobe for photoacoustic imaging and SERS multiplexed identification of in vivo lymph nodes
+    year: 2017
+    doi: 10.1039/c7nr03742b
+    openalex: https://openalex.org/W2740450590
+  - researcher: A5006933139
+    title: Adenosine Triphosphate-Encapsulated Liposomes with Plasmonic Nanoparticles for Surface Enhanced Raman Scattering-Based Immunoassays
+    year: 2017
+    doi: 10.3390/s17071480
+    openalex: https://openalex.org/W2718581669
+  - researcher: A5006933139
+    title: Highly Sensitive Magnetic-SERS Dual-Function Silica Nanoprobes for Effective On-Site Organic Chemical Detection
+    year: 2017
+    doi: 10.3390/nano7060146
+    openalex: https://openalex.org/W2615544136
+  - researcher: A5006933139
+    title: Screening of Pro–Asp Sequences Exposed on Bacteriophage M13 as an Ideal Anchor for Gold Nanocubes
+    year: 2017
+    doi: 10.1021/acssynbio.7b00106
+    openalex: https://openalex.org/W2620439248
+  - researcher: A5006933139
+    title: Thin silica shell coated Ag assembled nanostructures for expanding generality of SERS analytes
+    year: 2017
+    doi: 10.1371/journal.pone.0178651
+    openalex: https://openalex.org/W2620893531
+  - researcher: A5006933139
+    title: Profile Analysis of Elementary School Students’ Smart Device Usage
+    year: 2017
+    doi: ''
+    openalex: https://openalex.org/W2626274275
+  - researcher: A5006933139
+    title: Simultaneous Detection of EGFR and VEGF in Colorectal Cancer using Fluorescence-Raman Endoscopy
+    year: 2017
+    doi: 10.1038/s41598-017-01020-y
+    openalex: https://openalex.org/W2606140368
+  - researcher: A5006933139
+    title: Gold Nanoparticle/Graphene Oxide Hybrid Sheets Attached on Mesenchymal Stem Cells for Effective Photothermal Cancer Therapy
+    year: 2017
+    doi: 10.1021/acs.chemmater.6b05164
+    openalex: https://openalex.org/W2601665849
+  - researcher: A5006933139
+    title: Fabrication of Localized Surface Plasmon Resonance Sensor Based on Optical Fiber and Micro Fluidic Channel
+    year: 2017
+    doi: 10.1166/jnn.2017.12771
+    openalex: https://openalex.org/W2621535489
+  - researcher: A5006933139
+    title: SERS-Based Flavonoid Detection Using Ethylenediamine-β-Cyclodextrin as a Capturing Ligand
+    year: 2017
+    doi: 10.3390/nano7010008
+    openalex: https://openalex.org/W2571070746
+  - researcher: A5006933139
+    title: Synthesis of optically tunable bumpy silver nanoshells by changing the silica core size and their SERS activities
+    year: 2017
+    doi: 10.1039/c7ra06170f
+    openalex: https://openalex.org/W2748796519
+  - researcher: A5006933139
+    title: Silver Nanoparticle-Embedded Thin Silica-Coated Graphene Oxide as an SERS Substrate
+    year: 2016
+    doi: 10.3390/nano6100176
+    openalex: https://openalex.org/W2521329509
+  - researcher: A5006933139
+    title: Glucose detection using 4-mercaptophenyl boronic acid-incorporated silver nanoparticles-embedded silica-coated graphene oxide as a SERS substrate
+    year: 2016
+    doi: 10.1007/s13206-016-1107-6
+    openalex: https://openalex.org/W2523265460
+  - researcher: A5006933139
+    title: Fabrication and independent control of patterned polymer gate for a few-layer WSe2 field-effect transistor
+    year: 2016
+    doi: 10.1063/1.4961990
+    openalex: https://openalex.org/W2511586275
+  - researcher: A5006933139
+    title: β-CD Dimer-immobilized Ag Assembly Embedded Silica Nanoparticles for Sensitive Detection of Polycyclic Aromatic Hydrocarbons
+    year: 2016
+    doi: 10.1038/srep26082
+    openalex: https://openalex.org/W2399547481
+  - researcher: A5006933139
+    title: PSA Detection with Femtomolar Sensitivity and a Broad Dynamic Range Using SERS Nanoprobes and an Area-Scanning Method
+    year: 2016
+    doi: 10.1021/acssensors.6b00053
+    openalex: https://openalex.org/W2347061285
+  - researcher: A5006933139
+    title: Multiplex Molecular Target Detection in a Colorectal Cancer Orthotopic Xenograft Model Utilizing Simultaneous Fluorescence-Raman Endoscopic System
+    year: 2016
+    doi: ''
+    openalex: https://openalex.org/W2544440438
+  - researcher: A5006933139
+    title: Magnetoresistance (MR) of twisted bilayer graphene on electron transparent substrate
+    year: 2016
+    doi: 10.1016/j.synthmet.2015.12.029
+    openalex: https://openalex.org/W2261801285
+  - researcher: A5006933139
+    title: Size effect of gold on Ag-coated Au nanoparticle-embedded silica nanospheres
+    year: 2016
+    doi: 10.1039/c6ra04296a
+    openalex: https://openalex.org/W2349074105
+  - researcher: A5006933139
+    title: 'Development of Convergence Education Program for Scientific Inquiry and Design: Buoyancy Principles and Swimsuit Design'
+    year: 2016
+    doi: 10.15737/ssj.10.2.201606.182
+    openalex: https://openalex.org/W2947232898
+  - researcher: A5006933139
+    title: Improvement of the Flame Reaction Experiment for Observation of Pure Element Flame Color - Considering the Solubility of Materials -
+    year: 2016
+    doi: 10.15737/ssj.10.3.201610.236
+    openalex: https://openalex.org/W2967747834
+  - researcher: A5006933139
+    title: Resolution Methods for Developer’s Difficulties Case Study in STEAM program developing Process based on Nano Science
+    year: 2016
+    doi: 10.15737/ssj.10.1.201602.103
+    openalex: https://openalex.org/W3082245805
+  - researcher: A5006933139
+    title: Litmus-type thermochromic and solvatochromic sensors prepared with α-synuclein amyloid fibrils and polydiacetylene
+    year: 2015
+    doi: 10.1016/j.snb.2015.12.060
+    openalex: https://openalex.org/W2219383744
+  - researcher: A5006933139
+    title: Analysis and reproduction of snail trails on silver grid lines in crystalline silicon photovoltaic modules
+    year: 2015
+    doi: 10.1016/j.solener.2015.11.040
+    openalex: https://openalex.org/W2209460386
+  - researcher: A5006933139
+    title: Large scale synthesis of surface-enhanced Raman scattering nanoprobes with high reproducibility and long-term stability
+    year: 2015
+    doi: 10.1016/j.jiec.2015.09.035
+    openalex: https://openalex.org/W2185946975
+  - researcher: A5006933139
+    title: An Investigation on Pre-service Chemistry Teachers’ Difficulties in Practice of Inquiry-based Experiment
+    year: 2015
+    doi: 10.5012/jkcs.2015.59.5.434
+    openalex: https://openalex.org/W2335893744
+  - researcher: A5006933139
+    title: Fabrication of Ag nanoaggregates/SiO2 yolk–shell nanoprobes for surface-enhanced Raman scattering
+    year: 2015
+    doi: 10.1016/j.jiec.2015.09.016
+    openalex: https://openalex.org/W2139069606
+  - researcher: A5006933139
+    title: Concave Rhombic Dodecahedral Au Nanocatalyst with Multiple High-Index Facets for CO 2 Reduction
+    year: 2015
+    doi: 10.1021/acsnano.5b03065
+    openalex: https://openalex.org/W2411411243
+  - researcher: A5006933139
+    title: 'Science Teachers'' Seminar between Korea and Timor-Leste: Volunteer Service, Conflict and Science Education'
+    year: 2015
+    doi: 10.14697/jkase.2015.35.3.0455
+    openalex: https://openalex.org/W2401466794
+  - researcher: A5006933139
+    title: Direct Identification of On-Bead Peptides Using Surface-Enhanced Raman Spectroscopic Barcoding System for High-Throughput Bioanalysis
+    year: 2015
+    doi: 10.1038/srep10144
+    openalex: https://openalex.org/W2271837165
+  - researcher: A5006933139
+    title: A carbon nanotube wall membrane for water treatment
+    year: 2015
+    doi: 10.1038/ncomms8109
+    openalex: https://openalex.org/W290599317
+  - researcher: A5006933139
+    title: A fast and reliable readout method for quantitative analysis of surface-enhanced Raman scattering nanoprobes on chip surface
+    year: 2015
+    doi: 10.1063/1.4921100
+    openalex: https://openalex.org/W621922383
+  - researcher: A5006933139
+    title: Carbon nanotube-bonded graphene hybrid aerogels and their application to water purification
+    year: 2015
+    doi: 10.1039/c5nr01018g
+    openalex: https://openalex.org/W1972910198
+  - researcher: A5006933139
+    title: Verification of electron doping in single-layer graphene due to H2 exposure with thermoelectric power
+    year: 2015
+    doi: 10.1063/1.4917470
+    openalex: https://openalex.org/W1974142977
+  - researcher: A5006933139
+    title: Fluorescence-Raman Dual Modal Endoscopic System for Multiplexed Molecular Diagnostics
+    year: 2015
+    doi: 10.1038/srep09455
+    openalex: https://openalex.org/W2032209127
+  - researcher: A5006933139
+    title: 'Silica Core‐based Surface‐enhanced Raman Scattering ( SERS ) Tag: Advances in Multifunctional SERS Nanoprobes for Bioimaging and Targeting of Biomarkers#'
+    year: 2015
+    doi: 10.1002/bkcs.10179
+    openalex: https://openalex.org/W2105425646
+  - researcher: A5006933139
+    title: Free‐Standing Gold‐Nanoparticle Monolayer Film Fabricated by Protein Self‐Assembly of α‐Synuclein
+    year: 2015
+    doi: 10.1002/anie.201412461
+    openalex: https://openalex.org/W1995957167
+  - researcher: A5006933139
+    title: Free‐Standing Gold‐Nanoparticle Monolayer Film Fabricated by Protein Self‐Assembly of α‐Synuclein
+    year: 2015
+    doi: 10.1002/ange.201412461
+    openalex: https://openalex.org/W4235713067
+  - researcher: A5006933139
+    title: Target-specific near-IR induced drug release and photothermal therapy with accumulated Au/Ag hollow nanoshells on pulmonary cancer cell membranes
+    year: 2015
+    doi: 10.1016/j.biomaterials.2014.12.036
+    openalex: https://openalex.org/W2079984987
+  - researcher: A5006933139
+    title: Local doping of graphene devices by selective hydrogen adsorption
+    year: 2015
+    doi: 10.1063/1.4906254
+    openalex: https://openalex.org/W2015230130
+  - researcher: A5006933139
+    title: Preparation of plasmonic magnetic nanoparticles and their light scattering properties
+    year: 2015
+    doi: 10.1039/c5ra00513b
+    openalex: https://openalex.org/W2020457410
+  - researcher: A5006933139
+    title: Competition between electron doping and short-range scattering in hydrogenated bilayer graphene on hexagonal boron nitride
+    year: 2015
+    doi: 10.1039/c5ra18945d
+    openalex: https://openalex.org/W2278437640
+  - researcher: A5006933139
+    title: Binder-free, high-performance carbon nanotube line emitters fabricated using mechanical clamping process
+    year: 2014
+    doi: 10.1016/j.jallcom.2014.12.005
+    openalex: https://openalex.org/W1998618152
+  - researcher: A5006933139
+    title: High performance CNT point emitter with graphene interfacial layer
+    year: 2014
+    doi: 10.1088/0957-4484/25/45/455601
+    openalex: https://openalex.org/W2168687056
+  - researcher: A5006933139
+    title: Using a Learning Progression to Characterize Korean Secondary Students' Knowledge and Submicroscopic Representations of the Particle Nature of Matter
+    year: 2014
+    doi: 10.14697/jkase.2014.34.5.0437
+    openalex: https://openalex.org/W2153549576
+  - researcher: A5006933139
+    title: Ag Shell–Au Satellite Hetero-Nanostructure for Ultra-Sensitive, Reproducible, and Homogeneous NIR SERS Activity
+    year: 2014
+    doi: 10.1021/am503675x
+    openalex: https://openalex.org/W2327499024
+  - researcher: A5006933139
+    title: One-step synthesis of silver nanoshells with bumps for highly sensitive near-IR SERS nanoprobes
+    year: 2014
+    doi: 10.1039/c4tb00442f
+    openalex: https://openalex.org/W2150054218
+  - researcher: A5006933139
+    title: Single-Step and Rapid Growth of Silver Nanoshells as SERS-Active Nanostructures for Label-Free Detection of Pesticides
+    year: 2014
+    doi: 10.1021/am502435x
+    openalex: https://openalex.org/W2322712435
+  - researcher: A5006933139
+    title: Ligand immobilization on polydiacetylene-coated and surface-enhanced Raman scattering-encoded beads for label-free detection
+    year: 2014
+    doi: 10.1016/j.jiec.2014.06.010
+    openalex: https://openalex.org/W2055205450
+  - researcher: A5006933139
+    title: The Study for the Bubble Gas Produced by Mixing Water and Ethanol in the View of School Science
+    year: 2014
+    doi: 10.15737/ssj.8.2.201406.155
+    openalex: https://openalex.org/W2334929581
+  - researcher: A5006933139
+    title: 'Issues and Effects in Developing Inquiry-Based Argumentation Task for Science Teachers: A Case of Charles'' Law Experiment'
+    year: 2014
+    doi: 10.14697/jkase.2014.34.2.0079
+    openalex: https://openalex.org/W2026345851
+  - researcher: A5006933139
+    title: Virus Templated Gold Nanocube Chain for SERS Nanoprobe
+    year: 2014
+    doi: 10.1002/smll.201400527
+    openalex: https://openalex.org/W2113075847
+  - researcher: A5006933139
+    title: Controlled Clustering of Gold Nanoparticles using Solid-support for Surface-enhanced Raman Spectroscopic Probes
+    year: 2014
+    doi: 10.5012/bkcs.2014.35.3.941
+    openalex: https://openalex.org/W1994913514
+  - researcher: A5006933139
+    title: Identification of Metalloporphyrins with High Sensitivity Using Graphene-Enhanced Resonance Raman Scattering
+    year: 2014
+    doi: 10.1021/la500389p
+    openalex: https://openalex.org/W2331366274
+  - researcher: A5006933139
+    title: 'Physicochemical Determinants of Multiwalled Carbon Nanotubes on Cellular Toxicity: Influence of a Synthetic Method and Post-treatment'
+    year: 2014
+    doi: 10.1021/tx400397g
+    openalex: https://openalex.org/W2322331876
+  - researcher: A5006933139
+    title: Plasmon-enhanced dye-sensitized solar cells using SiO2 spheres decorated with tightly assembled silver nanoparticles
+    year: 2014
+    doi: 10.1039/c4ra00596a
+    openalex: https://openalex.org/W2138376144
+  - researcher: A5006933139
+    title: Polymer-Mediated Formation and Assembly of Silver Nanoparticles on Silica Nanospheres for Sensitive Surface-Enhanced Raman Scattering Detection
+    year: 2013
+    doi: 10.1021/am404435d
+    openalex: https://openalex.org/W2334993497
+  - researcher: A5006933139
+    title: Spatial deformation of nanocellulose hydrogel enhances SERS
+    year: 2013
+    doi: 10.1007/s13206-013-7306-5
+    openalex: https://openalex.org/W2003834308
+  - researcher: A5006933139
+    title: Fiber-Optic Sensor Simultaneously Detecting Localized Surface Plasmon Resonance and Surface-Enhanced Raman Scattering
+    year: 2013
+    doi: 10.5857/rcp.2013.2.2.46
+    openalex: https://openalex.org/W2053505475
+  - researcher: A5006933139
+    title: Strong optical coupling between mutually orthogonal plasmon oscillations in a silver nanosphere–nanowire joined system
+    year: 2013
+    doi: 10.1039/c2cp43252h
+    openalex: https://openalex.org/W2013406416
+  - researcher: A5006933139
+    title: Near‐Infrared SERS Nanoprobes with Plasmonic Au/Ag Hollow‐Shell Assemblies for In Vivo Multiplex Detection
+    year: 2013
+    doi: 10.1002/adfm.201203726
+    openalex: https://openalex.org/W2005434755
+  - researcher: A5006933139
+    title: Fine size-regulation of nanocrystalline anatase-TiO2via sol–gel synthesis and subsequent phase transformation by calcination
+    year: 2013
+    doi: 10.1039/c3nj41170b
+    openalex: https://openalex.org/W2076119092
+  - researcher: A5006933139
+    title: Silver nanoparticles preferentially reduced on PEG-grafted glass surfaces for SERS applications
+    year: 2012
+    doi: 10.1016/j.materresbull.2012.12.055
+    openalex: https://openalex.org/W2073884274
+  - researcher: A5006933139
+    title: Analysis of Fiber-Optic Localized Surface Plasmon Resonance Sensor by Controlling Formation of Gold Nanoparticles and its Bio-Application
+    year: 2012
+    doi: 10.1166/jnn.2012.6218
+    openalex: https://openalex.org/W2332023081
+  - researcher: A5006933139
+    title: Fiber-Optic Refractive Index Sensor Based on the Cone-Based Round Structure
+    year: 2012
+    doi: 10.1109/jsen.2012.2216520
+    openalex: https://openalex.org/W1977932551
+  - researcher: A5006933139
+    title: Real-time label-free immunoassay of interferon-gamma and prostate-specific antigen using a Fiber-Optic Localized Surface Plasmon Resonance sensor
+    year: 2012
+    doi: 10.1016/j.bios.2012.08.013
+    openalex: https://openalex.org/W2012751087
+  - researcher: A5006933139
+    title: In situ fabrication of freestanding single‐walled carbon nanotube rope interconnection
+    year: 2012
+    doi: 10.1002/pssa.201228103
+    openalex: https://openalex.org/W1967020416
+  - researcher: A5006933139
+    title: Near-Infrared SERS Nanoprobes with Plasmonic Au/Ag Hollow-Shell Assemblies for In Vivo Multiplex Detection
+    year: 2012
+    doi: 10.5857/rcp.2012.1.2.053
+    openalex: https://openalex.org/W2176499239
+  - researcher: A5006933139
+    title: Fluorescence-Based Multiplex Protein Detection Using Optically Encoded Microbeads
+    year: 2012
+    doi: 10.3390/molecules17032474
+    openalex: https://openalex.org/W2113641187
+  - researcher: A5006933139
+    title: Ultrasensitive, Biocompatible, Quantum‐Dot‐Embedded Silica Nanoparticles for Bioimaging
+    year: 2012
+    doi: 10.1002/adfm.201102930
+    openalex: https://openalex.org/W2038511802
+  - researcher: A5006933139
+    title: Fabrication of fiber-optic localized surface plasmon resonance sensor and its application to detect antibody-antigen reaction of interferon-gamma
+    year: 2011
+    doi: 10.1117/1.3662418
+    openalex: https://openalex.org/W2004606603
+  - researcher: A5006933139
+    title: Surface-Enhanced Raman Scattering-Active Nanostructures and Strategies for Bioassays
+    year: 2011
+    doi: 10.2217/nnm.11.123
+    openalex: https://openalex.org/W2030156830
+  - researcher: A5006933139
+    title: Protein-Based SERS Technology Monitoring the Chemical Reactivity on an α-Synuclein-Mediated Two-Dimensional Array of Gold Nanoparticles
+    year: 2011
+    doi: 10.1021/la203124e
+    openalex: https://openalex.org/W2334882184
+  - researcher: A5006933139
+    title: Magnetic field induced aggregation of nanoparticles for sensitive molecular detection
+    year: 2011
+    doi: 10.1039/c0cp02055a
+    openalex: https://openalex.org/W2070144204
+  - researcher: A5006933139
+    title: Encoding peptide sequences with surface-enhanced Raman spectroscopic nanoparticles
+    year: 2011
+    doi: 10.1039/c0cc04415f
+    openalex: https://openalex.org/W2069606780
+  - researcher: A5006933139
+    title: Analysis and Improvement of an Experiment on Diffusion Rate of Gases Introduced in High School Chemistry Textbooks
+    year: 2011
+    doi: 10.15737/ssj.5.1.201102.27
+    openalex: https://openalex.org/W2042171812
+  - researcher: A5006933139
+    title: Base Effects on Fabrication of Silver Nanoparticles Embedded Silica Nanocomposite for Surface-Enhanced Raman Scattering (SERS)
+    year: 2011
+    doi: 10.1166/jnn.2011.3198
+    openalex: https://openalex.org/W2329418814
+  - researcher: A5006933139
+    title: Science Teachers' Perceptions of Science Practices
+    year: 2011
+    doi: 10.14697/jkase.2011.31.1.061
+    openalex: https://openalex.org/W2403018202
+  - researcher: A5006933139
+    title: The Effect of Mentoring on Beginning Chemistry Teacher's Teaching Practice
+    year: 2011
+    doi: 10.14697/jkase.2011.31.8.1055
+    openalex: https://openalex.org/W3150087721
+  - researcher: A5006933139
+    title: Preparation of polydiacetylene immobilized optically encoded beads
+    year: 2010
+    doi: 10.1016/j.jcis.2010.12.018
+    openalex: https://openalex.org/W2056784173
+  - researcher: A5006933139
+    title: Electromechanical properties of CNT-coated cotton yarn for electronic textile applications
+    year: 2010
+    doi: 10.1088/0964-1726/20/1/015004
+    openalex: https://openalex.org/W2082828406
+  - researcher: A5006933139
+    title: Toxicity and Clearance of Intratracheally Administered Multiwalled Carbon Nanotubes from Murine Lung
+    year: 2010
+    doi: 10.1080/15287394.2010.511578
+    openalex: https://openalex.org/W2000248842
+  - researcher: A5006933139
+    title: Crystal-like Growth of a Metal Oxide/CNT Composite Fiber with Electroplated “Seed” from a CNT-Dispersed Nonaqueous Electrolyte
+    year: 2010
+    doi: 10.1021/la101358q
+    openalex: https://openalex.org/W2324784023
+  - researcher: A5006933139
+    title: Improvement of Quantitative Detection Method of Reaction Rate Between HCl(aq) and Mg(s) - for Simplicity of Manipulation and Reproducibility -
+    year: 2010
+    doi: 10.15737/ssj.4.2.201008.74
+    openalex: https://openalex.org/W2318836116
+  - researcher: A5006933139
+    title: Effects of surface density and size of gold nanoparticles in a fiber-optic localized surface plasmon resonance sensor and its application to peptide detection
+    year: 2010
+    doi: 10.1088/0957-0233/21/8/085805
+    openalex: https://openalex.org/W1992431000
+  - researcher: A5006933139
+    title: Crystal-like growth of metal oxide/CNT composite with electroplated “seed”
+    year: 2010
+    doi: ''
+    openalex: https://openalex.org/W3196676357
+  - researcher: A5006933139
+    title: Multifunctional Silver‐Embedded Magnetic Nanoparticles as SERS Nanoprobes and Their Applications
+    year: 2009
+    doi: 10.1002/smll.200901459
+    openalex: https://openalex.org/W2013850442
+  - researcher: A5006933139
+    title: Identification of Secondary Chemistry Teachers' Ability to Carry-out Experimentation
+    year: 2009
+    doi: 10.5012/jkcs.2009.53.6.765
+    openalex: https://openalex.org/W2142589285
+  - researcher: A5006933139
+    title: Macroscopic Single‐Walled‐Carbon‐Nanotube Fiber Self‐Assembled by Dip‐Coating Method
+    year: 2009
+    doi: 10.1002/adma.200900480
+    openalex: https://openalex.org/W2155231028
+  - researcher: A5006933139
+    title: Two-photon imaging of localized optical fields in the vicinity of silver nanowires using a scanning near-field optical microscope
+    year: 2009
+    doi: 10.1039/b904013g
+    openalex: https://openalex.org/W2040114217
+  - researcher: A5006933139
+    title: Problem Analysis and Improvement of an Experiment on Reactivityof Metals in ChemistryⅠ
+    year: 2009
+    doi: 10.5012/jkcs.2009.53.3.368
+    openalex: https://openalex.org/W817760798
+  - researcher: A5006933139
+    title: Protein separation and identification using magnetic beads encoded with surface-enhanced Raman spectroscopy
+    year: 2009
+    doi: 10.1016/j.ab.2009.05.005
+    openalex: https://openalex.org/W2090175791
+  - researcher: A5006933139
+    title: Magnetic surface-enhanced Raman spectroscopic (M-SERS) dots for the identification of bronchioalveolar stem cells in normal and lung cancer mice
+    year: 2009
+    doi: 10.1016/j.biomaterials.2009.03.059
+    openalex: https://openalex.org/W2051819521
+  - researcher: A5006933139
+    title: Analysis and Development of Experimental Method of Charle's Law Applicable to School
+    year: 2009
+    doi: 10.5012/jkcs.2009.53.2.175
+    openalex: https://openalex.org/W297955697
+  - researcher: A5006933139
+    title: Multiplex Immunoassay Using Fluorescent-Surface Enhanced Raman Spectroscopic Dots for the Detection of Bronchioalveolar Stem Cells in Murine Lung
+    year: 2008
+    doi: 10.1021/ac802037x
+    openalex: https://openalex.org/W2027918727
+  - researcher: A5006933139
+    title: Electrochemical behaviour of Heusler alloy Co2MnSi for secondary lithium batteries
+    year: 2008
+    doi: 10.1016/j.jpowsour.2008.11.094
+    openalex: https://openalex.org/W2058690826
+  - researcher: A5006933139
+    title: Analysis of Selection Items Test for Selecting Scientifically Gifted Students in Chemistry Class
+    year: 2008
+    doi: 10.5012/jkcs.2008.52.3.295
+    openalex: https://openalex.org/W1766772072
+  - researcher: A5006933139
+    title: Relation Analysis between Color and Wavelength Observed in Na Flame Reaction
+    year: 2008
+    doi: 10.15737/ssj.2.1.200802.52
+    openalex: https://openalex.org/W2329029285
+  - researcher: A5006933139
+    title: Laboratory Abilities to Carry-out Experimentations of Matter in the Middle School Science Texts
+    year: 2008
+    doi: ''
+    openalex: https://openalex.org/W2394628467
+  - researcher: A5006933139
+    title: Environmental levels of ultraviolet light potentiate the toxicity of sulfonamide antibiotics in Daphnia magna
+    year: 2007
+    doi: 10.1007/s10646-007-0174-9
+    openalex: https://openalex.org/W2058783561
+  - researcher: A5006933139
+    title: Multiplex Targeting, Tracking, and Imaging of Apoptosis by Fluorescent Surface Enhanced Raman Spectroscopic Dots
+    year: 2007
+    doi: 10.1021/bc070011i
+    openalex: https://openalex.org/W2054005348
+  - researcher: A5006933139
+    title: Antimicrobial effects of silver nanoparticles
+    year: 2007
+    doi: 10.1016/j.nano.2006.12.001
+    openalex: https://openalex.org/W2146482929
+  - researcher: A5006933139
+    title: Surface-Enhanced Raman Spectroscopic-Encoded Beads for Multiplex Immunoassay
+    year: 2007
+    doi: 10.1021/cc0600831
+    openalex: https://openalex.org/W2023829746
+  - researcher: A5006933139
+    title: 끓는점 오름 현상에 대한 학생, 예비교사, 화학교사의 개념 분석
+    year: 2006
+    doi: ''
+    openalex: https://openalex.org/W2519968032
+  - researcher: A5006933139
+    title: Understanding and Improvement of an Experiment Measuring Chemical Reaction Rates by Monitoring Volume Change of a Gas:On the Reaction between HCl(aq) and Mg(s)
+    year: 2006
+    doi: 10.5012/jkcs.2006.50.5.404
+    openalex: https://openalex.org/W1736469774
+  - researcher: A5006933139
+    title: 'The Effects of Science Inquiry Learning Applying Open- Ended Hypothesis-Testing Learning Model: On the ‘Metals and Their Applications’ Unit in Chemistry'
+    year: 2006
+    doi: 10.5012/jkcs.2006.50.5.385
+    openalex: https://openalex.org/W815713530
+  - researcher: A5006933139
+    title: Nanoparticle Probes with Surface Enhanced Raman Spectroscopic Tags for Cellular Cancer Targeting
+    year: 2006
+    doi: 10.1021/ac0607663
+    openalex: https://openalex.org/W2024832835
+  - researcher: A5006933139
+    title: Engineering Nanostructures for Single-Molecule Surface-Enhanced Raman Spectroscopy
+    year: 2006
+    doi: 10.1560/ijc_46_3_283
+    openalex: https://openalex.org/W1973766013
+  - researcher: A5006933139
+    title: 'Comparative Photophysics of [26]- and [28]Hexaphyrins(1.1.1.1.1.1): Large Two-Photon Absorption Cross Section of Aromatic [26]Hexaphyrins(1.1.1.1.1.1)'
+    year: 2005
+    doi: 10.1021/ja050895l
+    openalex: https://openalex.org/W2066837433
+  - researcher: A5006933139
+    title: Raman spectroscopic studies on interactions of water soluble cationic oxovanadyl (IV) meso-tetrakis(1-methylpyridium-4-yl) porphyrin with nucleic acids
+    year: 2005
+    doi: 10.1016/j.jphotochem.2005.02.011
+    openalex: https://openalex.org/W2067677480
+  - researcher: A5006933139
+    title: Engineering nanostructures for giant optical fields
+    year: 2004
+    doi: 10.1016/j.cplett.2004.07.112
+    openalex: https://openalex.org/W2068225611
+  - researcher: A5006933139
+    title: Polarized Surface Enhanced Raman Scattering from Aligned Silver Nanowire Rafts
+    year: 2004
+    doi: 10.1021/jp037973g
+    openalex: https://openalex.org/W2058187480
+  - researcher: A5006933139
+    title: Parallel synthesis and characterization of photoelectrochemically and electrochromically active tungsten–molybdenum oxides
+    year: 2004
+    doi: 10.1039/b313924g
+    openalex: https://openalex.org/W2155333928
+  - researcher: A5006933139
+    title: Resonance Raman spectroscopic study of fused multiporphyrin linear arrays
+    year: 2003
+    doi: 10.1063/1.1596854
+    openalex: https://openalex.org/W2044171730
+  - researcher: A5006933139
+    title: Photophysical Properties of a Three-Dimensional Zinc(II) Porphyrin Box
+    year: 2003
+    doi: 10.1021/jp022625k
+    openalex: https://openalex.org/W2070476712
+  - researcher: A5006933139
+    title: 'Ultrafast transient dynamics of Zn(II) porphyrins: Observation of vibrational coherence by controlling chirp of femtosecond pulses'
+    year: 2002
+    doi: 10.1063/1.1524175
+    openalex: https://openalex.org/W2015102774
+  - researcher: A5006933139
+    title: Fine Tuning of Photophysical Properties of meso–meso ‐Linked Zn II –Diporphyrins by Dihedral Angle Control
+    year: 2002
+    doi: 10.1002/chem.200390004
+    openalex: https://openalex.org/W2071175344
+  - researcher: A5006933139
+    title: Photophysical Properties of Porphyrin Tapes
+    year: 2002
+    doi: 10.1021/ja020826w
+    openalex: https://openalex.org/W2009781414
+  - researcher: A5006933139
+    title: Investigation of Interporphyrin Charge Resonance of Dihedral Angle Controlled Porphyrin Dimers by Resonance Raman Spectroscopy and MO Approaches
+    year: 2002
+    doi: 10.1021/jp021439b
+    openalex: https://openalex.org/W2022471488
+  - researcher: A5006933139
+    title: 'Direct Probe of Spectrally Narrowed Emission from π-Conjugated Polymers: The Elucidation of Mechanism for Spectral Line Narrowing'
+    year: 2002
+    doi: 10.1021/jp013755g
+    openalex: https://openalex.org/W2020615832
+  - researcher: A5006933139
+    title: Femtosecond Emission Studies on Gold Nanoparticles
+    year: 2002
+    doi: 10.1021/jp020656+
+    openalex: https://openalex.org/W2061098037
+  - researcher: A5006933139
+    title: Resonance Raman Spectroscopic Investigation of Directly Linked Zinc(II) Porphyrin Linear Arrays
+    year: 2002
+    doi: 10.1021/jp0132331
+    openalex: https://openalex.org/W2018418243
+  - researcher: A5006933139
+    title: Enhanced photochemistry of 2‐aminopyridine adsorbed on silver colloid surfaces
+    year: 2001
+    doi: 10.1002/jrs.793
+    openalex: https://openalex.org/W2016312003
+  - researcher: A5006933139
+    title: Picosecond transient resonance Raman study on the excited‐state conformational dynamics of a highly ruffled nickel porphyrin
+    year: 2001
+    doi: 10.1002/jrs.713
+    openalex: https://openalex.org/W2042999566
+  - researcher: A5006933139
+    title: Excited-State Energy Transfer Processes in Phenylene- and Biphenylene-Linked and Directly-Linked Zinc(II) and Free-Base Hybrid Diporphyrins
+    year: 2001
+    doi: 10.1021/jp010385n
+    openalex: https://openalex.org/W2052749937
+  - researcher: A5006933139
+    title: Photophysical Properties of Long Rodlike M eso − Meso -Linked Zinc(II) Porphyrins Investigated by Time-Resolved Laser Spectroscopic Methods
+    year: 2000
+    doi: 10.1021/ja0009976
+    openalex: https://openalex.org/W2026465919
+  - researcher: A5006933139
+    title: Photochemical Reactions of Phenazine and Acridine Adsorbed on Silver Colloid Surfaces
+    year: 2000
+    doi: 10.1021/jp001730w
+    openalex: https://openalex.org/W2082164538
+  - researcher: A5006933139
+    title: Extremely Long, Discrete meso – meso-Coupled Porphyrin Arrays
+    year: 2000
+    doi: 10.1002/(sici)1521-3773(20000417)39:8<1458::aid-anie1458>3.0.co;2-e
+    openalex: https://openalex.org/W1966287720
+  - researcher: A5006933139
+    title: Extrem lange, diskrete Ketten ausmeso-meso-verknüpften Porphyrinen
+    year: 2000
+    doi: 10.1002/(sici)1521-3757(20000417)112:8<1517::aid-ange1517>3.0.co;2-d
+    openalex: https://openalex.org/W1977169447
+  - researcher: A5006933139
+    title: Photodecomposition of Diazanaphthalenes Adsorbed on Silver Colloid Surfaces
+    year: 2000
+    doi: 10.1021/jp993814e
+    openalex: https://openalex.org/W2034601550
+  - researcher: A5006933139
+    title: Effect of inhomogeneous broadening on the surface photochemistry of phthalazine
+    year: 1999
+    doi: 10.1002/(sici)1097-4555(199907)30:7<595::aid-jrs425>3.0.co;2-7
+    openalex: https://openalex.org/W2091278688
+  - researcher: A5006933139
+    title: 'Adsorbate Photochemistry on a Colloid Surface: Phthalazine on Silver'
+    year: 1996
+    doi: 10.1021/jp952184n
+    openalex: https://openalex.org/W1980306452
+  - researcher: A5006933139
+    title: A Simple Flow Method to Study Photochemistry of Molecules Adsorbed on Ag Colloid Surface
+    year: 1994
+    doi: ''
+    openalex: https://openalex.org/W835098076
+  - researcher: A5014750400
+    title: Stepwise filtration enables MOF crystal-penetrated polymer membranes with exposed facets
+    year: 2026
+    doi: 10.1039/d6ta04651g
+    openalex: https://openalex.org/W7171715264
+  - researcher: A5014750400
+    title: Optimization of Combined Coagulation-flocculation and Fenton Oxidation Processes for the Treatment of Surfactant-processed Wastewater
+    year: 2025
+    doi: 10.26511/jkset.26.6.3
+    openalex: https://openalex.org/W7127965263
+  - researcher: A5014750400
+    title: Recent advances on MOF ‐based colorimetric sensors
+    year: 2025
+    doi: 10.1002/bkcs.70066
+    openalex: https://openalex.org/W4414253031
+  - researcher: A5014750400
+    title: Colorimetric identification of colorless acid vapors using a metal-organic framework-based sensor
+    year: 2025
+    doi: 10.1038/s41467-024-55774-x
+    openalex: https://openalex.org/W4406053336
+  - researcher: A5014750400
+    title: Ligand-responsive MOF-based colourimetric sensor for visual identification of colourless corrosive acid and base vapours
+    year: 2025
+    doi: 10.1039/d5ce00640f
+    openalex: https://openalex.org/W4412993101
+  - researcher: A5014750400
+    title: TEMPO-immobilized metal–organic frameworks for efficient oxidative coupling of 2-aminophenols and aldehydes to benzoxazoles
+    year: 2024
+    doi: 10.1039/d3ce01146a
+    openalex: https://openalex.org/W4389253034
+  - researcher: A5014750400
+    title: A Study on the Supply Chain Optimization Method using SNA-based product tracking manufacturing data - Focused on the Plating Surface Treatment in the Manufacturing Industry -
+    year: 2023
+    doi: 10.38115/asgba.2023.20.5.72
+    openalex: https://openalex.org/W4388247725
+  - researcher: A5014750400
+    title: Covalent connections between metal–organic frameworks and polymers including covalent organic frameworks
+    year: 2023
+    doi: 10.1039/d3cs00302g
+    openalex: https://openalex.org/W4386438860
+  - researcher: A5014750400
+    title: Synthesis of Triazole and Tetrazole-Functionalized Zr-Based Metal-Organic Frameworks Through Post-Synthetic Ligand Exchange
+    year: 2023
+    doi: 10.3791/65619
+    openalex: https://openalex.org/W4381734620
+  - researcher: A5014750400
+    title: Macroscopic alignment of metal–organic framework crystals in specific crystallographic orientations
+    year: 2023
+    doi: 10.1039/d3qm00678f
+    openalex: https://openalex.org/W4386059236
+  - researcher: A5014750400
+    title: 'A hydrogen-bonded organic framework of rigidly branched fluorophore: guest-adaptive cavity and phase-dependent light emission'
+    year: 2023
+    doi: 10.1039/d3tc01826a
+    openalex: https://openalex.org/W4386303979
+  - researcher: A5014750400
+    title: Post-synthetic ligand cyclization in metal–organic frameworks through functional group connection with regioisomerism
+    year: 2022
+    doi: 10.1039/d2cc01031c
+    openalex: https://openalex.org/W4223589730
+  - researcher: A5014750400
+    title: Strong, Ductile MOF–Poly(urethane urea) Composites
+    year: 2021
+    doi: 10.1021/acs.chemmater.0c04874
+    openalex: https://openalex.org/W3155397444
+  - researcher: A5014750400
+    title: Elucidation of Diffusivity of Hydrogen Isotopes in Flexible MOFs by Quasi‐Elastic Neutron Scattering
+    year: 2021
+    doi: 10.1002/adma.202007412
+    openalex: https://openalex.org/W3140815840
+  - researcher: A5014750400
+    title: Controlled Two-Dimensional Alignment of Metal–Organic Frameworks in Polymer Films
+    year: 2021
+    doi: 10.1021/jacs.0c13459
+    openalex: https://openalex.org/W3133977031
+  - researcher: A5014750400
+    title: Specific Isotope-Responsive Breathing Transition in Flexible Metal–Organic Frameworks
+    year: 2020
+    doi: 10.1021/jacs.0c04277
+    openalex: https://openalex.org/W3041163746
+  - researcher: A5014750400
+    title: Computer-aided discovery of connected metal-organic frameworks
+    year: 2019
+    doi: 10.1038/s41467-019-11629-4
+    openalex: https://openalex.org/W2968489961
+  - researcher: A5014750400
+    title: Coordinated Molecule-Modulated Magnetic Phase with Metamagnetism in Metal–Organic Frameworks
+    year: 2019
+    doi: 10.1021/acs.inorgchem.9b00889
+    openalex: https://openalex.org/W2951079926
+  - researcher: A5014750400
+    title: Versatile Processing of Metal–Organic Framework–Fluoropolymer Composite Inks with Chemical Resistance and Sensor Applications
+    year: 2019
+    doi: 10.1021/acsami.8b19630
+    openalex: https://openalex.org/W2909789602
+  - researcher: A5014750400
+    title: 'Hydrogen Isotope Separation in Confined Nanospaces: Carbons, Zeolites, Metal–Organic Frameworks, and Covalent Organic Frameworks'
+    year: 2018
+    doi: 10.1002/adma.201805293
+    openalex: https://openalex.org/W2907819203
+  - researcher: A5014750400
+    title: Selective Hydrogen Isotope Separation via Breathing Transition in MIL-53(Al)
+    year: 2017
+    doi: 10.1021/jacs.7b10323
+    openalex: https://openalex.org/W2768650853
+  - researcher: A5014750400
+    title: Exploiting Diffusion Barrier and Chemical Affinity of Metal–Organic Frameworks for Efficient Hydrogen Isotope Separation
+    year: 2017
+    doi: 10.1021/jacs.7b07925
+    openalex: https://openalex.org/W2759076196
+  - researcher: A5014750400
+    title: 'Zn-MOFs containing flexible α,ω-alkane (or alkene)-dicarboxylates with 1,2-bis(4-pyridyl)ethylene: comparison with Zn-MOFs containing 1,2-bis(4-pyridyl)ethane ligands'
+    year: 2017
+    doi: 10.1039/c6ce02122k
+    openalex: https://openalex.org/W2550000184
+  - researcher: A5014750400
+    title: Electrochemical Preparation of Ru/Co Bi‐layered Catalysts on Ti Substrates for the Oxygen Evolution Reaction
+    year: 2016
+    doi: 10.1002/bkcs.10853
+    openalex: https://openalex.org/W2501247451
+  - researcher: A5014750400
+    title: Activity and stability of the oxygen evolution reaction on electrodeposited Ru and its thermal oxides
+    year: 2015
+    doi: 10.1016/j.apsusc.2015.10.082
+    openalex: https://openalex.org/W2193855652
+  - researcher: A5014750400
+    title: High-activity electrodeposited NiW catalysts for hydrogen evolution in alkaline water electrolysis
+    year: 2015
+    doi: 10.1016/j.apsusc.2015.05.040
+    openalex: https://openalex.org/W2285905998
+  - researcher: A5014750400
+    title: Amphiphilic coatings on cobalt boride nanocatalysts for stability in hydrogen generation applications
+    year: 2015
+    doi: 10.1007/s13233-015-3048-7
+    openalex: https://openalex.org/W2050630763
+  - researcher: A5014750400
+    title: Solution-based nanostructure to reduce waveguide and surface plasmon losses in organic light-emitting diodes
+    year: 2014
+    doi: 10.1016/j.orgel.2014.09.014
+    openalex: https://openalex.org/W2077097095
+  - researcher: A5014750400
+    title: 'Phosphorescent transparent organic light-emitting diodes with enhanced outcoupling efficiency: Reduction of surface plasmon losses'
+    year: 2014
+    doi: 10.1016/j.orgel.2014.03.010
+    openalex: https://openalex.org/W2027175544
+  - researcher: A5014750400
+    title: Analysis of Out-Coupling Mechanism in Organic Light-Emitting Diodes
+    year: 2014
+    doi: 10.1109/lpt.2014.2308253
+    openalex: https://openalex.org/W1753294021
+  - researcher: A5014750400
+    title: Investigation of voltage reduction in nanostructure-embedded organic light-emitting diodes
+    year: 2013
+    doi: 10.1016/j.orgel.2013.11.019
+    openalex: https://openalex.org/W2073161742
+  - researcher: A5014750400
+    title: Microfluidic Approach toward Continuous and Ultrafast Synthesis of Metal–Organic Framework Crystals and Hetero Structures in Confined Microdroplets
+    year: 2013
+    doi: 10.1021/ja4039642
+    openalex: https://openalex.org/W2005588386
+  - researcher: A5014750400
+    title: Soft fabric-based flexible organic light-emitting diodes
+    year: 2013
+    doi: 10.1016/j.orgel.2013.09.001
+    openalex: https://openalex.org/W2077423958
+  - researcher: A5014750400
+    title: Analysis and structure optimization of nanostructure-embedded organic light-emitting diodes
+    year: 2013
+    doi: 10.1080/15980316.2013.804461
+    openalex: https://openalex.org/W2013223568
+  - researcher: A5014750400
+    title: Extracting optical modes of organic light-emitting diodes using quasi-periodic WO_3 nanoislands
+    year: 2013
+    doi: 10.1364/oe.21.005424
+    openalex: https://openalex.org/W2061741223
+  - researcher: A5014750400
+    title: In situ- generated metal oxide catalyst during CO oxidation reaction transformed from redox-active metal-organic framework-supported palladium nanoparticles
+    year: 2012
+    doi: 10.1186/1556-276x-7-461
+    openalex: https://openalex.org/W2126491295
+  - researcher: A5014750400
+    title: Surface plasmon-waveguide hybrid polymer light-emitting devices using hexagonal Ag dots
+    year: 2012
+    doi: 10.1364/ol.37.000761
+    openalex: https://openalex.org/W2091430617
+  - researcher: A5014750400
+    title: Simulation of Surface Plasmon Coupled Conjugate Polymer for Polymer Light-Emitting Diodes
+    year: 2012
+    doi: 10.1109/jdt.2011.2165202
+    openalex: https://openalex.org/W2021501246
+  - researcher: A5014750400
+    title: Improvement in Outcoupling Efficiency and Image Blur of Organic Light-Emitting Diodes by Using Imprinted Microlens Arrays
+    year: 2011
+    doi: 10.1109/jdt.2011.2121053
+    openalex: https://openalex.org/W2112438444
+  - researcher: A5014750400
+    title: Sample Pretreatment and HRGC/HRMS Analysis for Determination of Dioxins in Environmental Samples
+    year: 1994
+    doi: ''
+    openalex: https://openalex.org/W931579570
+  - researcher: A5018404564
+    title: 'Tuning MoS2 Interlayer Spacing for Mg2+ Insertion: Navigating the Capacity–Stability Trade-Off in Mg-Ion Batteries'
+    year: 2026
+    doi: 10.1021/acsaem.6c02466
+    openalex: https://openalex.org/W7225752588
+  - researcher: A5018404564
+    title: In Situ Electrosynthesis of Active Chlorine for Selective Aromatic Chlorination
+    year: 2026
+    doi: 10.1021/acscatal.6c01569
+    openalex: https://openalex.org/W7163689254
+  - researcher: A5018404564
+    title: Copper‐Catalyzed Synthesis of Indazole N‐Oxides and Catalyst‐Free C3‐Alkylation via [3+2] Cycloaddition
+    year: 2026
+    doi: 10.1002/asia.70735
+    openalex: https://openalex.org/W7154474310
+  - researcher: A5018404564
+    title: 'Hydro/Fluoro-phosphoro(di)thiolation of Allenamides: Toward S N 2-Selective Transition-Metal-Free Formal Hydrocarbonation'
+    year: 2026
+    doi: 10.1021/acs.orglett.5c05174
+    openalex: https://openalex.org/W7125679753
+  - researcher: A5018404564
+    title: Lewis acid‐activated ambiphilic reactivity on N‐furan‐2‐ethynylanilines toward the synthesis of cyclopenta[b]indoles
+    year: 2025
+    doi: 10.1002/bkcs.70095
+    openalex: https://openalex.org/W7117126744
+  - researcher: A5018404564
+    title: >-
+      Mechanistic Insights into Atom-Economical Bromoalkynylation of Ynamides: 1,3-Alkynyl Migration Explored through 13 C Kinetic Isotope Effects, X-ray Photoelectron Spectroscopy, and Density
+      Functional Theory Analysis
+    year: 2025
+    doi: 10.1021/acscatal.5c05612
+    openalex: https://openalex.org/W4417153768
+  - researcher: A5018404564
+    title: Stable Vinylogous Aminal Salt as a Reactive Synthon for the Synthesis of Homologated β-Fluoroenamides
+    year: 2025
+    doi: 10.1021/acs.orglett.5c02033
+    openalex: https://openalex.org/W4411695080
+  - researcher: A5018404564
+    title: Chemo- and Regioselectivity in Allenamide-Homoenolate Coupling
+    year: 2025
+    doi: 10.1021/acs.orglett.5c00124
+    openalex: https://openalex.org/W4407341300
+  - researcher: A5018404564
+    title: 'Intermediate Control: Unlocking Hitherto Unknown Reactivity and Selectivity in N-Conjugated Allenes and Alkynes'
+    year: 2025
+    doi: 10.1021/acs.accounts.4c00712
+    openalex: https://openalex.org/W4406048879
+  - researcher: A5018404564
+    title: 'Difluoroenoxysilane: Expanding Allenamide Hydrodifluoroalkylation for Diverse Carbon Frameworks'
+    year: 2024
+    doi: 10.1021/acs.orglett.4c01703
+    openalex: https://openalex.org/W4400041676
+  - researcher: A5018404564
+    title: 'Intermolecular Allene–Alkyne Coupling: A Significantly Useful Synthetic Transformation'
+    year: 2024
+    doi: 10.1021/acscatal.4c01333
+    openalex: https://openalex.org/W4396668677
+  - researcher: A5018404564
+    title: Synthesis and Utilization of 1H-Indazole N-Oxides in the Production of C3-Functionalized 1H-Indazoles
+    year: 2024
+    doi: 10.1055/a-2317-6730
+    openalex: https://openalex.org/W4396499054
+  - researcher: A5018404564
+    title: 'Acetate Assistance in Regioselective Hydroamination of Allenamides: A Combined Experimental and Density Functional Theory Study'
+    year: 2024
+    doi: 10.1021/acs.joc.3c02509
+    openalex: https://openalex.org/W4395038748
+  - researcher: A5018404564
+    title: 'General Hydroamination of Allenamides: Mechanistic Insights with an Acetate Adduct and 1,1,1,3,3,3-Hexafluoro-2-propanol'
+    year: 2023
+    doi: 10.1021/acs.orglett.3c01820
+    openalex: https://openalex.org/W4385230794
+  - researcher: A5018404564
+    title: Chemoselective Nitro Reduction Using Nitrogen‐Doped Carbon‐Encapsulated Ni Catalyst and Y‐Type Packed Bed Column for Continuous Flow Reaction
+    year: 2023
+    doi: 10.1002/adsc.202300357
+    openalex: https://openalex.org/W4381187361
+  - researcher: A5018404564
+    title: Electrochemically Activated Expanded Graphite with Tailor‐Made Pores for Magnesium–Organocation Hybrid Batteries
+    year: 2023
+    doi: 10.1002/cssc.202300691
+    openalex: https://openalex.org/W4379967389
+  - researcher: A5018404564
+    title: Electrochemically Activated Expanded Graphite with Tailor‐Made Pores for Magnesium–Organocation Hybrid Batteries
+    year: 2023
+    doi: 10.1002/cssc.202300035
+    openalex: https://openalex.org/W4364375830
+  - researcher: A5018404564
+    title: 'Exploring Synthetic Strategies for 1H‐Indazoles and Their N‐Oxides: Electrochemical Synthesis of 1H‐Indazole N‐Oxides and Their Divergent C−H Functionalizations'
+    year: 2023
+    doi: 10.1002/anie.202303460
+    openalex: https://openalex.org/W4366742793
+  - researcher: A5018404564
+    title: 'Exploring Synthetic Strategies for 1H‐Indazoles and Their N‐Oxides: Electrochemical Synthesis of 1H‐Indazole N‐Oxides and Their Divergent C−H Functionalizations'
+    year: 2023
+    doi: 10.1002/ange.202303460
+    openalex: https://openalex.org/W4366768480
+  - researcher: A5018404564
+    title: N-benzyl-N-methyldecan-1-amine and its derivative mitigate 2,4- dinitrobenzenesulfonic acid-induced colitis and collagen-induced rheumatoid arthritis
+    year: 2023
+    doi: 10.3389/fphar.2023.1095955
+    openalex: https://openalex.org/W4366588934
+  - researcher: A5018404564
+    title: Synthesis and Characterization of a Highly Reactive and Robust Chlorine‐Bound Ni Single‐Atom‐Catalyst for the Continuous Flow Ring‐Opening Reaction of Epoxides
+    year: 2023
+    doi: 10.1002/cctc.202201138
+    openalex: https://openalex.org/W4313533094
+  - researcher: A5018404564
+    title: Postpolymerization modification of sterically demanding poly(methacrylic acid) with allene sulfonamides
+    year: 2023
+    doi: 10.1039/d2py01363k
+    openalex: https://openalex.org/W4311355834
+  - researcher: A5018404564
+    title: Chemoselective Coupling of π‐Systems to Access Metallated 1,4‐ or 1,5‐Skipped Dienes in Multicomponent Reactions
+    year: 2022
+    doi: 10.1002/chem.202202120
+    openalex: https://openalex.org/W4295279235
+  - researcher: A5018404564
+    title: 'Unified Electrochemical Synthetic Strategy for [2 + 2 + 2] Cyclotrimerizations: Construction of 1,3,5- and 1,2,4-Trisubstituted Benzenes from Ni(I)-Mediated Reduction of Alkynes'
+    year: 2022
+    doi: 10.1021/acscatal.2c01404
+    openalex: https://openalex.org/W4281550734
+  - researcher: A5018404564
+    title: Photoexcitation dynamics of bromodiphenyl ethers in acetonitrile-d 3 studied by femtosecond time-resolved infrared spectroscopy
+    year: 2022
+    doi: 10.1039/d2cp00063f
+    openalex: https://openalex.org/W4220929015
+  - researcher: A5018404564
+    title: 'Silaborative Assembly of Allenamides and Alkynes: Highly Regio‐ and Stereocontrolled Access to Bi‐ or Trimetallic Skipped Dienes'
+    year: 2022
+    doi: 10.1002/anie.202116154
+    openalex: https://openalex.org/W4210969685
+  - researcher: A5018404564
+    title: 'Silaborative Assembly of Allenamides and Alkynes: Highly Regio‐ and Stereocontrolled Access to Bi‐ or Trimetallic Skipped Dienes'
+    year: 2022
+    doi: 10.1002/ange.202116154
+    openalex: https://openalex.org/W4211111692
+  - researcher: A5018404564
+    title: Wash-Free, Sandwich-Type Protein Detection Using Direct Electron Transfer and Catalytic Signal Amplification of Multiple Redox Labels
+    year: 2022
+    doi: 10.1021/acs.analchem.1c04615
+    openalex: https://openalex.org/W4205768018
+  - researcher: A5018404564
+    title: Rapid Continuous-Flow Water-Free Synthesis of Ultrapure Ionic Liquids Assisted by Microwaves
+    year: 2022
+    doi: 10.1021/acs.oprd.1c00412
+    openalex: https://openalex.org/W4206518352
+  - researcher: A5018404564
+    title: 'Characterization and Utilization of the Elusive α,β-Unsaturated N-Tosyliminium: the Synthesis of Highly Functionalizable Skipped Halo Enynes'
+    year: 2021
+    doi: 10.1021/acs.orglett.1c00103
+    openalex: https://openalex.org/W3127846914
+  - researcher: A5018404564
+    title: An Overview of Water‐Mediated Alkyne Functionalization by Neighboring Group Participation of Carbonyl Groups
+    year: 2020
+    doi: 10.1002/adsc.202000826
+    openalex: https://openalex.org/W3087267292
+  - researcher: A5018404564
+    title: Metal Nanozyme with Ester Hydrolysis Activity in the Presence of Ammonia‐Borane and Its Use in a Sensitive Immunosensor
+    year: 2020
+    doi: 10.1002/anie.202009737
+    openalex: https://openalex.org/W3082951874
+  - researcher: A5018404564
+    title: Metal Nanozyme with Ester Hydrolysis Activity in the Presence of Ammonia‐Borane and Its Use in a Sensitive Immunosensor
+    year: 2020
+    doi: 10.1002/ange.202009737
+    openalex: https://openalex.org/W4252547463
+  - researcher: A5018404564
+    title: 'Highly Chemoselective Esterification from O‐Aminoallylation of Carboxylic Acids: Metal‐ and Reagent‐Free Hydrocarboxylation of Allenamides'
+    year: 2020
+    doi: 10.1002/chem.202000778
+    openalex: https://openalex.org/W3080747604
+  - researcher: A5018404564
+    title: 'Simple reversible fixation of a magnetic catalyst in a continuous flow system: ultrafast reduction of nitroarenes and subsequent reductive amination using ammonia borane'
+    year: 2020
+    doi: 10.1039/c9cy02021g
+    openalex: https://openalex.org/W2995106337
+  - researcher: A5018404564
+    title: Rapid Base‐ and Metal‐Free Oxidative C‐H Cyclization for the Synthesis of Benzo[4,5]imidazo[1,2‐a]pyridine Derivatives
+    year: 2019
+    doi: 10.1002/ajoc.201900347
+    openalex: https://openalex.org/W2962206040
+  - researcher: A5018404564
+    title: Regiodivergent Trifluoromethanesulfonic Acid‐Promoted Cycloisomerizations of Ynenamines to Fused Indoles
+    year: 2019
+    doi: 10.1002/adsc.201801506
+    openalex: https://openalex.org/W2913615146
+  - researcher: A5018404564
+    title: N-Benzyl-N-methyl-dodecan-1-amine, a novel compound from garlic, exerts anti-cancer effects on human A549 lung cancer cells overexpressing cancer upregulated gene (CUG)2
+    year: 2018
+    doi: 10.1016/j.ejphar.2018.09.035
+    openalex: https://openalex.org/W2895691923
+  - researcher: A5018404564
+    title: Harnessing the Polarizability of Conjugated Alkynes toward [2 + 2] Cycloaddition, Alkenylation, and Ring Expansion of Indoles
+    year: 2018
+    doi: 10.1021/acs.orglett.8b02230
+    openalex: https://openalex.org/W2888561601
+  - researcher: A5018404564
+    title: Regiodivergent Synthesis of 1,3‐ and 1,4‐Enynes through Kinetically Favored Hydropalladation and Ligand‐Enforced Carbopalladation
+    year: 2018
+    doi: 10.1002/anie.201805408
+    openalex: https://openalex.org/W2843718077
+  - researcher: A5018404564
+    title: Regiodivergent Synthesis of 1,3‐ and 1,4‐Enynes through Kinetically Favored Hydropalladation and Ligand‐Enforced Carbopalladation
+    year: 2018
+    doi: 10.1002/ange.201805408
+    openalex: https://openalex.org/W4246145220
+  - researcher: A5018404564
+    title: 'Divergent C–H Annulation for Multifused N‐Heterocycles: Regio‐ and Stereospecific Cyclizations of N‐Alkynylindoles'
+    year: 2017
+    doi: 10.1002/anie.201705514
+    openalex: https://openalex.org/W2742959468
+  - researcher: A5018404564
+    title: 'Divergent C–H Annulation for Multifused N‐Heterocycles: Regio‐ and Stereospecific Cyclizations of N‐Alkynylindoles'
+    year: 2017
+    doi: 10.1002/ange.201705514
+    openalex: https://openalex.org/W4240981393
+  - researcher: A5018404564
+    title: A Modular Synthesis of 4-Aminoquinolines and [1,3] N-to-C Rearrangement to Quinolin-4-ylmethanesulfonamides
+    year: 2017
+    doi: 10.1021/acs.orglett.7b01701
+    openalex: https://openalex.org/W2738978509
+  - researcher: A5018404564
+    title: Rapid and Sensitive Electrochemical Detection of Carbaryl Based on Enzyme Inhibition and Thiocholine Oxidation Mediated by a Ruthenium(III) Complex
+    year: 2016
+    doi: 10.1002/elan.201600308
+    openalex: https://openalex.org/W2481787282
+  - researcher: A5018404564
+    title: Development of Structurally Diverse N‐Heterocyclic Carbene Ligands via Palladium‐Copper‐Catalyzed Decarboxylative Arylation of Pyrazolo[1,5‐a]pyridine‐3‐carboxylic Acid
+    year: 2016
+    doi: 10.1002/adsc.201600480
+    openalex: https://openalex.org/W2494121399
+  - researcher: A5018404564
+    title: An ultrasensitive and incubation-free electrochemical immunosensor using a gold-nanocatalyst label mediating outer-sphere-reaction-philic and inner-sphere-reaction-philic species
+    year: 2016
+    doi: 10.1039/c6cc00353b
+    openalex: https://openalex.org/W2331126633
+  - researcher: A5018404564
+    title: Base-Controlled Cu-Catalyzed Tandem Cyclization/Alkynylation for the Synthesis of Indolizines
+    year: 2016
+    doi: 10.1021/acs.orglett.6b00821
+    openalex: https://openalex.org/W2336666276
+  - researcher: A5018404564
+    title: A triple-function nanotube as a reactant reservoir, reaction platform, and byproduct scavenger for photo-cyclopropanation
+    year: 2016
+    doi: 10.1039/c5cc09967f
+    openalex: https://openalex.org/W2198264422
+  - researcher: A5018404564
+    title: Palladium‐Catalyzed Direct Arylations of 1,2‐Azolo[1,5‐a]pyridines using Copper(I) Chloride as a Lewis Acid Activator and the Synthesis of 2,6‐Disubstituted Pyridines
+    year: 2015
+    doi: 10.1002/adsc.201500726
+    openalex: https://openalex.org/W2195995811
+  - researcher: A5018404564
+    title: Synthesis of thiazolium salts and their screening for catalytic activity
+    year: 2015
+    doi: 10.1002/bkcs.10249
+    openalex: https://openalex.org/W1723734113
+  - researcher: A5018404564
+    title: Room-Temperature Transition-Metal-Free One-Pot Synthesis of 3-Aryl Imidazo[1,2- a]pyridines via Iodo-hemiaminal Intermediate
+    year: 2015
+    doi: 10.1021/acs.joc.5b00298
+    openalex: https://openalex.org/W1582028980
+  - researcher: A5018404564
+    title: 'Polyrotaxaned versus Interdigitated Super‐Arrays of Loop‐and‐Chain Strands: Role of the Anion in Formation of Silver(0) Particles'
+    year: 2014
+    doi: 10.1002/ejic.201402730
+    openalex: https://openalex.org/W1914817914
+  - researcher: A5018404564
+    title: A general and direct synthesis of imidazolium ionic liquids using orthoesters
+    year: 2014
+    doi: 10.1039/c4gc00684d
+    openalex: https://openalex.org/W1991946476
+  - researcher: A5018404564
+    title: Continuous Synthesis and Use of N -Heterocyclic Carbene Copper(I) Complexes from Insoluble Cu 2 O
+    year: 2013
+    doi: 10.1021/ol303442m
+    openalex: https://openalex.org/W2320872232
+  - researcher: A5018404564
+    title: Regioselective Catalytic Hydroboration of Propargylic Species Using Cu(I)-NHC Complexes
+    year: 2012
+    doi: 10.1021/ol302086v
+    openalex: https://openalex.org/W2314367239
+  - researcher: A5018404564
+    title: 'Iterative Asymmetric Allylic Substitutions: syn‐ and anti‐1,2‐Diols through Catalyst Control'
+    year: 2012
+    doi: 10.1002/anie.201107874
+    openalex: https://openalex.org/W2072583731
+  - researcher: A5018404564
+    title: 'Iterative Asymmetric Allylic Substitutions: syn‐ and anti‐1,2‐Diols through Catalyst Control'
+    year: 2012
+    doi: 10.1002/ange.201107874
+    openalex: https://openalex.org/W4232471565
+  - researcher: A5018404564
+    title: Stereoconvergent Synthesis of Chiral Allylboronates from an E/Z Mixture of Allylic Aryl Ethers Using a 6-NHC−Cu(I) Catalyst
+    year: 2011
+    doi: 10.1021/ja1112518
+    openalex: https://openalex.org/W2343237191
+  - researcher: A5018404564
+    title: A Chiral 6-Membered N-Heterocyclic Carbene Copper(I) Complex That Induces High Stereoselectivity
+    year: 2010
+    doi: 10.1021/ol1021756
+    openalex: https://openalex.org/W2322979717
+  - researcher: A5018404564
+    title: >-
+      Asymmetric Diethyl‐ and Diphenylzinc Additions to Aldehydes by Using a Fluorine‐Containing Chiral Amino Alcohol: A Striking Temperature Effect on the Enantioselectivity, a Minimal Amino Alcohol
+      Loading, and an Efficient Recycling of the Amino Alcohol
+    year: 2005
+    doi: 10.1002/chem.200400703
+    openalex: https://openalex.org/W2078872606
+  - researcher: A5018404564
+    title: 'Asymmetric Protonation of Ketone Enolates Using Chiralβ-Hydroxyethers: Acidity-Tuned Enantioselectivity'
+    year: 2004
+    doi: 10.1021/jo0498258
+    openalex: https://openalex.org/W2950468554
+  - researcher: A5018404564
+    title: Bismuth Sulfonate Immobilized on Silica Gel for Allylation of Aldehydes and Synthesis of Homoallylic Amines
+    year: 2004
+    doi: 10.1023/b:catl.0000030121.59482.6d
+    openalex: https://openalex.org/W1981155437
+  - researcher: A5018404564
+    title: 'Recycling Chiral Imidazolidin‐4‐one Catalyst for Asymmetric Diels–Alder Reactions: Screening of Various Ionic Liquids'
+    year: 2004
+    doi: 10.1002/adsc.200303167
+    openalex: https://openalex.org/W1998439538
+  - researcher: A5018404564
+    title: Heterogeneous asymmetric Diels–Alder reactions using a copper–chiral bis(oxazoline) complex immobilized on mesoporous silica
+    year: 2001
+    doi: 10.1016/s0957-4166(01)00529-8
+    openalex: https://openalex.org/W1979809501
+  - researcher: A5018404564
+    title: Dicobalt Octacarbonyl Catalyzed Carbonylated Cycloaddition of Triynes to Functionalized Tetracycles
+    year: 2001
+    doi: 10.1021/ol015635x
+    openalex: https://openalex.org/W2950121043
+  - researcher: A5018404564
+    title: A SHORT SYNTHESIS OF A CHIRAL ALCOHOL AS A NEW CHIRAL AUXILIARY FOR ASYMMETRIC REACTIONS
+    year: 1999
+    doi: ''
+    openalex: https://openalex.org/W2952442704
+  - researcher: A5003153627
+    title: Bio‐Derived Phytic Acid‐Based Organic‐Inorganic Hybrid Coating for Flame‐Retardant and Thermally Stable Separators for Lithium‐Ion Batteries
+    year: 2026
+    doi: 10.1002/cssc.70960
+    openalex: https://openalex.org/W7202257070
+  - researcher: A5003153627
+    title: Covalently integrated organic-inorganic hybrid separators for enhanced safety and durability in lithium-ion batteries
+    year: 2026
+    doi: 10.1016/j.jpowsour.2026.241131
+    openalex: https://openalex.org/W7172403874
+  - researcher: A5003153627
+    title: A multifunctional organic-inorganic hybrid flame-retardant separator for high-safety lithium-ion batteries
+    year: 2026
+    doi: 10.1016/j.apsadv.2026.101026
+    openalex: https://openalex.org/W7167901696
+  - researcher: A5003153627
+    title: 'A multifunctional polymer brush network binder for high-nickel cathodes: architecture-driven elastic recovery, adhesion, and Li + transport'
+    year: 2026
+    doi: 10.1039/d5ta05133a
+    openalex: https://openalex.org/W4415599179
+  - researcher: A5003153627
+    title: Biodegradable polyurethane non-tackifier pressure-sensitive adhesive derived from cashew nut shells
+    year: 2026
+    doi: 10.1039/d5gc05627f
+    openalex: https://openalex.org/W7115940590
+  - researcher: A5003153627
+    title: Breath-figure-derived porous hybrid layers for safety-enhanced separators in lithium-ion batteries
+    year: 2026
+    doi: 10.1039/d6ta02169g
+    openalex: https://openalex.org/W7160312715
+  - researcher: A5003153627
+    title: Highly adhesive, fluorine-free binders enabled by chemical anchoring for durable high-nickel cathodes in lithium-ion batteries
+    year: 2026
+    doi: 10.1039/d6ta01734g
+    openalex: https://openalex.org/W7162294271
+  - researcher: A5003153627
+    title: 'Fluorine‐Free Binder Strategies for High‐Nickel Cathodes: Toward PFAS‐Free Lithium‐Ion Batteries'
+    year: 2025
+    doi: 10.1002/cssc.202501943
+    openalex: https://openalex.org/W4416887844
+  - researcher: A5003153627
+    title: Moisture‐Tolerant, Lithiophilic Artificial Solid Electrolyte Interphase Enables Ambient‐Processable Lithium Metal Anodes
+    year: 2025
+    doi: 10.1002/aenm.202505981
+    openalex: https://openalex.org/W4416732768
+  - researcher: A5003153627
+    title: A Tough, Adhesive, and Protective Binder Shield for Stabilizing High‐Nickel Cathodes in Lithium‐Ion Batteries
+    year: 2025
+    doi: 10.1002/aenm.202502765
+    openalex: https://openalex.org/W4413226247
+  - researcher: A5003153627
+    title: Architecture-Tunable Bottlebrush Polymers as Artificial Solid Electrolyte Interphases for Lithium Metal Batteries
+    year: 2025
+    doi: 10.1021/acs.nanolett.5c02913
+    openalex: https://openalex.org/W4412489155
+  - researcher: A5003153627
+    title: Discovery of Optimal Interplay between Grafting Ratio and Side-Chain Interval in Adhesive Polymer Binders for Lithium-Ion Batteries
+    year: 2025
+    doi: 10.1021/acsaem.5c01510
+    openalex: https://openalex.org/W4411426527
+  - researcher: A5003153627
+    title: Molecularly Engineered Artificial Solid Electrolyte Interphase with Tailored Lithiophilicity and Solvent‐Phobicity for Stable Lithium Metal Batteries
+    year: 2025
+    doi: 10.1002/smll.202411861
+    openalex: https://openalex.org/W4407610718
+  - researcher: A5003153627
+    title: Untangling the potential of non-entangled bottlebrush block copolymers as separator coating materials for high-rate and long-life sodium metal batteries
+    year: 2025
+    doi: 10.1039/d4ta07347a
+    openalex: https://openalex.org/W4405322129
+  - researcher: A5003153627
+    title: A Multiweek Experimental Project Bringing Real-World Lithium Batteries into a Third-Year Undergraduate Analytical Chemistry Laboratory
+    year: 2024
+    doi: 10.1021/acs.jchemed.4c00854
+    openalex: https://openalex.org/W4402032595
+  - researcher: A5003153627
+    title: 'Toward Sustainable Polymer Materials for Rechargeable Batteries: Utilizing Natural Feedstocks and Recycling/Upcycling of Polymer Waste'
+    year: 2024
+    doi: 10.1002/cssc.202401010
+    openalex: https://openalex.org/W4399390487
+  - researcher: A5003153627
+    title: Bilayer Interphase for Air‐Stable and Dendrite‐Free Lithium Metal Anode Cycling in Carbonate Electrolytes
+    year: 2024
+    doi: 10.1002/smll.202402213
+    openalex: https://openalex.org/W4399752625
+  - researcher: A5003153627
+    title: Tailoring composite gel polymer electrolytes with regularly arranged pores and silica particles for sodium metal batteries via breath-figure self-assembly
+    year: 2024
+    doi: 10.1039/d3ta06300c
+    openalex: https://openalex.org/W4389635527
+  - researcher: A5003153627
+    title: 'Striking a Balance: Exploring Optimal Functionalities and Composition of Highly Adhesive and Dispersing Binders for High‐Nickel Cathodes in Lithium‐Ion Batteries'
+    year: 2023
+    doi: 10.1002/aenm.202302845
+    openalex: https://openalex.org/W4387741154
+  - researcher: A5003153627
+    title: Interweaving Elastic and Hydrogen Bond‐Forming Polymers into Highly Tough and Stress‐Relaxable Binders for High‐Performance Silicon Anode in Lithium‐Ion Batteries
+    year: 2023
+    doi: 10.1002/advs.202302027
+    openalex: https://openalex.org/W4387033732
+  - researcher: A5003153627
+    title: Regulating Na Electrodeposition by Sodiophilic Grafting onto Porosity-Gradient Gel Polymer Electrolytes for Dendrite-Free Sodium Metal Batteries
+    year: 2022
+    doi: 10.1021/acsami.2c12287
+    openalex: https://openalex.org/W4306693890
+  - researcher: A5003153627
+    title: 'Dendrite‐Suppressing Polymer Materials for Safe Rechargeable Metal Battery Applications: From the Electro‐Chemo‐Mechanical Viewpoint of Macromolecular Design'
+    year: 2021
+    doi: 10.1002/marc.202100279
+    openalex: https://openalex.org/W3175591719
+  - researcher: A5003153627
+    title: Sustainable Triblock Copolymers as Tunable and Degradable Pressure Sensitive Adhesives
+    year: 2020
+    doi: 10.1021/acssuschemeng.0c03158
+    openalex: https://openalex.org/W3044755055
+  - researcher: A5003153627
+    title: Sustainable Lignin‐Derived Cross‐Linked Graft Polymers as Electrolyte and Binder Materials for Lithium Metal Batteries
+    year: 2020
+    doi: 10.1002/cssc.201903466
+    openalex: https://openalex.org/W3012718074
+  - researcher: A5003153627
+    title: Effect of Ion Concentration on the Formation of Bicontinuous Microemulsions in Partially Charged Ternary Polymer Blends
+    year: 2019
+    doi: 10.1021/acs.macromol.9b02104
+    openalex: https://openalex.org/W2991200810
+  - researcher: A5003153627
+    title: Bicontinuous Microemulsions in Partially Charged Ternary Polymer Blends
+    year: 2019
+    doi: 10.1021/acsmacrolett.9b00554
+    openalex: https://openalex.org/W2969788177
+  - researcher: A5003153627
+    title: Superlattice by charged block copolymer self-assembly
+    year: 2019
+    doi: 10.1038/s41467-019-10141-z
+    openalex: https://openalex.org/W2944261830
+  - researcher: A5003153627
+    title: Quasi-Solid-State Rechargeable Li–O2 Batteries with High Safety and Long Cycle Life at Room Temperature
+    year: 2018
+    doi: 10.1021/acsami.8b00529
+    openalex: https://openalex.org/W2802714228
+  - researcher: A5003153627
+    title: Environmentally Sustainable Aluminum-Coordinated Poly(tetrahydroxybenzoquinone) as a Promising Cathode for Sodium Ion Batteries
+    year: 2018
+    doi: 10.1021/acsami.7b13911
+    openalex: https://openalex.org/W2782406858
+  - researcher: A5003153627
+    title: Enhanced Osteogenic Commitment of Human Mesenchymal Stem Cells on Polyethylene Glycol-Based Cryogel with Graphene Oxide Substrate
+    year: 2017
+    doi: 10.1021/acsbiomaterials.7b00299
+    openalex: https://openalex.org/W2463230058
+  - researcher: A5003153627
+    title: All-solid-state lithium metal battery with solid polymer electrolytes based on polysiloxane crosslinked by modified natural gallic acid
+    year: 2017
+    doi: 10.1016/j.polymer.2017.06.074
+    openalex: https://openalex.org/W2727011272
+  - researcher: A5003153627
+    title: Dendrite Suppression by Synergistic Combination of Solid Polymer Electrolyte Crosslinked with Natural Terpenes and Lithium‐Powder Anode for Lithium‐Metal Batteries
+    year: 2017
+    doi: 10.1002/cssc.201700408
+    openalex: https://openalex.org/W2604753590
+  - researcher: A5003153627
+    title: 2D boron nitride nanoflakes as a multifunctional additive in gel polymer electrolytes for safe, long cycle life and high rate lithium metal batteries
+    year: 2017
+    doi: 10.1039/c7ee01095h
+    openalex: https://openalex.org/W2619800384
+  - researcher: A5003153627
+    title: Gel Polymer Electrolytes Containing Anion-Trapping Boron Moieties for Lithium-Ion Battery Applications
+    year: 2016
+    doi: 10.1021/acsami.6b09601
+    openalex: https://openalex.org/W2529522174
+  - researcher: A5003153627
+    title: Solid polymer electrolytes containing poly(ethylene glycol) and renewable cardanol moieties for all-solid-state rechargeable lithium batteries
+    year: 2016
+    doi: 10.1016/j.polymer.2016.07.058
+    openalex: https://openalex.org/W2478225880
+  - researcher: A5003153627
+    title: Solid Polymer Electrolytes Based on Functionalized Tannic Acids from Natural Resources for All‐Solid‐State Lithium‐Ion Batteries
+    year: 2015
+    doi: 10.1002/cssc.201501110
+    openalex: https://openalex.org/W2278585777
+  - researcher: A5003153627
+    title: Polymer Composite Electrolytes Having Core–Shell Silica Fillers with Anion-Trapping Boron Moiety in the Shell Layer for All-Solid-State Lithium-Ion Batteries
+    year: 2015
+    doi: 10.1021/acsami.5b00618
+    openalex: https://openalex.org/W2022260209
+  - researcher: A5003153627
+    title: Liquid crystal alignment behaviours on poly(methyl methacrylate) having polyhedral oligomeric silsesquioxane groups
+    year: 2015
+    doi: 10.1080/02678292.2014.960487
+    openalex: https://openalex.org/W2071726297
+  - researcher: A5003153627
+    title: >-
+      Preparation of organic/inorganic hybrid semi-interpenetrating network polymer electrolytes based on poly(ethylene oxide-co-ethylene carbonate) for all-solid-state lithium batteries at elevated
+      temperatures
+    year: 2014
+    doi: 10.1016/j.polymer.2014.04.051
+    openalex: https://openalex.org/W2034773701
+  - researcher: A5003153627
+    title: High-Performance Reverse Osmosis CNT/Polyamide Nanocomposite Membrane by Controlled Interfacial Interactions
+    year: 2014
+    doi: 10.1021/am405398f
+    openalex: https://openalex.org/W2053982361
+  - researcher: A5003153627
+    title: Novel composite polymer electrolytes containing poly(ethylene glycol)-grafted graphene oxide for all-solid-state lithium-ion battery applications
+    year: 2014
+    doi: 10.1039/c4ta02667e
+    openalex: https://openalex.org/W2041909090
+  - researcher: A5003153627
+    title: Synthesis and properties of organic/inorganic hybrid branched-graft copolymers and their application to solid-state electrolytes for high-temperature lithium-ion batteries
+    year: 2014
+    doi: 10.1039/c4py00123k
+    openalex: https://openalex.org/W2127324748
+  - researcher: A5003153627
+    title: Preparation of solid-state composite electrolytes based on organic/inorganic hybrid star-shaped polymer and PEG-functionalized POSS for all-solid-state lithium battery applications
+    year: 2013
+    doi: 10.1016/j.polymer.2013.08.049
+    openalex: https://openalex.org/W1997718030
+  - researcher: A5058579430
+    title: Flower‐Like SnSe@rGO Composite With Enhanced Reaction Kinetics for Stable Sodium‐Ion Batteries
+    year: 2026
+    doi: 10.1002/celc.70356
+    openalex: https://openalex.org/W7241635445
+  - researcher: A5058579430
+    title: Alkyne Cyclotrimerization Catalyzed by Bimetallic Fe(II) Complexes with Low-Basicity Urea-Derived Ligands
+    year: 2026
+    doi: 10.1021/acs.inorgchem.6c03436
+    openalex: https://openalex.org/W7225145060
+  - researcher: A5058579430
+    title: Interfacial Charge Regulation by Phosphate Adsorption on Indium Tin Oxide for Charge-Selective Electrochemical Sensing
+    year: 2026
+    doi: 10.1021/acs.analchem.6c02827
+    openalex: https://openalex.org/W7214323855
+  - researcher: A5058579430
+    title: Electrochemically Triggered Supramolecular Polymerization Under Kinetic Control
+    year: 2026
+    doi: 10.1002/ange.8733637
+    openalex: https://openalex.org/W7165858662
+  - researcher: A5058579430
+    title: Electrochemically Triggered Supramolecular Polymerization Under Kinetic Control
+    year: 2026
+    doi: 10.1002/anie.8733637
+    openalex: https://openalex.org/W7165751219
+  - researcher: A5058579430
+    title: Unraveling the High‐Rate Electrochemical Kinetics of CuSbS 2 for Sodium Storage
+    year: 2026
+    doi: 10.1002/eem2.70284
+    openalex: https://openalex.org/W7125673559
+  - researcher: A5058579430
+    title: 'Dual-function Pt/Ir-doped CdS catalysts: defect engineering for visible-light HMF photo-oxidation and hydrogen evolution reaction'
+    year: 2026
+    doi: 10.1039/d6ta02474b
+    openalex: https://openalex.org/W7161061346
+  - researcher: A5058579430
+    title: Enhanced electrochemical performance of FeSe2@rGO composites as anode materials for Lithium-ion batteries
+    year: 2025
+    doi: 10.1007/s42823-025-00989-1
+    openalex: https://openalex.org/W4416190211
+  - researcher: A5058579430
+    title: 'Spot the spark: CO formation unveils reaction hotspots'
+    year: 2025
+    doi: 10.1016/j.trechm.2025.08.009
+    openalex: https://openalex.org/W4413938082
+  - researcher: A5058579430
+    title: Miniaturized power-integrated and self-powered sensor systems for advanced biomedical applications
+    year: 2024
+    doi: 10.1016/j.snr.2024.100260
+    openalex: https://openalex.org/W4404516748
+  - researcher: A5058579430
+    title: Synthesis of Rod‐Like Sb2Se3@MWCNT as Conductive‐Additive Free Anode for Sodium‐Ion Batteries
+    year: 2024
+    doi: 10.1002/batt.202400378
+    openalex: https://openalex.org/W4401222480
+  - researcher: A5058579430
+    title: pH and potential-controlled multi-modal mass transport in block copolymer nanochannel membranes
+    year: 2024
+    doi: 10.1016/j.jelechem.2024.118564
+    openalex: https://openalex.org/W4401675460
+  - researcher: A5058579430
+    title: 'Enhanced reversible reaction of hexagonal SnS2@rGO as anode materials for lithium-ion batteries: Analysis of the morphological change mechanism'
+    year: 2024
+    doi: 10.1016/j.est.2024.112599
+    openalex: https://openalex.org/W4399913853
+  - researcher: A5058579430
+    title: 'Calix[4]pyrrole bis-crowns as ion pair receptors: cation selectivity modulated by counter anions'
+    year: 2024
+    doi: 10.1039/d4qo01401d
+    openalex: https://openalex.org/W4402122972
+  - researcher: A5058579430
+    title: Entropy-driven conformational transition of flexible Z-DNA to a novel non-B helix by double-methylated guanosine
+    year: 2023
+    doi: 10.1016/j.molliq.2023.122071
+    openalex: https://openalex.org/W4376130025
+  - researcher: A5058579430
+    title: Amino-Acid-Substituted Perylene Diimide as the Organic Cathode Materials for Lithium-Ion Batteries
+    year: 2023
+    doi: 10.3390/ma16020839
+    openalex: https://openalex.org/W4316664302
+  - researcher: A5058579430
+    title: Multifunctional nanopore electrode array method for characterizing and manipulating single entities in attoliter-volume enclosures
+    year: 2022
+    doi: 10.1063/5.0101693
+    openalex: https://openalex.org/W4307856621
+  - researcher: A5058579430
+    title: Potential-induced wetting and dewetting in pH-responsive block copolymer membranes for mass transport control
+    year: 2022
+    doi: 10.1039/d1fd00048a
+    openalex: https://openalex.org/W4200347174
+  - researcher: A5058579430
+    title: 'Advanced nanoelectrochemistry implementation: from concept to application: general discussion'
+    year: 2022
+    doi: 10.1039/d2fd90004a
+    openalex: https://openalex.org/W4220741139
+  - researcher: A5058579430
+    title: Potential-induced wetting and dewetting in hydrophobic nanochannels for mass transport control
+    year: 2022
+    doi: 10.1016/j.coelec.2022.100980
+    openalex: https://openalex.org/W4220717090
+  - researcher: A5058579430
+    title: Electrochemical Zero-Mode Waveguide Potential-Dependent Fluorescence of Glutathione Reductase at Single-Molecule Occupancy
+    year: 2022
+    doi: 10.1021/acs.analchem.1c05091
+    openalex: https://openalex.org/W4214657544
+  - researcher: A5058579430
+    title: Actively Controllable Solid-Phase Microextraction in a Hierarchically Organized Block Copolymer-Nanopore Electrode Array Sensor for Charge-Selective Detection of Bacterial Metabolites
+    year: 2021
+    doi: 10.1021/acs.analchem.1c02998
+    openalex: https://openalex.org/W3205652834
+  - researcher: A5058579430
+    title: Redox cycling-based detection of phenazine metabolites secreted from Pseudomonas aeruginosa in nanopore electrode arrays
+    year: 2021
+    doi: 10.1039/d0an02022b
+    openalex: https://openalex.org/W3111230476
+  - researcher: A5058579430
+    title: Ion Gating in Nanopore Electrode Arrays with Hierarchically Organized pH-Responsive Block Copolymer Membranes
+    year: 2020
+    doi: 10.1021/acsami.0c12926
+    openalex: https://openalex.org/W3109811951
+  - researcher: A5058579430
+    title: Electrowetting‐Mediated Transport to Produce Electrochemical Transistor Action in Nanopore Electrode Arrays
+    year: 2020
+    doi: 10.1002/smll.201907249
+    openalex: https://openalex.org/W3015214460
+  - researcher: A5058579430
+    title: 'Single Entity Electrochemistry in Nanopore Electrode Arrays: Ion Transport Meets Electron Transfer in Confined Geometries'
+    year: 2020
+    doi: 10.1021/acs.accounts.9b00543
+    openalex: https://openalex.org/W3003528154
+  - researcher: A5058579430
+    title: Electrochemical Surface-Enhanced Raman Spectroscopy of Pyocyanin Secreted by Pseudomonas aeruginosa Communities
+    year: 2019
+    doi: 10.1021/acs.langmuir.9b00184
+    openalex: https://openalex.org/W2942756253
+  - researcher: A5058579430
+    title: Capture of Single Silver Nanoparticles in Nanopore Arrays Detected by Simultaneous Amperometry and Surface-Enhanced Raman Scattering
+    year: 2019
+    doi: 10.1021/acs.analchem.8b05748
+    openalex: https://openalex.org/W2922193531
+  - researcher: A5058579430
+    title: Redox Cycling in Individually Encapsulated Attoliter-Volume Nanopores
+    year: 2018
+    doi: 10.1021/acsnano.8b08693
+    openalex: https://openalex.org/W2904492745
+  - researcher: A5058579430
+    title: Asymmetric Nafion-Coated Nanopore Electrode Arrays as Redox-Cycling-Based Electrochemical Diodes
+    year: 2018
+    doi: 10.1021/acsnano.8b03751
+    openalex: https://openalex.org/W2886066723
+  - researcher: A5058579430
+    title: Miniaturized Reverse Electrodialysis-Powered Biosensor Using Electrochemiluminescence on Bipolar Electrode
+    year: 2018
+    doi: 10.1021/acs.analchem.7b05425
+    openalex: https://openalex.org/W2794070289
+  - researcher: A5058579430
+    title: Voltage‐Gated Nanoparticle Transport and Collisions in Attoliter‐Volume Nanopore Electrode Arrays
+    year: 2018
+    doi: 10.1002/smll.201703248
+    openalex: https://openalex.org/W2789801343
+  - researcher: A5058579430
+    title: Electrodeless Reverse Electrodialysis Patches as an Ionic Power Source for Active Transdermal Drug Delivery
+    year: 2018
+    doi: 10.1002/adfm.201705952
+    openalex: https://openalex.org/W2886610844
+  - researcher: A5058579430
+    title: Ionic Circuits Powered by Reverse Electrodialysis for an Ultimate Iontronic System
+    year: 2017
+    doi: 10.1038/s41598-017-14390-0
+    openalex: https://openalex.org/W2765729128
+  - researcher: A5058579430
+    title: Reverse Electrodialysis-Assisted Solar Water Splitting
+    year: 2017
+    doi: 10.1038/s41598-017-12476-3
+    openalex: https://openalex.org/W2754883107
+  - researcher: A5058579430
+    title: Densely charged polyelectrolyte-stuffed nanochannel arrays for power generation from salinity gradient
+    year: 2016
+    doi: 10.1038/srep26416
+    openalex: https://openalex.org/W2394985350
+  - researcher: A5058579430
+    title: REVERSE ELECTRODIALYSIS (RED) AS A NEW ELECTRICAL POWER SOURCE FOR UNIQUE APPLICATIONS
+    year: 2014
+    doi: ''
+    openalex: https://openalex.org/W2342713063
+  - researcher: A5058579430
+    title: Gold-plated magnetic polymers for highly specific enrichment and label-free detection of blood biomarkers under physiological conditions
+    year: 2014
+    doi: 10.1039/c4cc04281f
+    openalex: https://openalex.org/W2034043199
+  - researcher: A5058579430
+    title: Differential anodic oxidation of single organic linkage molecules enabling orthogonal bio-immobilization
+    year: 2013
+    doi: 10.1016/j.elecom.2013.03.008
+    openalex: https://openalex.org/W2074534782
+  - researcher: A5058579430
+    title: Electrochemically active cyclic disulfide-ended organic silane linkage for preparation of multi-biofunctional electrode surfaces
+    year: 2012
+    doi: 10.1016/j.elecom.2012.03.042
+    openalex: https://openalex.org/W2056319771
+  - researcher: A5058579430
+    title: Use of 1,3-dithiane combined with aryldiazonium cation for immobilization of biomolecules based on electrochemical addressing
+    year: 2009
+    doi: 10.1039/b909244g
+    openalex: https://openalex.org/W2035043452
+  - researcher: son-mi-hyun
+    title: 고교학점제를 위한 융합교육(STEAM) 프로그램 개발
+    year: 2022
+    doi: 10.21796/jse.2022.46.1.93
+    openalex: https://openalex.org/W7247560030

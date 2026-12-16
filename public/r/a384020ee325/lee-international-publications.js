@@ -65,11 +65,11 @@ window.LEE_INTERNATIONAL_PUBLICATIONS = [
     "year": 2025,
     "venue": "Journal of Science Education and Technology, 35(1), 110–127",
     "doi": "10.1007/s10956-025-10239-8",
-    "citations": 100,
+    "citations": 103,
     "url": "https://doi.org/10.1007/s10956-025-10239-8",
     "citationDatabase": "OpenAlex",
     "citationUrl": "https://openalex.org/W4411516627",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-16"
   },
   {
     "title": "Unveiling Scoring Processes: Dissecting the Differences Between LLMs and Human Graders in Automatic Scoring",
@@ -77,11 +77,11 @@ window.LEE_INTERNATIONAL_PUBLICATIONS = [
     "year": 2025,
     "venue": "Technology, Knowledge and Learning, 31(2), 669–684",
     "doi": "10.1007/s10758-025-09836-8",
-    "citations": 75,
+    "citations": 77,
     "url": "https://doi.org/10.1007/s10758-025-09836-8",
     "citationDatabase": "OpenAlex",
     "citationUrl": "https://openalex.org/W4408711855",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-16"
   },
   {
     "title": "Using GPT-4 to Augment Imbalanced Data for Automatic Scoring",
@@ -93,7 +93,7 @@ window.LEE_INTERNATIONAL_PUBLICATIONS = [
     "url": "https://doi.org/10.1111/jedm.70020",
     "citationDatabase": "OpenAlex",
     "citationUrl": "https://openalex.org/W4416380484",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-16"
   },
   {
     "title": "Realizing Visual Question Answering for Education: GPT-4V as a Multimodal AI",
@@ -101,11 +101,11 @@ window.LEE_INTERNATIONAL_PUBLICATIONS = [
     "year": 2025,
     "venue": "TechTrends, 69(2), 271–287",
     "doi": "10.1007/s11528-024-01035-z",
-    "citations": 42,
+    "citations": 43,
     "url": "https://doi.org/10.1007/s11528-024-01035-z",
     "citationDatabase": "OpenAlex",
     "citationUrl": "https://openalex.org/W4406160321",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-16"
   },
   {
     "title": "A Multimodal Interactive Framework for Science Assessment in the Era of Generative Artificial Intelligence",
@@ -113,11 +113,11 @@ window.LEE_INTERNATIONAL_PUBLICATIONS = [
     "year": 2025,
     "venue": "Journal of Research in Science Teaching, 62(9), 2014–2028",
     "doi": "10.1002/tea.70009",
-    "citations": 37,
+    "citations": 39,
     "url": "https://doi.org/10.1002/tea.70009",
     "citationDatabase": "OpenAlex",
     "citationUrl": "https://openalex.org/W4410519181",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-16"
   },
   {
     "title": "NERIF: GPT-4V for Automatic Scoring of Drawn Models",
@@ -125,11 +125,11 @@ window.LEE_INTERNATIONAL_PUBLICATIONS = [
     "year": 2025,
     "venue": "Journal of Science Education and Technology, 35(2), 497–514",
     "doi": "10.1007/s10956-025-10262-9",
-    "citations": 31,
+    "citations": 35,
     "url": "https://doi.org/10.1007/s10956-025-10262-9",
     "citationDatabase": "OpenAlex",
     "citationUrl": "https://openalex.org/W4416330235",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-16"
   },
   {
     "title": "Reconceptualizing Epistemic Dependence for Future Scientific Literacy: A Lesson from the LK-99 Case",
@@ -141,7 +141,7 @@ window.LEE_INTERNATIONAL_PUBLICATIONS = [
     "url": "https://doi.org/10.1007/s11165-025-10247-z",
     "citationDatabase": "OpenAlex",
     "citationUrl": "https://openalex.org/W4409265197",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-16"
   },
   {
     "title": "Using ChatGPT for Science Learning: A Study on Pre-service Teachers’ Lesson Planning",

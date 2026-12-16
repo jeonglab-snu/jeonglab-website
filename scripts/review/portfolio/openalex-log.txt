@@ -1,0 +1,446 @@
+# 2026-12-16
+ha-minsu: OpenAlex 피인용 46 → 55 (10.1007/s10639-024-12999-z)
+ha-minsu: OpenAlex 피인용 12 → 13 (10.1080/13504622.2024.2437125)
+ha-minsu: OpenAlex 피인용 4 → 5 (10.29303/jppipa.v10i2.5209)
+ha-minsu: OpenAlex 피인용 35 → 37 (10.33225/jbse/24.23.280)
+ha-minsu: OpenAlex 피인용 9 → 10 (10.1163/23641177-bja10080)
+ha-minsu: OpenAlex 피인용 17 → 20 (10.23887/ijerr.v6i3.61882)
+ha-minsu: OpenAlex 피인용 4 → 5 (10.31764/ijeca.v6i1.13571)
+ha-minsu: OpenAlex 피인용 8 → 9 (10.1163/23641177-bja10045)
+ha-minsu: OpenAlex 피인용 14 → 13 (10.1007/s11191-020-00178-8)
+ha-minsu: OpenAlex 피인용 15 → 16 (10.1007/s11422-021-10066-4)
+ha-minsu: OpenAlex 피인용 38 → 40 (10.3390/rs13071365)
+ha-minsu: OpenAlex 피인용 6 → 7 (10.1080/09500693.2021.2002459)
+ha-minsu: OpenAlex 피인용 13 → 14 (10.1163/23641177-bja10024)
+ha-minsu: OpenAlex 피인용 13 → 14 (10.1163/23641177-bja00001)
+ha-minsu: OpenAlex 피인용 21 → 24 (10.1007/s11191-020-00127-5)
+ha-minsu: OpenAlex 피인용 26 → 23 (10.1080/09500693.2019.1572936)
+ha-minsu: OpenAlex 피인용 42 → 46 (10.1080/09500693.2019.1578002)
+ha-minsu: OpenAlex 피인용 31 → 28 (10.33225/jbse/19.18.654)
+ha-minsu: OpenAlex 피인용 12 → 10 (10.1186/s41029-019-0048-5)
+ha-minsu: OpenAlex 피인용 28 → 27 (10.1080/00958964.2019.1633989)
+ha-minsu: OpenAlex 피인용 3 → 4 (10.1080/00219266.2019.1707261)
+ha-minsu: OpenAlex 피인용 17 → 16 (10.15700/saje.v39n1a1611)
+ha-minsu: OpenAlex 피인용 94 → 96 (10.1007/s10775-017-9355-0)
+ha-minsu: OpenAlex 피인용 3 → 4 (10.12973/eurasia.2017.01234a)
+ha-minsu: OpenAlex 피인용 24 → 25 (10.12973/eurasia.2017.00976a)
+ha-minsu: OpenAlex 피인용 55 → 61 (10.12973/eurasia.2017.00683a)
+ha-minsu: OpenAlex 피인용 52 → 51 (10.1007/s10956-015-9598-9)
+ha-minsu: OpenAlex 피인용 67 → 62 (10.1186/s12052-015-0040-9)
+ha-minsu: OpenAlex 피인용 47 → 44 (10.1007/s11191-013-9626-1)
+ha-minsu: OpenAlex 피인용 21 → 22 (10.5070/t581020235)
+ha-minsu: OpenAlex 피인용 86 → 85 (10.1007/s10956-013-9461-9)
+ha-minsu: OpenAlex 피인용 221 → 213 (10.1002/tea.21028)
+ha-minsu: OpenAlex 피인용 155 → 149 (10.1002/tea.20449)
+ha-minsu: OpenAlex 피인용 204 → 192 (10.1525/abt.2012.74.2.6)
+ha-minsu: OpenAlex 피인용 94 → 95 (10.1187/cbe.11-08-0081)
+ha-minsu: OpenAlex 피인용 264 → 256 (10.1002/tea.20400)
+ha-minsu: OpenAlex 피인용 56 → 54 (10.1007/s12052-010-0282-5)
+shim-sooyean: OpenAlex 피인용 12 → 13 (10.1002/sce.21900)
+shim-sooyean: OpenAlex 피인용 33 → 34 (10.1002/tea.21908)
+shim-sooyean: OpenAlex 피인용 28 → 33 (10.1002/sce.21704)
+shim-sooyean: OpenAlex 피인용 47 → 51 (10.1177/2332858419875718)
+shim-sooyean: OpenAlex 피인용 52 → 55 (10.1002/sce.21306)
+lee-gyeong-geon: OpenAlex 피인용 100 → 103 (10.1007/s10956-025-10239-8)
+lee-gyeong-geon: OpenAlex 피인용 75 → 77 (10.1007/s10758-025-09836-8)
+lee-gyeong-geon: OpenAlex 피인용 42 → 43 (10.1007/s11528-024-01035-z)
+lee-gyeong-geon: OpenAlex 피인용 37 → 39 (10.1002/tea.70009)
+lee-gyeong-geon: OpenAlex 피인용 31 → 35 (10.1007/s10956-025-10262-9)
+baek-jongho: OpenAlex 피인용 7 → 8 (10.1163/23641177-bja10071)
+kim-hyunjung: OpenAlex 피인용 1 → 2 (10.1163/23641177-bja10046)
+kang-hunsik: OpenAlex 피인용 18 → 19 (10.1163/23641177-bja10012)
+yoon-jihyun: OpenAlex 피인용 29 → 30 (10.1021/acs.jchemed.8b00663)
+피인용: OpenAlex 기록 87편 중 87편 확인, 51편 바뀜
+A5006933139: 스냅샷 새 논문 2026 Structural and electrochemical properties of Mn-ba
+A5006933139: 스냅샷 새 논문 2026 Composition Engineering of Mn-Based Disordered Roc
+A5006933139: 스냅샷 새 논문 2026 Robust preprocessing and peak extraction method fo
+A5006933139: 스냅샷 새 논문 2026 Identifying Lithium Percolation Network Connectivi
+A5006933139: 스냅샷 새 논문 2026 Molecular affinity–driven SERS detection of natura
+A5006933139: 스냅샷 새 논문 2025 Moisture‐Tolerant, Lithiophilic Artificial Solid E
+A5006933139: 스냅샷 새 논문 2025 Unraveling Two Distinct Spectral Features in the S
+A5006933139: 스냅샷 새 논문 2025 One-Step Synthesis of Roughened Ag Nanoshells with
+A5006933139: 스냅샷 새 논문 2025 Conformational Equilibrium of Cysteamine on Silver
+A5006933139: 스냅샷 새 논문 2025 Synthesis of Porous Au-Shell-Coated Silica Nanopar
+A5006933139: 스냅샷 새 논문 2025 Optimized amounts of excess Li in cation-disordere
+A5006933139: 스냅샷 새 논문 2024 Chiral-Induced Surface-Enhanced Raman Optical Acti
+A5006933139: 스냅샷 새 논문 2024 SERS detection of dopamine using metal-chelated Ag
+A5006933139: 스냅샷 새 논문 2023 Mercury Ion-Responsive Coalescence of Silver Nanop
+A5006933139: 스냅샷 새 논문 2023 SERS detection of shikonin dye by metal-coordinate
+A5006933139: 스냅샷 새 논문 2023 Enhancement of the signal-to-noise ratio in fiber-
+A5006933139: 스냅샷 새 논문 2022 In vivo surface-enhanced Raman scattering nanosens
+A5006933139: 스냅샷 새 논문 2022 The Suitability and Characteristics Analysis of Ke
+A5006933139: 스냅샷 새 논문 2022 Highly sensitive near-infrared SERS nanoprobes for
+A5006933139: 스냅샷 새 논문 2022 Iridium-cobalt mixed oxide electrode for efficient
+A5006933139: 스냅샷 새 논문 2021 Lateral Flow Immunoassay with Quantum-Dot-Embedded
+A5006933139: 스냅샷 새 논문 2021 Design and validation of fiber optic localized sur
+A5006933139: 스냅샷 새 논문 2021 Silver-Assembled Silica Nanoparticles in Lateral F
+A5006933139: 스냅샷 새 논문 2021 Recent Advances in Surface-Enhanced Raman Scatteri
+A5006933139: 스냅샷 새 논문 2021 High-throughput multiplex analysis method based on
+A5006933139: 스냅샷 새 논문 2021 Au–Ag assembled on silica nanoprobes for visual se
+A5006933139: 스냅샷 새 논문 2021 Template-Assisted Plasmonic Nanogap Shells for Hig
+A5006933139: 스냅샷 새 논문 2020 Surface Modification of a Stable CdSeZnS/ZnS Alloy
+A5006933139: 스냅샷 새 논문 2020 Enzyme-amplified SERS immunoassay with Ag-Au bimet
+A5006933139: 스냅샷 새 논문 2020 Comparison of measurement protocol for biosensors 
+A5006933139: 스냅샷 새 논문 2020 Sensitive detection of virus with broad dynamic ra
+A5006933139: 스냅샷 새 논문 2020 The Effect of Modeling Activities Using Smart Devi
+A5006933139: 스냅샷 새 논문 2020 Development of Data-Driven Science Inquiry Model a
+A5006933139: 스냅샷 새 논문 2019 Graphical and SERS dual-modal identifier for encod
+A5006933139: 스냅샷 새 논문 2019 Characterization and validation of multimodal anni
+A5006933139: 스냅샷 새 논문 2019 A study on the Direction of Integrated Education t
+A5006933139: 스냅샷 새 논문 2019 Construction of Learning Progression for the Model
+A5006933139: 스냅샷 새 논문 2019 Size-controllable and uniform gold bumpy nanocubes
+A5006933139: 스냅샷 새 논문 2019 Reaction Kinetics‐Mediated Control over Silver Nan
+A5006933139: 스냅샷 새 논문 2019 Two-dimensional SERS encoding method for on-bead p
+A5006933139: 스냅샷 새 논문 2019 Improved stability of gold nanoparticles on the op
+A5006933139: 스냅샷 새 논문 2019 Effect of Alkylamines on Morphology Control of Sil
+A5006933139: 스냅샷 새 논문 2019 Fabrication of Remarkably Bright QD Densely‐Embedd
+A5006933139: 스냅샷 새 논문 2019 Development Worksheet and Rubric for System Thinki
+A5006933139: 스냅샷 새 논문 2019 Trends of Core Competence-related Research on Scie
+A5006933139: 스냅샷 새 논문 2019 Limits of STEAM Education and its Improvement Alte
+A5006933139: 스냅샷 새 논문 2018 Gold-silver bimetallic nanoparticles with a Raman 
+A5006933139: 스냅샷 새 논문 2018 Multilayer Ag-Embedded Silica Nanostructure as a S
+A5006933139: 스냅샷 새 논문 2018 Localized surface plasmon resonance biosensor usin
+A5006933139: 스냅샷 새 논문 2018 중학교 교과서에 도입된 용해도 측정 실험의 한계점 분석 및 대체 실험 제안
+A5006933139: 스냅샷 새 논문 2018 Assembly of Plasmonic and Magnetic Nanoparticles w
+A5006933139: 스냅샷 새 논문 2018 Real-time detection of prostate-specific antigens 
+A5006933139: 스냅샷 새 논문 2018 Enzyme-catalyzed Ag Growth on Au Nanoparticle-asse
+A5006933139: 스냅샷 새 논문 2018 Au ion-mediated self-assembled tyrosine-rich pepti
+A5006933139: 스냅샷 새 논문 2018 Subnanomolar Sensitivity of Filter Paper-Based SER
+A5006933139: 스냅샷 새 논문 2018 A Study of Science Teachers’ Perception on Knowled
+A5006933139: 스냅샷 새 논문 2018 Limit Analysis of Solubility Measurement in Middle
+A5006933139: 스냅샷 새 논문 2018 Role and Characteristics of Digital Inquiry Instru
+A5006933139: 스냅샷 새 논문 2018 Development of Experiment Materials for Superhydro
+A5006933139: 스냅샷 새 논문 2018 Review of Recent Studies on Chemical Experiments a
+A5006933139: 스냅샷 새 논문 2018 Observation on Nonideality of Boiling Point Elevat
+A5006933139: 스냅샷 새 논문 2018 Analysis of Middle School Students’ Difficulties i
+A5006933139: 스냅샷 새 논문 2018 The Difference of Gestures between Scientists and 
+A5006933139: 스냅샷 새 논문 2017 Ultrasensitive NIR‐SERRS Probes with Multiplexed R
+A5006933139: 스냅샷 새 논문 2017 Electrical and thermoelectric transport by variabl
+A5006933139: 스냅샷 새 논문 2017 Endoscopic imaging using surface-enhanced Raman sc
+A5006933139: 스냅샷 새 논문 2017 A dual modal silver bumpy nanoprobe for photoacous
+A5006933139: 스냅샷 새 논문 2017 Adenosine Triphosphate-Encapsulated Liposomes with
+A5006933139: 스냅샷 새 논문 2017 Highly Sensitive Magnetic-SERS Dual-Function Silic
+A5006933139: 스냅샷 새 논문 2017 Screening of Pro–Asp Sequences Exposed on Bacterio
+A5006933139: 스냅샷 새 논문 2017 Thin silica shell coated Ag assembled nanostructur
+A5006933139: 스냅샷 새 논문 2017 Profile Analysis of Elementary School Students’ Sm
+A5006933139: 스냅샷 새 논문 2017 Simultaneous Detection of EGFR and VEGF in Colorec
+A5006933139: 스냅샷 새 논문 2017 Gold Nanoparticle/Graphene Oxide Hybrid Sheets Att
+A5006933139: 스냅샷 새 논문 2017 Fabrication of Localized Surface Plasmon Resonance
+A5006933139: 스냅샷 새 논문 2017 SERS-Based Flavonoid Detection Using Ethylenediami
+A5006933139: 스냅샷 새 논문 2017 Synthesis of optically tunable bumpy silver nanosh
+A5006933139: 스냅샷 새 논문 2016 Silver Nanoparticle-Embedded Thin Silica-Coated Gr
+A5006933139: 스냅샷 새 논문 2016 Glucose detection using 4-mercaptophenyl boronic a
+A5006933139: 스냅샷 새 논문 2016 Fabrication and independent control of patterned p
+A5006933139: 스냅샷 새 논문 2016 β-CD Dimer-immobilized Ag Assembly Embedded Silica
+A5006933139: 스냅샷 새 논문 2016 PSA Detection with Femtomolar Sensitivity and a Br
+A5006933139: 스냅샷 새 논문 2016 Multiplex Molecular Target Detection in a Colorect
+A5006933139: 스냅샷 새 논문 2016 Magnetoresistance (MR) of twisted bilayer graphene
+A5006933139: 스냅샷 새 논문 2016 Size effect of gold on Ag-coated Au nanoparticle-e
+A5006933139: 스냅샷 새 논문 2016 Development of Convergence Education Program for S
+A5006933139: 스냅샷 새 논문 2016 Improvement of the Flame Reaction Experiment for O
+A5006933139: 스냅샷 새 논문 2016 Resolution Methods for Developer’s Difficulties Ca
+A5006933139: 스냅샷 새 논문 2015 Litmus-type thermochromic and solvatochromic senso
+A5006933139: 스냅샷 새 논문 2015 Analysis and reproduction of snail trails on silve
+A5006933139: 스냅샷 새 논문 2015 Large scale synthesis of surface-enhanced Raman sc
+A5006933139: 스냅샷 새 논문 2015 An Investigation on Pre-service Chemistry Teachers
+A5006933139: 스냅샷 새 논문 2015 Fabrication of Ag nanoaggregates/SiO2 yolk–shell n
+A5006933139: 스냅샷 새 논문 2015 Concave Rhombic Dodecahedral Au Nanocatalyst with 
+A5006933139: 스냅샷 새 논문 2015 Science Teachers' Seminar between Korea and Timor-
+A5006933139: 스냅샷 새 논문 2015 Direct Identification of On-Bead Peptides Using Su
+A5006933139: 스냅샷 새 논문 2015 A carbon nanotube wall membrane for water treatmen
+A5006933139: 스냅샷 새 논문 2015 A fast and reliable readout method for quantitativ
+A5006933139: 스냅샷 새 논문 2015 Carbon nanotube-bonded graphene hybrid aerogels an
+A5006933139: 스냅샷 새 논문 2015 Verification of electron doping in single-layer gr
+A5006933139: 스냅샷 새 논문 2015 Fluorescence-Raman Dual Modal Endoscopic System fo
+A5006933139: 스냅샷 새 논문 2015 Silica Core‐based Surface‐enhanced Raman Scatterin
+A5006933139: 스냅샷 새 논문 2015 Free‐Standing Gold‐Nanoparticle Monolayer Film Fab
+A5006933139: 스냅샷 새 논문 2015 Free‐Standing Gold‐Nanoparticle Monolayer Film Fab
+A5006933139: 스냅샷 새 논문 2015 Target-specific near-IR induced drug release and p
+A5006933139: 스냅샷 새 논문 2015 Local doping of graphene devices by selective hydr
+A5006933139: 스냅샷 새 논문 2015 Preparation of plasmonic magnetic nanoparticles an
+A5006933139: 스냅샷 새 논문 2015 Competition between electron doping and short-rang
+A5006933139: 스냅샷 새 논문 2014 Binder-free, high-performance carbon nanotube line
+A5006933139: 스냅샷 새 논문 2014 High performance CNT point emitter with graphene i
+A5006933139: 스냅샷 새 논문 2014 Using a Learning Progression to Characterize Korea
+A5006933139: 스냅샷 새 논문 2014 Ag Shell–Au Satellite Hetero-Nanostructure for Ult
+A5006933139: 스냅샷 새 논문 2014 One-step synthesis of silver nanoshells with bumps
+A5006933139: 스냅샷 새 논문 2014 Single-Step and Rapid Growth of Silver Nanoshells 
+A5006933139: 스냅샷 새 논문 2014 Ligand immobilization on polydiacetylene-coated an
+A5006933139: 스냅샷 새 논문 2014 The Study for the Bubble Gas Produced by Mixing Wa
+A5006933139: 스냅샷 새 논문 2014 Issues and Effects in Developing Inquiry-Based Arg
+A5006933139: 스냅샷 새 논문 2014 Virus Templated Gold Nanocube Chain for SERS Nanop
+A5006933139: 스냅샷 새 논문 2014 Controlled Clustering of Gold Nanoparticles using 
+A5006933139: 스냅샷 새 논문 2014 Identification of Metalloporphyrins with High Sens
+A5006933139: 스냅샷 새 논문 2014 Physicochemical Determinants of Multiwalled Carbon
+A5006933139: 스냅샷 새 논문 2014 Plasmon-enhanced dye-sensitized solar cells using 
+A5006933139: 스냅샷 새 논문 2013 Polymer-Mediated Formation and Assembly of Silver 
+A5006933139: 스냅샷 새 논문 2013 Spatial deformation of nanocellulose hydrogel enha
+A5006933139: 스냅샷 새 논문 2013 Fiber-Optic Sensor Simultaneously Detecting Locali
+A5006933139: 스냅샷 새 논문 2013 Strong optical coupling between mutually orthogona
+A5006933139: 스냅샷 새 논문 2013 Near‐Infrared SERS Nanoprobes with Plasmonic Au/Ag
+A5006933139: 스냅샷 새 논문 2013 Fine size-regulation of nanocrystalline anatase-Ti
+A5006933139: 스냅샷 새 논문 2012 Silver nanoparticles preferentially reduced on PEG
+A5006933139: 스냅샷 새 논문 2012 Analysis of Fiber-Optic Localized Surface Plasmon 
+A5006933139: 스냅샷 새 논문 2012 Fiber-Optic Refractive Index Sensor Based on the C
+A5006933139: 스냅샷 새 논문 2012 Real-time label-free immunoassay of interferon-gam
+A5006933139: 스냅샷 새 논문 2012 In situ fabrication of freestanding single‐walled 
+A5006933139: 스냅샷 새 논문 2012 Near-Infrared SERS Nanoprobes with Plasmonic Au/Ag
+A5006933139: 스냅샷 새 논문 2012 Fluorescence-Based Multiplex Protein Detection Usi
+A5006933139: 스냅샷 새 논문 2012 Ultrasensitive, Biocompatible, Quantum‐Dot‐Embedde
+A5006933139: 스냅샷 새 논문 2011 Fabrication of fiber-optic localized surface plasm
+A5006933139: 스냅샷 새 논문 2011 Surface-Enhanced Raman Scattering-Active Nanostruc
+A5006933139: 스냅샷 새 논문 2011 Protein-Based SERS Technology Monitoring the Chemi
+A5006933139: 스냅샷 새 논문 2011 Magnetic field induced aggregation of nanoparticle
+A5006933139: 스냅샷 새 논문 2011 Encoding peptide sequences with surface-enhanced R
+A5006933139: 스냅샷 새 논문 2011 Analysis and Improvement of an Experiment on Diffu
+A5006933139: 스냅샷 새 논문 2011 Base Effects on Fabrication of Silver Nanoparticle
+A5006933139: 스냅샷 새 논문 2011 Science Teachers' Perceptions of Science Practices
+A5006933139: 스냅샷 새 논문 2011 The Effect of Mentoring on Beginning Chemistry Tea
+A5006933139: 스냅샷 새 논문 2010 Preparation of polydiacetylene immobilized optical
+A5006933139: 스냅샷 새 논문 2010 Electromechanical properties of CNT-coated cotton 
+A5006933139: 스냅샷 새 논문 2010 Toxicity and Clearance of Intratracheally Administ
+A5006933139: 스냅샷 새 논문 2010 Crystal-like Growth of a Metal Oxide/CNT Composite
+A5006933139: 스냅샷 새 논문 2010 Improvement of Quantitative Detection Method of Re
+A5006933139: 스냅샷 새 논문 2010 Effects of surface density and size of gold nanopa
+A5006933139: 스냅샷 새 논문 2010 Crystal-like growth of metal oxide/CNT composite w
+A5006933139: 스냅샷 새 논문 2009 Multifunctional Silver‐Embedded Magnetic Nanoparti
+A5006933139: 스냅샷 새 논문 2009 Identification of Secondary Chemistry Teachers' Ab
+A5006933139: 스냅샷 새 논문 2009 Macroscopic Single‐Walled‐Carbon‐Nanotube Fiber Se
+A5006933139: 스냅샷 새 논문 2009 Two-photon imaging of localized optical fields in 
+A5006933139: 스냅샷 새 논문 2009 Problem Analysis and Improvement of an Experiment 
+A5006933139: 스냅샷 새 논문 2009 Protein separation and identification using magnet
+A5006933139: 스냅샷 새 논문 2009 Magnetic surface-enhanced Raman spectroscopic (M-S
+A5006933139: 스냅샷 새 논문 2009 Analysis and Development of Experimental Method of
+A5006933139: 스냅샷 새 논문 2008 Multiplex Immunoassay Using Fluorescent-Surface En
+A5006933139: 스냅샷 새 논문 2008 Electrochemical behaviour of Heusler alloy Co2MnSi
+A5006933139: 스냅샷 새 논문 2008 Analysis of Selection Items Test for Selecting Sci
+A5006933139: 스냅샷 새 논문 2008 Relation Analysis between Color and Wavelength Obs
+A5006933139: 스냅샷 새 논문 2008 Laboratory Abilities to Carry-out Experimentations
+A5006933139: 스냅샷 새 논문 2007 Environmental levels of ultraviolet light potentia
+A5006933139: 스냅샷 새 논문 2007 Multiplex Targeting, Tracking, and Imaging of Apop
+A5006933139: 스냅샷 새 논문 2007 Antimicrobial effects of silver nanoparticles
+A5006933139: 스냅샷 새 논문 2007 Surface-Enhanced Raman Spectroscopic-Encoded Beads
+A5006933139: 스냅샷 새 논문 2006 끓는점 오름 현상에 대한 학생, 예비교사, 화학교사의 개념 분석
+A5006933139: 스냅샷 새 논문 2006 Understanding and Improvement of an Experiment Mea
+A5006933139: 스냅샷 새 논문 2006 The Effects of Science Inquiry Learning Applying O
+A5006933139: 스냅샷 새 논문 2006 Nanoparticle Probes with Surface Enhanced Raman Sp
+A5006933139: 스냅샷 새 논문 2006 Engineering Nanostructures for Single-Molecule Sur
+A5006933139: 스냅샷 새 논문 2005 Comparative Photophysics of [26]- and [28]Hexaphyr
+A5006933139: 스냅샷 새 논문 2005 Raman spectroscopic studies on interactions of wat
+A5006933139: 스냅샷 새 논문 2004 Engineering nanostructures for giant optical field
+A5006933139: 스냅샷 새 논문 2004 Polarized Surface Enhanced Raman Scattering from A
+A5006933139: 스냅샷 새 논문 2004 Parallel synthesis and characterization of photoel
+A5006933139: 스냅샷 새 논문 2003 Resonance Raman spectroscopic study of fused multi
+A5006933139: 스냅샷 새 논문 2003 Photophysical Properties of a Three-Dimensional Zi
+A5006933139: 스냅샷 새 논문 2002 Ultrafast transient dynamics of Zn(II) porphyrins:
+A5006933139: 스냅샷 새 논문 2002 Fine Tuning of Photophysical Properties of meso–me
+A5006933139: 스냅샷 새 논문 2002 Photophysical Properties of Porphyrin Tapes
+A5006933139: 스냅샷 새 논문 2002 Investigation of Interporphyrin Charge Resonance o
+A5006933139: 스냅샷 새 논문 2002 Direct Probe of Spectrally Narrowed Emission from 
+A5006933139: 스냅샷 새 논문 2002 Femtosecond Emission Studies on Gold Nanoparticles
+A5006933139: 스냅샷 새 논문 2002 Resonance Raman Spectroscopic Investigation of Dir
+A5006933139: 스냅샷 새 논문 2001 Enhanced photochemistry of 2‐aminopyridine adsorbe
+A5006933139: 스냅샷 새 논문 2001 Picosecond transient resonance Raman study on the 
+A5006933139: 스냅샷 새 논문 2001 Excited-State Energy Transfer Processes in Phenyle
+A5006933139: 스냅샷 새 논문 2000 Photophysical Properties of Long Rodlike M eso − M
+A5006933139: 스냅샷 새 논문 2000 Photochemical Reactions of Phenazine and Acridine 
+A5006933139: 스냅샷 새 논문 2000 Extremely Long, Discrete meso – meso-Coupled Porph
+A5006933139: 스냅샷 새 논문 2000 Extrem lange, diskrete Ketten ausmeso-meso-verknüp
+A5006933139: 스냅샷 새 논문 2000 Photodecomposition of Diazanaphthalenes Adsorbed o
+A5006933139: 스냅샷 새 논문 1999 Effect of inhomogeneous broadening on the surface 
+A5006933139: 스냅샷 새 논문 1996 Adsorbate Photochemistry on a Colloid Surface: Pht
+A5006933139: 스냅샷 새 논문 1994 A Simple Flow Method to Study Photochemistry of Mo
+A5014750400: 스냅샷 새 논문 2026 Stepwise filtration enables MOF crystal-penetrated
+A5014750400: 스냅샷 새 논문 2025 Optimization of Combined Coagulation-flocculation 
+A5014750400: 스냅샷 새 논문 2025 Recent advances on MOF ‐based colorimetric sensors
+A5014750400: 스냅샷 새 논문 2025 Colorimetric identification of colorless acid vapo
+A5014750400: 스냅샷 새 논문 2025 Ligand-responsive MOF-based colourimetric sensor f
+A5014750400: 스냅샷 새 논문 2024 TEMPO-immobilized metal–organic frameworks for eff
+A5014750400: 스냅샷 새 논문 2023 A Study on the Supply Chain Optimization Method us
+A5014750400: 스냅샷 새 논문 2023 Covalent connections between metal–organic framewo
+A5014750400: 스냅샷 새 논문 2023 Synthesis of Triazole and Tetrazole-Functionalized
+A5014750400: 스냅샷 새 논문 2023 Macroscopic alignment of metal–organic framework c
+A5014750400: 스냅샷 새 논문 2023 A hydrogen-bonded organic framework of rigidly bra
+A5014750400: 스냅샷 새 논문 2022 Post-synthetic ligand cyclization in metal–organic
+A5014750400: 스냅샷 새 논문 2021 Strong, Ductile MOF–Poly(urethane urea) Composites
+A5014750400: 스냅샷 새 논문 2021 Elucidation of Diffusivity of Hydrogen Isotopes in
+A5014750400: 스냅샷 새 논문 2021 Controlled Two-Dimensional Alignment of Metal–Orga
+A5014750400: 스냅샷 새 논문 2020 Specific Isotope-Responsive Breathing Transition i
+A5014750400: 스냅샷 새 논문 2019 Computer-aided discovery of connected metal-organi
+A5014750400: 스냅샷 새 논문 2019 Coordinated Molecule-Modulated Magnetic Phase with
+A5014750400: 스냅샷 새 논문 2019 Versatile Processing of Metal–Organic Framework–Fl
+A5014750400: 스냅샷 새 논문 2018 Hydrogen Isotope Separation in Confined Nanospaces
+A5014750400: 스냅샷 새 논문 2017 Selective Hydrogen Isotope Separation via Breathin
+A5014750400: 스냅샷 새 논문 2017 Exploiting Diffusion Barrier and Chemical Affinity
+A5014750400: 스냅샷 새 논문 2017 Zn-MOFs containing flexible α,ω-alkane (or alkene)
+A5014750400: 스냅샷 새 논문 2016 Electrochemical Preparation of Ru/Co Bi‐layered Ca
+A5014750400: 스냅샷 새 논문 2015 Activity and stability of the oxygen evolution rea
+A5014750400: 스냅샷 새 논문 2015 High-activity electrodeposited NiW catalysts for h
+A5014750400: 스냅샷 새 논문 2015 Amphiphilic coatings on cobalt boride nanocatalyst
+A5014750400: 스냅샷 새 논문 2014 Solution-based nanostructure to reduce waveguide a
+A5014750400: 스냅샷 새 논문 2014 Phosphorescent transparent organic light-emitting 
+A5014750400: 스냅샷 새 논문 2014 Analysis of Out-Coupling Mechanism in Organic Ligh
+A5014750400: 스냅샷 새 논문 2013 Investigation of voltage reduction in nanostructur
+A5014750400: 스냅샷 새 논문 2013 Microfluidic Approach toward Continuous and Ultraf
+A5014750400: 스냅샷 새 논문 2013 Soft fabric-based flexible organic light-emitting 
+A5014750400: 스냅샷 새 논문 2013 Analysis and structure optimization of nanostructu
+A5014750400: 스냅샷 새 논문 2013 Extracting optical modes of organic light-emitting
+A5014750400: 스냅샷 새 논문 2012 In situ- generated metal oxide catalyst during CO 
+A5014750400: 스냅샷 새 논문 2012 Surface plasmon-waveguide hybrid polymer light-emi
+A5014750400: 스냅샷 새 논문 2012 Simulation of Surface Plasmon Coupled Conjugate Po
+A5014750400: 스냅샷 새 논문 2011 Improvement in Outcoupling Efficiency and Image Bl
+A5014750400: 스냅샷 새 논문 1994 Sample Pretreatment and HRGC/HRMS Analysis for Det
+A5018404564: 스냅샷 새 논문 2026 Tuning MoS2 Interlayer Spacing for Mg2+ Insertion:
+A5018404564: 스냅샷 새 논문 2026 In Situ Electrosynthesis of Active Chlorine for Se
+A5018404564: 스냅샷 새 논문 2026 Copper‐Catalyzed Synthesis of Indazole N‐Oxides an
+A5018404564: 스냅샷 새 논문 2026 Hydro/Fluoro-phosphoro(di)thiolation of Allenamide
+A5018404564: 스냅샷 새 논문 2025 Lewis acid‐activated ambiphilic reactivity on N‐fu
+A5018404564: 스냅샷 새 논문 2025 Mechanistic Insights into Atom-Economical Bromoalk
+A5018404564: 스냅샷 새 논문 2025 Stable Vinylogous Aminal Salt as a Reactive Syntho
+A5018404564: 스냅샷 새 논문 2025 Chemo- and Regioselectivity in Allenamide-Homoenol
+A5018404564: 스냅샷 새 논문 2025 Intermediate Control: Unlocking Hitherto Unknown R
+A5018404564: 스냅샷 새 논문 2024 Difluoroenoxysilane: Expanding Allenamide Hydrodif
+A5018404564: 스냅샷 새 논문 2024 Intermolecular Allene–Alkyne Coupling: A Significa
+A5018404564: 스냅샷 새 논문 2024 Synthesis and Utilization of 1H-Indazole N-Oxides 
+A5018404564: 스냅샷 새 논문 2024 Acetate Assistance in Regioselective Hydroaminatio
+A5018404564: 스냅샷 새 논문 2023 General Hydroamination of Allenamides: Mechanistic
+A5018404564: 스냅샷 새 논문 2023 Chemoselective Nitro Reduction Using Nitrogen‐Dope
+A5018404564: 스냅샷 새 논문 2023 Electrochemically Activated Expanded Graphite with
+A5018404564: 스냅샷 새 논문 2023 Electrochemically Activated Expanded Graphite with
+A5018404564: 스냅샷 새 논문 2023 Exploring Synthetic Strategies for 1H‐Indazoles an
+A5018404564: 스냅샷 새 논문 2023 Exploring Synthetic Strategies for 1H‐Indazoles an
+A5018404564: 스냅샷 새 논문 2023 N-benzyl-N-methyldecan-1-amine and its derivative 
+A5018404564: 스냅샷 새 논문 2023 Synthesis and Characterization of a Highly Reactiv
+A5018404564: 스냅샷 새 논문 2023 Postpolymerization modification of sterically dema
+A5018404564: 스냅샷 새 논문 2022 Chemoselective Coupling of π‐Systems to Access Met
+A5018404564: 스냅샷 새 논문 2022 Unified Electrochemical Synthetic Strategy for [2 
+A5018404564: 스냅샷 새 논문 2022 Photoexcitation dynamics of bromodiphenyl ethers i
+A5018404564: 스냅샷 새 논문 2022 Silaborative Assembly of Allenamides and Alkynes: 
+A5018404564: 스냅샷 새 논문 2022 Silaborative Assembly of Allenamides and Alkynes: 
+A5018404564: 스냅샷 새 논문 2022 Wash-Free, Sandwich-Type Protein Detection Using D
+A5018404564: 스냅샷 새 논문 2022 Rapid Continuous-Flow Water-Free Synthesis of Ultr
+A5018404564: 스냅샷 새 논문 2021 Characterization and Utilization of the Elusive α,
+A5018404564: 스냅샷 새 논문 2020 An Overview of Water‐Mediated Alkyne Functionaliza
+A5018404564: 스냅샷 새 논문 2020 Metal Nanozyme with Ester Hydrolysis Activity in t
+A5018404564: 스냅샷 새 논문 2020 Metal Nanozyme with Ester Hydrolysis Activity in t
+A5018404564: 스냅샷 새 논문 2020 Highly Chemoselective Esterification from O‐Aminoa
+A5018404564: 스냅샷 새 논문 2020 Simple reversible fixation of a magnetic catalyst 
+A5018404564: 스냅샷 새 논문 2019 Rapid Base‐ and Metal‐Free Oxidative C‐H Cyclizati
+A5018404564: 스냅샷 새 논문 2019 Regiodivergent Trifluoromethanesulfonic Acid‐Promo
+A5018404564: 스냅샷 새 논문 2018 N-Benzyl-N-methyl-dodecan-1-amine, a novel compoun
+A5018404564: 스냅샷 새 논문 2018 Harnessing the Polarizability of Conjugated Alkyne
+A5018404564: 스냅샷 새 논문 2018 Regiodivergent Synthesis of 1,3‐ and 1,4‐Enynes th
+A5018404564: 스냅샷 새 논문 2018 Regiodivergent Synthesis of 1,3‐ and 1,4‐Enynes th
+A5018404564: 스냅샷 새 논문 2017 Divergent C–H Annulation for Multifused N‐Heterocy
+A5018404564: 스냅샷 새 논문 2017 Divergent C–H Annulation for Multifused N‐Heterocy
+A5018404564: 스냅샷 새 논문 2017 A Modular Synthesis of 4-Aminoquinolines and [1,3]
+A5018404564: 스냅샷 새 논문 2016 Rapid and Sensitive Electrochemical Detection of C
+A5018404564: 스냅샷 새 논문 2016 Development of Structurally Diverse N‐Heterocyclic
+A5018404564: 스냅샷 새 논문 2016 An ultrasensitive and incubation-free electrochemi
+A5018404564: 스냅샷 새 논문 2016 Base-Controlled Cu-Catalyzed Tandem Cyclization/Al
+A5018404564: 스냅샷 새 논문 2016 A triple-function nanotube as a reactant reservoir
+A5018404564: 스냅샷 새 논문 2015 Palladium‐Catalyzed Direct Arylations of 1,2‐Azolo
+A5018404564: 스냅샷 새 논문 2015 Synthesis of thiazolium salts and their screening 
+A5018404564: 스냅샷 새 논문 2015 Room-Temperature Transition-Metal-Free One-Pot Syn
+A5018404564: 스냅샷 새 논문 2014 Polyrotaxaned versus Interdigitated Super‐Arrays o
+A5018404564: 스냅샷 새 논문 2014 A general and direct synthesis of imidazolium ioni
+A5018404564: 스냅샷 새 논문 2013 Continuous Synthesis and Use of N -Heterocyclic Ca
+A5018404564: 스냅샷 새 논문 2012 Regioselective Catalytic Hydroboration of Propargy
+A5018404564: 스냅샷 새 논문 2012 Iterative Asymmetric Allylic Substitutions: syn‐ a
+A5018404564: 스냅샷 새 논문 2012 Iterative Asymmetric Allylic Substitutions: syn‐ a
+A5018404564: 스냅샷 새 논문 2011 Stereoconvergent Synthesis of Chiral Allylboronate
+A5018404564: 스냅샷 새 논문 2010 A Chiral 6-Membered N-Heterocyclic Carbene Copper(
+A5018404564: 스냅샷 새 논문 2005 Asymmetric Diethyl‐ and Diphenylzinc Additions to 
+A5018404564: 스냅샷 새 논문 2004 Asymmetric Protonation of Ketone Enolates Using Ch
+A5018404564: 스냅샷 새 논문 2004 Bismuth Sulfonate Immobilized on Silica Gel for Al
+A5018404564: 스냅샷 새 논문 2004 Recycling Chiral Imidazolidin‐4‐one Catalyst for A
+A5018404564: 스냅샷 새 논문 2001 Heterogeneous asymmetric Diels–Alder reactions usi
+A5018404564: 스냅샷 새 논문 2001 Dicobalt Octacarbonyl Catalyzed Carbonylated Cyclo
+A5018404564: 스냅샷 새 논문 1999 A SHORT SYNTHESIS OF A CHIRAL ALCOHOL AS A NEW CHI
+A5003153627: 스냅샷 새 논문 2026 Bio‐Derived Phytic Acid‐Based Organic‐Inorganic Hy
+A5003153627: 스냅샷 새 논문 2026 Covalently integrated organic-inorganic hybrid sep
+A5003153627: 스냅샷 새 논문 2026 A multifunctional organic-inorganic hybrid flame-r
+A5003153627: 스냅샷 새 논문 2026 A multifunctional polymer brush network binder for
+A5003153627: 스냅샷 새 논문 2026 Biodegradable polyurethane non-tackifier pressure-
+A5003153627: 스냅샷 새 논문 2026 Breath-figure-derived porous hybrid layers for saf
+A5003153627: 스냅샷 새 논문 2026 Highly adhesive, fluorine-free binders enabled by 
+A5003153627: 스냅샷 새 논문 2025 Fluorine‐Free Binder Strategies for High‐Nickel Ca
+A5003153627: 스냅샷 새 논문 2025 Moisture‐Tolerant, Lithiophilic Artificial Solid E
+A5003153627: 스냅샷 새 논문 2025 A Tough, Adhesive, and Protective Binder Shield fo
+A5003153627: 스냅샷 새 논문 2025 Architecture-Tunable Bottlebrush Polymers as Artif
+A5003153627: 스냅샷 새 논문 2025 Discovery of Optimal Interplay between Grafting Ra
+A5003153627: 스냅샷 새 논문 2025 Molecularly Engineered Artificial Solid Electrolyt
+A5003153627: 스냅샷 새 논문 2025 Untangling the potential of non-entangled bottlebr
+A5003153627: 스냅샷 새 논문 2024 A Multiweek Experimental Project Bringing Real-Wor
+A5003153627: 스냅샷 새 논문 2024 Toward Sustainable Polymer Materials for Rechargea
+A5003153627: 스냅샷 새 논문 2024 Bilayer Interphase for Air‐Stable and Dendrite‐Fre
+A5003153627: 스냅샷 새 논문 2024 Tailoring composite gel polymer electrolytes with 
+A5003153627: 스냅샷 새 논문 2023 Striking a Balance: Exploring Optimal Functionalit
+A5003153627: 스냅샷 새 논문 2023 Interweaving Elastic and Hydrogen Bond‐Forming Pol
+A5003153627: 스냅샷 새 논문 2022 Regulating Na Electrodeposition by Sodiophilic Gra
+A5003153627: 스냅샷 새 논문 2021 Dendrite‐Suppressing Polymer Materials for Safe Re
+A5003153627: 스냅샷 새 논문 2020 Sustainable Triblock Copolymers as Tunable and Deg
+A5003153627: 스냅샷 새 논문 2020 Sustainable Lignin‐Derived Cross‐Linked Graft Poly
+A5003153627: 스냅샷 새 논문 2019 Effect of Ion Concentration on the Formation of Bi
+A5003153627: 스냅샷 새 논문 2019 Bicontinuous Microemulsions in Partially Charged T
+A5003153627: 스냅샷 새 논문 2019 Superlattice by charged block copolymer self-assem
+A5003153627: 스냅샷 새 논문 2018 Quasi-Solid-State Rechargeable Li–O2 Batteries wit
+A5003153627: 스냅샷 새 논문 2018 Environmentally Sustainable Aluminum-Coordinated P
+A5003153627: 스냅샷 새 논문 2017 Enhanced Osteogenic Commitment of Human Mesenchyma
+A5003153627: 스냅샷 새 논문 2017 All-solid-state lithium metal battery with solid p
+A5003153627: 스냅샷 새 논문 2017 Dendrite Suppression by Synergistic Combination of
+A5003153627: 스냅샷 새 논문 2017 2D boron nitride nanoflakes as a multifunctional a
+A5003153627: 스냅샷 새 논문 2016 Gel Polymer Electrolytes Containing Anion-Trapping
+A5003153627: 스냅샷 새 논문 2016 Solid polymer electrolytes containing poly(ethylen
+A5003153627: 스냅샷 새 논문 2015 Solid Polymer Electrolytes Based on Functionalized
+A5003153627: 스냅샷 새 논문 2015 Polymer Composite Electrolytes Having Core–Shell S
+A5003153627: 스냅샷 새 논문 2015 Liquid crystal alignment behaviours on poly(methyl
+A5003153627: 스냅샷 새 논문 2014 Preparation of organic/inorganic hybrid semi-inter
+A5003153627: 스냅샷 새 논문 2014 High-Performance Reverse Osmosis CNT/Polyamide Nan
+A5003153627: 스냅샷 새 논문 2014 Novel composite polymer electrolytes containing po
+A5003153627: 스냅샷 새 논문 2014 Synthesis and properties of organic/inorganic hybr
+A5003153627: 스냅샷 새 논문 2013 Preparation of solid-state composite electrolytes 
+A5058579430: 스냅샷 새 논문 2026 Flower‐Like SnSe@rGO Composite With Enhanced React
+A5058579430: 스냅샷 새 논문 2026 Alkyne Cyclotrimerization Catalyzed by Bimetallic 
+A5058579430: 스냅샷 새 논문 2026 Interfacial Charge Regulation by Phosphate Adsorpt
+A5058579430: 스냅샷 새 논문 2026 Electrochemically Triggered Supramolecular Polymer
+A5058579430: 스냅샷 새 논문 2026 Electrochemically Triggered Supramolecular Polymer
+A5058579430: 스냅샷 새 논문 2026 Unraveling the High‐Rate Electrochemical Kinetics 
+A5058579430: 스냅샷 새 논문 2026 Dual-function Pt/Ir-doped CdS catalysts: defect en
+A5058579430: 스냅샷 새 논문 2025 Enhanced electrochemical performance of FeSe2@rGO 
+A5058579430: 스냅샷 새 논문 2025 Spot the spark: CO formation unveils reaction hots
+A5058579430: 스냅샷 새 논문 2024 Miniaturized power-integrated and self-powered sen
+A5058579430: 스냅샷 새 논문 2024 Synthesis of Rod‐Like Sb2Se3@MWCNT as Conductive‐A
+A5058579430: 스냅샷 새 논문 2024 pH and potential-controlled multi-modal mass trans
+A5058579430: 스냅샷 새 논문 2024 Enhanced reversible reaction of hexagonal SnS2@rGO
+A5058579430: 스냅샷 새 논문 2024 Calix[4]pyrrole bis-crowns as ion pair receptors: 
+A5058579430: 스냅샷 새 논문 2023 Entropy-driven conformational transition of flexib
+A5058579430: 스냅샷 새 논문 2023 Amino-Acid-Substituted Perylene Diimide as the Org
+A5058579430: 스냅샷 새 논문 2022 Multifunctional nanopore electrode array method fo
+A5058579430: 스냅샷 새 논문 2022 Potential-induced wetting and dewetting in pH-resp
+A5058579430: 스냅샷 새 논문 2022 Advanced nanoelectrochemistry implementation: from
+A5058579430: 스냅샷 새 논문 2022 Potential-induced wetting and dewetting in hydroph
+A5058579430: 스냅샷 새 논문 2022 Electrochemical Zero-Mode Waveguide Potential-Depe
+A5058579430: 스냅샷 새 논문 2021 Actively Controllable Solid-Phase Microextraction 
+A5058579430: 스냅샷 새 논문 2021 Redox cycling-based detection of phenazine metabol
+A5058579430: 스냅샷 새 논문 2020 Ion Gating in Nanopore Electrode Arrays with Hiera
+A5058579430: 스냅샷 새 논문 2020 Electrowetting‐Mediated Transport to Produce Elect
+A5058579430: 스냅샷 새 논문 2020 Single Entity Electrochemistry in Nanopore Electro
+A5058579430: 스냅샷 새 논문 2019 Electrochemical Surface-Enhanced Raman Spectroscop
+A5058579430: 스냅샷 새 논문 2019 Capture of Single Silver Nanoparticles in Nanopore
+A5058579430: 스냅샷 새 논문 2018 Redox Cycling in Individually Encapsulated Attolit
+A5058579430: 스냅샷 새 논문 2018 Asymmetric Nafion-Coated Nanopore Electrode Arrays
+A5058579430: 스냅샷 새 논문 2018 Miniaturized Reverse Electrodialysis-Powered Biose
+A5058579430: 스냅샷 새 논문 2018 Voltage‐Gated Nanoparticle Transport and Collision
+A5058579430: 스냅샷 새 논문 2018 Electrodeless Reverse Electrodialysis Patches as a
+A5058579430: 스냅샷 새 논문 2017 Ionic Circuits Powered by Reverse Electrodialysis 
+A5058579430: 스냅샷 새 논문 2017 Reverse Electrodialysis-Assisted Solar Water Split
+A5058579430: 스냅샷 새 논문 2016 Densely charged polyelectrolyte-stuffed nanochanne
+A5058579430: 스냅샷 새 논문 2014 REVERSE ELECTRODIALYSIS (RED) AS A NEW ELECTRICAL 
+A5058579430: 스냅샷 새 논문 2014 Gold-plated magnetic polymers for highly specific 
+A5058579430: 스냅샷 새 논문 2013 Differential anodic oxidation of single organic li
+A5058579430: 스냅샷 새 논문 2012 Electrochemically active cyclic disulfide-ended or
+A5058579430: 스냅샷 새 논문 2009 Use of 1,3-dithiane combined with aryldiazonium ca
+hyesun-you: OpenAlex 목록에서 사라짐 혼합형 STEAM 초등교원연수성과에 대한 교사의 정보활용능력과 인지실재감의 예측력 규명
+son-mi-hyun: 스냅샷 새 논문 2022 고교학점제를 위한 융합교육(STEAM) 프로그램 개발
+스냅샷: A5006933139 199건, A5014750400 40건, A5018404564 67건, A5003153627 43건, A5058579430 41건, A5089871175 26건, A5089687751 15건

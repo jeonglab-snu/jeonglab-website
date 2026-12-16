@@ -1,0 +1,41 @@
+name: Portfolio KCI author search
+
+# 연구자 포트폴리오에 연구자를 추가하거나 국내 논문을 다시 확인할 때, KCI OpenAPI로 저자 이름 검색 결과를 받아
+# scripts/review/portfolio/kci-search/<이름>.json 에 저장합니다. 사이트는 바꾸지 않습니다(검토 후 Claude가 반영).
+on:
+  workflow_dispatch:
+    inputs:
+      names:
+        description: '저자 이름(한글), 쉼표로 구분'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: portfolio-kci-search
+  cancel-in-progress: false
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22.23
+      - name: KCI 저자 검색
+        env:
+          KCI_API_KEY: ${{ secrets.KCI_API_KEY }}
+          NAMES: ${{ inputs.names }}
+        run: node scripts/portfolio/kci-search.mjs "$NAMES"
+      - name: 결과 저장
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/review/portfolio/kci-search
+          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          git commit -m "Research portfolio: KCI author search results ($(date -u +%F))"
+          git pull --rebase origin main
+          git push origin HEAD:main

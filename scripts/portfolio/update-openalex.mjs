@@ -97,7 +97,6 @@ if (fs.existsSync(snapFile)) {
   const next = { date: DATE, works: {} };
   let ok = true;
   for (const [author, oldWorks] of Object.entries(snap.works)) {
-    if (author === 'A5006933139') continue; // 정대홍 교수 본인 목록은 넣지 않음
     try {
       const works = (await authorWorks(author)).filter(keep).map(trim);
       // OpenAlex 쪽 문제로 목록이 크게 줄면 바꾸지 않습니다.

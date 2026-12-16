@@ -78,7 +78,8 @@
     primary_location: {source:{display_name:record.venue, type:'journal', listed_in:['KCI']}, landing_page_url:record.url}
   });
   // 유혜선 2013 『교원교육』 30(3): 국문 제목 기록(W3189331562, 서지 없음)은 영문 기록(W2604605224, DOI 있음)과 같은 논문.
-  const SAME_WORK_DUPLICATES = new Set(['W3189331562']);
+  // 정대홍 2018 현장과학교육 12(3) 용해도 측정 실험: 서지 없는 OpenAlex 기록(W3182747730)은 KCI 기록(DOI 있음)과 같은 논문.
+  const SAME_WORK_DUPLICATES = new Set(['W3189331562', 'W3182747730']);
   const render = works => {
     const unique = new Map();
     for (const work of works) {

@@ -39,3 +39,71 @@ excluded:
     openalex: W3189331562
     reason: "국문 기록 '혼합형 STEAM 초등교원연수성과…'(서지 없음)는 영문 기록 W2604605224(교원교육 30(3) 249, DOI 있음)와 같은 논문 — publications.js SAME_WORK_DUPLICATES로 뺌"
     decided: "2026-12-05"
+  - researcher: kim-jinyeong
+    doi: "10.26511/jkset.26.6.3"
+    reason: "같은 OpenAlex 저자 기록(A5014750400)에 섞인 다른 김진영 논문 — 연구실 논문 목록에 없고 분야(유기발광소자·전기화학 촉매·환경·경영 등)가 다름"
+    decided: "2026-12-16"
+  - researcher: kim-jinyeong
+    doi: "10.38115/asgba.2023.20.5.72"
+    reason: "같은 OpenAlex 저자 기록(A5014750400)에 섞인 다른 김진영 논문 — 연구실 논문 목록에 없고 분야(유기발광소자·전기화학 촉매·환경·경영 등)가 다름"
+    decided: "2026-12-16"
+  - researcher: kim-jinyeong
+    doi: "10.1002/bkcs.10853"
+    reason: "같은 OpenAlex 저자 기록(A5014750400)에 섞인 다른 김진영 논문 — 연구실 논문 목록에 없고 분야(유기발광소자·전기화학 촉매·환경·경영 등)가 다름"
+    decided: "2026-12-16"
+  - researcher: kim-jinyeong
+    doi: "10.1016/j.apsusc.2015.10.082"
+    reason: "같은 OpenAlex 저자 기록(A5014750400)에 섞인 다른 김진영 논문 — 연구실 논문 목록에 없고 분야(유기발광소자·전기화학 촉매·환경·경영 등)가 다름"
+    decided: "2026-12-16"
+  - researcher: kim-jinyeong
+    doi: "10.1016/j.apsusc.2015.05.040"
+    reason: "같은 OpenAlex 저자 기록(A5014750400)에 섞인 다른 김진영 논문 — 연구실 논문 목록에 없고 분야(유기발광소자·전기화학 촉매·환경·경영 등)가 다름"
+    decided: "2026-12-16"
+  - researcher: kim-jinyeong
+    doi: "10.1007/s13233-015-3048-7"
+    reason: "같은 OpenAlex 저자 기록(A5014750400)에 섞인 다른 김진영 논문 — 연구실 논문 목록에 없고 분야(유기발광소자·전기화학 촉매·환경·경영 등)가 다름"
+    decided: "2026-12-16"
+  - researcher: kim-jinyeong
+    doi: "10.1016/j.orgel.2014.09.014"
+    reason: "같은 OpenAlex 저자 기록(A5014750400)에 섞인 다른 김진영 논문 — 연구실 논문 목록에 없고 분야(유기발광소자·전기화학 촉매·환경·경영 등)가 다름"
+    decided: "2026-12-16"
+  - researcher: kim-jinyeong
+    doi: "10.1016/j.orgel.2014.03.010"
+    reason: "같은 OpenAlex 저자 기록(A5014750400)에 섞인 다른 김진영 논문 — 연구실 논문 목록에 없고 분야(유기발광소자·전기화학 촉매·환경·경영 등)가 다름"
+    decided: "2026-12-16"
+  - researcher: kim-jinyeong
+    doi: "10.1109/lpt.2014.2308253"
+    reason: "같은 OpenAlex 저자 기록(A5014750400)에 섞인 다른 김진영 논문 — 연구실 논문 목록에 없고 분야(유기발광소자·전기화학 촉매·환경·경영 등)가 다름"
+    decided: "2026-12-16"
+  - researcher: kim-jinyeong
+    doi: "10.1016/j.orgel.2013.11.019"
+    reason: "같은 OpenAlex 저자 기록(A5014750400)에 섞인 다른 김진영 논문 — 연구실 논문 목록에 없고 분야(유기발광소자·전기화학 촉매·환경·경영 등)가 다름"
+    decided: "2026-12-16"
+  - researcher: kim-jinyeong
+    doi: "10.1016/j.orgel.2013.09.001"
+    reason: "같은 OpenAlex 저자 기록(A5014750400)에 섞인 다른 김진영 논문 — 연구실 논문 목록에 없고 분야(유기발광소자·전기화학 촉매·환경·경영 등)가 다름"
+    decided: "2026-12-16"
+  - researcher: kim-jinyeong
+    doi: "10.1080/15980316.2013.804461"
+    reason: "같은 OpenAlex 저자 기록(A5014750400)에 섞인 다른 김진영 논문 — 연구실 논문 목록에 없고 분야(유기발광소자·전기화학 촉매·환경·경영 등)가 다름"
+    decided: "2026-12-16"
+  - researcher: kim-jinyeong
+    doi: "10.1364/oe.21.005424"
+    reason: "같은 OpenAlex 저자 기록(A5014750400)에 섞인 다른 김진영 논문 — 연구실 논문 목록에 없고 분야(유기발광소자·전기화학 촉매·환경·경영 등)가 다름"
+    decided: "2026-12-16"
+  - researcher: kim-jinyeong
+    doi: "10.1364/ol.37.000761"
+    reason: "같은 OpenAlex 저자 기록(A5014750400)에 섞인 다른 김진영 논문 — 연구실 논문 목록에 없고 분야(유기발광소자·전기화학 촉매·환경·경영 등)가 다름"
+    decided: "2026-12-16"
+  - researcher: kim-jinyeong
+    doi: "10.1109/jdt.2011.2165202"
+    reason: "같은 OpenAlex 저자 기록(A5014750400)에 섞인 다른 김진영 논문 — 연구실 논문 목록에 없고 분야(유기발광소자·전기화학 촉매·환경·경영 등)가 다름"
+    decided: "2026-12-16"
+  - researcher: kim-jinyeong
+    doi: "10.1109/jdt.2011.2121053"
+    reason: "같은 OpenAlex 저자 기록(A5014750400)에 섞인 다른 김진영 논문 — 연구실 논문 목록에 없고 분야(유기발광소자·전기화학 촉매·환경·경영 등)가 다름"
+    decided: "2026-12-16"
+  - researcher: kim-jinyeong
+    title: "Sample Pretreatment and HRGC/HRMS Analysis for Determination of Dioxins in Environmental Samples"
+    reason: "같은 OpenAlex 저자 기록(A5014750400)에 섞인 다른 김진영 논문 — 연구실 논문 목록에 없고 분야(유기발광소자·전기화학 촉매·환경·경영 등)가 다름"
+    decided: "2026-12-16"

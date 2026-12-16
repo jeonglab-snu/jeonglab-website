@@ -135,3 +135,55 @@ yoon-jihyun:
       keywords: [교육과정, 고교학점제, 미래교육, 교육 개혁, 마을교육, 지역사회, sts, 시민 참여, 사회적, 생태, 과학문화]
     - label: 교수학습 방법·평가
       keywords: [수업, 교수학습, 거꾸로, 교과서, 평가, 소집단, 석사학위과정, 실험, 학습]
+jeong-dae-hong:
+  categories:
+    - label: 과학교육·과학탐구
+      keywords: [교육, 수업, 학생, 교사, 탐구, 교과서, 교육과정, 학습, 실험, 과학관, 영재, 인공지능, 데이터, 디지털, education, student, teacher, classroom, learning]
+    - label: 표면증강 라만 분광(SERS)
+      keywords: [raman, sers, 라만, spectroscop, 분광]
+    - label: 플라즈모닉 나노소재·바이오 센싱
+      keywords: [nano, silver, gold, /\bag\b/, /\bau\b/, silica, immunoassay, detection, probe, plasmon, quantum dot, sensing, sensor, imaging, 나노, bio]
+    - label: 이차전지·에너지 소재
+      keywords: [lithium, battery, batteries, cathode, electrolyte, rock-salt, rocksalt, disordered, electrode, oxide]
+kim-jinyeong:
+  categories:
+    - label: 금속-유기 골격체(MOF)·다공성 소재
+      keywords: [metal–organic, metal-organic, mof, framework, porous, zeolite, mil-53, zif]
+    - label: 수소 동위원소 분리·확산
+      keywords: [isotope, hydrogen, diffusiv, diffusion, breathing]
+    - label: 고분자 복합체·막·배향
+      keywords: [polymer, membrane, composite, alignment, aligned, film, ink, covalent connection]
+    - label: 감지·촉매 응용
+      keywords: [colorimetric, colourimetric, sensor, sensing, catalys, oxidation, coupling, fluorophore, magnetic]
+    - label: 화학교육·실험
+      keywords: [교과서, 실험, 교육]
+shim-jimin:
+  categories:
+    - label: 바인더·양극 안정화
+      keywords: [binder, cathode, adhesive, high-nickel, high‐nickel]
+    - label: 고분자 전해질·전극 계면
+      keywords: [electrolyte, interphase, lithium metal, dendrite, anode, li–o2, li-o2, electrodeposition, battery, batteries]
+    - label: 분리막·난연·안전성
+      keywords: [separator, flame, safety, thermal]
+    - label: 지속가능·바이오 기반 고분자
+      keywords: [sustainable, bio, lignin, tannic, cardanol, natural, degradable, cashew, phytic, renewable]
+park-jinkyoon:
+  categories:
+    - label: 알렌아마이드·알카인 반응
+      keywords: [allen, alkyn, ynamide, enyne, ynenamine, triyne, skipped diene, π-system, π‐system]
+    - label: 헤테로고리·유기합성 방법론
+      keywords: [indazole, heterocycl, quinolin, imidazo, indoliz, benzo, thiazol, pyridin, oxide, oxazol, ionic liquid, imidazolium, synthesis, synthon, esterification, cycloaddition, asymmetric, chiral]
+    - label: 전기화학 합성·연속 흐름
+      keywords: [electrochem, electrosynth, flow, continuous, microwave, electro]
+    - label: 촉매 개발
+      keywords: [catalys, catalyz, carbene, nhc, copper, palladium, nanozyme, nickel, ni single]
+kwon-seungryong:
+  categories:
+    - label: 나노포어·나노채널 전기화학
+      keywords: [nanopore, nanochannel, attoliter, zero-mode, nanoparticle, single entity, single silver, block copolymer, ion gating, wetting, nanoelectrochem]
+    - label: 역전기투석·에너지 저장
+      keywords: [reverse electrodialysis, power, energy, sodium, lithium, anode, batter, storage, cathode, kinetics]
+    - label: 전기화학 센서·분석
+      keywords: [sensor, detection, biosensor, raman, redox cycling, microextraction, pyocyanin, phenazine, fluorescence, enrichment, charge-selective, sensing]
+    - label: 전극 표면·촉매·분자 화학
+      keywords: [linkage, immobiliz, catalys, oxidation, indium, surface, receptor, perylene, dna, supramolecular, cyclotrimerization, photo]

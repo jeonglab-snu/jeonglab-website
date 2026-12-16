@@ -4,6 +4,10 @@
 
   const slug = section.dataset.leadProfile;
   const aliases = {
+    'kim-jinyeong': ['김진영', 'Jin Yeong Kim', 'Jin-Yeong Kim', 'Jinyeong Kim'],
+    'shim-jimin': ['심지민', 'Jimin Shim', 'Ji Min Shim', 'Ji-Min Shim'],
+    'park-jinkyoon': ['박진균', 'Jin Kyoon Park', 'Jin-Kyoon Park', 'Jinkyoon Park'],
+    'kwon-seungryong': ['권승룡', 'Seung-Ryong Kwon', 'Seung Ryong Kwon', 'Seungryong Kwon'],
     'shim-sooyean': ['심수연', 'Soo-Yean Shim', 'Sooyean Shim', 'Soo Yean Shim'],
     'ha-minsu': ['하민수', 'Minsu Ha', 'Min Su Ha', 'Ha Minsu'],
     'kang-hunsik': ['강훈식', 'Hunsik Kang', 'Hun Sik Kang'],

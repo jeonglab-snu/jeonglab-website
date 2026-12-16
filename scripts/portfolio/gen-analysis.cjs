@@ -25,6 +25,7 @@ const norm = s => String(s || '').toLocaleLowerCase().replace(/[^\p{L}\p{N}]/gu,
 const venueOf = v => v.split(/, (?=[\d(])/)[0].trim();
 const SRC = {'scholar.google.com': 'Google Scholar'};
 const fmt = n => n.toLocaleString('en-US');
+const JEONG = 'jeong-dae-hong';
 
 function aliases() {
   const t = fs.readFileSync(path.join(BUILD, 'other-publication-tabs.js'), 'utf8');
@@ -139,15 +140,16 @@ function render(slug, d, all, names, al) {
   const has = (p, keys) => { const A = norm(p.authors); return keys.some(k => k && A.includes(k)); };
   const myKeys = (al[slug] || []).map(norm);
   for (const [other, od] of Object.entries(all)) {
-    if (other === slug) continue;
+    if (other === slug || other === JEONG || slug === JEONG) continue;
     const keys = (al[other] || []).map(norm);
     const n = Math.max(P.filter(p => has(p, keys)).length, od.papers.filter(p => has(p, myKeys)).length);
     const first = P.findIndex(p => has(p, keys));
     if (n) co.push([other, n, first < 0 ? 1e9 : first]);
   }
-  // 정대홍 교수와의 함께 등재는 세지 않습니다(정대홍 교수 결정, 2026-12-05). 정대홍 교수는 이 명단에 없습니다.
+  // 정대홍 교수와의 함께 등재는 세지 않습니다(정대홍 교수 결정, 2026-12-05). 2026-12-16부터 정대홍 교수 페이지도 있지만
+  // 이 결정은 그대로 두어, 정대홍 교수 페이지와 다른 연구자 페이지 모두 서로의 함께 등재를 세지 않습니다.
   co.sort((a, b) => b[1] - a[1] || a[2] - b[2]);
-  const coText = co.length ? co.map(([s, n]) => `<a class="text-link" href="../${s}/analysis.html">${esc(names[s] || s)}</a> ${n}편`).join(' · ') : '확인된 공저 없음';
+  const coText = slug === JEONG ? '이 페이지에서는 세지 않습니다(2026-12-05 결정)' : co.length ? co.map(([s, n]) => `<a class="text-link" href="../${s}/analysis.html">${esc(names[s] || s)}</a> ${n}편`).join(' · ') : '확인된 공저 없음';
   const comp = [['학술연구논문', N], ['저술·북 챕터', d.writings], ['특허', d.patents], ['박사학위논문', d.dissertations]].filter(x => x[1]);
   const compTotal = comp.reduce((a, b) => a + b[1], 0);
   const name = d.name;

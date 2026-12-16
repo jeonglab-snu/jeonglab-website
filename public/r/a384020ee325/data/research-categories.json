@@ -1754,6 +1754,1419 @@
   ],
   "international": 25
  },
+ "jeong-dae-hong": {
+  "total": 229,
+  "categories": [
+   {
+    "label": "과학교육·과학탐구",
+    "count": 60
+   },
+   {
+    "label": "표면증강 라만 분광(SERS)",
+    "count": 76
+   },
+   {
+    "label": "플라즈모닉 나노소재·바이오 센싱",
+    "count": 120
+   },
+   {
+    "label": "이차전지·에너지 소재",
+    "count": 14
+   }
+  ],
+  "other": 27,
+  "papers": [
+   {
+    "title": "Composition Engineering of Mn-Based Disordered Rocksalt for Understanding Electrode Degradation Behavior",
+    "categories": [
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "Identifying Lithium Percolation Network Connectivity Induced by Fluorination in Mn-Based Disordered Rocksalt Cathodes",
+    "categories": [
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "Molecular affinity–driven SERS detection of natural dyes using metal coordination",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Robust preprocessing and peak extraction method for machine learning-based classification of surface-enhanced Raman spectroscopy",
+    "categories": [
+     "과학교육·과학탐구",
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "Structural and electrochemical properties of Mn-based DRX cathodes via metal composition control",
+    "categories": [
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "UV-Visible 분광 분석에서 시료의 산란이 Beer-Lambert 법칙에 미치는 영향 가시화 연구",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "스마트폰 이미지 센서를 활용한 화학 평형의 온도 의존성 정량 측정 실험 장치 개발: 코발트(Ⅱ) 착물 평형 반응에 적용",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "아이오딘 표준용액 제조 시 실험 안전을 고려한 산성 조건 완화 탐색 연구",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "헤스 법칙 관련 실험 상황 해석 과정에서 나타나는 예비 화학 교사의 개념 자원 활성화 분석 -자원기반관점을 중심으로-",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "2022 개정 교육과정의 ‘통합과학 1, 2’에 대한 과학 교사 인식",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Conformational Equilibrium of Cysteamine on Silver Metal Surface Studied by Surface‐Enhanced Raman Scattering",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Moisture‐Tolerant, Lithiophilic Artificial Solid Electrolyte Interphase Enables Ambient‐Processable Lithium Metal Anodes",
+    "categories": [
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "One-Step Synthesis of Roughened Ag Nanoshells with Internal Standards for Label-Free SERS Detection of Environmental Contaminants",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Optimized amounts of excess Li in cation-disordered rocksalt cathodes assisted by carbon nanotubes",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱",
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "Synthesis of Porous Au-Shell-Coated Silica Nanoparticles (SiO 2 @Au@AuPS) under Mild Conditions for Photothermal Therapy and Chemotherapy of Cancer Cells",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Unraveling Two Distinct Spectral Features in the SERS Spectrum of Dopamine",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "전기력 이용한 이온 이동 실험의주요 변인에 대한 실험적 탐색 연구",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Chiral-Induced Surface-Enhanced Raman Optical Activity on a Single-Particle Substrate",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "SERS detection of dopamine using metal-chelated Ag nanoshell",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "강산과 강염기의 중화 반응에서 BTB 지시약 색 변화 관찰의 한계점 분석 및 개선 방안 제안",
+    "categories": []
+   },
+   {
+    "title": "기체압력 센서를 이용한 화학 반응 속도 측정의 개선 방안 연구",
+    "categories": []
+   },
+   {
+    "title": "등압 조건 아래 Graham 확산을 위한 실험 방법 개발 연구",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "어는점 내림 실험의 온도 측정 장치 연구 -여러 개의 센서와 이중시험관 활용-",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "일반계 고등학교 화학 실험 교과 운영경험에서 나타난 교사의 인식 분석 및 수업 개선 방안 탐색",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "일반화학 아스피린 합성 실험에서 라만 분광학을 이용한 정량 방법 연구",
+    "categories": [
+     "과학교육·과학탐구",
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "입자 거동에 대한 미시적 관점과 과정적 관점에서의 교과서 설명 분석 -샤를 법칙을 중심으로-",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "AI 융합교육이 학습자의 인공지능 가치 인식에 미치는 영향 – 방송미디어 분야 특성화고 학생 사례 중심으로",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Enhancement of the signal-to-noise ratio in fiber-optics based SERS detection by rough-cutting the end surface",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Mercury Ion-Responsive Coalescence of Silver Nanoparticles on a Silica Nanoparticle Core for Surface-Enhanced Raman Scattering Sensing",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "SERS detection of shikonin dye by metal-coordinated tethering on gold nanofilm",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "끓는점 오름에 대한 실증적 고찰",
+    "categories": []
+   },
+   {
+    "title": "끓음에 대한 교과서 설명과 실험 관찰 간 불일치 상황의 실증적 고찰",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Highly sensitive near-infrared SERS nanoprobes for in vivo imaging using gold-assembled silica nanoparticles with controllable nanogaps",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "In vivo surface-enhanced Raman scattering nanosensor for the real-time monitoring of multiple stress signalling molecules in plants",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Iridium-cobalt mixed oxide electrode for efficient chlorine evolution in dilute chloride solutions",
+    "categories": [
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "The Suitability and Characteristics Analysis of Key Science Inquiry Activities in the 2015 National Science Curriculum in Korea",
+    "categories": []
+   },
+   {
+    "title": "데이터 기반 과학 탐구 사례 연구",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "무선 온도 센서를 활용한 샤를 법칙 실험 개선",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Au–Ag assembled on silica nanoprobes for visual semiquantitative detection of prostate-specific antigen",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Design and validation of fiber optic localized surface plasmon resonance sensor for thyroglobulin immunoassay with high sensitivity and rapid detection",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "High-throughput multiplex analysis method based on Fluorescence–SERS quantum Dot-Embedded silver bumpy nanoprobes",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Lateral Flow Immunoassay with Quantum-Dot-Embedded Silica Nanoparticles for Prostate-Specific Antigen Detection",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Recent Advances in Surface-Enhanced Raman Scattering Magnetic Plasmonic Particles for Bioapplications",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Silver-Assembled Silica Nanoparticles in Lateral Flow Immunoassay for Visual Inspection of Prostate-Specific Antigen",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Template-Assisted Plasmonic Nanogap Shells for Highly Enhanced Detection of Cancer Biomarkers",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Comparison of measurement protocol for biosensors using fiber optic localized surface plasmon resonance sensor",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Enzyme-amplified SERS immunoassay with Ag-Au bimetallic SERS hot spots",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Sensitive detection of virus with broad dynamic range based on highly bright quantum dot-embedded nanoprobe and magnetic beads",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Surface Modification of a Stable CdSeZnS/ZnS Alloy Quantum Dot for Immunoassay",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "중학교 ‘분자운동과 상태변화’에 대한 수업에서 스마트 기기 활용 모델링 학습의 효과",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "지식정보처리역량 함양을 위한 데이터 기반 과학탐구 모형 개발",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "지식정보화 사회에서의 과학탐구 교육 방향성 탐색",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "한국 STEAM 교사연구회의 특징 분석 :우수 교사연구회 보고서를 중심으로",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Characterization and validation of multimodal annihilation-gamma/near-infrared/visible laparoscopic system",
+    "categories": []
+   },
+   {
+    "title": "Effect of Alkylamines on Morphology Control of Silver Nanoshells for Highly Enhanced Raman Scattering",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Fabrication of Remarkably Bright QD Densely-Embedded Silica Nanoparticle",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Graphical and SERS dual-modal identifier for encoding OBOC library",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "Improved stability of gold nanoparticles on the optical fiber and their application to refractive index sensor based on localized surface plasmon resonance",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Reaction Kinetics‐Mediated Control over Silver Nanogap Shells as Surface‐Enhanced Raman Scattering Nanoprobes for Detection of Alzheimer's Disease Biomarkers",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Size-controllable and uniform gold bumpy nanocubes for single-particle-level surface-enhanced Raman scattering sensitivity",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "STEAM 교육의 한계와 개선방향 -STEAM 교육 전문성을 가진 교사의 견해를 바탕으로-",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Two-dimensional SERS encoding method for on-bead peptide sequencing in high-throughput bioanalysis",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "과학교과에서 모델링 활동의 학습진행과정 구성 연구: 중학교 분자운동과 상태변화 영역을 중심으로",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "미래세대를 위한 ‘과학교육표준’의 주요 내용과 특징",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "시스템 사고력 평가를 위한 활동지와 루부릭 개발-통합과학 지구 시스템 단원을 중심으로",
+    "categories": []
+   },
+   {
+    "title": "실제적 맥락을 적용한 중학교 과학 탐구 학습이 학습자 질문 수준에 미치는 영향",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "융합 사례 분석을 통한 융합교육의 방향성 모색",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "핵심역량 관련 국내 과학 교육 연구 동향 분석",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Assembly of Plasmonic and Magnetic Nanoparticles with Fluorescent Silica Shell Layer for Tri-functional SERS-Magnetic-Fluorescence Probes and Its Bioapplications",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Au ion-mediated self-assembled tyrosine-rich peptide nanostructure embedded with gold nanoparticle satellites",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Enzyme-catalyzed Ag Growth on Au Nanoparticle-assembled Structure for Highly Sensitive Colorimetric Immunoassay",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Gold-silver bimetallic nanoparticles with a Raman labeling chemical assembled on silica nanoparticles as an internal-standard-containing nanoprobe",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Localized surface plasmon resonance biosensor using nanopatterned gold particles on the surface of an optical fiber",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Multilayer Ag-Embedded Silica Nanostructure as a Surface-Enhanced Raman Scattering-Based Chemical Sensor with Dual-Function Internal Standards",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Real-time detection of prostate-specific antigens using a highly reliable fiber-optic localized surface plasmon resonance sensor combined with micro fluidic channel",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Subnanomolar Sensitivity of Filter Paper-Based SERS Sensor for Pesticide Detection by Hydrophobicity Change of Paper Surface",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "과학담화에서 과학자와 중학생의 제스처 비교 -분자운동과 물질의 상태변화를 중심으로-",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "끓는점 오름의 비이상성 관찰과 입자적 관점의 설명",
+    "categories": []
+   },
+   {
+    "title": "어포던스 관점에서 살펴본 디지털 탐구도구의 역할과 특징: 과학탐구 활동 사례를 중심으로",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "연잎 구조의 초발수 특성을 구현한 실험자료 개발",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "중학교 교과서에 도입된 용해도 측정 실험의 한계점 분석 및 대체 실험 제안",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "지식정보처리역량 관점에서 중학생들의 과학탐구활동 어려움 분석",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "지식정보처리역량에 대한 과학교사의 인식 조사",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "화학교과 실험교육 연구의 최근 사례 리뷰 및 현장교육 활용 방안 제안",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "A dual modal silver bumpy nanoprobe for photoacoustic imaging and SERS multiplexed identification of in vivo lymph nodes",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Adenosine Triphosphate-Encapsulated Liposomes with Plasmonic Nanoparticles for Surface Enhanced Raman Scattering-Based Immunoassays",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Electrical and thermoelectric transport by variable range hopping in reduced graphene oxide",
+    "categories": [
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "Endoscopic imaging using surface-enhanced Raman scattering",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Fabrication of Localized Surface Plasmon Resonance Sensor Based on Optical Fiber and Micro Fluidic Channel",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Glucose Detection Using 4-mercaptophenyl Boronic Acid-incorporated Silver Nanoparticles-embedded Silica-coated Graphene Oxide as a SERS Substrate",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱",
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "Gold Nanoparticle/Graphene Oxide Hybrid Sheets Attached on Mesenchymal Stem Cells for Effective Photothermal Cancer Therapy",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱",
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "Highly Sensitive Magnetic-SERS Dual-Function Silica Nanoprobes for Effective On-Site Organic Chemical Detection",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Profile Analysis of Elementary School Students’ Smart Device Usage",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Screening of Pro–Asp Sequences Exposed on Bacteriophage M13 as an Ideal Anchor for Gold Nanocubes",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "SERS-Based Flavonoid Detection Using Ethylenediamine-β-Cyclodextrin as a Capturing Ligand",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Simultaneous Detection of EGFR and VEGF in Colorectal Cancer using Fluorescence-Raman Endoscopy",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Synthesis of optically tunable bumpy silver nanoshells by changing the silica core size and their SERS activities",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Thin silica shell coated Ag assembled nanostructures for expanding generality of SERS analytes",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Ultrasensitive NIR‐SERRS Probes with Multiplexed Ratiometric Quantification for In Vivo Antibody Leads Validation",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "나노 STEAM 프로그램의 적용이 자유학기제 학생들의 정의적 측면에 미치는 영향",
+    "categories": [
+     "과학교육·과학탐구",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Fabrication and independent control of patterned polymer gate for a few-layer WSe2 field-effect transistor",
+    "categories": []
+   },
+   {
+    "title": "Large scale synthesis of surface-enhanced Raman scattering nanoprobes with high reproducibility and long-term stability",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Magnetoresistance (MR) of twisted bilayer graphene on electron transparent substrate",
+    "categories": []
+   },
+   {
+    "title": "Manipulation of electrical properties in CVD-grown twisted bilayer graphene induced by dissociative hydrogen adsorption",
+    "categories": []
+   },
+   {
+    "title": "Multiplex Molecular Target Detection in a Colorectal Cancer Orthotopic Xenograft Model Utilizing Simultaneous Fluorescence-Raman Endoscopic System",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "PSA Detection with Femtomolar Sensitivity and a Broad Dynamic Range Using SERS Nanoprobes and an Area-Scanning Method",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Silver Nanoparticle-Embedded Thin Silica-Coated Graphene Oxide as an SERS Substrate",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱",
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "Size effect of gold on Ag-coated Au nanoparticle-embedded silica nanospheres",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "β-CD Dimer-immobilized Ag Assembly Embedded Silica Nanoparticles for Sensitive Detection of Polycyclic Aromatic Hydrocarbons",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "과학탐구와 디자인 융합교육 프로그램 개발: 부력의 원리와 수영복 만들기",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "나노과학 기반의 STEAM 프로그램 개발과정에서 개발자 교사들이 경험하는 어려움과 극복 방안 사례 연구",
+    "categories": [
+     "과학교육·과학탐구",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "순수한 원소 불꽃색 관찰을 위한 불꽃 반응 실험 방법 개선 - 물질의 용해도를 고려하여 -",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "A carbon nanotube wall membrane for water treatment",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "A fast and reliable readout method for quantitative analysis of surface-enhanced Raman scattering nanoprobes on chip surface",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Analysis and reproduction of snail trails on silver grid lines in crystalline silicon photovoltaic modules",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Carbon nanotube-bonded graphene hybrid aerogels and their application to water purification",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Competition between electron doping and short-range scattering in hydrogenated bilayer graphene on hexagonal boron nitride",
+    "categories": []
+   },
+   {
+    "title": "Concave Rhombic Dodecahedral Au Nanocatalyst with Multiple High-Index Facets for CO 2 Reduction",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Direct Identification of On-Bead Peptides Using Surface-Enhanced Raman Spectroscopic Barcoding System for High-Throughput Bioanalysis",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Fabrication of Ag nanoaggregates/SiO2 yolk–shell nanoprobes for surface-enhanced Raman scattering",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Fluorescence-Raman Dual Modal Endoscopic System for Multiplexed Molecular Diagnostics",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "Free‐Standing Gold‐Nanoparticle Monolayer Film Fabricated by Protein Self‐Assembly of α‐Synuclein",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Free‐Standing Gold‐Nanoparticle Monolayer Film Fabricated by Protein Self‐Assembly of α‐Synuclein",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Ligand immobilization on polydiacetylene-coated and surfaceenhanced Raman scattering-encoded beads for label-free detection",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Litmus-type thermochromic and solvatochromic sensors prepared with α-synuclein amyloid fibrils and polydiacetylene",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Local doping of graphene devices by selective hydrogen adsorption",
+    "categories": []
+   },
+   {
+    "title": "Preparation of plasmonic magnetic nanoparticles and their light scattering properties",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Silica Core-based Surface-enhanced Raman Scattering (SERS) Tag: Advances in Multifunctional SERS Nanoprobes for Bioimaging and Targeting of Biomarkers",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Target-specific near-IR induced drug release and photothermal therapy with accumulated Au/Ag hollow nanoshells on pulmonary cancer cell membranes",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Verification of electron doping in single-layer graphene due to H2 exposure with thermoelectric power",
+    "categories": []
+   },
+   {
+    "title": "문제 해결 중심 탐구실험에서 예비 화학교사들이 경험한 어려움에 대한 연구",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "한국과 동티모르 과학교사 세미나: 봉사, 갈등, 그리고 과학교육",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Ag Shell–Au Satellite Hetero-Nanostructure for Ultra-Sensitive, Reproducible, and Homogeneous NIR SERS Activity",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Binder-free, high-performance carbon nanotube line emitters fabricated using mechanical clamping process",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Controlled Clustering of Gold Nanoparticles using Solid-support for Surface-enhanced Raman Spectroscopic Probes",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "High performance CNT point emitter with graphene interfacial layer",
+    "categories": []
+   },
+   {
+    "title": "Identification of Metalloporphyrins with High Sensitivity Using Graphene-Enhanced Resonance Raman Scattering",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "Learning Progression을 적용한 중·고등학생의 ‘물질의 입자성’에 관한 지식과 미시적 표상에 대한 특성 분석",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "One-step synthesis of silver nanoshells with bumps for highly sensitive near-IR SERS nanoprobes",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Physicochemical Determinants of Multiwalled Carbon Nanotubes on Cellular Toxicity: Influence of a Synthetic Method and Post-treatment",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Plasmon-enhanced dye-sensitized solar cells using SiO2 spheres decorated with tightly assembled silver nanoparticles",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Single-Step and Rapid Growth of Silver Nanoshells as SERS-Active Nanostructures for Label-Free Detection of Pesticides",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Virus Templated Gold Nanocube Chain for SERS Nanoprobe",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "과학교과에서의 핵심역량에 대한 세계의 동향에 준거하여 우리나라 현장 교사들의 인식 연구",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "탐구 실험을 활용한 과학교사 논변 과제 개발과정에서 드러난 쟁점 및 수정 효과: 기체에 대한 샤를의 법칙 실험 사례",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "학교 과학의 관점에서 물과 에탄올 혼합 시기체 발생 원인에 대한 탐구",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Fiber-Optic Sensor Simultaneously Detecting Localized Surface Plasmon Resonance and Surface-Enhanced Raman Scattering",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Fine size-regulation of nanocrystalline anatase-TiO2via sol–gel synthesis and subsequent phase transformation by calcination",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Near‐Infrared SERS Nanoprobes with Plasmonic Au/Ag Hollow‐Shell Assemblies for In Vivo Multiplex Detection",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Polymer-Mediated Formation and Assembly of Silver Nanoparticles on Silica Nanospheres for Sensitive Surface-Enhanced Raman Scattering Detection",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Spatial deformation of nanocellulose hydrogel enhances SERS",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Strong optical coupling between mutually orthogonal plasmon oscillations in a silver nanosphere–nanowire joined system",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "기체발생 과정에서 질량 확인 실험의 문제 및 개선 방안",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Analysis of Fiber-Optic Localized Surface Plasmon Resonance Sensor by Controlling Formation of Gold Nanoparticles and its Bio-Application",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Fiber-Optic Refractive Index Sensor Based on the Cone-Based Round Structure",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Fluorescence-Based Multiplex Protein Detection Using Optically Encoded Microbeads",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "In situ fabrication of freestanding single‐walled carbon nanotube rope interconnection",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Near-Infrared SERS Nanoprobes with Plasmonic Au/Ag Hollow-Shell Assemblies for In Vivo Multiplex Detection",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Real-time label-free immunoassay of interferon-gamma and prostate-specific antigen using a Fiber-Optic Localized Surface Plasmon Resonance sensor",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Silver nanoparticles preferentially reduced on PEG-grafted glass surfaces for SERS applications",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Ultrasensitive, Biocompatible, Quantum‐Dot‐Embedded Silica Nanoparticles for Bioimaging",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "주사기와 압력계를 이용한 액체의 증기압 측정방법 연구 : 25℃에서 80℃ 범위에 적용",
+    "categories": []
+   },
+   {
+    "title": "Base Effects on Fabrication of Silver Nanoparticles Embedded Silica Nanocomposite for Surface-Enhanced Raman Scattering (SERS)",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Encoding peptide sequences with surface-enhanced Raman spectroscopic nanoparticles",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Fabrication of fiber-optic localized surface plasmon resonance sensor and its application to detect antibody-antigen reaction of interferon-gamma",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "HCl(g)과 NH_3(g)를 이용한 ‘기체 확산 속도’에 관한 실험의 분석 및 개선 연구 -고등학교 화학 Ⅱ 단원에서-",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Magnetic field induced aggregation of nanoparticles for sensitive molecular detection",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Protein-Based SERS Technology Monitoring the Chemical Reactivity on an α-Synuclein-Mediated Two-Dimensional Array of Gold Nanoparticles",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Surface-Enhanced Raman Scattering-Active Nanostructures and Strategies for Bioassays",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "과학과 행동영역에 대한 과학 교사들의 인식 조사",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "수업에 대한 멘토링이 초임화학교사의 교수실행에 미치는 영향",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Crystal-like Growth of a Metal Oxide/CNT Composite Fiber with Electroplated “Seed” from a CNT-Dispersed Nonaqueous Electrolyte",
+    "categories": [
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "Crystal-like growth of metal oxide/CNT composite with electroplated “seed”",
+    "categories": [
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "Effects of surface density and size of gold nanoparticles in a fiber-optic localized surface plasmon resonance sensor and its application to peptide detection",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Electromechanical properties of CNT-coated cotton yarn for electronic textile applications",
+    "categories": []
+   },
+   {
+    "title": "HCl(aq) + Mg(s) 반응의 반응속도 정량 측정 방법 개선 -조작의 편이성과 재현성을 고려하여-",
+    "categories": []
+   },
+   {
+    "title": "Preparation of polydiacetylene immobilized optically encoded beads",
+    "categories": []
+   },
+   {
+    "title": "Toxicity and Clearance of Intratracheally Administered Multiwalled Carbon Nanotubes from Murine Lung",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "분자확산에 대한 이론적 고찰과 탐구실험을 통한 예비교사의 개념변화",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "'반응 속도' 단원의 학습 내용에 적합한 탐구 실험의 제안 : 묽은 염산과 마그네슘 리본의 반응을 중심으로",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Macroscopic Single‐Walled‐Carbon‐Nanotube Fiber Self‐Assembled by Dip‐Coating Method",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Magnetic surface-enhanced Raman spectroscopic (M-SERS) dots for the identification of bronchioalveolar stem cells in normal and lung cancer mice",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "Multifunctional Silver‐Embedded Magnetic Nanoparticles as SERS Nanoprobes and Their Applications",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Protein separation and identification using magnetic beads encoded with surface-enhanced Raman spectroscopy",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "Two-photon imaging of localized optical fields in the vicinity of silver nanowires using a scanning near-field optical microscope",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "고등학교 과학 교과서에서「pH가 효소의 작용에 미치는 영향」실험의 문제점 분석 -녹말과 요오드 반응을 중심으로-",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "학교 현장에 적용 가능한 ‘샤를의 법칙’ 실험방법의 분석 및 개발",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "화학 교사에게 필요한 실험 능력",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "화학Ⅰ 금속의 반응성 실험의 문제점 분석 및 개선방안",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Electrochemical behaviour of Heusler alloy Co2MnSi for secondary lithium batteries",
+    "categories": [
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "Multiplex Immunoassay Using Fluorescent-Surface Enhanced Raman Spectroscopic Dots for the Detection of Bronchioalveolar Stem Cells in Murine Lung",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Na 불꽃반응 실험에서 관찰된 색과 파장의 관계 분석",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "과학영재 선발을 위한 선발문항 분석: 서울대학교 과학영재센터 중학교 심화과정의 화학영역 중심",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "중학교 과학 교과서의 ‘물질 영역’ 실험 활동에 포함된 실험 수행 능력",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Antimicrobial effects of silver nanoparticles",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Environmental levels of ultraviolet light potentiate the toxicity of sulfonamide antibiotics in Daphnia magna",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Multiplex Targeting, Tracking, and Imaging of Apoptosis by Fluorescent Surface Enhanced Raman Spectroscopic Dots",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Surface-Enhanced Raman Spectroscopic-Encoded Beads for Multiplex Immunoassay",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Engineering Nanostructures for Single-Molecule Surface-Enhanced Raman Spectroscopy",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Nanoparticle Probes with Surface Enhanced Raman Spectroscopic Tags for Cellular Cancer Targeting",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "개방적 가설검증 학습모형을 적용한 과학 탐구학습의 효과:화학 I ‘금속과 그 이용’ 단원을 중심으로",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "기체 부피변화를 이용한 화학반응속도 측정 실험의 이해 및 개선 연구: HCl 수용액과 고체 Mg의 반응에 대하여",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "끓는점 오름 현상에 대한 학생, 예비교사, 화학교사의 개념 분석",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "중학교 과학영재 학생들의 성취목적과 학습전략에 관한 조사 연구 - 과학영재와 일반학생의 비교 -",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Comparative Photophysics of [26]- and [28]Hexaphyrins(1.1.1.1.1.1): Large Two-Photon Absorption Cross Section of Aromatic [26]Hexaphyrins(1.1.1.1.1.1)",
+    "categories": []
+   },
+   {
+    "title": "Raman spectroscopic studies on interactions of water soluble cationic oxovanadyl (IV) meso-tetrakis(1-methylpyridium-4-yl) porphyrin with nucleic acids",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "Engineering nanostructures for giant optical fields",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Parallel synthesis and characterization of photoelectrochemically and electrochromically active tungsten–molybdenum oxides",
+    "categories": [
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "Polarized Surface Enhanced Raman Scattering from Aligned Silver Nanowire Rafts",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Photophysical Properties of a Three-Dimensional Zinc(II) Porphyrin Box",
+    "categories": []
+   },
+   {
+    "title": "Resonance Raman spectroscopic study of fused multiporphyrin linear arrays",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "Direct Probe of Spectrally Narrowed Emission from π-Conjugated Polymers: The Elucidation of Mechanism for Spectral Line Narrowing",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Femtosecond Emission Studies on Gold Nanoparticles",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Fine Tuning of Photophysical Properties of meso–meso ‐Linked Zn II –Diporphyrins by Dihedral Angle Control",
+    "categories": []
+   },
+   {
+    "title": "Investigation of Interporphyrin Charge Resonance of Dihedral Angle Controlled Porphyrin Dimers by Resonance Raman Spectroscopy and MO Approaches",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "Photophysical Properties of Porphyrin Tapes",
+    "categories": []
+   },
+   {
+    "title": "Resonance Raman Spectroscopic Investigation of Directly Linked Zinc(II) Porphyrin Linear Arrays",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "Ultrafast transient dynamics of Zn(II) porphyrins: Observation of vibrational coherence by controlling chirp of femtosecond pulses",
+    "categories": []
+   },
+   {
+    "title": "Enhanced photochemistry of 2‐aminopyridine adsorbed on silver colloid surfaces",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Excited-State Energy Transfer Processes in Phenylene- and Biphenylene-Linked and Directly-Linked Zinc(II) and Free-Base Hybrid Diporphyrins",
+    "categories": []
+   },
+   {
+    "title": "Picosecond transient resonance Raman study on the excited‐state conformational dynamics of a highly ruffled nickel porphyrin",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "Extrem lange, diskrete Ketten ausmeso-meso-verknüpften Porphyrinen",
+    "categories": []
+   },
+   {
+    "title": "Extremely Long, Discrete meso – meso-Coupled Porphyrin Arrays",
+    "categories": []
+   },
+   {
+    "title": "Photochemical Reactions of Phenazine and Acridine Adsorbed on Silver Colloid Surfaces",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Photodecomposition of Diazanaphthalenes Adsorbed on Silver Colloid Surfaces",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Photophysical Properties of Long Rodlike M eso − Meso -Linked Zinc(II) Porphyrins Investigated by Time-Resolved Laser Spectroscopic Methods",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "Effect of inhomogeneous broadening on the surface photochemistry of phthalazine",
+    "categories": []
+   },
+   {
+    "title": "Adsorbate Photochemistry on a Colloid Surface: Phthalazine on Silver",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "A Simple Flow Method to Study Photochemistry of Molecules Adsorbed on Ag Colloid Surface",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   }
+  ],
+  "international": 151
+ },
  "kang-hunsik": {
   "total": 131,
   "categories": [
@@ -2866,6 +4279,205 @@
   ],
   "international": 2
  },
+ "kim-jinyeong": {
+  "total": 25,
+  "categories": [
+   {
+    "label": "금속-유기 골격체(MOF)·다공성 소재",
+    "count": 23
+   },
+   {
+    "label": "수소 동위원소 분리·확산",
+    "count": 6
+   },
+   {
+    "label": "고분자 복합체·막·배향",
+    "count": 6
+   },
+   {
+    "label": "감지·촉매 응용",
+    "count": 8
+   },
+   {
+    "label": "화학교육·실험",
+    "count": 2
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "Stepwise filtration enables MOF crystal-penetrated polymer membranes with exposed facets",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "고분자 복합체·막·배향"
+    ]
+   },
+   {
+    "title": "Colorimetric identification of colorless acid vapors using a metal-organic framework-based sensor",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "감지·촉매 응용"
+    ]
+   },
+   {
+    "title": "Ligand-responsive MOF-based colourimetric sensor for visual identification of colourless corrosive acid and base vapours",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "감지·촉매 응용"
+    ]
+   },
+   {
+    "title": "물의 냉각에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
+    "categories": [
+     "화학교육·실험"
+    ]
+   },
+   {
+    "title": "금속의 산화 환원 반응에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
+    "categories": [
+     "화학교육·실험"
+    ]
+   },
+   {
+    "title": "Recent advances on MOF-based colorimetric sensors",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "감지·촉매 응용"
+    ]
+   },
+   {
+    "title": "TEMPO-immobilized metal–organic frameworks for efficient oxidative coupling of 2-aminophenols and aldehydes to benzoxazoles",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "감지·촉매 응용"
+    ]
+   },
+   {
+    "title": "Covalent connections between metal–organic frameworks and polymers including covalent organic frameworks",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "고분자 복합체·막·배향"
+    ]
+   },
+   {
+    "title": "Synthesis of Triazole and Tetrazole-Functionalized Zr-Based Metal-Organic Frameworks Through Post-Synthetic Ligand Exchange",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재"
+    ]
+   },
+   {
+    "title": "Macroscopic alignment of metal–organic framework crystals in specific crystallographic orientations",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "고분자 복합체·막·배향"
+    ]
+   },
+   {
+    "title": "A hydrogen-bonded organic framework of rigidly branched fluorophore: guest-adaptive cavity and phase-dependent light emission",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "수소 동위원소 분리·확산",
+     "감지·촉매 응용"
+    ]
+   },
+   {
+    "title": "Post-synthetic ligand cyclization in metal–organic frameworks through functional group connection with regioisomerism",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재"
+    ]
+   },
+   {
+    "title": "Strong, Ductile MOF–Poly(urethane urea) Composites",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "고분자 복합체·막·배향"
+    ]
+   },
+   {
+    "title": "Elucidation of Diffusivity of Hydrogen Isotopes in Flexible MOFs by Quasi‐Elastic Neutron Scattering",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "수소 동위원소 분리·확산"
+    ]
+   },
+   {
+    "title": "Controlled Two-Dimensional Alignment of Metal–Organic Frameworks in Polymer Films",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "고분자 복합체·막·배향"
+    ]
+   },
+   {
+    "title": "Specific Isotope-Responsive Breathing Transition in Flexible Metal–Organic Frameworks",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "수소 동위원소 분리·확산"
+    ]
+   },
+   {
+    "title": "Computer-aided discovery of connected metal-organic frameworks",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재"
+    ]
+   },
+   {
+    "title": "Coordinated Molecule-Modulated Magnetic Phase with Metamagnetism in Metal–Organic Frameworks",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "감지·촉매 응용"
+    ]
+   },
+   {
+    "title": "Versatile Processing of Metal–Organic Framework–Fluoropolymer Composite Inks with Chemical Resistance and Sensor Applications",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "고분자 복합체·막·배향",
+     "감지·촉매 응용"
+    ]
+   },
+   {
+    "title": "Hydrogen Isotope Separation in Confined Nanospaces: Carbons, Zeolites, Metal–Organic Frameworks, and Covalent Organic Frameworks",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "수소 동위원소 분리·확산"
+    ]
+   },
+   {
+    "title": "Selective Hydrogen Isotope Separation via Breathing Transition in MIL-53(Al)",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "수소 동위원소 분리·확산"
+    ]
+   },
+   {
+    "title": "Exploiting Diffusion Barrier and Chemical Affinity of Metal–Organic Frameworks for Efficient Hydrogen Isotope Separation",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "수소 동위원소 분리·확산"
+    ]
+   },
+   {
+    "title": "Zn-MOFs containing flexible α,ω-alkane (or alkene)-dicarboxylates with 1,2-bis(4-pyridyl)ethylene: comparison with Zn-MOFs containing 1,2-bis(4-pyridyl)ethane ligands",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재"
+    ]
+   },
+   {
+    "title": "Microfluidic Approach toward Continuous and Ultrafast Synthesis of Metal–Organic Framework Crystals and Hetero Structures in Confined Microdroplets",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재"
+    ]
+   },
+   {
+    "title": "In situ- generated metal oxide catalyst during CO oxidation reaction transformed from redox-active metal-organic framework-supported palladium nanoparticles",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "감지·촉매 응용"
+    ]
+   }
+  ],
+  "international": 22
+ },
  "kim-minhwan": {
   "total": 37,
   "categories": [
@@ -3116,6 +4728,281 @@
    }
   ],
   "international": 0
+ },
+ "kwon-seungryong": {
+  "total": 40,
+  "categories": [
+   {
+    "label": "나노포어·나노채널 전기화학",
+    "count": 16
+   },
+   {
+    "label": "역전기투석·에너지 저장",
+    "count": 13
+   },
+   {
+    "label": "전기화학 센서·분석",
+    "count": 10
+   },
+   {
+    "label": "전극 표면·촉매·분자 화학",
+    "count": 12
+   }
+  ],
+  "other": 1,
+  "papers": [
+   {
+    "title": "Flower‐Like SnSe@rGO Composite With Enhanced Reaction Kinetics for Stable Sodium‐Ion Batteries",
+    "categories": [
+     "역전기투석·에너지 저장"
+    ]
+   },
+   {
+    "title": "Alkyne Cyclotrimerization Catalyzed by Bimetallic Fe(II) Complexes with Low-Basicity Urea-Derived Ligands",
+    "categories": [
+     "전극 표면·촉매·분자 화학"
+    ]
+   },
+   {
+    "title": "Interfacial Charge Regulation by Phosphate Adsorption on Indium Tin Oxide for Charge-Selective Electrochemical Sensing",
+    "categories": [
+     "전기화학 센서·분석",
+     "전극 표면·촉매·분자 화학"
+    ]
+   },
+   {
+    "title": "Electrochemically Triggered Supramolecular Polymerization Under Kinetic Control",
+    "categories": [
+     "전극 표면·촉매·분자 화학"
+    ]
+   },
+   {
+    "title": "Unraveling the High‐Rate Electrochemical Kinetics of CuSbS 2 for Sodium Storage",
+    "categories": [
+     "역전기투석·에너지 저장"
+    ]
+   },
+   {
+    "title": "Dual-function Pt/Ir-doped CdS catalysts: defect engineering for visible-light HMF photo-oxidation and hydrogen evolution reaction",
+    "categories": [
+     "전극 표면·촉매·분자 화학"
+    ]
+   },
+   {
+    "title": "Enhanced electrochemical performance of FeSe2@rGO composites as anode materials for Lithium-ion batteries",
+    "categories": [
+     "역전기투석·에너지 저장"
+    ]
+   },
+   {
+    "title": "Spot the spark: CO formation unveils reaction hotspots",
+    "categories": []
+   },
+   {
+    "title": "Miniaturized power-integrated and self-powered sensor systems for advanced biomedical applications",
+    "categories": [
+     "역전기투석·에너지 저장",
+     "전기화학 센서·분석"
+    ]
+   },
+   {
+    "title": "Synthesis of Rod‐Like Sb2Se3@MWCNT as Conductive‐Additive Free Anode for Sodium‐Ion Batteries",
+    "categories": [
+     "역전기투석·에너지 저장"
+    ]
+   },
+   {
+    "title": "pH and potential-controlled multi-modal mass transport in block copolymer nanochannel membranes",
+    "categories": [
+     "나노포어·나노채널 전기화학"
+    ]
+   },
+   {
+    "title": "Enhanced reversible reaction of hexagonal SnS2@rGO as anode materials for lithium-ion batteries: Analysis of the morphological change mechanism",
+    "categories": [
+     "역전기투석·에너지 저장"
+    ]
+   },
+   {
+    "title": "Calix[4]pyrrole bis-crowns as ion pair receptors: cation selectivity modulated by counter anions",
+    "categories": [
+     "전극 표면·촉매·분자 화학"
+    ]
+   },
+   {
+    "title": "Entropy-driven conformational transition of flexible Z-DNA to a novel non-B helix by double-methylated guanosine",
+    "categories": [
+     "전극 표면·촉매·분자 화학"
+    ]
+   },
+   {
+    "title": "Amino-Acid-Substituted Perylene Diimide as the Organic Cathode Materials for Lithium-Ion Batteries",
+    "categories": [
+     "역전기투석·에너지 저장",
+     "전극 표면·촉매·분자 화학"
+    ]
+   },
+   {
+    "title": "Multifunctional nanopore electrode array method for characterizing and manipulating single entities in attoliter-volume enclosures",
+    "categories": [
+     "나노포어·나노채널 전기화학"
+    ]
+   },
+   {
+    "title": "Potential-induced wetting and dewetting in pH-responsive block copolymer membranes for mass transport control",
+    "categories": [
+     "나노포어·나노채널 전기화학"
+    ]
+   },
+   {
+    "title": "Advanced nanoelectrochemistry implementation: from concept to application: general discussion",
+    "categories": [
+     "나노포어·나노채널 전기화학"
+    ]
+   },
+   {
+    "title": "Potential-induced wetting and dewetting in hydrophobic nanochannels for mass transport control",
+    "categories": [
+     "나노포어·나노채널 전기화학"
+    ]
+   },
+   {
+    "title": "Electrochemical Zero-Mode Waveguide Potential-Dependent Fluorescence of Glutathione Reductase at Single-Molecule Occupancy",
+    "categories": [
+     "나노포어·나노채널 전기화학",
+     "전기화학 센서·분석"
+    ]
+   },
+   {
+    "title": "Actively Controllable Solid-Phase Microextraction in a Hierarchically Organized Block Copolymer-Nanopore Electrode Array Sensor for Charge-Selective Detection of Bacterial Metabolites",
+    "categories": [
+     "나노포어·나노채널 전기화학",
+     "전기화학 센서·분석"
+    ]
+   },
+   {
+    "title": "Redox cycling-based detection of phenazine metabolites secreted from Pseudomonas aeruginosa in nanopore electrode arrays",
+    "categories": [
+     "나노포어·나노채널 전기화학",
+     "전기화학 센서·분석"
+    ]
+   },
+   {
+    "title": "Ion Gating in Nanopore Electrode Arrays with Hierarchically Organized pH-Responsive Block Copolymer Membranes",
+    "categories": [
+     "나노포어·나노채널 전기화학"
+    ]
+   },
+   {
+    "title": "Electrowetting‐Mediated Transport to Produce Electrochemical Transistor Action in Nanopore Electrode Arrays",
+    "categories": [
+     "나노포어·나노채널 전기화학"
+    ]
+   },
+   {
+    "title": "Single Entity Electrochemistry in Nanopore Electrode Arrays: Ion Transport Meets Electron Transfer in Confined Geometries",
+    "categories": [
+     "나노포어·나노채널 전기화학"
+    ]
+   },
+   {
+    "title": "Electrochemical Surface-Enhanced Raman Spectroscopy of Pyocyanin Secreted by Pseudomonas aeruginosa Communities",
+    "categories": [
+     "전기화학 센서·분석",
+     "전극 표면·촉매·분자 화학"
+    ]
+   },
+   {
+    "title": "Capture of Single Silver Nanoparticles in Nanopore Arrays Detected by Simultaneous Amperometry and Surface-Enhanced Raman Scattering",
+    "categories": [
+     "나노포어·나노채널 전기화학",
+     "전기화학 센서·분석",
+     "전극 표면·촉매·분자 화학"
+    ]
+   },
+   {
+    "title": "Redox Cycling in Individually Encapsulated Attoliter-Volume Nanopores",
+    "categories": [
+     "나노포어·나노채널 전기화학",
+     "전기화학 센서·분석"
+    ]
+   },
+   {
+    "title": "Asymmetric Nafion-Coated Nanopore Electrode Arrays as Redox-Cycling-Based Electrochemical Diodes",
+    "categories": [
+     "나노포어·나노채널 전기화학"
+    ]
+   },
+   {
+    "title": "Miniaturized Reverse Electrodialysis-Powered Biosensor Using Electrochemiluminescence on Bipolar Electrode",
+    "categories": [
+     "역전기투석·에너지 저장",
+     "전기화학 센서·분석"
+    ]
+   },
+   {
+    "title": "Voltage‐Gated Nanoparticle Transport and Collisions in Attoliter‐Volume Nanopore Electrode Arrays",
+    "categories": [
+     "나노포어·나노채널 전기화학"
+    ]
+   },
+   {
+    "title": "Electrodeless Reverse Electrodialysis Patches as an Ionic Power Source for Active Transdermal Drug Delivery",
+    "categories": [
+     "역전기투석·에너지 저장"
+    ]
+   },
+   {
+    "title": "Ionic Circuits Powered by Reverse Electrodialysis for an Ultimate Iontronic System",
+    "categories": [
+     "역전기투석·에너지 저장"
+    ]
+   },
+   {
+    "title": "Reverse Electrodialysis-Assisted Solar Water Splitting",
+    "categories": [
+     "역전기투석·에너지 저장"
+    ]
+   },
+   {
+    "title": "Densely charged polyelectrolyte-stuffed nanochannel arrays for power generation from salinity gradient",
+    "categories": [
+     "나노포어·나노채널 전기화학",
+     "역전기투석·에너지 저장"
+    ]
+   },
+   {
+    "title": "REVERSE ELECTRODIALYSIS (RED) AS A NEW ELECTRICAL POWER SOURCE FOR UNIQUE APPLICATIONS",
+    "categories": [
+     "역전기투석·에너지 저장"
+    ]
+   },
+   {
+    "title": "Gold-plated magnetic polymers for highly specific enrichment and label-free detection of blood biomarkers under physiological conditions",
+    "categories": [
+     "전기화학 센서·분석"
+    ]
+   },
+   {
+    "title": "Differential anodic oxidation of single organic linkage molecules enabling orthogonal bio-immobilization",
+    "categories": [
+     "전극 표면·촉매·분자 화학"
+    ]
+   },
+   {
+    "title": "Electrochemically active cyclic disulfide-ended organic silane linkage for preparation of multi-biofunctional electrode surfaces",
+    "categories": [
+     "전극 표면·촉매·분자 화학"
+    ]
+   },
+   {
+    "title": "Use of 1,3-dithiane combined with aryldiazonium cation for immobilization of biomolecules based on electrochemical addressing",
+    "categories": [
+     "전극 표면·촉매·분자 화학"
+    ]
+   }
+  ],
+  "international": 40
  },
  "lee-gyeong-geon": {
   "total": 42,
@@ -3760,6 +5647,703 @@
   ],
   "international": 0
  },
+ "park-jinkyoon": {
+  "total": 60,
+  "categories": [
+   {
+    "label": "알렌아마이드·알카인 반응",
+    "count": 21
+   },
+   {
+    "label": "헤테로고리·유기합성 방법론",
+    "count": 32
+   },
+   {
+    "label": "전기화학 합성·연속 흐름",
+    "count": 13
+   },
+   {
+    "label": "촉매 개발",
+    "count": 17
+   }
+  ],
+  "other": 6,
+  "papers": [
+   {
+    "title": "Tuning MoS2 Interlayer Spacing for Mg2+ Insertion: Navigating the Capacity–Stability Trade-Off in Mg-Ion Batteries",
+    "categories": []
+   },
+   {
+    "title": "In Situ Electrosynthesis of Active Chlorine for Selective Aromatic Chlorination",
+    "categories": [
+     "헤테로고리·유기합성 방법론",
+     "전기화학 합성·연속 흐름"
+    ]
+   },
+   {
+    "title": "Copper‐Catalyzed Synthesis of Indazole N‐Oxides and Catalyst‐Free C3‐Alkylation via [3+2] Cycloaddition",
+    "categories": [
+     "헤테로고리·유기합성 방법론",
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "Hydro/Fluoro-phosphoro(di)thiolation of Allenamides: Toward S N 2-Selective Transition-Metal-Free Formal Hydrocarbonation",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "Lewis acid‐activated ambiphilic reactivity on N‐furan‐2‐ethynylanilines toward the synthesis of cyclopenta[ b ]indoles",
+    "categories": [
+     "헤테로고리·유기합성 방법론"
+    ]
+   },
+   {
+    "title": "Mechanistic Insights into Atom-Economical Bromoalkynylation of Ynamides: 1,3-Alkynyl Migration Explored through 13 C Kinetic Isotope Effects, X-ray Photoelectron Spectroscopy, and Density Functional Theory Analysis",
+    "categories": [
+     "알렌아마이드·알카인 반응",
+     "전기화학 합성·연속 흐름"
+    ]
+   },
+   {
+    "title": "Stable Vinylogous Aminal Salt as a Reactive Synthon for the Synthesis of Homologated β-Fluoroenamides",
+    "categories": [
+     "헤테로고리·유기합성 방법론"
+    ]
+   },
+   {
+    "title": "Chemo- and Regioselectivity in Allenamide-Homoenolate Coupling",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "Intermediate Control: Unlocking Hitherto Unknown Reactivity and Selectivity in N-Conjugated Allenes and Alkynes",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "Difluoroenoxysilane: Expanding Allenamide Hydrodifluoroalkylation for Diverse Carbon Frameworks",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "Intermolecular Allene–Alkyne Coupling: A Significantly Useful Synthetic Transformation",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "Synthesis and Utilization of 1H-Indazole N-Oxides in the Production of C3-Functionalized 1H-Indazoles",
+    "categories": [
+     "헤테로고리·유기합성 방법론"
+    ]
+   },
+   {
+    "title": "Acetate Assistance in Regioselective Hydroamination of Allenamides: A Combined Experimental and Density Functional Theory Study",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "General Hydroamination of Allenamides: Mechanistic Insights with an Acetate Adduct and 1,1,1,3,3,3-Hexafluoro-2-propanol",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "Chemoselective Nitro Reduction Using Nitrogen‐Doped Carbon‐Encapsulated Ni Catalyst and Y‐Type Packed Bed Column for Continuous Flow Reaction",
+    "categories": [
+     "전기화학 합성·연속 흐름",
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "Electrochemically Activated Expanded Graphite with Tailor‐Made Pores for Magnesium–Organocation Hybrid Batteries",
+    "categories": [
+     "전기화학 합성·연속 흐름"
+    ]
+   },
+   {
+    "title": "Exploring Synthetic Strategies for 1H‐Indazoles and Their N‐Oxides: Electrochemical Synthesis of 1H‐Indazole N‐Oxides and Their Divergent C−H Functionalizations",
+    "categories": [
+     "헤테로고리·유기합성 방법론",
+     "전기화학 합성·연속 흐름"
+    ]
+   },
+   {
+    "title": "N-benzyl-N-methyldecan-1-amine and its derivative mitigate 2,4- dinitrobenzenesulfonic acid-induced colitis and collagen-induced rheumatoid arthritis",
+    "categories": []
+   },
+   {
+    "title": "Synthesis and Characterization of a Highly Reactive and Robust Chlorine‐Bound Ni Single‐Atom‐Catalyst for the Continuous Flow Ring‐Opening Reaction of Epoxides",
+    "categories": [
+     "헤테로고리·유기합성 방법론",
+     "전기화학 합성·연속 흐름",
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "Postpolymerization modification of sterically demanding poly(methacrylic acid) with allene sulfonamides",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "Chemoselective Coupling of π‐Systems to Access Metallated 1,4‐ or 1,5‐Skipped Dienes in Multicomponent Reactions",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "Unified Electrochemical Synthetic Strategy for [2 + 2 + 2] Cyclotrimerizations: Construction of 1,3,5- and 1,2,4-Trisubstituted Benzenes from Ni(I)-Mediated Reduction of Alkynes",
+    "categories": [
+     "알렌아마이드·알카인 반응",
+     "전기화학 합성·연속 흐름"
+    ]
+   },
+   {
+    "title": "Photoexcitation dynamics of bromodiphenyl ethers in acetonitrile-d 3 studied by femtosecond time-resolved infrared spectroscopy",
+    "categories": []
+   },
+   {
+    "title": "Silaborative Assembly of Allenamides and Alkynes: Highly Regio‐ and Stereocontrolled Access to Bi‐ or Trimetallic Skipped Dienes",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "Wash-Free, Sandwich-Type Protein Detection Using Direct Electron Transfer and Catalytic Signal Amplification of Multiple Redox Labels",
+    "categories": [
+     "전기화학 합성·연속 흐름"
+    ]
+   },
+   {
+    "title": "Rapid Continuous-Flow Water-Free Synthesis of Ultrapure Ionic Liquids Assisted by Microwaves",
+    "categories": [
+     "헤테로고리·유기합성 방법론",
+     "전기화학 합성·연속 흐름"
+    ]
+   },
+   {
+    "title": "Characterization and Utilization of the Elusive α,β-Unsaturated N-Tosyliminium: the Synthesis of Highly Functionalizable Skipped Halo Enynes",
+    "categories": [
+     "알렌아마이드·알카인 반응",
+     "헤테로고리·유기합성 방법론"
+    ]
+   },
+   {
+    "title": "An Overview of Water‐Mediated Alkyne Functionalization by Neighboring Group Participation of Carbonyl Groups",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "Metal Nanozyme with Ester Hydrolysis Activity in the Presence of Ammonia‐Borane and Its Use in a Sensitive Immunosensor",
+    "categories": [
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "Highly Chemoselective Esterification from O‐Aminoallylation of Carboxylic Acids: Metal‐ and Reagent‐Free Hydrocarboxylation of Allenamides",
+    "categories": [
+     "알렌아마이드·알카인 반응",
+     "헤테로고리·유기합성 방법론"
+    ]
+   },
+   {
+    "title": "Simple reversible fixation of a magnetic catalyst in a continuous flow system: ultrafast reduction of nitroarenes and subsequent reductive amination using ammonia borane",
+    "categories": [
+     "전기화학 합성·연속 흐름",
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "Rapid Base‐ and Metal‐Free Oxidative C‐H Cyclization for the Synthesis of Benzo[4,5]imidazo[1,2‐a]pyridine Derivatives",
+    "categories": [
+     "헤테로고리·유기합성 방법론"
+    ]
+   },
+   {
+    "title": "Regiodivergent Trifluoromethanesulfonic Acid‐Promoted Cycloisomerizations of Ynenamines to Fused Indoles",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "N-Benzyl-N-methyl-dodecan-1-amine, a novel compound from garlic, exerts anti-cancer effects on human A549 lung cancer cells overexpressing cancer upregulated gene (CUG)2",
+    "categories": []
+   },
+   {
+    "title": "Harnessing the Polarizability of Conjugated Alkynes toward [2 + 2] Cycloaddition, Alkenylation, and Ring Expansion of Indoles",
+    "categories": [
+     "알렌아마이드·알카인 반응",
+     "헤테로고리·유기합성 방법론"
+    ]
+   },
+   {
+    "title": "Regiodivergent Synthesis of 1,3‐ and 1,4‐Enynes through Kinetically Favored Hydropalladation and Ligand‐Enforced Carbopalladation",
+    "categories": [
+     "알렌아마이드·알카인 반응",
+     "헤테로고리·유기합성 방법론"
+    ]
+   },
+   {
+    "title": "Divergent C–H Annulation for Multifused N‐Heterocycles: Regio‐ and Stereospecific Cyclizations of N‐Alkynylindoles",
+    "categories": [
+     "알렌아마이드·알카인 반응",
+     "헤테로고리·유기합성 방법론"
+    ]
+   },
+   {
+    "title": "A Modular Synthesis of 4-Aminoquinolines and [1,3] N-to-C Rearrangement to Quinolin-4-ylmethanesulfonamides",
+    "categories": [
+     "헤테로고리·유기합성 방법론"
+    ]
+   },
+   {
+    "title": "Rapid and Sensitive Electrochemical Detection of Carbaryl Based on Enzyme Inhibition and Thiocholine Oxidation Mediated by a Ruthenium(III) Complex",
+    "categories": [
+     "전기화학 합성·연속 흐름"
+    ]
+   },
+   {
+    "title": "Development of Structurally Diverse N‐Heterocyclic Carbene Ligands via Palladium‐Copper‐Catalyzed Decarboxylative Arylation of Pyrazolo[1,5‐a]pyridine‐3‐carboxylic Acid",
+    "categories": [
+     "헤테로고리·유기합성 방법론",
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "An ultrasensitive and incubation-free electrochemical immunosensor using a gold-nanocatalyst label mediating outer-sphere-reaction-philic and inner-sphere-reaction-philic species",
+    "categories": [
+     "전기화학 합성·연속 흐름",
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "Base-Controlled Cu-Catalyzed Tandem Cyclization/Alkynylation for the Synthesis of Indolizines",
+    "categories": [
+     "알렌아마이드·알카인 반응",
+     "헤테로고리·유기합성 방법론",
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "A triple-function nanotube as a reactant reservoir, reaction platform, and byproduct scavenger for photo-cyclopropanation",
+    "categories": []
+   },
+   {
+    "title": "Palladium‐Catalyzed Direct Arylations of 1,2‐Azolo[1,5‐a]pyridines using Copper(I) Chloride as a Lewis Acid Activator and the Synthesis of 2,6‐Disubstituted Pyridines",
+    "categories": [
+     "헤테로고리·유기합성 방법론",
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "Room-Temperature Transition-Metal-Free One-Pot Synthesis of 3-Aryl Imidazo[1,2- a]pyridines via Iodo-hemiaminal Intermediate",
+    "categories": [
+     "헤테로고리·유기합성 방법론"
+    ]
+   },
+   {
+    "title": "Synthesis of thiazolium salts and their screening for catalytic activity",
+    "categories": [
+     "헤테로고리·유기합성 방법론"
+    ]
+   },
+   {
+    "title": "Polyrotaxaned versus Interdigitated Super‐Arrays of Loop‐and‐Chain Strands: Role of the Anion in Formation of Silver(0) Particles",
+    "categories": []
+   },
+   {
+    "title": "A general and direct synthesis of imidazolium ionic liquids using orthoesters",
+    "categories": [
+     "헤테로고리·유기합성 방법론"
+    ]
+   },
+   {
+    "title": "Continuous Synthesis and Use of N -Heterocyclic Carbene Copper(I) Complexes from Insoluble Cu 2 O",
+    "categories": [
+     "헤테로고리·유기합성 방법론",
+     "전기화학 합성·연속 흐름",
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "Regioselective Catalytic Hydroboration of Propargylic Species Using Cu(I)-NHC Complexes",
+    "categories": [
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "Iterative Asymmetric Allylic Substitutions: syn‐ and anti‐1,2‐Diols through Catalyst Control",
+    "categories": [
+     "헤테로고리·유기합성 방법론",
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "Stereoconvergent Synthesis of Chiral Allylboronates from an E/Z Mixture of Allylic Aryl Ethers Using a 6-NHC−Cu(I) Catalyst",
+    "categories": [
+     "헤테로고리·유기합성 방법론",
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "A Chiral 6-Membered N-Heterocyclic Carbene Copper(I) Complex That Induces High Stereoselectivity",
+    "categories": [
+     "헤테로고리·유기합성 방법론",
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "Asymmetric Diethyl‐ and Diphenylzinc Additions to Aldehydes by Using a Fluorine‐Containing Chiral Amino Alcohol: A Striking Temperature Effect on the Enantioselectivity, a Minimal Amino Alcohol Loading, and an Efficient Recycling of the Amino Alcohol",
+    "categories": [
+     "헤테로고리·유기합성 방법론"
+    ]
+   },
+   {
+    "title": "Asymmetric Protonation of Ketone Enolates Using Chiralβ-Hydroxyethers: Acidity-Tuned Enantioselectivity",
+    "categories": [
+     "헤테로고리·유기합성 방법론"
+    ]
+   },
+   {
+    "title": "Bismuth Sulfonate Immobilized on Silica Gel for Allylation of Aldehydes and Synthesis of Homoallylic Amines",
+    "categories": [
+     "헤테로고리·유기합성 방법론"
+    ]
+   },
+   {
+    "title": "Recycling Chiral Imidazolidin‐4‐one Catalyst for Asymmetric Diels–Alder Reactions: Screening of Various Ionic Liquids",
+    "categories": [
+     "헤테로고리·유기합성 방법론",
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "Heterogeneous asymmetric Diels–Alder reactions using a copper–chiral bis(oxazoline) complex immobilized on mesoporous silica",
+    "categories": [
+     "헤테로고리·유기합성 방법론",
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "Dicobalt Octacarbonyl Catalyzed Carbonylated Cycloaddition of Triynes to Functionalized Tetracycles",
+    "categories": [
+     "알렌아마이드·알카인 반응",
+     "헤테로고리·유기합성 방법론",
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "A SHORT SYNTHESIS OF A CHIRAL ALCOHOL AS A NEW CHIRAL AUXILIARY FOR ASYMMETRIC REACTIONS",
+    "categories": [
+     "헤테로고리·유기합성 방법론"
+    ]
+   }
+  ],
+  "international": 58
+ },
+ "shim-jimin": {
+  "total": 43,
+  "categories": [
+   {
+    "label": "바인더·양극 안정화",
+    "count": 11
+   },
+   {
+    "label": "고분자 전해질·전극 계면",
+    "count": 34
+   },
+   {
+    "label": "분리막·난연·안전성",
+    "count": 6
+   },
+   {
+    "label": "지속가능·바이오 기반 고분자",
+    "count": 10
+   }
+  ],
+  "other": 6,
+  "papers": [
+   {
+    "title": "Bio‐Derived Phytic Acid‐Based Organic‐Inorganic Hybrid Coating for Flame‐Retardant and Thermally Stable Separators for Lithium‐Ion Batteries",
+    "categories": [
+     "고분자 전해질·전극 계면",
+     "분리막·난연·안전성",
+     "지속가능·바이오 기반 고분자"
+    ]
+   },
+   {
+    "title": "Covalently integrated organic-inorganic hybrid separators for enhanced safety and durability in lithium-ion batteries",
+    "categories": [
+     "고분자 전해질·전극 계면",
+     "분리막·난연·안전성"
+    ]
+   },
+   {
+    "title": "A multifunctional organic-inorganic hybrid flame-retardant separator for high-safety lithium-ion batteries",
+    "categories": [
+     "고분자 전해질·전극 계면",
+     "분리막·난연·안전성"
+    ]
+   },
+   {
+    "title": "A multifunctional polymer brush network binder for high-nickel cathodes: architecture-driven elastic recovery, adhesion, and Li + transport",
+    "categories": [
+     "바인더·양극 안정화"
+    ]
+   },
+   {
+    "title": "Biodegradable polyurethane non-tackifier pressure-sensitive adhesive derived from cashew nut shells",
+    "categories": [
+     "바인더·양극 안정화",
+     "지속가능·바이오 기반 고분자"
+    ]
+   },
+   {
+    "title": "Breath-figure-derived porous hybrid layers for safety-enhanced separators in lithium-ion batteries",
+    "categories": [
+     "고분자 전해질·전극 계면",
+     "분리막·난연·안전성"
+    ]
+   },
+   {
+    "title": "Highly adhesive, fluorine-free binders enabled by chemical anchoring for durable high-nickel cathodes in lithium-ion batteries",
+    "categories": [
+     "바인더·양극 안정화",
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Fluorine‐Free Binder Strategies for High‐Nickel Cathodes: Toward PFAS‐Free Lithium‐Ion Batteries",
+    "categories": [
+     "바인더·양극 안정화",
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Moisture‐Tolerant, Lithiophilic Artificial Solid Electrolyte Interphase Enables Ambient‐Processable Lithium Metal Anodes",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "A Tough, Adhesive, and Protective Binder Shield for Stabilizing High‐Nickel Cathodes in Lithium‐Ion Batteries",
+    "categories": [
+     "바인더·양극 안정화",
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Architecture-Tunable Bottlebrush Polymers as Artificial Solid Electrolyte Interphases for Lithium Metal Batteries",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Discovery of Optimal Interplay between Grafting Ratio and Side-Chain Interval in Adhesive Polymer Binders for Lithium-Ion Batteries",
+    "categories": [
+     "바인더·양극 안정화",
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Molecularly Engineered Artificial Solid Electrolyte Interphase with Tailored Lithiophilicity and Solvent‐Phobicity for Stable Lithium Metal Batteries",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Untangling the potential of non-entangled bottlebrush block copolymers as separator coating materials for high-rate and long-life sodium metal batteries",
+    "categories": [
+     "고분자 전해질·전극 계면",
+     "분리막·난연·안전성"
+    ]
+   },
+   {
+    "title": "A Multiweek Experimental Project Bringing Real-World Lithium Batteries into a Third-Year Undergraduate Analytical Chemistry Laboratory",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Toward Sustainable Polymer Materials for Rechargeable Batteries: Utilizing Natural Feedstocks and Recycling/Upcycling of Polymer Waste",
+    "categories": [
+     "고분자 전해질·전극 계면",
+     "지속가능·바이오 기반 고분자"
+    ]
+   },
+   {
+    "title": "Bilayer Interphase for Air‐Stable and Dendrite‐Free Lithium Metal Anode Cycling in Carbonate Electrolytes",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Tailoring composite gel polymer electrolytes with regularly arranged pores and silica particles for sodium metal batteries via breath-figure self-assembly",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Striking a Balance: Exploring Optimal Functionalities and Composition of Highly Adhesive and Dispersing Binders for High‐Nickel Cathodes in Lithium‐Ion Batteries",
+    "categories": [
+     "바인더·양극 안정화",
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Interweaving Elastic and Hydrogen Bond‐Forming Polymers into Highly Tough and Stress‐Relaxable Binders for High‐Performance Silicon Anode in Lithium‐Ion Batteries",
+    "categories": [
+     "바인더·양극 안정화",
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Regulating Na Electrodeposition by Sodiophilic Grafting onto Porosity-Gradient Gel Polymer Electrolytes for Dendrite-Free Sodium Metal Batteries",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Dendrite‐Suppressing Polymer Materials for Safe Rechargeable Metal Battery Applications: From the Electro‐Chemo‐Mechanical Viewpoint of Macromolecular Design",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Sustainable Triblock Copolymers as Tunable and Degradable Pressure Sensitive Adhesives",
+    "categories": [
+     "바인더·양극 안정화",
+     "지속가능·바이오 기반 고분자"
+    ]
+   },
+   {
+    "title": "Sustainable Lignin‐Derived Cross‐Linked Graft Polymers as Electrolyte and Binder Materials for Lithium Metal Batteries",
+    "categories": [
+     "바인더·양극 안정화",
+     "고분자 전해질·전극 계면",
+     "지속가능·바이오 기반 고분자"
+    ]
+   },
+   {
+    "title": "Effect of Ion Concentration on the Formation of Bicontinuous Microemulsions in Partially Charged Ternary Polymer Blends",
+    "categories": []
+   },
+   {
+    "title": "Bicontinuous Microemulsions in Partially Charged Ternary Polymer Blends",
+    "categories": []
+   },
+   {
+    "title": "Superlattice by charged block copolymer self-assembly",
+    "categories": []
+   },
+   {
+    "title": "Quasi-Solid-State Rechargeable Li–O2 Batteries with High Safety and Long Cycle Life at Room Temperature",
+    "categories": [
+     "고분자 전해질·전극 계면",
+     "분리막·난연·안전성"
+    ]
+   },
+   {
+    "title": "Environmentally Sustainable Aluminum-Coordinated Poly(tetrahydroxybenzoquinone) as a Promising Cathode for Sodium Ion Batteries",
+    "categories": [
+     "바인더·양극 안정화",
+     "고분자 전해질·전극 계면",
+     "지속가능·바이오 기반 고분자"
+    ]
+   },
+   {
+    "title": "Enhanced Osteogenic Commitment of Human Mesenchymal Stem Cells on Polyethylene Glycol-Based Cryogel with Graphene Oxide Substrate",
+    "categories": []
+   },
+   {
+    "title": "All-solid-state lithium metal battery with solid polymer electrolytes based on polysiloxane crosslinked by modified natural gallic acid",
+    "categories": [
+     "고분자 전해질·전극 계면",
+     "지속가능·바이오 기반 고분자"
+    ]
+   },
+   {
+    "title": "Dendrite Suppression by Synergistic Combination of Solid Polymer Electrolyte Crosslinked with Natural Terpenes and Lithium‐Powder Anode for Lithium‐Metal Batteries",
+    "categories": [
+     "고분자 전해질·전극 계면",
+     "지속가능·바이오 기반 고분자"
+    ]
+   },
+   {
+    "title": "2D boron nitride nanoflakes as a multifunctional additive in gel polymer electrolytes for safe, long cycle life and high rate lithium metal batteries",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Gel Polymer Electrolytes Containing Anion-Trapping Boron Moieties for Lithium-Ion Battery Applications",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Solid polymer electrolytes containing poly(ethylene glycol) and renewable cardanol moieties for all-solid-state rechargeable lithium batteries",
+    "categories": [
+     "고분자 전해질·전극 계면",
+     "지속가능·바이오 기반 고분자"
+    ]
+   },
+   {
+    "title": "Solid Polymer Electrolytes Based on Functionalized Tannic Acids from Natural Resources for All‐Solid‐State Lithium‐Ion Batteries",
+    "categories": [
+     "고분자 전해질·전극 계면",
+     "지속가능·바이오 기반 고분자"
+    ]
+   },
+   {
+    "title": "Polymer Composite Electrolytes Having Core–Shell Silica Fillers with Anion-Trapping Boron Moiety in the Shell Layer for All-Solid-State Lithium-Ion Batteries",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Liquid crystal alignment behaviours on poly(methyl methacrylate) having polyhedral oligomeric silsesquioxane groups",
+    "categories": []
+   },
+   {
+    "title": "Preparation of organic/inorganic hybrid semi-interpenetrating network polymer electrolytes based on poly(ethylene oxide-co-ethylene carbonate) for all-solid-state lithium batteries at elevated temperatures",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "High-Performance Reverse Osmosis CNT/Polyamide Nanocomposite Membrane by Controlled Interfacial Interactions",
+    "categories": []
+   },
+   {
+    "title": "Novel composite polymer electrolytes containing poly(ethylene glycol)-grafted graphene oxide for all-solid-state lithium-ion battery applications",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Synthesis and properties of organic/inorganic hybrid branched-graft copolymers and their application to solid-state electrolytes for high-temperature lithium-ion batteries",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Preparation of solid-state composite electrolytes based on organic/inorganic hybrid star-shaped polymer and PEG-functionalized POSS for all-solid-state lithium battery applications",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   }
+  ],
+  "international": 43
+ },
  "shim-sooyean": {
   "total": 26,
   "categories": [
@@ -3962,7 +6546,7 @@
   "international": 10
  },
  "son-mi-hyun": {
-  "total": 35,
+  "total": 36,
   "categories": [
    {
     "label": "데이터·AI 기반 탐구와 디지털 역량",
@@ -3970,7 +6554,7 @@
    },
    {
     "label": "STEAM·융합교육",
-    "count": 7
+    "count": 8
    },
    {
     "label": "화학 실험·개념 설명",
@@ -4100,6 +6684,12 @@
     ]
    },
    {
+    "title": "고교학점제를 위한 융합교육(STEAM) 프로그램 개발",
+    "categories": [
+     "STEAM·융합교육"
+    ]
+   },
+   {
     "title": "과학과 교육과정 개정에 따른 중학교 화학 내용의 통시적 분석",
     "categories": [
      "화학 실험·개념 설명"
@@ -4185,7 +6775,7 @@
     ]
    }
   ],
-  "international": 5
+  "international": 6
  },
  "song-nayoon": {
   "total": 28,

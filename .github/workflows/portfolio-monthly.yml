@@ -36,6 +36,8 @@ jobs:
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: node scripts/portfolio/update-openalex.mjs
+      - name: 별도 목록의 공유 연구자를 본 목록에 맞추기
+        run: node scripts/portfolio/sync-subset.mjs
       - name: 포트폴리오 검사
         run: node scripts/portfolio/check.mjs
       - name: 빌드 확인

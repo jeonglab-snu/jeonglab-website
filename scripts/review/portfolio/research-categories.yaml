@@ -187,3 +187,132 @@ kwon-seungryong:
       keywords: [sensor, detection, biosensor, raman, redox cycling, microextraction, pyocyanin, phenazine, fluorescence, enrichment, charge-selective, sensing]
     - label: 전극 표면·촉매·분자 화학
       keywords: [linkage, immobiliz, catalys, oxidation, indium, surface, receptor, perylene, dna, supramolecular, cyclotrimerization, photo]
+# ── 인포스피어 사업단 목록(별도 목록, 2022년 이후 논문만)에만 있는 연구자 (2026-12-17) ──
+yoo-junhee:
+  categories:
+    - label: AI 챗봇·질의응답 분석
+      keywords: [챗봇, 질의, 질문-답변, sentence-bert, doc2vec]
+    - label: 과학 평가·인지 진단
+      keywords: [인지 진단, 평가]
+    - label: 물리 개념 학습
+      keywords: [옴의 법칙, 전기, 물리]
+chae-seungchul:
+  categories:
+    - label: 강유전체 박막(HfO₂·ZrO₂)
+      keywords: [ferroelectric, 강유전, hfo, zro2, hf0.5, hfxzr, hafnium, polarization, domain]
+    - label: 메모리·소자 응용
+      keywords: [memory, 메모리, memristor, nociceptor, resistive switching, poly-si, stacks]
+    - label: 박막 성장·결함 분석
+      keywords: [atomic layer deposition, epitaxial, oxygen vacanc, crystallization, annealing, radiation, topotactic, charge transfer, growth]
+    - label: AI 융합교육
+      keywords: [ai, 인공신경망, 코딩, knime, 융합]
+jo-junghyo:
+  categories:
+    - label: 기계학습·인공지능
+      keywords: [machine learning, learning, neural, diffusion, transformer, generalization, representation, ai course]
+    - label: 통계물리·최적화
+      keywords: [ising, annealing, hopfield, garrote, inverse, swarmalator, collective, optimization, root finding, mirror descent]
+    - label: 물리교육·과학교육
+      keywords: [교육, education, 수업, 불확실성, symbolic regression, 기호 회귀]
+    - label: 복잡계·생명 현상
+      keywords: [genetic code, restaurants, complex systems, pedestrian, classification]
+seok-hyojun:
+  categories:
+    - label: 양자광학·광역학
+      keywords: [optomechanic, quantum, squeez, mechanical]
+    - label: 물리 교과서·개념 이해
+      keywords: [교과서, textbook, 예비교사, 교육과정, 이해]
+    - label: 전기 회로·비유 모형
+      keywords: [전기 회로, 트랜지스터, 비유]
+noh-taehee:
+  categories:
+    - label: 교사 발문·노티싱
+      keywords: [발문, 노티싱, noticing, 피드백, 담화]
+    - label: 과학의 본성(NOS)·STS
+      keywords: [nos, 과학의 본성, sts, 과학-기술-사회, ssi, 사회쟁점, 역사 속의]
+    - label: 교과서·지도서·평가 분석
+      keywords: [교과서, 지도서, 자기 평가, 표상, 평가]
+    - label: 증강현실·디지털 학습
+      keywords: [증강현실, 메타버스, 디지털]
+    - label: 예비교사 교육·PCK
+      keywords: [예비, pck, 교육실습, 교수 설계]
+lee-joonkyu:
+  categories:
+    - label: DNA 이중가닥 절단 수리
+      keywords: [double-strand, 절단]
+    - label: 단백질 상호작용·안정화
+      keywords: [interaction, stabiliz, deubiquitinase]
+    - label: DNA 복제
+      keywords: [replication, 복제]
+kim-jaegeun:
+  categories:
+    - label: 식물생태·식물-곤충 상호작용
+      keywords: [aristolochia, sericinus, atrophaneura, herbiv, pollination, oviposition, niche, mowing, erigeron, seed, viola, asarum, osmundastrum, lysimachia, peucedanum, potentilla, plant, 식물]
+    - label: 습지·탄소·기후변화
+      keywords: [wetland, 습지, carbon, 탄소, co2, climate, riparian, 염습지, open-top chamber, biodiversity]
+    - label: 생물·생태 교육
+      keywords: [교사, 교육, 탐구, 영재, education, literacy, professional development, students, participatory, 수업, 프로그램, debate]
+ryu-eunjin:
+  categories:
+    - label: PCNA·ATAD5 조절
+      keywords: [pcna, atad5]
+    - label: DNA 손상 수리
+      keywords: [repair, damage, resection, excision]
+    - label: 복제 인자·유전 질환
+      keywords: [replication factor, genetic, phenotypic]
+martin-sonya:
+  categories:
+    - label: APSE 편집·학술 출판
+      keywords: [apse, publishing]
+    - label: 사회과학적 쟁점·지속가능성
+      keywords: [socioscientific, socio-scientific, ssi, steam, sustainability, environmental, 환경, multicultural]
+    - label: 비형식·원격 과학교육(코로나19)
+      keywords: [covid, museum, remote, informal, 코로나, 박물관]
+    - label: 교사 전문성·AI·디지털
+      keywords: [teacher, 교사, chatgpt, ai-supported, digital, 디지털, cogenerative, 문해력, conceptual understanding]
+choi-byeongak:
+  categories:
+    - label: 소행성 류구 시료 분석
+      keywords: [ryugu, hayabusa, '162173']
+    - label: 동위원소 지구화학
+      keywords: [isotop]
+    - label: 운석·행성 물질
+      keywords: [chondrite, meteor, presolar, asteroid, 화성, mars, solar system]
+park-kyungae:
+  categories:
+    - label: 위성 해양 원격탐사
+      keywords: [위성, satellite, sentinel, modis, goci, viirs, slstr, gmi, 고도계, swot, geostationary, aquarius, smap, jason, gk-2a, 천리안, remote sensing, 원격탐사]
+    - label: 해양 물리·해양환경
+      keywords: [해수면온도, sea surface temperature, 유의파고, wave, 해류, current, 탁도, turbidity, chlorophyll, 엽록소, 수형, water type, typhoon, 태풍, algal, 조석, seas]
+    - label: 해양 위험물질·선박 탐지
+      keywords: [선박, ship, vessel, hazardous, 스티렌, styrene, toluene, 위험, 유해, surveillance, 초분광, hyperspectral]
+    - label: 지구과학 교육·STEAM 자료
+      keywords: [교육, 수업, 교과서, steam, 탐구 활동, 교수, 영재, 박물관, 문헌고찰]
+seo-kiweon:
+  categories:
+    - label: 위성중력·지구 질량 변화
+      keywords: [grace, gravity, gravimetry, 중력, mass]
+    - label: 극운동·지구 자전
+      keywords: [polar motion, pole, chandler, wobble]
+    - label: 빙권·해수면 변화
+      keywords: [ice, glacier, sea level, antarctic, greenland, thwaites, 빙하]
+    - label: 지진·육상 수문
+      keywords: [earthquake, 지진, water storage, groundwater, river, discharge, gnss, 지체, sediment]
+kwon-woojin:
+  categories:
+    - label: 원시별·원반과 행성 형성
+      keywords: [disk, protostel, protostar, planet, edisk, outflow, envelope, accretion, hops, streamer]
+    - label: 자기장·편광 관측
+      keywords: [magnetic, polarization, bistro, b-fields]
+    - label: 분자구름·필라멘트·별 탄생
+      keywords: [filament, cloud, clump, core, star formation, star-forming, irdc, nebula, almasop, young stars, molecular complex]
+    - label: 천문 교육
+      keywords: [교육과정, 천문학, 콘텐츠, 교육]
+jo-duseong:
+  categories:
+    - label: 에어로졸·이차유기에어로졸
+      keywords: [aerosol, soa, nucleation, organic]
+    - label: 대기질·오존 모델링
+      keywords: [ozone, air quality, 대기질, no2, no x, co budget, chemical mechanism, korus, pollution, wrf-chem, nh 3, emission, no 2, gems]
+    - label: 기후 영향·복사강제력
+      keywords: [climate, radiative, precipitation, optical, health, fire]

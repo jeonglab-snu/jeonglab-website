@@ -1,0 +1,222 @@
+window.INTERNATIONAL_PUBLICATIONS = [
+  {
+    "title": "Composition Engineering of Mn-Based Disordered Rocksalt for Understanding Electrode Degradation Behavior",
+    "authors": "Hyeonji Jeong, Junyoung Lee, Sungjun Kwak, Dae Hong Jeong, Keun Hwa Chae, Myeong Geun Cha, Ayeong Byeon",
+    "year": 2026,
+    "venue": "ACS Applied Materials & Interfaces, 18(38), 52506–52518",
+    "doi": "10.1021/acsami.6c16379",
+    "citations": 1,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1021/acsami.6c16379",
+    "citationUrl": "https://openalex.org/W7213624185"
+  },
+  {
+    "title": "Identifying Lithium Percolation Network Connectivity Induced by Fluorination in Mn-Based Disordered Rocksalt Cathodes",
+    "authors": "Junyoung Lee, Keun Hwa Chae, Sungjun Kwak, Hyeonji Jeong, Won Chan Yun, Jong Min Kim, Dae Hong Jeong, Jae W. Lee, Myeong Geun Cha, Ayeong Byeon",
+    "year": 2026,
+    "venue": "Chemistry of Materials, 38(15), 7716–7729",
+    "doi": "10.1021/acs.chemmater.6c00779",
+    "citations": 1,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1021/acs.chemmater.6c00779",
+    "citationUrl": "https://openalex.org/W7169777541"
+  },
+  {
+    "title": "Molecular affinity–driven SERS detection of natural dyes using metal coordination",
+    "authors": "Sejin Kim, Sungjun Kwak, Mi Sook Cho, Jang-Jon Lee, Dae Hong Jeong",
+    "year": 2026,
+    "venue": "Dyes and Pigments, 252, 113786",
+    "doi": "10.1016/j.dyepig.2026.113786",
+    "citations": 3,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1016/j.dyepig.2026.113786",
+    "citationUrl": "https://openalex.org/W7153438672"
+  },
+  {
+    "title": "Robust preprocessing and peak extraction method for machine learning-based classification of surface-enhanced Raman spectroscopy",
+    "authors": "Juno Hwang, Sungjun Kwak, Mi Sook Cho, Jang-Jon Lee, Dae Hong Jeong, Junghyo Jo",
+    "year": 2026,
+    "venue": "Chemometrics and Intelligent Laboratory Systems, 279, 105902",
+    "doi": "10.1016/j.chemolab.2026.105902",
+    "citations": 0,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1016/j.chemolab.2026.105902",
+    "citationUrl": "https://openalex.org/W7213229001"
+  },
+  {
+    "title": "Structural and electrochemical properties of Mn-based DRX cathodes via metal composition control",
+    "authors": "Hyeonji Jeong, Yeonwoo Kang, Sungjun Kwak, Dae Hong Jeong, Myeong Geun Cha, Ayeong Byeon",
+    "year": 2026,
+    "venue": "RSC Advances, 16(43), 52764–52775",
+    "doi": "10.1039/d6ra01437b",
+    "citations": 0,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1039/d6ra01437b",
+    "citationUrl": "https://openalex.org/W7207753792"
+  },
+  {
+    "title": "Conformational Equilibrium of Cysteamine on Silver Metal Surface Studied by Surface‐Enhanced Raman Scattering",
+    "authors": "Sungjun Kwak, Daeun Lee, Sung Gun Lee, Dae Hong Jeong",
+    "year": 2025,
+    "venue": "Journal of Raman Spectroscopy, 56(10), 1010–1017",
+    "doi": "10.1002/jrs.6843",
+    "citations": 1,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1002/jrs.6843",
+    "citationUrl": "https://openalex.org/W4410825190"
+  },
+  {
+    "title": "Moisture‐Tolerant, Lithiophilic Artificial Solid Electrolyte Interphase Enables Ambient‐Processable Lithium Metal Anodes",
+    "authors": "Yeong Hun Jeong, Sungjun Kwak, Dae Hong Jeong, Jimin Shim",
+    "year": 2025,
+    "venue": "Advanced Energy Materials, 16(5), e05981",
+    "doi": "10.1002/aenm.202505981",
+    "citations": 4,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1002/aenm.202505981",
+    "citationUrl": "https://openalex.org/W4416732768"
+  },
+  {
+    "title": "One-Step Synthesis of Roughened Ag Nanoshells with Internal Standards for Label-Free SERS Detection of Environmental Contaminants",
+    "authors": "Sungwoo Park, Jonghyun Shin, Yoon-Hee Kim, Hye-Seong Cho, Cho-Hee Yang, Jun-Sik Chu, Dae Hong Jeong, Seung-min Park, Hyejin Chang, Bong-Hyun Jun",
+    "year": 2025,
+    "venue": "ACS Applied Nano Materials, 8(31), 15463–15471",
+    "doi": "10.1021/acsanm.5c02071",
+    "citations": 5,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1021/acsanm.5c02071",
+    "citationUrl": "https://openalex.org/W4412391183"
+  },
+  {
+    "title": "Optimized amounts of excess Li in cation-disordered rocksalt cathodes assisted by carbon nanotubes",
+    "authors": "Hyeonji Jeong, Junyoung Lee, Keun Hwa Chae, Sungjun Kwak, Young-Ho Lee, Dae Hong Jeong, Sang Mun Jeong, Ayeong Byeon",
+    "year": 2025,
+    "venue": "Journal of Materials Chemistry A, 13(31), 25321–25328",
+    "doi": "10.1039/d5ta02962g",
+    "citations": 10,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1039/d5ta02962g",
+    "citationUrl": "https://openalex.org/W4412637905"
+  },
+  {
+    "title": "Synthesis of Porous Au-Shell-Coated Silica Nanoparticles (SiO 2 @Au@AuPS) under Mild Conditions for Photothermal Therapy and Chemotherapy of Cancer Cells",
+    "authors": "Wooyeon Kim, Jong Sam Lee, Yun-Sik Choi, Kwanghee Yoo, Minhee Kim, Kyeong-Min Ham, Minsup Shin, Hyung-Mo Kim, Xuan-Hung Pham, Cho-Hee Yang, Sang Hun Lee, Won-Yeop Rho, Seung-Min Park, Homan Kang, Dae Hong Jeong, Jaehi Kim, Hyejin Chang, Dong-Eun Kim, Bong-Hyun Jun",
+    "year": 2025,
+    "venue": "ACS Applied Nano Materials, 8(5), 2563–2573",
+    "doi": "10.1021/acsanm.4c06900",
+    "citations": 7,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1021/acsanm.4c06900",
+    "citationUrl": "https://openalex.org/W4406864986"
+  },
+  {
+    "title": "Unraveling Two Distinct Spectral Features in the SERS Spectrum of Dopamine",
+    "authors": "Sungjun Kwak, Daeun Lee, Dae Hong Jeong",
+    "year": 2025,
+    "venue": "The Journal of Physical Chemistry C, 129(37), 16639–16646",
+    "doi": "10.1021/acs.jpcc.5c04222",
+    "citations": 2,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1021/acs.jpcc.5c04222",
+    "citationUrl": "https://openalex.org/W4414172682"
+  },
+  {
+    "title": "Chiral-Induced Surface-Enhanced Raman Optical Activity on a Single-Particle Substrate",
+    "authors": "Sung Gun Lee, Sungjun Kwak, Won-Ki Son, Seonung Kim, Ki Tae Nam, Ho-Young Lee, Dae Hong Jeong",
+    "year": 2024,
+    "venue": "Analytical Chemistry, 96(24), 9894–9900",
+    "doi": "10.1021/acs.analchem.4c00772",
+    "citations": 16,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1021/acs.analchem.4c00772",
+    "citationUrl": "https://openalex.org/W4399359636"
+  },
+  {
+    "title": "SERS detection of dopamine using metal-chelated Ag nanoshell",
+    "authors": "Mingyeong Kim, Yun Sik Choi, Dae Hong Jeong",
+    "year": 2024,
+    "venue": "RSC Advances, 14(20), 14214–14220",
+    "doi": "10.1039/d4ra00476k",
+    "citations": 22,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1039/d4ra00476k",
+    "citationUrl": "https://openalex.org/W4396533500"
+  },
+  {
+    "title": "Enhancement of the signal-to-noise ratio in fiber-optics based SERS detection by rough-cutting the end surface",
+    "authors": "Minkyung Shin, kyunghun kim, dae hong jeong",
+    "year": 2023,
+    "venue": "Optics Express, 31(8), 12645",
+    "doi": "10.1364/oe.485021",
+    "citations": 13,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1364/oe.485021",
+    "citationUrl": "https://openalex.org/W4327983503"
+  },
+  {
+    "title": "Mercury Ion-Responsive Coalescence of Silver Nanoparticles on a Silica Nanoparticle Core for Surface-Enhanced Raman Scattering Sensing",
+    "authors": "Yoon-Hee Kim, Eunil Hahm, Xuan-Hung Pham, Homan Kang, Dae-Hong Jeong, Hyejin Chang, Bong-Hyun Jun",
+    "year": 2023,
+    "venue": "ACS Applied Nano Materials, 6(24), 23469–23476",
+    "doi": "10.1021/acsanm.3c04843",
+    "citations": 11,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1021/acsanm.3c04843",
+    "citationUrl": "https://openalex.org/W4389330136"
+  },
+  {
+    "title": "SERS detection of shikonin dye by metal-coordinated tethering on gold nanofilm",
+    "authors": "Kyunghun Kim, Sungjun Kwak, Mi Sook Cho, Dae Hong Jeong",
+    "year": 2023,
+    "venue": "Dyes and Pigments, 215, 111296",
+    "doi": "10.1016/j.dyepig.2023.111296",
+    "citations": 3,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1016/j.dyepig.2023.111296",
+    "citationUrl": "https://openalex.org/W4362640042"
+  },
+  {
+    "title": "Highly sensitive near-infrared SERS nanoprobes for in vivo imaging using gold-assembled silica nanoparticles with controllable nanogaps",
+    "authors": "Sungje Bock, Yun-Sik Choi, Minhee Kim, Yewon Yun, Xuan-Hung Pham, Jaehi Kim, Bomi Seong, Wooyeon Kim, Ahla Jo, Kyeong-Min Ham, Sung Gun Lee, Sang Hun Lee, Homan Kang, Hak Soo Choi, Dae Hong Jeong, Hyejin Chang, Dong-Eun Kim, Bong-Hyun Jun",
+    "year": 2022,
+    "venue": "Journal of Nanobiotechnology, 20(1), 130",
+    "doi": "10.1186/s12951-022-01327-7",
+    "citations": 76,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1186/s12951-022-01327-7",
+    "citationUrl": "https://openalex.org/W4221090520"
+  },
+  {
+    "title": "In vivo surface-enhanced Raman scattering nanosensor for the real-time monitoring of multiple stress signalling molecules in plants",
+    "authors": "Won Ki Son, Yun Sik Choi, Young Woo Han, Dong Wook Shin, Kyunghun Min, Jiyoung Shin, Min Jeong Lee, Hokyoung Son, Dae Hong Jeong, Seon-Yeong Kwak",
+    "year": 2022,
+    "venue": "Nature Nanotechnology, 18(2), 205–216",
+    "doi": "10.1038/s41565-022-01274-2",
+    "citations": 188,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1038/s41565-022-01274-2",
+    "citationUrl": "https://openalex.org/W4311675337"
+  },
+  {
+    "title": "Iridium-cobalt mixed oxide electrode for efficient chlorine evolution in dilute chloride solutions",
+    "authors": "Sanghwi Han, Seongsoo Kim, Sungjun Kwak, Changha Lee, Dae Hong Jeong, Choonsoo Kim, Jeyong Yoon",
+    "year": 2022,
+    "venue": "Journal of Industrial and Engineering Chemistry, 108, 514–521",
+    "doi": "10.1016/j.jiec.2022.01.033",
+    "citations": 33,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1016/j.jiec.2022.01.033",
+    "citationUrl": "https://openalex.org/W4210464764"
+  },
+  {
+    "title": "The Suitability and Characteristics Analysis of Key Science Inquiry Activities in the 2015 National Science Curriculum in Korea",
+    "authors": "Mi Hyun Son, Wanchul Lim, Jeongwoo Son, Dae Hong Jeong",
+    "year": 2022,
+    "venue": "Asia-Pacific Science Education, 8(1), 72–108",
+    "doi": "10.1163/23641177-bja10043",
+    "citations": 2,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1163/23641177-bja10043",
+    "citationUrl": "https://openalex.org/W4293062426"
+  }
+];

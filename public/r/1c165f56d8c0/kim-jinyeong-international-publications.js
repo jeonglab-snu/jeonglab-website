@@ -1,0 +1,110 @@
+window.INTERNATIONAL_PUBLICATIONS = [
+  {
+    "title": "Stepwise filtration enables MOF crystal-penetrated polymer membranes with exposed facets",
+    "authors": "Solmin Lee, Chanhyun Park, Jiyoon Park, Jin Yeong Kim",
+    "year": 2026,
+    "venue": "Journal of Materials Chemistry A, 14(52), 35503–35508",
+    "doi": "10.1039/d6ta04651g",
+    "citations": 0,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1039/d6ta04651g",
+    "citationCheckedAt": "2026-12-16",
+    "citationUrl": "https://openalex.org/W7171715264"
+  },
+  {
+    "title": "Colorimetric identification of colorless acid vapors using a metal-organic framework-based sensor",
+    "authors": "Wonhyeong Jang, Hyejin Yoo, Dongjun Shin, Seokjin Noh, Jin Yeong Kim",
+    "year": 2025,
+    "venue": "Nature Communications, 16(1), 385",
+    "doi": "10.1038/s41467-024-55774-x",
+    "citations": 71,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1038/s41467-024-55774-x",
+    "citationCheckedAt": "2026-12-16",
+    "citationUrl": "https://openalex.org/W4406053336"
+  },
+  {
+    "title": "Ligand-responsive MOF-based colourimetric sensor for visual identification of colourless corrosive acid and base vapours",
+    "authors": "Hyejin Yoo, Chanhyun Park, Solmin Lee, Jin Yeong Kim",
+    "year": 2025,
+    "venue": "CrystEngComm, 27(36), 5965–5970",
+    "doi": "10.1039/d5ce00640f",
+    "citations": 5,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1039/d5ce00640f",
+    "citationCheckedAt": "2026-12-16",
+    "citationUrl": "https://openalex.org/W4412993101"
+  },
+  {
+    "title": "TEMPO-immobilized metal–organic frameworks for efficient oxidative coupling of 2-aminophenols and aldehydes to benzoxazoles",
+    "authors": "Jonghyeon Lee, Daeyeon Lee, Seungheon Cha, Jiwon Kang, Houng Kang, Jin Yeong Kim, Min Kim",
+    "year": 2024,
+    "venue": "CrystEngComm, 26(2), 120–127",
+    "doi": "10.1039/d3ce01146a",
+    "citations": 4,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1039/d3ce01146a",
+    "citationCheckedAt": "2026-12-16",
+    "citationUrl": "https://openalex.org/W4389253034"
+  },
+  {
+    "title": "A hydrogen-bonded organic framework of rigidly branched fluorophore: guest-adaptive cavity and phase-dependent light emission",
+    "authors": "Hongsik Kim, Hyejin Yoo, Jin Yeong Kim, Dongwhan Lee",
+    "year": 2023,
+    "venue": "Journal of Materials Chemistry C, 11(38), 12933–12940",
+    "doi": "10.1039/d3tc01826a",
+    "citations": 7,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1039/d3tc01826a",
+    "citationCheckedAt": "2026-12-16",
+    "citationUrl": "https://openalex.org/W4386303979"
+  },
+  {
+    "title": "Covalent connections between metal–organic frameworks and polymers including covalent organic frameworks",
+    "authors": "Jonghyeon Lee, Jooyeon Lee, Jin Yeong Kim, Min Kim",
+    "year": 2023,
+    "venue": "Chemical Society Reviews, 52(18), 6379–6416",
+    "doi": "10.1039/d3cs00302g",
+    "citations": 105,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1039/d3cs00302g",
+    "citationCheckedAt": "2026-12-16",
+    "citationUrl": "https://openalex.org/W4386438860"
+  },
+  {
+    "title": "Macroscopic alignment of metal–organic framework crystals in specific crystallographic orientations",
+    "authors": "Jonghoon Park, Hoi Ri Moon, Jin Yeong Kim",
+    "year": 2023,
+    "venue": "Materials Chemistry Frontiers, 7(22), 5545–5560",
+    "doi": "10.1039/d3qm00678f",
+    "citations": 9,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1039/d3qm00678f",
+    "citationCheckedAt": "2026-12-16",
+    "citationUrl": "https://openalex.org/W4386059236"
+  },
+  {
+    "title": "Synthesis of Triazole and Tetrazole-Functionalized Zr-Based Metal-Organic Frameworks Through Post-Synthetic Ligand Exchange",
+    "authors": "Sangho Lee, Daeyeon Lee, Jin Yeong Kim, Min Kim",
+    "year": 2023,
+    "venue": "Journal of Visualized Experiments",
+    "doi": "10.3791/65619",
+    "citations": 4,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.3791/65619",
+    "citationCheckedAt": "2026-12-16",
+    "citationUrl": "https://openalex.org/W4381734620"
+  },
+  {
+    "title": "Post-synthetic ligand cyclization in metal–organic frameworks through functional group connection with regioisomerism",
+    "authors": "Dasom Kim, Haneul Yoo, Kyunghwan Kim, Dongwook Kim, Ki Tae Kim, Cheoljae Kim, Jin Yeong Kim, Hoi Ri Moon, Min Kim",
+    "year": 2022,
+    "venue": "Chemical Communications, 58(40), 5948–5951",
+    "doi": "10.1039/d2cc01031c",
+    "citations": 12,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1039/d2cc01031c",
+    "citationCheckedAt": "2026-12-16",
+    "citationUrl": "https://openalex.org/W4223589730"
+  }
+];

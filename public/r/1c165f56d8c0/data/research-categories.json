@@ -1,0 +1,3937 @@
+{
+ "chae-seungchul": {
+  "total": 23,
+  "categories": [
+   {
+    "label": "강유전체 박막(HfO₂·ZrO₂)",
+    "count": 18
+   },
+   {
+    "label": "메모리·소자 응용",
+    "count": 5
+   },
+   {
+    "label": "박막 성장·결함 분석",
+    "count": 9
+   },
+   {
+    "label": "AI 융합교육",
+    "count": 7
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "Bulklike Costless Domain Walls Driven by Phonon Pair Condensation in HfO 2",
+    "categories": [
+     "강유전체 박막(HfO₂·ZrO₂)",
+     "AI 융합교육"
+    ]
+   },
+   {
+    "title": "Tailored Polarization with an Invariant Coercive Field in Al0.7Sc0.3N Thin Films via Deposition Pressure Engineering",
+    "categories": [
+     "강유전체 박막(HfO₂·ZrO₂)",
+     "AI 융합교육"
+    ]
+   },
+   {
+    "title": "Thermally robust HZO/poly-Si ferroelectric stacks enabled by an ultrathin Ga2O3 interlayer",
+    "categories": [
+     "강유전체 박막(HfO₂·ZrO₂)",
+     "메모리·소자 응용"
+    ]
+   },
+   {
+    "title": "Wake-up behavior and early-cycle polarization degradation in ferroelectric Al0.72Sc0.28N thin films",
+    "categories": [
+     "강유전체 박막(HfO₂·ZrO₂)"
+    ]
+   },
+   {
+    "title": "Boosting Inversion Symmetry Breaking in Epitaxial Tetragonal ZrO2 Via Atomic Layer Deposition",
+    "categories": [
+     "강유전체 박막(HfO₂·ZrO₂)",
+     "박막 성장·결함 분석"
+    ]
+   },
+   {
+    "title": "Differentiating the origins of local charge transfer in oxides and hybrid halides by accumulating charge",
+    "categories": [
+     "박막 성장·결함 분석"
+    ]
+   },
+   {
+    "title": "Interface-driven polarization field screening in Hf0.5Zr0.5O2/poly-Si stacks for 3D ferroelectric NAND flash memory",
+    "categories": [
+     "강유전체 박막(HfO₂·ZrO₂)",
+     "메모리·소자 응용"
+    ]
+   },
+   {
+    "title": "Polarity-dependent fatigue behavior of domain switching kinetics in textured ferroelectric Al0.72Sc0.28N thin films",
+    "categories": [
+     "강유전체 박막(HfO₂·ZrO₂)",
+     "AI 융합교육"
+    ]
+   },
+   {
+    "title": "Symmetry Engineering in Antiferroelectric ZrO2 Thin Films via Split-Up Behavior",
+    "categories": [
+     "강유전체 박막(HfO₂·ZrO₂)"
+    ]
+   },
+   {
+    "title": "Artificial nociceptor based on interface engineered ferroelectric volatile memristor",
+    "categories": [
+     "강유전체 박막(HfO₂·ZrO₂)",
+     "메모리·소자 응용"
+    ]
+   },
+   {
+    "title": "Atomic Layer Deposition of Epitaxial Ferroelectric Hf0.5Zr0.5O2 Thin Films",
+    "categories": [
+     "강유전체 박막(HfO₂·ZrO₂)",
+     "박막 성장·결함 분석"
+    ]
+   },
+   {
+    "title": "Atomic-Scale Scanning of Domain Network in the Ferroelectric HfO2 Thin Film",
+    "categories": [
+     "강유전체 박막(HfO₂·ZrO₂)",
+     "AI 융합교육"
+    ]
+   },
+   {
+    "title": "Deterministic Orientation Control of Ferroelectric HfO2 Thin Film Growth by a Topotactic Phase Transition of an Oxide Electrode",
+    "categories": [
+     "강유전체 박막(HfO₂·ZrO₂)",
+     "박막 성장·결함 분석"
+    ]
+   },
+   {
+    "title": "Electronic Transport and Resistive Switching Properties in Topotactic SrFe1–xCoxO2.5 Devices",
+    "categories": [
+     "메모리·소자 응용",
+     "박막 성장·결함 분석"
+    ]
+   },
+   {
+    "title": "Geometrical Anatomy for Oxygen Vacancies in Epitaxial Hf0.5Zr0.5O2 Films Grown via Atomic Layer Deposition",
+    "categories": [
+     "강유전체 박막(HfO₂·ZrO₂)",
+     "박막 성장·결함 분석"
+    ]
+   },
+   {
+    "title": "과학중점학교 학생의 블록코딩 플랫폼 KNIME을 활용한 과학-AI 융합 수업 경험 분석",
+    "categories": [
+     "AI 융합교육"
+    ]
+   },
+   {
+    "title": "Reliable Accessibility of Intermediate Polarization States in Textured Ferroelectric Al0.66Sc0.34N Thin Film",
+    "categories": [
+     "강유전체 박막(HfO₂·ZrO₂)"
+    ]
+   },
+   {
+    "title": "Selective Crystallization of Ferroelectric HfxZr1–xO2 via Excimer Laser Annealing",
+    "categories": [
+     "강유전체 박막(HfO₂·ZrO₂)",
+     "박막 성장·결함 분석"
+    ]
+   },
+   {
+    "title": "그래픽 워크플로우를 활용한 텍스트 코딩이 필요 없는 AI 융합교육 교육자료 개발:데이터 분석 플랫폼 KNIME을 통하여",
+    "categories": [
+     "AI 융합교육"
+    ]
+   },
+   {
+    "title": "인공신경망 코딩을 활용한 수학·과학·정보 융합 교육자료 개발",
+    "categories": [
+     "AI 융합교육"
+    ]
+   },
+   {
+    "title": "차세대 메모리 장치를 위한 강유전성 HfO2의 잠재력: 강유전성 특성 및 응용",
+    "categories": [
+     "강유전체 박막(HfO₂·ZrO₂)",
+     "메모리·소자 응용"
+    ]
+   },
+   {
+    "title": "Conditional radiation tolerance of ferroelectric Hf0.5Zr0.5O2 thin film under 60Co gamma-ray irradiation",
+    "categories": [
+     "강유전체 박막(HfO₂·ZrO₂)",
+     "박막 성장·결함 분석"
+    ]
+   },
+   {
+    "title": "Modulating the Ferroelectricity of Hafnium Zirconium Oxide Ultrathin Films via Interface Engineering to Control the Oxygen Vacancy Distribution",
+    "categories": [
+     "강유전체 박막(HfO₂·ZrO₂)",
+     "박막 성장·결함 분석"
+    ]
+   }
+  ],
+  "international": 19
+ },
+ "choi-byeongak": {
+  "total": 24,
+  "categories": [
+   {
+    "label": "소행성 류구 시료 분석",
+    "count": 23
+   },
+   {
+    "label": "동위원소 지구화학",
+    "count": 12
+   },
+   {
+    "label": "운석·행성 물질",
+    "count": 22
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "The parent bodies of Ryugu and Ivuna formed before those of other carbonaceous chondrites",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "Late fluid flow in a primitive asteroid revealed by Lu–Hf isotopes in Ryugu",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "동위원소 지구화학",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "화성의 지형, 지질, 지구화학적 특징 개관",
+    "categories": [
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "Disequilibrium oxygen isotope distribution among aqueously altered minerals in Ryugu asteroid returned samples",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "동위원소 지구화학",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "Hydrogen in magnetite from asteroid Ryugu",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "Pyrrhotites in asteroid 162173 Ryugu: Records of the initial changes on their surfaces with aqueous alteration",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "The Ni isotopic composition of Ryugu reveals a common accretion region for carbonaceous chondrites",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "동위원소 지구화학",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "Zirconium isotope composition indicates s‐process depletion in samples returned from asteroid Ryugu",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "동위원소 지구화학",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "Abundant presolar grains and primordial organics preserved in carbon-rich exogenous clasts in asteroid Ryugu",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "Analysis of Cation Composition in Dolomites on the Intact Particles Sampled from Asteroid Ryugu",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "Carbonate record of temporal change in oxygen fugacity and gaseous species in asteroid Ryugu",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "Hydrogen Isotopic Composition of Hydrous Minerals in Asteroid Ryugu",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "동위원소 지구화학",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "Neodymium‐142 deficits and samarium neutron stratigraphy of C‐type asteroid (162173) Ryugu",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "Nucleosynthetic s-Process Depletion in Mo from Ryugu samples returned by Hayabusa2",
+    "categories": [
+     "소행성 류구 시료 분석"
+    ]
+   },
+   {
+    "title": "Pervasive aqueous alteration in the early Solar System revealed by potassium isotopic variations in Ryugu samples and carbonaceous chondrites",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "동위원소 지구화학",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "The Magnesium Isotope Composition of Samples Returned from Asteroid Ryugu",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "동위원소 지구화학",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "The Oxygen Isotopic Composition of Samples Returned from Asteroid Ryugu with Implications for the Nature of the Parent Planetesimal",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "동위원소 지구화학",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "Water circulation in Ryugu asteroid affected the distribution of nucleosynthetic isotope anomalies in returned sample",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "동위원소 지구화학",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "Contribution of Ryugu-like material to Earth’s volatile inventory by Cu and Zn isotopic analysis",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "동위원소 지구화학"
+    ]
+   },
+   {
+    "title": "Oxygen isotopes of anhydrous primary minerals show kinship between asteroid Ryugu and comet 81P/Wild2",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "동위원소 지구화학",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "Presolar Stardust in Asteroid Ryugu",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "Ryugu’s nucleosynthetic heritage from the outskirts of the Solar System",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "Samples returned from the asteroid Ryugu are similar to Ivuna-type carbonaceous meteorites",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "운석·행성 물질"
+    ]
+   },
+   {
+    "title": "The Solar System calcium isotopic composition inferred from Ryugu samples",
+    "categories": [
+     "소행성 류구 시료 분석",
+     "동위원소 지구화학",
+     "운석·행성 물질"
+    ]
+   }
+  ],
+  "international": 23
+ },
+ "ha-minsu": {
+  "total": 49,
+  "categories": [
+   {
+    "label": "평가·AI 자동채점",
+    "count": 26
+   },
+   {
+    "label": "진화·생명과학 개념",
+    "count": 7
+   },
+   {
+    "label": "인지편향·메타인지",
+    "count": 13
+   },
+   {
+    "label": "과학 학습 동기·태도·인식",
+    "count": 8
+   },
+   {
+    "label": "과학 탐구·수업·교육과정",
+    "count": 12
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "THE IMPACT OF REDUCED EDUCATIONAL TIME ON PERFORMANCE, CONFIDENCE, AND METACOGNITIVE ACCURACY IN LOWER SECONDARY GENETICS LEARNING",
+    "categories": [
+     "진화·생명과학 개념",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "Metacognitive Experiences in a Web-Based Cognitive Bias Learning Program: A Study of Collaborative Researchers in Science and Engineering",
+    "categories": [
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "고등학생 탐구활동 발표 평가에서 평가자 위치성에 따른 자기·동료·교사·참관자 평가 비교",
+    "categories": [
+     "평가·AI 자동채점",
+     "과학 탐구·수업·교육과정"
+    ]
+   },
+   {
+    "title": "동료 피드백 코딩 프레임워크 기반 자동 분류 최적 모델과 교실 환경 조건에 따른 활용 가능성 탐색",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "본질주의적 편향 완화를 위한 인간 종내변이 활용 고등학교 생명과학 수업의 개발 및 적용",
+    "categories": [
+     "진화·생명과학 개념",
+     "인지편향·메타인지",
+     "과학 탐구·수업·교육과정"
+    ]
+   },
+   {
+    "title": "생명 영역에서 의인화의 강도에 따른 예비 초등교사의 설명 적합성 판단과 판단 근거 유형",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "예비 교사의 인식과 경험에 기반한 교원양성기관의 통합과학 교육과정 개선 방향",
+    "categories": [
+     "과학 학습 동기·태도·인식",
+     "과학 탐구·수업·교육과정"
+    ]
+   },
+   {
+    "title": "이중언어 학습자를 위한 과학과 수학 기초학력 진단평가 도구의 개발 및 적용",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "자기⋅동료평정을 활용한 고등학생 과학협력탐구의 규칙⋅역할⋅가치 인식 측정 도구 타당화와 문항 수준 분석",
+    "categories": [
+     "평가·AI 자동채점",
+     "과학 학습 동기·태도·인식",
+     "과학 탐구·수업·교육과정"
+    ]
+   },
+   {
+    "title": "통합과학 교육과정의 통합적 지향과 실행의 간극 -실행 맥락에서 본 운영 제약 요인 분석-",
+    "categories": [
+     "과학 탐구·수업·교육과정"
+    ]
+   },
+   {
+    "title": "현장과학교육 연구사례에 기반한 평가의 타당도 실천 지침 개발 및 적용",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Assessing Overconfidence in Science Learning Through Local Metacognitive Judgments: A Comparison Across Gender, Country, and Grade Level",
+    "categories": [
+     "평가·AI 자동채점",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "STEAM and Disaster Mitigation in Curriculum Merdeka for Junior High School Phase D",
+    "categories": [
+     "과학 탐구·수업·교육과정"
+    ]
+   },
+   {
+    "title": "The features of visual models generated by primary school students in an online learning platform",
+    "categories": [
+     "과학 탐구·수업·교육과정"
+    ]
+   },
+   {
+    "title": "Development of a digital literacy measurement tool for middle and high school students in the context of scientific practice",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Exploring the role of biospheric/egoistic values, scientific engagement, and cross-cultural effects in high school students’ willingness to take climate action",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "Integrating Problem-Based Learning Through Worksheet Development To Enhance Students' Critical Thinking Skills",
+    "categories": [
+     "과학 탐구·수업·교육과정"
+    ]
+   },
+   {
+    "title": "Literacy Profile of Flood and Rob Disaster Mitigation Among Sciences Teachers in Central Java",
+    "categories": [
+     "평가·AI 자동채점",
+     "과학 탐구·수업·교육과정"
+    ]
+   },
+   {
+    "title": "Systematic Review of Educational Level and Evaluation Tools for Computational Thinking Skill",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "The attitude of Korean and Indonesian scientists toward Merton’s scientific norms",
+    "categories": [
+     "인지편향·메타인지",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "The Impact of Integrated and Separate Meta-Affective and Meta-Cognitive-Based Training on Students' Reconciling Tensions and Dilemmas Competency in Science Learning",
+    "categories": [
+     "평가·AI 자동채점",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "TOWARDS EFFECTIVE ARGUMENTATION: DESIGN AND IMPLEMENTATION OF A GENERATIVE AI-BASED EVALUATION AND FEEDBACK SYSTEM",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Using Rubrics to Enhance Accuracy of Peer Assessment and Self-Judgment in Biology Learning",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "교양교육을 위한 인공지능 활용 서⋅논술형 평가 및 피드백 적용 사례－‘지속가능발전의 이해’ 기초교양 강좌를 중심으로",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "수학 구성형 답안의 자동 채점 연구에 관한 체계적 문헌 고찰",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "ASSESSMENT OF COMPUTATIONAL THINKING: SEBUAH KAJIAN LITERATUR SISTEMATIS",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Digital Competencies of Pre-Service Teachers in Indonesia: Are They Qualified for Digital Education?",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "EXPLORING CONFIDENCE ACCURACY AND ITEM DIFFICULTY IN CHANGING MULTIPLE-CHOICE ANSWERS OF SCIENTIFIC REASONING TEST",
+    "categories": [
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "The Implementation of Creative Problem Solving Model in Teaching of Biodeviersity at Senior High School",
+    "categories": [
+     "과학 학습 동기·태도·인식",
+     "과학 탐구·수업·교육과정"
+    ]
+   },
+   {
+    "title": "Development of an Unsupervised LearningBased Automated Evaluation System of Descriptive Assessment",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Unveiling Argumentation Skill Profiles: Using Toulmin’s Argumentation Model on Senior High School Students' Responses to General Biology Open-Ended Questions",
+    "categories": [
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "과학교사가 서술형 평가에서 겪는딜레마 경험 탐색",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "국어과 읽기 영역 서술형 평가를 위한 비지도 기반 인공지능 채점 보조 프로그램(SAAI)의 성능과 활용도 탐색",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "논증 구조 기반 논증 평가 및 피드백에 관한 연구",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "Assessing Cognitive Bias in Korean and Indonesian Scientists: Considering Sociocultural Factors in Judgment and Choice",
+    "categories": [
+     "평가·AI 자동채점",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "Coping with Challenges and Uncertainty in Scientific Research: Case Studies of Two Postdoctoral Researchers in an Epigenetics Laboratory",
+    "categories": [
+     "진화·생명과학 개념",
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "Exploring Korean scientists’ perceptions of scientific creativity and education for scientific creativity",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "THE INFLUENCE OF INTEGRATED AND SEPARATE TRAINING ON STUDENTS’ META-AFFECTIVE DURING SCIENCE LEARNING",
+    "categories": [
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "The Investigation of Meta-Affective Differences Between Gender in Vocational High Schools During Learning Science",
+    "categories": [
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "Comparison of Biological Concept Assessment Scores by Handwriting and Computer Writing",
+    "categories": [
+     "평가·AI 자동채점",
+     "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "Development and Application of Web-based Machine Learning Program for Automated Assessment Model Generation",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "고등학교 학생의 자기조절 학습전략 유형 탐색",
+    "categories": [
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "과학 영재원 재학생의 과학적 추론 능력에 대한 연구",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   },
+   {
+    "title": "과학연구자의 인지편향 조절을 위한 개별화 웹기반 교육 프로그램 개발",
+    "categories": [
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "대학 연구 공동체의 사회적⋅재정적 구조에 대한 이공계 학문후속세대의 인식 및 과학교육에 대한 제언",
+    "categories": [
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "이공계연구실 대학원생의 연구실 문화와 동료상호작용 탐색 - 중등학교에서의 개방형 탐구활동을 위한 함의 -",
+    "categories": [
+     "과학 탐구·수업·교육과정"
+    ]
+   },
+   {
+    "title": "중등 과학교육에서 학생의 인식적 행위주체성 측정 문항 개발",
+    "categories": [
+     "평가·AI 자동채점",
+     "과학 학습 동기·태도·인식"
+    ]
+   },
+   {
+    "title": "지진 재해에 대한 시민들의 준비도 분석",
+    "categories": [
+     "과학 탐구·수업·교육과정"
+    ]
+   },
+   {
+    "title": "초‧중등 과학교사들의 인공지능 기반 서술형 자동채점 시스템 수용의도에 대한 연구",
+    "categories": [
+     "평가·AI 자동채점"
+    ]
+   }
+  ],
+  "international": 22
+ },
+ "jeong-dae-hong": {
+  "total": 38,
+  "categories": [
+   {
+    "label": "과학교육·과학탐구",
+    "count": 15
+   },
+   {
+    "label": "표면증강 라만 분광(SERS)",
+    "count": 14
+   },
+   {
+    "label": "플라즈모닉 나노소재·바이오 센싱",
+    "count": 11
+   },
+   {
+    "label": "이차전지·에너지 소재",
+    "count": 6
+   }
+  ],
+  "other": 4,
+  "papers": [
+   {
+    "title": "Composition Engineering of Mn-Based Disordered Rocksalt for Understanding Electrode Degradation Behavior",
+    "categories": [
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "Identifying Lithium Percolation Network Connectivity Induced by Fluorination in Mn-Based Disordered Rocksalt Cathodes",
+    "categories": [
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "Molecular affinity–driven SERS detection of natural dyes using metal coordination",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Robust preprocessing and peak extraction method for machine learning-based classification of surface-enhanced Raman spectroscopy",
+    "categories": [
+     "과학교육·과학탐구",
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "Structural and electrochemical properties of Mn-based DRX cathodes via metal composition control",
+    "categories": [
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "UV-Visible 분광 분석에서 시료의 산란이 Beer-Lambert 법칙에 미치는 영향 가시화 연구",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "스마트폰 이미지 센서를 활용한 화학 평형의 온도 의존성 정량 측정 실험 장치 개발: 코발트(Ⅱ) 착물 평형 반응에 적용",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "아이오딘 표준용액 제조 시 실험 안전을 고려한 산성 조건 완화 탐색 연구",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "헤스 법칙 관련 실험 상황 해석 과정에서 나타나는 예비 화학 교사의 개념 자원 활성화 분석 -자원기반관점을 중심으로-",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Conformational Equilibrium of Cysteamine on Silver Metal Surface Studied by Surface‐Enhanced Raman Scattering",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Moisture‐Tolerant, Lithiophilic Artificial Solid Electrolyte Interphase Enables Ambient‐Processable Lithium Metal Anodes",
+    "categories": [
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "One-Step Synthesis of Roughened Ag Nanoshells with Internal Standards for Label-Free SERS Detection of Environmental Contaminants",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Optimized amounts of excess Li in cation-disordered rocksalt cathodes assisted by carbon nanotubes",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱",
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "Synthesis of Porous Au-Shell-Coated Silica Nanoparticles (SiO 2 @Au@AuPS) under Mild Conditions for Photothermal Therapy and Chemotherapy of Cancer Cells",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Unraveling Two Distinct Spectral Features in the SERS Spectrum of Dopamine",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "2022 개정 교육과정의 ‘통합과학 1, 2’에 대한 과학 교사 인식",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "전기력 이용한 이온 이동 실험의주요 변인에 대한 실험적 탐색 연구",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Chiral-Induced Surface-Enhanced Raman Optical Activity on a Single-Particle Substrate",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "SERS detection of dopamine using metal-chelated Ag nanoshell",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "기체압력 센서를 이용한 화학 반응 속도 측정의 개선 방안 연구",
+    "categories": []
+   },
+   {
+    "title": "등압 조건 아래 Graham 확산을 위한 실험 방법 개발 연구",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "어는점 내림 실험의 온도 측정 장치 연구 -여러 개의 센서와 이중시험관 활용-",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "일반계 고등학교 화학 실험 교과 운영경험에서 나타난 교사의 인식 분석 및 수업 개선 방안 탐색",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "일반화학 아스피린 합성 실험에서 라만 분광학을 이용한 정량 방법 연구",
+    "categories": [
+     "과학교육·과학탐구",
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "강산과 강염기의 중화 반응에서 BTB 지시약 색 변화 관찰의 한계점 분석 및 개선 방안 제안",
+    "categories": []
+   },
+   {
+    "title": "입자 거동에 대한 미시적 관점과 과정적 관점에서의 교과서 설명 분석 -샤를 법칙을 중심으로-",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Enhancement of the signal-to-noise ratio in fiber-optics based SERS detection by rough-cutting the end surface",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Mercury Ion-Responsive Coalescence of Silver Nanoparticles on a Silica Nanoparticle Core for Surface-Enhanced Raman Scattering Sensing",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "SERS detection of shikonin dye by metal-coordinated tethering on gold nanofilm",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "끓는점 오름에 대한 실증적 고찰",
+    "categories": []
+   },
+   {
+    "title": "끓음에 대한 교과서 설명과 실험 관찰 간 불일치 상황의 실증적 고찰",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "AI 융합교육이 학습자의 인공지능 가치 인식에 미치는 영향 – 방송미디어 분야 특성화고 학생 사례 중심으로",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Highly sensitive near-infrared SERS nanoprobes for in vivo imaging using gold-assembled silica nanoparticles with controllable nanogaps",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "In vivo surface-enhanced Raman scattering nanosensor for the real-time monitoring of multiple stress signalling molecules in plants",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Iridium-cobalt mixed oxide electrode for efficient chlorine evolution in dilute chloride solutions",
+    "categories": [
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "The Suitability and Characteristics Analysis of Key Science Inquiry Activities in the 2015 National Science Curriculum in Korea",
+    "categories": []
+   },
+   {
+    "title": "데이터 기반 과학 탐구 사례 연구",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "무선 온도 센서를 활용한 샤를 법칙 실험 개선",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   }
+  ],
+  "international": 20
+ },
+ "jo-duseong": {
+  "total": 22,
+  "categories": [
+   {
+    "label": "에어로졸·이차유기에어로졸",
+    "count": 14
+   },
+   {
+    "label": "대기질·오존 모델링",
+    "count": 14
+   },
+   {
+    "label": "기후 영향·복사강제력",
+    "count": 6
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "A modeling study of global distribution and formation pathways of highly oxygenated organic molecules (HOMs) from monoterpenes",
+    "categories": [
+     "에어로졸·이차유기에어로졸"
+    ]
+   },
+   {
+    "title": "Contrasting air pollution responses to hourly varying anthropogenic NO x emissions in the contiguous United States",
+    "categories": [
+     "대기질·오존 모델링"
+    ]
+   },
+   {
+    "title": "Radical chemistry and ozone responses under different chemical mechanisms in WRF-Chem: Implications for emission control strategies",
+    "categories": [
+     "대기질·오존 모델링"
+    ]
+   },
+   {
+    "title": "The effect of organic nucleation on the indirect radiative forcing with a semi-explicit chemical mechanism for highly oxygenated organic molecules (HOMs)",
+    "categories": [
+     "에어로졸·이차유기에어로졸",
+     "대기질·오존 모델링",
+     "기후 영향·복사강제력"
+    ]
+   },
+   {
+    "title": "The role of reduced aerosol masking from air pollutant emission reductions in recent global warming acceleration (2013–2023)",
+    "categories": [
+     "에어로졸·이차유기에어로졸",
+     "대기질·오존 모델링"
+    ]
+   },
+   {
+    "title": "Impact of Brown Carbon on the Simulation of Optical Properties over East Asia in a Chemistry–climate Model",
+    "categories": [
+     "기후 영향·복사강제력"
+    ]
+   },
+   {
+    "title": "Disproportionately large impacts of wildland-urban interface fire emissions on global air quality and human health",
+    "categories": [
+     "대기질·오존 모델링",
+     "기후 영향·복사강제력"
+    ]
+   },
+   {
+    "title": "Evaluation of ozone and its precursors using the Multi-Scale Infrastructure for Chemistry and Aerosols Version 0 (MUSICAv0) during the Michigan–Ontario Ozone Source Experiment (MOOSE)",
+    "categories": [
+     "에어로졸·이차유기에어로졸",
+     "대기질·오존 모델링"
+    ]
+   },
+   {
+    "title": "Impact of CrIS-Derived NH 3 Emission Updates on Simulated Nitrate and Ammonium Aerosols over East Asia",
+    "categories": [
+     "에어로졸·이차유기에어로졸",
+     "대기질·오존 모델링"
+    ]
+   },
+   {
+    "title": "Global modeling of aerosol nucleation with a semi-explicit chemical mechanism for highly oxygenated organic molecules (HOMs)",
+    "categories": [
+     "에어로졸·이차유기에어로졸",
+     "대기질·오존 모델링"
+    ]
+   },
+   {
+    "title": "Multiscale CO Budget Estimates Across South America: Quantifying Local Sources and Long Range Transport",
+    "categories": [
+     "대기질·오존 모델링"
+    ]
+   },
+   {
+    "title": "Quantifying the diurnal variation in atmospheric NO 2 from Geostationary Environment Monitoring Spectrometer (GEMS) observations",
+    "categories": [
+     "대기질·오존 모델링"
+    ]
+   },
+   {
+    "title": "A Scheme for Representing Aromatic Secondary Organic Aerosols in Chemical Transport Models: Application to Source Attribution of Organic Aerosols Over South Korea During the KORUS‐AQ Campaign",
+    "categories": [
+     "에어로졸·이차유기에어로졸",
+     "대기질·오존 모델링"
+    ]
+   },
+   {
+    "title": "A new simplified parameterization of secondary organic aerosol in the Community Earth System Model Version 2 (CESM2; CAM6.3)",
+    "categories": [
+     "에어로졸·이차유기에어로졸"
+    ]
+   },
+   {
+    "title": "Comparison of Urban Air Quality Simulations During the KORUS‐AQ Campaign With Regionally Refined Versus Global Uniform Grids in the Multi‐Scale Infrastructure for Chemistry and Aerosols (MUSICA) Version 0",
+    "categories": [
+     "에어로졸·이차유기에어로졸",
+     "대기질·오존 모델링"
+    ]
+   },
+   {
+    "title": "Exploring the Factors Controlling the Long‐Term Trend (1988–2019) of Surface Organic Aerosols in the Continental United States by Simulations",
+    "categories": [
+     "에어로졸·이차유기에어로졸"
+    ]
+   },
+   {
+    "title": "Global Health and Climate Effects of Organic Aerosols from Different Sources",
+    "categories": [
+     "에어로졸·이차유기에어로졸",
+     "기후 영향·복사강제력"
+    ]
+   },
+   {
+    "title": "Impact of changes in refractive indices of secondary organic aerosols on precipitation over China during 1980–2019",
+    "categories": [
+     "에어로졸·이차유기에어로졸",
+     "기후 영향·복사강제력"
+    ]
+   },
+   {
+    "title": "Midlatitude Ozone Depletion and Air Quality Impacts from Industrial Halogen Emissions in the Great Salt Lake Basin",
+    "categories": [
+     "대기질·오존 모델링"
+    ]
+   },
+   {
+    "title": "Evaluating the Impact of Chemical Complexity and Horizontal Resolution on Tropospheric Ozone Over the Conterminous US With a Global Variable Resolution Chemistry Model",
+    "categories": [
+     "대기질·오존 모델링"
+    ]
+   },
+   {
+    "title": "Evaluation of Secondary Organic Aerosol (SOA) Simulations for Seoul, Korea",
+    "categories": [
+     "에어로졸·이차유기에어로졸"
+    ]
+   },
+   {
+    "title": "Exploring dimethyl sulfide (DMS) oxidation and implications for global aerosol radiative forcing",
+    "categories": [
+     "에어로졸·이차유기에어로졸",
+     "기후 영향·복사강제력"
+    ]
+   }
+  ],
+  "international": 21
+ },
+ "jo-junghyo": {
+  "total": 17,
+  "categories": [
+   {
+    "label": "기계학습·인공지능",
+    "count": 7
+   },
+   {
+    "label": "통계물리·최적화",
+    "count": 6
+   },
+   {
+    "label": "물리교육·과학교육",
+    "count": 3
+   },
+   {
+    "label": "복잡계·생명 현상",
+    "count": 4
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "Gated simulated annealing for robust constrained optimization without penalty-weight tuning",
+    "categories": [
+     "통계물리·최적화"
+    ]
+   },
+   {
+    "title": "Hierarchy of collective ordering in swarmalator systems",
+    "categories": [
+     "통계물리·최적화"
+    ]
+   },
+   {
+    "title": "Neural graph simulator for complex systems",
+    "categories": [
+     "기계학습·인공지능",
+     "복잡계·생명 현상"
+    ]
+   },
+   {
+    "title": "Query-Adaptive Diffusion Transformer for Efficient Any-Subset Conditional Sampling on Tabular Data and Beyond",
+    "categories": [
+     "기계학습·인공지능"
+    ]
+   },
+   {
+    "title": "Robust preprocessing and peak extraction method for machine learning-based classification of surface-enhanced Raman spectroscopy",
+    "categories": [
+     "기계학습·인공지능",
+     "복잡계·생명 현상"
+    ]
+   },
+   {
+    "title": "The genetic code at the balance point of error and demand",
+    "categories": [
+     "복잡계·생명 현상"
+    ]
+   },
+   {
+    "title": "Variational Garrote for sparse inverse problems",
+    "categories": [
+     "통계물리·최적화"
+    ]
+   },
+   {
+    "title": "Data augmentation using diffusion models to enhance inverse Ising inference",
+    "categories": [
+     "기계학습·인공지능",
+     "통계물리·최적화"
+    ]
+   },
+   {
+    "title": "과학교육을 위한 과학 불확실성의 분류틀 탐색 및 제안 -고등학교 과학탐구실험 교과 내용을 중심으로-",
+    "categories": [
+     "물리교육·과학교육"
+    ]
+   },
+   {
+    "title": "기호 회귀를 활용한 수학적 모델링 기반 물리 수업이 메타 모델링 지식에 미치는 영향 탐색",
+    "categories": [
+     "물리교육·과학교육"
+    ]
+   },
+   {
+    "title": "Annealing approach to root finding",
+    "categories": [
+     "통계물리·최적화"
+    ]
+   },
+   {
+    "title": "Exploring the Lived Experience of Graduate Students in an Introductory AI Course",
+    "categories": [
+     "기계학습·인공지능"
+    ]
+   },
+   {
+    "title": "Physics Education and Symbolic Regression",
+    "categories": [
+     "물리교육·과학교육"
+    ]
+   },
+   {
+    "title": "Mirror Descent of Hopfield Model",
+    "categories": [
+     "통계물리·최적화"
+    ]
+   },
+   {
+    "title": "Tradeoff of generalization error in unsupervised learning",
+    "categories": [
+     "기계학습·인공지능"
+    ]
+   },
+   {
+    "title": "Scale-invariant representation of machine learning",
+    "categories": [
+     "기계학습·인공지능"
+    ]
+   },
+   {
+    "title": "Spatial distributions of restaurants emerging from pedestrian behavior and online information sharing",
+    "categories": [
+     "복잡계·생명 현상"
+    ]
+   }
+  ],
+  "international": 13
+ },
+ "kim-jaegeun": {
+  "total": 42,
+  "categories": [
+   {
+    "label": "식물생태·식물-곤충 상호작용",
+    "count": 26
+   },
+   {
+    "label": "습지·탄소·기후변화",
+    "count": 15
+   },
+   {
+    "label": "생물·생태 교육",
+    "count": 13
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "A Mixed‐Methods Study of a Short‐Term Professional Development as an Entry Point to School‐Based Participatory Science",
+    "categories": [
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "A Systematic Review of Participatory Science Approaches in K–12 Ecological Monitoring",
+    "categories": [
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "Development of a trait-based resilience indicator: a case study of Aristolochia contorta under drought and elevated CO2 conditions",
+    "categories": [
+     "식물생태·식물-곤충 상호작용",
+     "습지·탄소·기후변화"
+    ]
+   },
+   {
+    "title": "Development of biodiversity prediction model for inland wetlands in Korea through Machine learning",
+    "categories": [
+     "습지·탄소·기후변화"
+    ]
+   },
+   {
+    "title": "Ecological Drivers of Vertebrate Richness and Implications for Inland Wetland Survey in Korea",
+    "categories": [
+     "습지·탄소·기후변화"
+    ]
+   },
+   {
+    "title": "Environmental and growth variation of Peucedanum japonicum in coastal areas of South Korea",
+    "categories": [
+     "식물생태·식물-곤충 상호작용"
+    ]
+   },
+   {
+    "title": "Impact of mowing on the dominance of Erigeron annuus",
+    "categories": [
+     "식물생태·식물-곤충 상호작용"
+    ]
+   },
+   {
+    "title": "Increased oviposition but reduced host suitability of Aristolochia contorta for a specialist herbivore under elevated CO2",
+    "categories": [
+     "식물생태·식물-곤충 상호작용",
+     "습지·탄소·기후변화"
+    ]
+   },
+   {
+    "title": "Understanding Ecological Literacy Development Types in Elementary Students",
+    "categories": [
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "Design and validation of a low-cost open-top chamber for plant climate change experiments",
+    "categories": [
+     "식물생태·식물-곤충 상호작용",
+     "습지·탄소·기후변화"
+    ]
+   },
+   {
+    "title": "Niche partitioning of Sericinus montela and Atrophaneura alcinous in small scale riverside habitats",
+    "categories": [
+     "식물생태·식물-곤충 상호작용"
+    ]
+   },
+   {
+    "title": "초⋅중등 연합 과학탐구에서 나타난 학생들의 상호 인식과 위치 짓기 양상 탐색",
+    "categories": [
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "Addressing plant awareness disparity in early adolescence through an inquiry-based programme with Oxalis corniculata L",
+    "categories": [
+     "식물생태·식물-곤충 상호작용"
+    ]
+   },
+   {
+    "title": "Ecological Dynamics of Volatile Organic Compound–Mediated Interactions in Aristolochia Contorta With Parasitoids and Herbivores",
+    "categories": [
+     "식물생태·식물-곤충 상호작용"
+    ]
+   },
+   {
+    "title": "Elevated CO2 alters age-dependent variation in secondary metabolites, C/N ratio and growth of perennial herb, Aristolochia contorta",
+    "categories": [
+     "식물생태·식물-곤충 상호작용",
+     "습지·탄소·기후변화"
+    ]
+   },
+   {
+    "title": "Examining the use of ecology-related socio-scientific issue debate class using generative AI to improve middle school students’ science and AI literacy",
+    "categories": [
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "Intraspecific seed competition and genetic diversity within the capsule fruits of Aristolochia contorta",
+    "categories": [
+     "식물생태·식물-곤충 상호작용"
+    ]
+   },
+   {
+    "title": "Modeling the Influence of Environmental Factors on Plant Species Composition in Riparian Wetlands",
+    "categories": [
+     "식물생태·식물-곤충 상호작용",
+     "습지·탄소·기후변화"
+    ]
+   },
+   {
+    "title": "교체실험 시리즈를 이용한식물의 상호작용에 대한 실험 프로그램 개발",
+    "categories": [
+     "식물생태·식물-곤충 상호작용",
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "해수와 복합적 생태계 엔지니어링에 의한 염습지 토양 성질의 공간적 변이",
+    "categories": [
+     "습지·탄소·기후변화"
+    ]
+   },
+   {
+    "title": "Osmundastrum cinnamomeum population differences in three habitat types in South Korea",
+    "categories": [
+     "식물생태·식물-곤충 상호작용"
+    ]
+   },
+   {
+    "title": "Phenotypic and genetic variations of endangered Lysimachia maritima at global distribution limit",
+    "categories": [
+     "식물생태·식물-곤충 상호작용"
+    ]
+   },
+   {
+    "title": "Primary Metabolic Response of Aristolochia contorta to Simulated Specialist Herbivory under Elevated CO2 Conditions",
+    "categories": [
+     "식물생태·식물-곤충 상호작용",
+     "습지·탄소·기후변화"
+    ]
+   },
+   {
+    "title": "The reduced growth due to elevated CO2 concentration hinders the sexual reproduction of mature Northern pipevine (Aristolochia contorta Bunge)",
+    "categories": [
+     "식물생태·식물-곤충 상호작용",
+     "습지·탄소·기후변화"
+    ]
+   },
+   {
+    "title": "Compensatory growth under leaf damage of herbal vine Aristolochia contorta depends on the light availability",
+    "categories": [
+     "식물생태·식물-곤충 상호작용"
+    ]
+   },
+   {
+    "title": "생태학 NetLogo 실습 프로그램 개발을 위해 예비 생물교사들이 겪은 어려움 및 개선점 탐색",
+    "categories": [
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "예비 생물 교사들의 생태학 참탐구 수행 및 논문 작성에 관한 사례연구",
+    "categories": [
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "환경교육 교재에서 나타난 식물과 동물 예시 불균형",
+    "categories": [
+     "식물생태·식물-곤충 상호작용",
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "Age-dependent resistance of a perennial herb, Aristolochia contorta against specialist and generalist leaf-chewing herbivores",
+    "categories": [
+     "식물생태·식물-곤충 상호작용"
+    ]
+   },
+   {
+    "title": "Effects of human activities on Sericinus montela and its host plant Aristolochia contorta",
+    "categories": [
+     "식물생태·식물-곤충 상호작용"
+    ]
+   },
+   {
+    "title": "Mechanistic understanding of perianth traits hindering pollination in Aristolochia contorta Bunge",
+    "categories": [
+     "식물생태·식물-곤충 상호작용"
+    ]
+   },
+   {
+    "title": "참과학 탐구를 위한 영재수업에서 Giere의 과학 모델 계층 구조와 NetLogo 시뮬레이션의 유용성 탐색",
+    "categories": [
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "Carbon sequestration potential in montane wetlands of Korea",
+    "categories": [
+     "습지·탄소·기후변화"
+    ]
+   },
+   {
+    "title": "Implications of realized niche for the conservation and creation of Potentilla anserina habitat",
+    "categories": [
+     "식물생태·식물-곤충 상호작용"
+    ]
+   },
+   {
+    "title": "Ontogeny-dependent effects of elevated CO2 and watering frequency on interaction between Aristolochia contorta and its herbivores",
+    "categories": [
+     "식물생태·식물-곤충 상호작용",
+     "습지·탄소·기후변화"
+    ]
+   },
+   {
+    "title": "Seed bank has potential for the restoration of insectivorous plants in Janggun montane wetland",
+    "categories": [
+     "식물생태·식물-곤충 상호작용",
+     "습지·탄소·기후변화"
+    ]
+   },
+   {
+    "title": "Soil carbon storage and its economic values of inland wetlands in Korea",
+    "categories": [
+     "습지·탄소·기후변화"
+    ]
+   },
+   {
+    "title": "Effects of light and nutrient on flower formation and vegetative growth of Viola collina",
+    "categories": [
+     "식물생태·식물-곤충 상호작용"
+    ]
+   },
+   {
+    "title": "Populations of Asarum mandshuricum are Strongly Differentiated Despite a High Outcrossing Rate",
+    "categories": [
+     "식물생태·식물-곤충 상호작용"
+    ]
+   },
+   {
+    "title": "RAPD를 활용한 유전적 다양성 탐구 프로그램 개발",
+    "categories": [
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "‘탄소 순환’ 개념 학습을 위한 MBL 탐구 활동 개발",
+    "categories": [
+     "습지·탄소·기후변화",
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "생태교육의 실천적 지식 형성에 영향을 주는 초등교사의 경험 탐색",
+    "categories": [
+     "생물·생태 교육"
+    ]
+   }
+  ],
+  "international": 27
+ },
+ "kim-jinyeong": {
+  "total": 12,
+  "categories": [
+   {
+    "label": "금속-유기 골격체(MOF)·다공성 소재",
+    "count": 10
+   },
+   {
+    "label": "수소 동위원소 분리·확산",
+    "count": 1
+   },
+   {
+    "label": "고분자 복합체·막·배향",
+    "count": 3
+   },
+   {
+    "label": "감지·촉매 응용",
+    "count": 5
+   },
+   {
+    "label": "화학교육·실험",
+    "count": 2
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "Stepwise filtration enables MOF crystal-penetrated polymer membranes with exposed facets",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "고분자 복합체·막·배향"
+    ]
+   },
+   {
+    "title": "Colorimetric identification of colorless acid vapors using a metal-organic framework-based sensor",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "감지·촉매 응용"
+    ]
+   },
+   {
+    "title": "Ligand-responsive MOF-based colourimetric sensor for visual identification of colourless corrosive acid and base vapours",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "감지·촉매 응용"
+    ]
+   },
+   {
+    "title": "물의 냉각에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
+    "categories": [
+     "화학교육·실험"
+    ]
+   },
+   {
+    "title": "금속의 산화 환원 반응에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
+    "categories": [
+     "화학교육·실험"
+    ]
+   },
+   {
+    "title": "Recent advances on MOF-based colorimetric sensors",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "감지·촉매 응용"
+    ]
+   },
+   {
+    "title": "TEMPO-immobilized metal–organic frameworks for efficient oxidative coupling of 2-aminophenols and aldehydes to benzoxazoles",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "감지·촉매 응용"
+    ]
+   },
+   {
+    "title": "A hydrogen-bonded organic framework of rigidly branched fluorophore: guest-adaptive cavity and phase-dependent light emission",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "수소 동위원소 분리·확산",
+     "감지·촉매 응용"
+    ]
+   },
+   {
+    "title": "Covalent connections between metal–organic frameworks and polymers including covalent organic frameworks",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "고분자 복합체·막·배향"
+    ]
+   },
+   {
+    "title": "Macroscopic alignment of metal–organic framework crystals in specific crystallographic orientations",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재",
+     "고분자 복합체·막·배향"
+    ]
+   },
+   {
+    "title": "Synthesis of Triazole and Tetrazole-Functionalized Zr-Based Metal-Organic Frameworks Through Post-Synthetic Ligand Exchange",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재"
+    ]
+   },
+   {
+    "title": "Post-synthetic ligand cyclization in metal–organic frameworks through functional group connection with regioisomerism",
+    "categories": [
+     "금속-유기 골격체(MOF)·다공성 소재"
+    ]
+   }
+  ],
+  "international": 9
+ },
+ "kwon-woojin": {
+  "total": 80,
+  "categories": [
+   {
+    "label": "원시별·원반과 행성 형성",
+    "count": 44
+   },
+   {
+    "label": "자기장·편광 관측",
+    "count": 30
+   },
+   {
+    "label": "분자구름·필라멘트·별 탄생",
+    "count": 37
+   },
+   {
+    "label": "천문 교육",
+    "count": 3
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "ALOHA IRDCs molecular line follow-up: I. Gas properties and kinematics",
+    "categories": [
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "B-fields and Dust in InterstelLar FiLAments Using Dust POLarization (BALLAD-POL). V. Magnetic Fields and Grain Alignment Mechanisms in Serpens Main Using JCMT/POL−2 Polarization",
+    "categories": [
+     "자기장·편광 관측",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "BISTRO Survey: Gravity-dominated and Magnetically Regulated Star Formation in M17 SW",
+    "categories": [
+     "자기장·편광 관측",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). XIX. Structures of Molecular Outflows",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). XXIV. Systematic Investigation of Disk Structures based on Visibility Analysis",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). XXV. Inclination-induced Minor-axis Brightness Asymmetries Reveal Limited Dust Settling in Embedded Protostellar Disks",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "HOPS-288: A Laboratory for Complex Organics in Proto-binary/Proto-multiple Systems",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "Magnetic Fields and Asymmetric Accretion in the Class 0 Protostellar System L1527 IRS",
+    "categories": [
+     "원시별·원반과 행성 형성",
+     "자기장·편광 관측"
+    ]
+   },
+   {
+    "title": "Multiband ALMA Polarization Observations of BHB 07-11 Reveal Aligned Dust Grains in Complex Spiral Arm Structures",
+    "categories": [
+     "자기장·편광 관측"
+    ]
+   },
+   {
+    "title": "PRODIGE – Envelope to disk with NOEMA: VII. (Complex) organic molecules in the NGC1333 IRAS 4B1 outflow: A new laboratory for shock chemistry",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "TRAO Survey of the Nearby Filamentary Molecular Clouds, the Universal Nursery of Stars (TRAO-FUNS). IV. Filaments and Dense Cores in the W40 and Serpens South Regions of Aquila",
+    "categories": [
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "The relation between DCN/DNC ratios and gas temperature in late-stage massive star-forming regions using Yebes observations",
+    "categories": [
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "A Bridge between Young Stars Formed by Gravitational Interaction",
+    "categories": [
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): Nested Morphological and Kinematic Structures of Outflows Revealed in SiO and CO Emission",
+    "categories": [
+     "원시별·원반과 행성 형성",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "ALMASOP. A Rotating Feature Rich in Complex Organic Molecules in a Protostellar Core",
+    "categories": [
+     "원시별·원반과 행성 형성",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "Characterizing Magnetic Properties of Young Protostars in Orion",
+    "categories": [
+     "원시별·원반과 행성 형성",
+     "자기장·편광 관측"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). XVII. A Compact but Structured Keplerian Disk and Large-scale Streamers Revealed in the Class I Protostellar System IRAS 04169+2702",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). XXI. Limited Role of Streamers in Mass Supply to the Disk in the Class 0 Protostar IRAS 16544-1604",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). XXII. Keplerian Disk, Disk Structures, and Jets/Outflows in the Class 0 Protostar IRAS 04166+2706",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "First Results from ALPPS: A Sub-Alfvénic Streamer in SVS 13A",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "L1448 IRS3B: Dust Polarization Aligned with Spiral Features, Tracing Gas Flows",
+    "categories": [
+     "자기장·편광 관측"
+    ]
+   },
+   {
+    "title": "The Hourglass-shaped Magnetic Fields and Dust Filaments in the HH 211 Protostellar Envelope",
+    "categories": [
+     "원시별·원반과 행성 형성",
+     "자기장·편광 관측",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "The JCMT BISTRO Survey: Magnetic Fields Align with Orbital Structure in the Galactic Center",
+    "categories": [
+     "자기장·편광 관측"
+    ]
+   },
+   {
+    "title": "The JCMT BISTRO Survey: Unveiling the Magnetic Fields around Galactic Center",
+    "categories": [
+     "자기장·편광 관측"
+    ]
+   },
+   {
+    "title": "The JCMT BISTRO-3 Survey: Variation of Magnetic Field Orientations on Parsec and Subparsec Scales in the Massive Star-forming Region G28.34+0.06",
+    "categories": [
+     "자기장·편광 관측",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "The Protostars in Orion: Characterizing the Properties of Their Magnetized Envelopes",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "시뮬레이션 기반 지구과학 천문 영역 디지털 콘텐츠 개발 및 적용 가능성 탐색",
+    "categories": [
+     "천문 교육"
+    ]
+   },
+   {
+    "title": "A Tale of Three: Magnetic Fields along the Orion Integral-shaped Filament as Revealed by the JCMT BISTRO Survey",
+    "categories": [
+     "자기장·편광 관측",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): Discovery of an Extremely Dense and Compact Object Embedded in the Prestellar Core G208.68-19.92-N2",
+    "categories": [
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): Molecular Jets and Episodic Accretion in Protostars",
+    "categories": [
+     "원시별·원반과 행성 형성",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "ALMASOP. The Localized and Chemically Rich Features near the Bases of the Protostellar Jet in HOPS 87",
+    "categories": [
+     "원시별·원반과 행성 형성",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). XIII. Aligned Disks with Nonsettled Dust around the Newly Resolved Class 0 Protobinary R CrA IRAS 32",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). XIV. Flared Dust Distribution and Viscous Accretion Heating of the Disk around R CrA IRS 7B-a",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). XV. Influence of Magnetic Field Morphology in Dense Cores on Sizes of Protostellar Disks",
+    "categories": [
+     "원시별·원반과 행성 형성",
+     "자기장·편광 관측",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk): XVI. Asymmetric dust disk driving a multicomponent molecular outflow in the young Class 0 protostar GSS30 IRS3",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks. XI. A High-resolution View Toward the BHR 71 Class 0 Protostellar Wide Binary",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "Filamentary Network and Magnetic Field Structures Revealed with BISTRO in the High-mass Star-forming Region NGC 2264: Global Properties and Local Magnetogravitational Configurations",
+    "categories": [
+     "자기장·편광 관측",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "JCMT 850 μm Continuum Observations of Density Structures in the G35 Molecular Complex",
+    "categories": [
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "On the Magnetic Field Properties of Protostellar Envelopes in Orion",
+    "categories": [
+     "원시별·원반과 행성 형성",
+     "자기장·편광 관측"
+    ]
+   },
+   {
+    "title": "On the Scarcity of Dense Cores (n > 105 cm−3) in High-latitude Planck Galactic Cold Clumps",
+    "categories": [
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "Panchromatic (Sub)millimeter polarization observations of HL Tau unveil aligned scattering grains",
+    "categories": [
+     "자기장·편광 관측"
+    ]
+   },
+   {
+    "title": "Relative alignments between magnetic fields, velocity gradients, and dust emission gradients in NGC 1333",
+    "categories": [
+     "자기장·편광 관측"
+    ]
+   },
+   {
+    "title": "The Formation of Filaments and Dense Cores in the Cocoon Nebula (IC 5146)",
+    "categories": [
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "The JCMT BISTRO Survey: The Magnetic Fields of the IC 348 Star-forming Region",
+    "categories": [
+     "자기장·편광 관측",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "The JCMT BISTRO Survey: the magnetized evolution of star-forming cores in the Ophiuchus molecular cloud interpreted using histograms of relative orientation",
+    "categories": [
+     "자기장·편광 관측",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "The Magnetic Field in Quiescent Star-forming Filament G16.96+0.27",
+    "categories": [
+     "자기장·편광 관측",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): A Forming Quadruple System with Continuum “Ribbons” and Intricate Outflows",
+    "categories": [
+     "원시별·원반과 행성 형성",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): Density Structure of Centrally Concentrated Prestellar Cores from Multiscale Observations",
+    "categories": [
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): The Warm-envelope Origin of Hot Corinos",
+    "categories": [
+     "원시별·원반과 행성 형성",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). I. Overview of the Program and First Results",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). II. Limited Dust Settling and Prominent Snow Surfaces in the Edge-on Class I Disk IRAS 04302+2247",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). III. A First High-resolution View of Submillimeter Continuum and Molecular Line Emission toward the Class 0 Protostar L1527 IRS",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). IV. The Ringed and Warped Structure of the Disk around the Class I Protostar L1489 IRS",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). IX. High-resolution ALMA Observations of the Class 0 Protostar R CrA IRS5N and Its Surroundings",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). V. Possible Annular Substructure in a Circumstellar Disk in the Ced110 IRS4 System",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). VI. Kinematic Structures around the Very-low-mass Protostar IRAS 16253-2429",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). VII. Keplerian Disk, Disk Substructure, and Accretion Streamers in the Class 0 Protostar IRAS 16544–1604 in CB 68",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). VIII. A Small Protostellar Disk around the Extremely Low Mass and Young Class 0 Protostar IRAS 15398–3359",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). X. Compact Disks, Extended Infall, and a Fossil Outburst in the Class I Oph IRS43 Binary",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "Early Planet Formation in Embedded Disks (eDisk). XII. Accretion Streamers, Protoplanetary Disk, and Outflow in the Class I Source Oph IRS 63",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "First BISTRO Observations of the Dark Cloud Taurus L1495A-B10: The Role of the Magnetic Field in the Earliest Stages of Low-mass Star Formation",
+    "categories": [
+     "자기장·편광 관측",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "Grain Growth and Dust Segregation Revealed by Multiwavelength Analysis of the Class I Protostellar Disk WL 17",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "JCMT BISTRO Observations: Magnetic Field Morphology of Bubbles Associated with NGC 6334",
+    "categories": [
+     "자기장·편광 관측"
+    ]
+   },
+   {
+    "title": "Magnetic Fields and Fragmentation of Filaments in the Hub of California-X",
+    "categories": [
+     "자기장·편광 관측",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "TRAO Survey of Nearby Filamentary Molecular Clouds, the Universal Nursery of Stars (TRAO-FUNS). III. Filaments and Dense Cores in the NGC 2068 and NGC 2071 Regions of Orion B",
+    "categories": [
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "The JCMT BISTRO Survey: Studying the Complex Magnetic Field of L43",
+    "categories": [
+     "자기장·편광 관측"
+    ]
+   },
+   {
+    "title": "한국 과학과 교육과정 내 천문학 내용 분석",
+    "categories": [
+     "천문 교육"
+    ]
+   },
+   {
+    "title": "A VLA View of the Flared, Asymmetric Disk around the Class 0 Protostar L1527 IRS",
+    "categories": [
+     "원시별·원반과 행성 형성"
+    ]
+   },
+   {
+    "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): Deriving Inclination Angle and Velocity of the Protostellar Jets from Their SiO Knots",
+    "categories": [
+     "원시별·원반과 행성 형성",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): Detection of a Dense SiO Jet in the Evolved Protostellar Phase",
+    "categories": [
+     "원시별·원반과 행성 형성",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): Evidence for a Molecular Jet Launched at an Unprecedented Early Phase of Protostellar Evolution",
+    "categories": [
+     "원시별·원반과 행성 형성",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): How Do Dense Core Properties Affect the Multiplicity of Protostars?",
+    "categories": [
+     "원시별·원반과 행성 형성",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "B-fields in Star-forming Region Observations (BISTRO): Magnetic Fields in the Filamentary Structures of Serpens Main",
+    "categories": [
+     "자기장·편광 관측",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "Effects of Magnetic Field Orientations in Dense Cores on Gas Kinematics in Protostellar Envelopes",
+    "categories": [
+     "원시별·원반과 행성 형성",
+     "자기장·편광 관측",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "Evolution of the Hub-filament Structures in IC 5146 in the Context of the Energy Balance of Gravity, Turbulence, and Magnetic Field",
+    "categories": [
+     "자기장·편광 관측",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "Magnetic fields and outflows in the large Bok globule CB 54",
+    "categories": [
+     "원시별·원반과 행성 형성",
+     "자기장·편광 관측"
+    ]
+   },
+   {
+    "title": "The JCMT BISTRO Survey: A Spiral Magnetic Field in a Hub-filament Structure, Monoceros R2",
+    "categories": [
+     "자기장·편광 관측",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "The JCMT BISTRO Survey: multiwavelength polarimetry of bright regions in NGC 2071 in the far-infrared/submillimetre range, with POL-2 and HAWC+",
+    "categories": [
+     "자기장·편광 관측"
+    ]
+   },
+   {
+    "title": "The JCMT BISTRO-2 Survey: Magnetic Fields of the Massive DR21 Filament",
+    "categories": [
+     "자기장·편광 관측",
+     "분자구름·필라멘트·별 탄생"
+    ]
+   },
+   {
+    "title": "최근 천문학 연구 키워드와 천체 분야 교육과정 내용 요소 비교 분석",
+    "categories": [
+     "천문 교육"
+    ]
+   }
+  ],
+  "international": 77
+ },
+ "lee-joonkyu": {
+  "total": 2,
+  "categories": [
+   {
+    "label": "DNA 이중가닥 절단 수리",
+    "count": 1
+   },
+   {
+    "label": "단백질 상호작용·안정화",
+    "count": 2
+   },
+   {
+    "label": "DNA 복제",
+    "count": 0
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "Interaction of RECQL 4 with poly(ADP ‐ribose) is critical for the DNA double‐strand break response in human cells",
+    "categories": [
+     "단백질 상호작용·안정화"
+    ]
+   },
+   {
+    "title": "Deubiquitinase USP2 stabilizes the MRE11–RAD50–NBS1 complex at DNA double-strand break sites by counteracting the ubiquitination of NBS1",
+    "categories": [
+     "DNA 이중가닥 절단 수리",
+     "단백질 상호작용·안정화"
+    ]
+   }
+  ],
+  "international": 2
+ },
+ "martin-sonya": {
+  "total": 25,
+  "categories": [
+   {
+    "label": "APSE 편집·학술 출판",
+    "count": 8
+   },
+   {
+    "label": "사회과학적 쟁점·지속가능성",
+    "count": 9
+   },
+   {
+    "label": "비형식·원격 과학교육(코로나19)",
+    "count": 6
+   },
+   {
+    "label": "교사 전문성·AI·디지털",
+    "count": 8
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "Asia-Pacific Science Education (APSE): Advancing Science Education across Changing Technological, Environmental, and Scholarly Landscapes",
+    "categories": [
+     "APSE 편집·학술 출판",
+     "사회과학적 쟁점·지속가능성"
+    ]
+   },
+   {
+    "title": "Reframing Teacher Professionalism in AI-Supported Science Education: Digital Integration and Automation Design as Core Competencies",
+    "categories": [
+     "사회과학적 쟁점·지속가능성",
+     "교사 전문성·AI·디지털"
+    ]
+   },
+   {
+    "title": "A Comparative Analysis of Sustainability Integration in Swedish and Korean Lower Secondary Science Curricula",
+    "categories": [
+     "사회과학적 쟁점·지속가능성"
+    ]
+   },
+   {
+    "title": "Asia-Pacific Science Education (APSE): Advancing Science Education Across Contexts",
+    "categories": [
+     "APSE 편집·학술 출판"
+    ]
+   },
+   {
+    "title": "Asia-Pacific Science Education (APSE): Building Visibility and Supporting Scholarship in Our 10th Year",
+    "categories": [
+     "APSE 편집·학술 출판"
+    ]
+   },
+   {
+    "title": "Challenges and Strategies in Teaching Socioscientific Issues: A Study of Indonesian Pre-Service Biology Teachers",
+    "categories": [
+     "사회과학적 쟁점·지속가능성",
+     "교사 전문성·AI·디지털"
+    ]
+   },
+   {
+    "title": "Exploring multicultural and environmental education in South Korean elementary science textbooks: development and application of the MCEE framework",
+    "categories": [
+     "사회과학적 쟁점·지속가능성"
+    ]
+   },
+   {
+    "title": "디지털 시대의 과학 읽기 문해력 - 디지털 과학 텍스트 읽기 문해력(DSTRL)의 개념 및 핵심 역량 정립과 프로그램 개발 -",
+    "categories": [
+     "교사 전문성·AI·디지털"
+    ]
+   },
+   {
+    "title": "A Comprehensive Review of Cogenerative Dialogue in Science Education: Research Trends from 2001 to 2022 and Implications for the Korean Science Education Context",
+    "categories": [
+     "교사 전문성·AI·디지털"
+    ]
+   },
+   {
+    "title": "Asia-Pacific Science Education (APSE): Advancing Innovation, Equity, and Collaboration in Science Education Research",
+    "categories": [
+     "APSE 편집·학술 출판"
+    ]
+   },
+   {
+    "title": "Exploring the Role of ChatGPT in Science Education for Asia-Pacific and Beyond: a Systematic Review",
+    "categories": [
+     "교사 전문성·AI·디지털"
+    ]
+   },
+   {
+    "title": "A Double-Edged Sword: Examining the Structures That Afford and Limit Practices of Environmental Learning and Community Building in an Urban Community Garden in South Korea",
+    "categories": [
+     "사회과학적 쟁점·지속가능성"
+    ]
+   },
+   {
+    "title": "Asia-Pacific Science Education (APSE): Can Publishing Become More Equitable in the Age of Artificial Intelligence?",
+    "categories": [
+     "APSE 편집·학술 출판"
+    ]
+   },
+   {
+    "title": "Asia-Pacific Science Education (APSE): Inviting Reflections on Innovations and Development in Science Education Research in the Asia-Pacific Region",
+    "categories": [
+     "APSE 편집·학술 출판"
+    ]
+   },
+   {
+    "title": "Developing an Evaluation Rubric for Planning and Assessing SSI-Based STEAM Programs in Science Classrooms",
+    "categories": [
+     "사회과학적 쟁점·지속가능성"
+    ]
+   },
+   {
+    "title": "Improving Science Conceptual Understanding and Attitudes in Elementary Science Classes through the Development and Application of a Rule-Based AI Chatbot",
+    "categories": [
+     "교사 전문성·AI·디지털"
+    ]
+   },
+   {
+    "title": "Navigating into the future of science museum education: focus on educators’ adaptation during COVID-19",
+    "categories": [
+     "비형식·원격 과학교육(코로나19)"
+    ]
+   },
+   {
+    "title": "The emergence of remote laboratory courses in an emergency situation: University instructors’ agency during the COVID-19 pandemic",
+    "categories": [
+     "비형식·원격 과학교육(코로나19)"
+    ]
+   },
+   {
+    "title": "University students’ perceptions of remote laboratory courses necessitated by COVID-19: differences in emergent teaching strategies at a Korean university",
+    "categories": [
+     "사회과학적 쟁점·지속가능성",
+     "비형식·원격 과학교육(코로나19)"
+    ]
+   },
+   {
+    "title": "Asia-Pacific Science Education (APSE): An Influential Source for Science Education Research Dissemination from the Asia-Pacific",
+    "categories": [
+     "APSE 편집·학술 출판"
+    ]
+   },
+   {
+    "title": "Asia-Pacific Science Education (APSE): Making Connections with Science Education Research in the Asia-Pacific Region",
+    "categories": [
+     "APSE 편집·학술 출판"
+    ]
+   },
+   {
+    "title": "COVID-19 상황에서 초등교사들의 수업 운영 경험과 위드코로나 수업 방향에 대한 초등교사들의 인식 : 수업 전문성 기준틀을 중심으로",
+    "categories": [
+     "비형식·원격 과학교육(코로나19)",
+     "교사 전문성·AI·디지털"
+    ]
+   },
+   {
+    "title": "Exploring Indonesian Biology Teachers’ Perceptions and Attitudes Towards Socio-Scientific Issues-Based Instruction",
+    "categories": [
+     "사회과학적 쟁점·지속가능성",
+     "교사 전문성·AI·디지털"
+    ]
+   },
+   {
+    "title": "Exploring informal science education responses to COVID-19 global pandemic: learning from the case of the Gwacheon National Science Museum in Korea",
+    "categories": [
+     "비형식·원격 과학교육(코로나19)"
+    ]
+   },
+   {
+    "title": "National Science Museum Administrators’ Integrated Responses to COVID-19 and Their Future Strategies for Korean Science Museums",
+    "categories": [
+     "비형식·원격 과학교육(코로나19)"
+    ]
+   }
+  ],
+  "international": 21
+ },
+ "noh-taehee": {
+  "total": 45,
+  "categories": [
+   {
+    "label": "교사 발문·노티싱",
+    "count": 22
+   },
+   {
+    "label": "과학의 본성(NOS)·STS",
+    "count": 10
+   },
+   {
+    "label": "교과서·지도서·평가 분석",
+    "count": 14
+   },
+   {
+    "label": "증강현실·디지털 학습",
+    "count": 6
+   },
+   {
+    "label": "예비교사 교육·PCK",
+    "count": 12
+   }
+  ],
+  "other": 1,
+  "papers": [
+   {
+    "title": "2015 및 2022 개정 교육과정에 따른 중학교 1학년 과학과 교사용 지도서에 나타난 노티싱 지원 분석",
+    "categories": [
+     "교사 발문·노티싱",
+     "교과서·지도서·평가 분석"
+    ]
+   },
+   {
+    "title": "2022 개정 과학과 교육과정의 통합과학과 과학탐구실험 이수에 따른 학생들의 과학에 대한 흥미와 과학적 태도, STS에 대한 견해, 과학의 본성에 대한 이해 변화",
+    "categories": [
+     "과학의 본성(NOS)·STS"
+    ]
+   },
+   {
+    "title": "2022 개정 교육과정 초등 과학 교사용 지도서의 발문-응답-피드백 제시 양상 분석 - 물의 상태 변화 단원을 중심으로 -",
+    "categories": [
+     "교사 발문·노티싱",
+     "교과서·지도서·평가 분석"
+    ]
+   },
+   {
+    "title": "2022 개정 교육과정에 따른 중학교 1학년 과학과 물질 영역의 외적 표상 분석 -서책형교과서와 QR 코드 기반 보조 자료를 중심으로-",
+    "categories": [
+     "교과서·지도서·평가 분석"
+    ]
+   },
+   {
+    "title": "2022 개정 교육과정에 따른 초등학교 과학과 교사용 지도서에 나타난 노티싱 지원 분석 - ‘용해와 용액’ 단원을 중심으로 -",
+    "categories": [
+     "교사 발문·노티싱",
+     "교과서·지도서·평가 분석"
+    ]
+   },
+   {
+    "title": "4단계 문제해결 전략에 기반한 해결자⋅청취자 활동 수업에서 나타나는 고등학생의 문제해결에 관한 교사의 노티싱 분석",
+    "categories": [
+     "교사 발문·노티싱"
+    ]
+   },
+   {
+    "title": "과학교사의 발문 계획에서 나타나는 발문-응답-피드백 특징 분석",
+    "categories": [
+     "교사 발문·노티싱"
+    ]
+   },
+   {
+    "title": "과학교사의 학생 자기 평가 활용 실태 분석",
+    "categories": [
+     "교과서·지도서·평가 분석"
+    ]
+   },
+   {
+    "title": "교육실습에 참여한 예비화학교사의 NOS를 가르치는 수업 실행에서 나타난 PCK에 대한 사례 연구",
+    "categories": [
+     "과학의 본성(NOS)·STS",
+     "예비교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "담화맥락을 고려한 과학교사의 피드백 활용 양상 및 역할 분석",
+    "categories": [
+     "교사 발문·노티싱"
+    ]
+   },
+   {
+    "title": "담화맥락을 고려한 발문 능력 향상 프로그램이 과학교사의 발문 반성에 미치는 영향",
+    "categories": [
+     "교사 발문·노티싱"
+    ]
+   },
+   {
+    "title": "담화맥락을 고려한 초등과학 탐구 수업에서 교사의 발문 활용 양상",
+    "categories": [
+     "교사 발문·노티싱"
+    ]
+   },
+   {
+    "title": "발성사고법을 활용한 고등학생의 화학 문제해결 과정에 대한 교사의 노티싱(Noticing) 분석",
+    "categories": [
+     "교사 발문·노티싱"
+    ]
+   },
+   {
+    "title": "초등교사의 과학 탐구 수업 발문에 대한 반성 과정에서 나타나는 특징",
+    "categories": [
+     "교사 발문·노티싱"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정과 2022 개정 교육과정에 따른 중학교 1학년 과학 교과서의 물질 영역에 나타난 자기 평가 분석",
+    "categories": [
+     "교과서·지도서·평가 분석"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정에 따른 화학 I 교과서에 제시된 자기 평가 분석",
+    "categories": [
+     "교과서·지도서·평가 분석"
+    ]
+   },
+   {
+    "title": "가상세계형 메타버스를 활용한 입자 개념 역할놀이 비유 수업에서 나타난 중학생의 학습 촉진 요인 탐색",
+    "categories": [
+     "증강현실·디지털 학습"
+    ]
+   },
+   {
+    "title": "과학-기술-사회와 관련된 고등학생의 견해에 대한 예비화학교사의 지식과 교육적 요구",
+    "categories": [
+     "과학의 본성(NOS)·STS",
+     "예비교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "과학교사가 발문 대조 비디오 사례를 분석하는 활동에서 나타나는 특징",
+    "categories": [
+     "교사 발문·노티싱"
+    ]
+   },
+   {
+    "title": "담화맥락 기반 발문 반성 활동을 통한 예비과학교사의 발문 목적과 수업 담화 양상 변화 탐색",
+    "categories": [
+     "교사 발문·노티싱",
+     "예비교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "예비화학교사의 맥락적 NOS 수업 시연에서 나타난 교수전략 분석",
+    "categories": [
+     "과학의 본성(NOS)·STS",
+     "예비교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "중학교 과학교사의 과학 수업 발문에 대한 반성 분석",
+    "categories": [
+     "교사 발문·노티싱"
+    ]
+   },
+   {
+    "title": "학생의 서술형 검사 결과에 대한 화학 교사의 노티싱: 4단계 문제해결 전략 제시 전후 비교 분석",
+    "categories": [
+     "교사 발문·노티싱"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정에 따른 초등학교 3학년 과학과 교과서의 물질 영역에 나타난 자기 평가 분석",
+    "categories": [
+     "교과서·지도서·평가 분석"
+    ]
+   },
+   {
+    "title": "고등학생의 화학 문제해결 산출물에 대한 화학 교사의 노티싱(Noticing) 탐색",
+    "categories": [
+     "교사 발문·노티싱"
+    ]
+   },
+   {
+    "title": "과학 관련 직업과 진로 교육에 대한 중학교 과학 교사의 인식",
+    "categories": []
+   },
+   {
+    "title": "과학과 교사용 지도서를 활용한 초등 예비교사의 교수 설계에서 나타나는 특징",
+    "categories": [
+     "교과서·지도서·평가 분석",
+     "예비교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "담화맥락을 고려한 과학교사의 발문 활용에서 나타나는 특징과 발문 활용에 영향을 미치는 요인 탐색",
+    "categories": [
+     "교사 발문·노티싱"
+    ]
+   },
+   {
+    "title": "중학교 과학교사의 발문 유형에 따른 발문 계획 및 활용 실태 조사",
+    "categories": [
+     "교사 발문·노티싱"
+    ]
+   },
+   {
+    "title": "증강현실을 활용한 소집단 학습에서 도구 공유 정도에 따른 현존감, 몰입, 상황흥미의 차이",
+    "categories": [
+     "증강현실·디지털 학습"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정에 따른 초등학교 과학과 검정 교사용 지도서에 나타난 교과교육학 지식(PCK) 요소 분석 - 3∼4학년 물질 영역을 중심으로 -",
+    "categories": [
+     "교과서·지도서·평가 분석",
+     "예비교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "PCK 관점에서 예비과학교사의 맥락적 NOS 수업 계획 분석",
+    "categories": [
+     "과학의 본성(NOS)·STS",
+     "예비교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "과학기술관련 사회쟁점(SSI) 토론 수업에서 예비과학교사들의 정보 탐색에 대한 연구",
+    "categories": [
+     "과학의 본성(NOS)·STS",
+     "예비교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "과학탐구실험의 ‘역사 속의 과학 탐구’에서 과학교사의 NOS 평가 실행에 대한 사례 연구",
+    "categories": [
+     "과학의 본성(NOS)·STS",
+     "교과서·지도서·평가 분석"
+    ]
+   },
+   {
+    "title": "중학교 과학 교과서 물질 단원에 제시된 시각적 입자 표상의 활용 방식 분석",
+    "categories": [
+     "교과서·지도서·평가 분석"
+    ]
+   },
+   {
+    "title": "증강현실을 활용한 소집단 학습에서 나타나는 중학생의 지식 형성 담화 유형과 지식 형성 과정 탐색",
+    "categories": [
+     "교사 발문·노티싱",
+     "증강현실·디지털 학습"
+    ]
+   },
+   {
+    "title": "증강현실을 활용한 소집단 학습에서 도구 사용 환경에 따른 담화 비교",
+    "categories": [
+     "교사 발문·노티싱",
+     "증강현실·디지털 학습"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정에 따른 초등학교 과학과 디지털교과서의 물질 영역에 나타난 외적 표상의 양식과 제시 방법, 상호작용성 분석",
+    "categories": [
+     "교과서·지도서·평가 분석",
+     "증강현실·디지털 학습"
+    ]
+   },
+   {
+    "title": "과학교사의 과학의 본성(NOS) 수업에서 나타나는 특징 분석 -2015 개정 교육과정에 따른 ‘과학탐구실험’의 맥락에서-",
+    "categories": [
+     "과학의 본성(NOS)·STS"
+    ]
+   },
+   {
+    "title": "과학탐구실험의 ‘역사 속의 과학 탐구’에서 과학교사의 평가 실태와 평가 지향 조사",
+    "categories": [
+     "과학의 본성(NOS)·STS",
+     "교과서·지도서·평가 분석"
+    ]
+   },
+   {
+    "title": "담화 맥락을 고려한 예비과학교사의 발문 반성 과정에서 나타나는 특징",
+    "categories": [
+     "교사 발문·노티싱",
+     "예비교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "소집단 크기에 따른 중학생의 증강현실을 활용한 소집단 학습에서 나타나는 언어적⋅물리적 상호작용",
+    "categories": [
+     "증강현실·디지털 학습"
+    ]
+   },
+   {
+    "title": "예비과학교사의 NOS 수업 계획 및 시연에서 나타나는 NOS-PCK 분석 - 2015 개정 교육과정에 따른 ‘과학탐구실험’ 교과의 맥락에서 -",
+    "categories": [
+     "과학의 본성(NOS)·STS",
+     "예비교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "예비과학교사의 교육실습 과학수업에서의 발문에 대한 반성 분석",
+    "categories": [
+     "교사 발문·노티싱",
+     "예비교사 교육·PCK"
+    ]
+   },
+   {
+    "title": "예비화학교사의 교육실습에서 담화 맥락을 고려한 발문 분석",
+    "categories": [
+     "교사 발문·노티싱",
+     "예비교사 교육·PCK"
+    ]
+   }
+  ],
+  "international": 0
+ },
+ "park-jinkyoon": {
+  "total": 26,
+  "categories": [
+   {
+    "label": "알렌아마이드·알카인 반응",
+    "count": 12
+   },
+   {
+    "label": "헤테로고리·유기합성 방법론",
+    "count": 8
+   },
+   {
+    "label": "전기화학 합성·연속 흐름",
+    "count": 9
+   },
+   {
+    "label": "촉매 개발",
+    "count": 3
+   }
+  ],
+  "other": 3,
+  "papers": [
+   {
+    "title": "Copper‐Catalyzed Synthesis of Indazole N‐Oxides and Catalyst‐Free C3‐Alkylation via [3+2] Cycloaddition",
+    "categories": [
+     "헤테로고리·유기합성 방법론",
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "Hydro/Fluoro-phosphoro(di)thiolation of Allenamides: Toward S N 2-Selective Transition-Metal-Free Formal Hydrocarbonation",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "In Situ Electrosynthesis of Active Chlorine for Selective Aromatic Chlorination",
+    "categories": [
+     "헤테로고리·유기합성 방법론",
+     "전기화학 합성·연속 흐름"
+    ]
+   },
+   {
+    "title": "Tuning MoS2 Interlayer Spacing for Mg2+ Insertion: Navigating the Capacity–Stability Trade-Off in Mg-Ion Batteries",
+    "categories": []
+   },
+   {
+    "title": "Lewis acid‐activated ambiphilic reactivity on N‐furan‐2‐ethynylanilines toward the synthesis of cyclopenta[ b ]indoles",
+    "categories": [
+     "헤테로고리·유기합성 방법론"
+    ]
+   },
+   {
+    "title": "Chemo- and Regioselectivity in Allenamide-Homoenolate Coupling",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "Intermediate Control: Unlocking Hitherto Unknown Reactivity and Selectivity in N-Conjugated Allenes and Alkynes",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "Mechanistic Insights into Atom-Economical Bromoalkynylation of Ynamides: 1,3-Alkynyl Migration Explored through 13 C Kinetic Isotope Effects, X-ray Photoelectron Spectroscopy, and Density Functional Theory Analysis",
+    "categories": [
+     "알렌아마이드·알카인 반응",
+     "전기화학 합성·연속 흐름"
+    ]
+   },
+   {
+    "title": "Stable Vinylogous Aminal Salt as a Reactive Synthon for the Synthesis of Homologated β-Fluoroenamides",
+    "categories": [
+     "헤테로고리·유기합성 방법론"
+    ]
+   },
+   {
+    "title": "Acetate Assistance in Regioselective Hydroamination of Allenamides: A Combined Experimental and Density Functional Theory Study",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "Difluoroenoxysilane: Expanding Allenamide Hydrodifluoroalkylation for Diverse Carbon Frameworks",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "Intermolecular Allene–Alkyne Coupling: A Significantly Useful Synthetic Transformation",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "Synthesis and Utilization of 1H-Indazole N-Oxides in the Production of C3-Functionalized 1H-Indazoles",
+    "categories": [
+     "헤테로고리·유기합성 방법론"
+    ]
+   },
+   {
+    "title": "Chemoselective Nitro Reduction Using Nitrogen‐Doped Carbon‐Encapsulated Ni Catalyst and Y‐Type Packed Bed Column for Continuous Flow Reaction",
+    "categories": [
+     "전기화학 합성·연속 흐름",
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "Electrochemically Activated Expanded Graphite with Tailor‐Made Pores for Magnesium–Organocation Hybrid Batteries",
+    "categories": [
+     "전기화학 합성·연속 흐름"
+    ]
+   },
+   {
+    "title": "Exploring Synthetic Strategies for 1H‐Indazoles and Their N‐Oxides: Electrochemical Synthesis of 1H‐Indazole N‐Oxides and Their Divergent C−H Functionalizations",
+    "categories": [
+     "헤테로고리·유기합성 방법론",
+     "전기화학 합성·연속 흐름"
+    ]
+   },
+   {
+    "title": "General Hydroamination of Allenamides: Mechanistic Insights with an Acetate Adduct and 1,1,1,3,3,3-Hexafluoro-2-propanol",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "N-benzyl-N-methyldecan-1-amine and its derivative mitigate 2,4- dinitrobenzenesulfonic acid-induced colitis and collagen-induced rheumatoid arthritis",
+    "categories": []
+   },
+   {
+    "title": "Postpolymerization modification of sterically demanding poly(methacrylic acid) with allene sulfonamides",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "Synthesis and Characterization of a Highly Reactive and Robust Chlorine‐Bound Ni Single‐Atom‐Catalyst for the Continuous Flow Ring‐Opening Reaction of Epoxides",
+    "categories": [
+     "헤테로고리·유기합성 방법론",
+     "전기화학 합성·연속 흐름",
+     "촉매 개발"
+    ]
+   },
+   {
+    "title": "Chemoselective Coupling of π‐Systems to Access Metallated 1,4‐ or 1,5‐Skipped Dienes in Multicomponent Reactions",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "Photoexcitation dynamics of bromodiphenyl ethers in acetonitrile-d 3 studied by femtosecond time-resolved infrared spectroscopy",
+    "categories": []
+   },
+   {
+    "title": "Rapid Continuous-Flow Water-Free Synthesis of Ultrapure Ionic Liquids Assisted by Microwaves",
+    "categories": [
+     "헤테로고리·유기합성 방법론",
+     "전기화학 합성·연속 흐름"
+    ]
+   },
+   {
+    "title": "Silaborative Assembly of Allenamides and Alkynes: Highly Regio‐ and Stereocontrolled Access to Bi‐ or Trimetallic Skipped Dienes",
+    "categories": [
+     "알렌아마이드·알카인 반응"
+    ]
+   },
+   {
+    "title": "Unified Electrochemical Synthetic Strategy for [2 + 2 + 2] Cyclotrimerizations: Construction of 1,3,5- and 1,2,4-Trisubstituted Benzenes from Ni(I)-Mediated Reduction of Alkynes",
+    "categories": [
+     "알렌아마이드·알카인 반응",
+     "전기화학 합성·연속 흐름"
+    ]
+   },
+   {
+    "title": "Wash-Free, Sandwich-Type Protein Detection Using Direct Electron Transfer and Catalytic Signal Amplification of Multiple Redox Labels",
+    "categories": [
+     "전기화학 합성·연속 흐름"
+    ]
+   }
+  ],
+  "international": 25
+ },
+ "park-kyungae": {
+  "total": 45,
+  "categories": [
+   {
+    "label": "위성 해양 원격탐사",
+    "count": 30
+   },
+   {
+    "label": "해양 물리·해양환경",
+    "count": 29
+   },
+   {
+    "label": "해양 위험물질·선박 탐지",
+    "count": 6
+   },
+   {
+    "label": "지구과학 교육·STEAM 자료",
+    "count": 17
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "Retrieval and Validation of Submesoscale to Mesoscale Surface Currents From GOCI and GOCI-II: Diurnal Variability and Multiscale Structures",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "Aqua/MODIS 클로로필-a 스펙클 탐지를 위한 머신러닝 및 딥러닝 모델 비교",
+    "categories": [
+     "위성 해양 원격탐사"
+    ]
+   },
+   {
+    "title": "게이미피케이션 기반 ARCS 동기이론을 적용한 박물관 전시연계 교육프로그램 개발 연구: 국립인천해양박물관 사례를 중심으로",
+    "categories": [
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "광학 위성영상을 활용한 클러스터링 기반 선박탐지 및 크기 추정",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 위험물질·선박 탐지"
+    ]
+   },
+   {
+    "title": "북극항로 기반 해양 STEAM 교육프로그램 개발 및 적용: 데이터 기반 탐구와 생성형 인공지능 활용을 중심으로",
+    "categories": [
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "주제범위 문헌고찰을 통한 국내 박물관‧미술관 어린이 교육 연구 동향 분석",
+    "categories": [
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "해양 AI-STEAM 교수·학습 자료 개발: 이어도 해양과학기지 주변 해역의 부유물질 탐구를 중심으로",
+    "categories": [
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "Diurnal Variability of Submesoscale Chlorophyll‐a Fronts Revealed by Hourly Geostationary Satellite Observations",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "Hyperspectral remote sensing and clustering techniques for monitoring marine hazardous and noxious substance spills",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 위험물질·선박 탐지"
+    ]
+   },
+   {
+    "title": "Long-term water types and satellite chlorophyll a variability in a river discharge environment around Ieodo Ocean Research Station",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "Validation of Sea Surface Temperature From GK-2A Geostationary Satellite and Error Reduction Considering Impact of Satellite Zenith Angle",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "대학부설 및 교육청 영재교육원의 중학생 연구지도 현황 비교 분석",
+    "categories": [
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "동해 및 이어도 해양과학기지 주변 해역에서 SWOT 위성 기반 아중규모 표층 해류와 OSCAR 자료의 비교",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "이어도 해양과학기지 부근 위성 관측 기반 엽록소-a 농도의 장기변동 추세와 해양 온난화와의 관련성",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "인공위성 데이터 기반 RGB 합성 영상 제작 다학제간 탐구 활동 개발",
+    "categories": [
+     "위성 해양 원격탐사",
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "해수 탁도 기반 STEAM 탐구 활동 자료 개발-인공위성 자료와 현장 센서 활용을 중심으로-",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경",
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "해양 실측 및 위성자료를 활용한 한반도 서해 연안탁도 변화와 수직 수중시야 연구",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "Earth Nullschool과 온라인 협업 도구를 활용한 태풍 탐구 활동 자료 개발",
+    "categories": [
+     "해양 물리·해양환경",
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "Recent Multifaceted Studies on the Physical, Chemical, Geological, and Biological Processes in the Yellow and East China Seas and Implications to Global Environmental Changes",
+    "categories": [
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "Sea Water Turbidity Variability and Relation to Tides and Environmental Factors in the Korean Coastal Region of the Yellow Sea",
+    "categories": [
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "인공위성 RGB 영상 기반 중등학교 교과서태풍 풍속 산출 및 데이터 시각화 프로그램 개발",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경",
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "천리안 위성 2A호 영상을 활용한 태풍 경로 시각화탐구활동 수업자료 개발",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경",
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "한반도 연안 해역에서의 Sentinel-3A/B SLSTR 피층 해수면온도 검증",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "항공 초분광 원격탐사 실험 기반 선박 스펙트럼 분석 및 탐지",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 위험물질·선박 탐지"
+    ]
+   },
+   {
+    "title": "Aerial hyperspectral remote sensing detection for maritime search and surveillance of floating small objects",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 위험물질·선박 탐지"
+    ]
+   },
+   {
+    "title": "Estimation of hazardous and noxious substance (toluene) thickness using hyperspectral remote sensing",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 위험물질·선박 탐지"
+    ]
+   },
+   {
+    "title": "Incidence of harmful algal blooms in pristine subtropical ocean: a satellite remote sensing approach (Jeju Island)",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "Oceanic response to typhoons in the Northwest Pacific using Aquarius and SMAP data (2011–2020)",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "북태평양과 북대서양에서의 위성 고도계 관측유의파고 검증 (1992-2016)",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "위성 영상 및 모형 실험 기반 유체 소용돌이STEAM 교수-학습 자료 개발",
+    "categories": [
+     "위성 해양 원격탐사",
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "인공위성 Sentinel-2 자료를 이용한 경기만 수중 탁도 산출",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "중등학교 교과서 기후변화 관련 온실 기체 데이터 시각화 수업 활동 자료 개발",
+    "categories": [
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "중등학교 교과서 황해난류 오개념 분석 및해류 데이터 시각화 수업자료 개발",
+    "categories": [
+     "해양 물리·해양환경",
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "한반도 주변해역에서의 NOAA-20/VIIRS 해수면온도 검증과 오차 특성",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "해양 수치모델 데이터를 활용한 데이터 시각화 수업 자료 개발",
+    "categories": [
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "황해와 동중국해에서의 유의파고와 파향의 시공간 변동성",
+    "categories": [
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "Application of Non-stationary Extreme Value Analysis to Satellite-Observed Sea Surface Temperature Data for Past Decades",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "Satellite-Observed Chlorophyll-a Concentration Variability in the East Sea (Japan Sea): Seasonal Cycle, Long-Term Trend, and Response to Climate Index",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "Validation of significant wave height from Jason-3 and Sentinel-3A/B and relation to tidal currents in coastal regions of the Korean Peninsula",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "공공 플랫폼 기반 중학교 과학 교과서 해양 조석 데이터 시각화 탐구 활동 개발",
+    "categories": [
+     "해양 물리·해양환경",
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "분광정합 및 혼합 분석 방법을 활용한 위험·유해물질 스티렌 탐지",
+    "categories": [
+     "해양 위험물질·선박 탐지"
+    ]
+   },
+   {
+    "title": "인공위성 광학 스펙트럼 기반 이어도 해양과학기지주변 해수의 수형 분류",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "중등학교 교과서 해양 수온의 계절변화 이해를 위한 위성 해수면온도 데이터 시각화 프로그램",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경",
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "파이썬 기반 해양 데이터 시각화 수업 자료 개발 -지구과학 Ⅱ 교과서 조석 위상 지연을 중심으로-",
+    "categories": [
+     "해양 물리·해양환경",
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "한반도 주변해 GMI 마이크로파 해수면온도 검증과 환경적 요인",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경"
+    ]
+   }
+  ],
+  "international": 12
+ },
+ "ryu-eunjin": {
+  "total": 6,
+  "categories": [
+   {
+    "label": "PCNA·ATAD5 조절",
+    "count": 4
+   },
+   {
+    "label": "DNA 손상 수리",
+    "count": 3
+   },
+   {
+    "label": "복제 인자·유전 질환",
+    "count": 1
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "ATAD5 functions as a regulatory platform for Ub–PCNA deubiquitination",
+    "categories": [
+     "PCNA·ATAD5 조절"
+    ]
+   },
+   {
+    "title": "ATAD5-BAZ1B interaction modulates PCNA ubiquitination during DNA repair",
+    "categories": [
+     "PCNA·ATAD5 조절",
+     "DNA 손상 수리"
+    ]
+   },
+   {
+    "title": "Expanding the genetic and phenotypic landscape of replication factor C complex-related disorders: RFC4 deficiency is linked to a multisystemic disorder",
+    "categories": [
+     "복제 인자·유전 질환"
+    ]
+   },
+   {
+    "title": "Short-range end resection requires ATAD5-mediated PCNA unloading for faithful homologous recombination",
+    "categories": [
+     "PCNA·ATAD5 조절",
+     "DNA 손상 수리"
+    ]
+   },
+   {
+    "title": "Active DNA damage eviction by HLTF stimulates nucleotide excision repair",
+    "categories": [
+     "DNA 손상 수리"
+    ]
+   },
+   {
+    "title": "Distinct Motifs in ATAD5 C-Terminal Domain Modulate PCNA Unloading Process",
+    "categories": [
+     "PCNA·ATAD5 조절"
+    ]
+   }
+  ],
+  "international": 6
+ },
+ "seo-kiweon": {
+  "total": 26,
+  "categories": [
+   {
+    "label": "위성중력·지구 질량 변화",
+    "count": 16
+   },
+   {
+    "label": "극운동·지구 자전",
+    "count": 7
+   },
+   {
+    "label": "빙권·해수면 변화",
+    "count": 10
+   },
+   {
+    "label": "지진·육상 수문",
+    "count": 12
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "Improved GNSS‐Based Estimates of Terrestrial Water Storage in California Through Suppression of Non‐Elastic Loading Signals",
+    "categories": [
+     "지진·육상 수문"
+    ]
+   },
+   {
+    "title": "Preliminary tide gauge evidence for equilibrium and non-equilibrium pole tide variability after the 2015 Chandler Wobble amplitude reduction",
+    "categories": [
+     "극운동·지구 자전"
+    ]
+   },
+   {
+    "title": "Secular polar motion from non-surface-loading processes estimated using satellite gravimetry",
+    "categories": [
+     "위성중력·지구 질량 변화",
+     "극운동·지구 자전"
+    ]
+   },
+   {
+    "title": "Sustained Ice Loss and Ice‐Shelf Flow Reorganization in the Carney‐Duncan Sector, Marie Byrd Land, West Antarctica (2010–2026)",
+    "categories": [
+     "빙권·해수면 변화"
+    ]
+   },
+   {
+    "title": "Abrupt sea level rise and Earth’s gradual pole shift reveal permanent hydrological regime changes in the 21st century",
+    "categories": [
+     "극운동·지구 자전",
+     "빙권·해수면 변화"
+    ]
+   },
+   {
+    "title": "Annual polar motion and its variability",
+    "categories": [
+     "극운동·지구 자전"
+    ]
+   },
+   {
+    "title": "Diminished Chandler Wobble After 2015: Link to Mass Anomalies in 2011",
+    "categories": [
+     "위성중력·지구 질량 변화",
+     "극운동·지구 자전"
+    ]
+   },
+   {
+    "title": "Groundwater Storage Changes Using GRACE and ESA CCI Soil Moisture Products in Southern Victoria, Australia",
+    "categories": [
+     "위성중력·지구 질량 변화",
+     "지진·육상 수문"
+    ]
+   },
+   {
+    "title": "Multi-Year Global Oscillations in GNSS Deformation and Surface Loading Contributions",
+    "categories": [
+     "지진·육상 수문"
+    ]
+   },
+   {
+    "title": "Multi‐Temporal Scale Global Gravity Field Determination From GRACE Follow‐On: Pentad Polar Regions and Monthly Low‐to‐Mid Latitudes",
+    "categories": [
+     "위성중력·지구 질량 변화"
+    ]
+   },
+   {
+    "title": "New Catalog of Thwaites Glacier Subglacial Lakes and Their Activity Revealed by CryoSat‐2 Altimetry",
+    "categories": [
+     "빙권·해수면 변화"
+    ]
+   },
+   {
+    "title": "Sediment accumulation at the Amazon coast observed by satellite gravimetry",
+    "categories": [
+     "위성중력·지구 질량 변화",
+     "지진·육상 수문"
+    ]
+   },
+   {
+    "title": "Variability of annual polar motion and its relationship to the Chandler wobble",
+    "categories": [
+     "극운동·지구 자전"
+    ]
+   },
+   {
+    "title": "1차원 지체구조와 유한 단층 모델을 이용한 난카이 지진 단층 모델에 의한 한반도 변위장 예측",
+    "categories": [
+     "지진·육상 수문"
+    ]
+   },
+   {
+    "title": "GRACE and GRACE Follow‐On Gravity Observations of Intermediate‐Depth Earthquakes Contrasted With Those of Shallow Events",
+    "categories": [
+     "위성중력·지구 질량 변화",
+     "지진·육상 수문"
+    ]
+   },
+   {
+    "title": "High‐Resolution Terrestrial Water Storage Estimates From GRACE and Land Surface Models",
+    "categories": [
+     "위성중력·지구 질량 변화",
+     "지진·육상 수문"
+    ]
+   },
+   {
+    "title": "Partitioning the drivers of Antarctic glacier mass balance (2003–2020) using satellite observations and a regional climate model",
+    "categories": [
+     "위성중력·지구 질량 변화",
+     "빙권·해수면 변화",
+     "지진·육상 수문"
+    ]
+   },
+   {
+    "title": "Validation of GRACE/GRACE-FO Solutions Using Caspian Sea Level Change",
+    "categories": [
+     "위성중력·지구 질량 변화",
+     "빙권·해수면 변화"
+    ]
+   },
+   {
+    "title": "Estimations of River Discharge of the Congo and Orinoco Basins using Gravity-based Remote Sensing Technique",
+    "categories": [
+     "위성중력·지구 질량 변화",
+     "지진·육상 수문"
+    ]
+   },
+   {
+    "title": "Drift of Earth's Pole Confirms Groundwater Depletion as a Significant Contributor to Global Sea Level Rise 1993–2010",
+    "categories": [
+     "극운동·지구 자전",
+     "빙권·해수면 변화",
+     "지진·육상 수문"
+    ]
+   },
+   {
+    "title": "Empirical projection of global sea level in 2050 driven by Antarctic and Greenland ice mass variations",
+    "categories": [
+     "위성중력·지구 질량 변화",
+     "빙권·해수면 변화"
+    ]
+   },
+   {
+    "title": "Impact of the solid Earth mass adjustment by the 2011 Tohoku–Oki earthquake on the regional sea level and hydrological mass change recovery from GRACE",
+    "categories": [
+     "위성중력·지구 질량 변화",
+     "빙권·해수면 변화",
+     "지진·육상 수문"
+    ]
+   },
+   {
+    "title": "Mass balance of the Greenland and Antarctic ice sheets from 1992 to 2020",
+    "categories": [
+     "위성중력·지구 질량 변화",
+     "빙권·해수면 변화"
+    ]
+   },
+   {
+    "title": "Antarctic Ice Mass Change (2003–2016) Jointly Estimated by Satellite Gravimetry and Altimetry",
+    "categories": [
+     "위성중력·지구 질량 변화",
+     "빙권·해수면 변화"
+    ]
+   },
+   {
+    "title": "High-resolution surface mass loads in the Amazon Basin combining GRACE and river routing model",
+    "categories": [
+     "위성중력·지구 질량 변화",
+     "지진·육상 수문"
+    ]
+   },
+   {
+    "title": "Uncertainty in GRACE/GRACE-follow on global ocean mass change estimates due to mis-modeled glacial isostatic adjustment and geocenter motion",
+    "categories": [
+     "위성중력·지구 질량 변화"
+    ]
+   }
+  ],
+  "international": 24
+ },
+ "seok-hyojun": {
+  "total": 7,
+  "categories": [
+   {
+    "label": "양자광학·광역학",
+    "count": 3
+   },
+   {
+    "label": "물리 교과서·개념 이해",
+    "count": 3
+   },
+   {
+    "label": "전기 회로·비유 모형",
+    "count": 2
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "Analysis of the infinite potential well models in the modern physics textbooks",
+    "categories": [
+     "물리 교과서·개념 이해"
+    ]
+   },
+   {
+    "title": "Dissipative control of mechanical steady states in quadratic optomechanics",
+    "categories": [
+     "양자광학·광역학"
+    ]
+   },
+   {
+    "title": "Simultaneous generation and transfer of mechanical noise squeezing",
+    "categories": [
+     "양자광학·광역학"
+    ]
+   },
+   {
+    "title": "레이저에 의한 유사 무리(Halo) 현상에 대한 초등예비교사의 이해",
+    "categories": [
+     "물리 교과서·개념 이해"
+    ]
+   },
+   {
+    "title": "Quantum fisher information of an optomechanical force sensor driven by a squeezed vacuum field",
+    "categories": [
+     "양자광학·광역학"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정 물리학 II 교과서의 트랜지스터에 관한 내용 분석",
+    "categories": [
+     "물리 교과서·개념 이해",
+     "전기 회로·비유 모형"
+    ]
+   },
+   {
+    "title": "전기 회로에 대한 물 회로 비유 모형의 비교 분석",
+    "categories": [
+     "전기 회로·비유 모형"
+    ]
+   }
+  ],
+  "international": 4
+ },
+ "shim-jimin": {
+  "total": 21,
+  "categories": [
+   {
+    "label": "바인더·양극 안정화",
+    "count": 8
+   },
+   {
+    "label": "고분자 전해질·전극 계면",
+    "count": 19
+   },
+   {
+    "label": "분리막·난연·안전성",
+    "count": 5
+   },
+   {
+    "label": "지속가능·바이오 기반 고분자",
+    "count": 3
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "A multifunctional organic-inorganic hybrid flame-retardant separator for high-safety lithium-ion batteries",
+    "categories": [
+     "고분자 전해질·전극 계면",
+     "분리막·난연·안전성"
+    ]
+   },
+   {
+    "title": "A multifunctional polymer brush network binder for high-nickel cathodes: architecture-driven elastic recovery, adhesion, and Li + transport",
+    "categories": [
+     "바인더·양극 안정화"
+    ]
+   },
+   {
+    "title": "Bio‐Derived Phytic Acid‐Based Organic‐Inorganic Hybrid Coating for Flame‐Retardant and Thermally Stable Separators for Lithium‐Ion Batteries",
+    "categories": [
+     "고분자 전해질·전극 계면",
+     "분리막·난연·안전성",
+     "지속가능·바이오 기반 고분자"
+    ]
+   },
+   {
+    "title": "Biodegradable polyurethane non-tackifier pressure-sensitive adhesive derived from cashew nut shells",
+    "categories": [
+     "바인더·양극 안정화",
+     "지속가능·바이오 기반 고분자"
+    ]
+   },
+   {
+    "title": "Breath-figure-derived porous hybrid layers for safety-enhanced separators in lithium-ion batteries",
+    "categories": [
+     "고분자 전해질·전극 계면",
+     "분리막·난연·안전성"
+    ]
+   },
+   {
+    "title": "Covalently integrated organic-inorganic hybrid separators for enhanced safety and durability in lithium-ion batteries",
+    "categories": [
+     "고분자 전해질·전극 계면",
+     "분리막·난연·안전성"
+    ]
+   },
+   {
+    "title": "Highly adhesive, fluorine-free binders enabled by chemical anchoring for durable high-nickel cathodes in lithium-ion batteries",
+    "categories": [
+     "바인더·양극 안정화",
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "A Tough, Adhesive, and Protective Binder Shield for Stabilizing High‐Nickel Cathodes in Lithium‐Ion Batteries",
+    "categories": [
+     "바인더·양극 안정화",
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Architecture-Tunable Bottlebrush Polymers as Artificial Solid Electrolyte Interphases for Lithium Metal Batteries",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Discovery of Optimal Interplay between Grafting Ratio and Side-Chain Interval in Adhesive Polymer Binders for Lithium-Ion Batteries",
+    "categories": [
+     "바인더·양극 안정화",
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Fluorine‐Free Binder Strategies for High‐Nickel Cathodes: Toward PFAS‐Free Lithium‐Ion Batteries",
+    "categories": [
+     "바인더·양극 안정화",
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Moisture‐Tolerant, Lithiophilic Artificial Solid Electrolyte Interphase Enables Ambient‐Processable Lithium Metal Anodes",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Molecularly Engineered Artificial Solid Electrolyte Interphase with Tailored Lithiophilicity and Solvent‐Phobicity for Stable Lithium Metal Batteries",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Untangling the potential of non-entangled bottlebrush block copolymers as separator coating materials for high-rate and long-life sodium metal batteries",
+    "categories": [
+     "고분자 전해질·전극 계면",
+     "분리막·난연·안전성"
+    ]
+   },
+   {
+    "title": "A Multiweek Experimental Project Bringing Real-World Lithium Batteries into a Third-Year Undergraduate Analytical Chemistry Laboratory",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Bilayer Interphase for Air‐Stable and Dendrite‐Free Lithium Metal Anode Cycling in Carbonate Electrolytes",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Tailoring composite gel polymer electrolytes with regularly arranged pores and silica particles for sodium metal batteries via breath-figure self-assembly",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Toward Sustainable Polymer Materials for Rechargeable Batteries: Utilizing Natural Feedstocks and Recycling/Upcycling of Polymer Waste",
+    "categories": [
+     "고분자 전해질·전극 계면",
+     "지속가능·바이오 기반 고분자"
+    ]
+   },
+   {
+    "title": "Interweaving Elastic and Hydrogen Bond‐Forming Polymers into Highly Tough and Stress‐Relaxable Binders for High‐Performance Silicon Anode in Lithium‐Ion Batteries",
+    "categories": [
+     "바인더·양극 안정화",
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Striking a Balance: Exploring Optimal Functionalities and Composition of Highly Adhesive and Dispersing Binders for High‐Nickel Cathodes in Lithium‐Ion Batteries",
+    "categories": [
+     "바인더·양극 안정화",
+     "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Regulating Na Electrodeposition by Sodiophilic Grafting onto Porosity-Gradient Gel Polymer Electrolytes for Dendrite-Free Sodium Metal Batteries",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
+   }
+  ],
+  "international": 21
+ },
+ "shim-sooyean": {
+  "total": 18,
+  "categories": [
+   {
+    "label": "교사학습공동체·교사 학습",
+    "count": 12
+   },
+   {
+    "label": "과학 논변·소집단 담화",
+    "count": 11
+   },
+   {
+    "label": "인식론적 프레이밍·행위주체성",
+    "count": 6
+   },
+   {
+    "label": "모형 구성·불확실성",
+    "count": 6
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "과학 논변 활동 도입에서 나타난 두 교사의 행위주체성 발현 양상 -생태학적 관점을 중심으로-",
+    "categories": [
+     "교사학습공동체·교사 학습",
+     "과학 논변·소집단 담화",
+     "인식론적 프레이밍·행위주체성"
+    ]
+   },
+   {
+    "title": "실제 데이터 탐구 지도를 위한 전문적 학습 기회 -교사들의 협력적 문제 해결 과정을 중심으로-",
+    "categories": [
+     "교사학습공동체·교사 학습",
+     "모형 구성·불확실성"
+    ]
+   },
+   {
+    "title": "Contextual resources supporting the co‐evolution of teachers' collective inquiry and classroom practice after the grant ended",
+    "categories": [
+     "교사학습공동체·교사 학습"
+    ]
+   },
+   {
+    "title": "교사학습공동체에서 나타난 생산적 담화의 질적 분석 -활동 종류에 따른 자원과 결과물의 조합을 중심으로-",
+    "categories": [
+     "교사학습공동체·교사 학습",
+     "과학 논변·소집단 담화"
+    ]
+   },
+   {
+    "title": "불확실성의 제기 및 유지 과정에서 나타나는 소집단 과학 논변 양상과 학습 기회 탐색",
+    "categories": [
+     "과학 논변·소집단 담화",
+     "모형 구성·불확실성"
+    ]
+   },
+   {
+    "title": "소집단 모형구성 수업 진행에서 나타난 초임 과학 교사의 인식론적 메시지 변화와 이에 대한 소집단 학생들의 반응",
+    "categories": [
+     "교사학습공동체·교사 학습",
+     "과학 논변·소집단 담화",
+     "인식론적 프레이밍·행위주체성",
+     "모형 구성·불확실성"
+    ]
+   },
+   {
+    "title": "초등학생들의 소집단 논변 수준 향상을 위한 교수적 지원",
+    "categories": [
+     "과학 논변·소집단 담화"
+    ]
+   },
+   {
+    "title": "“Protected Teaching Spaces”: Opportunities and Constraints When Teaching for the edTPA",
+    "categories": [
+     "교사학습공동체·교사 학습"
+    ]
+   },
+   {
+    "title": "Which ideas, when, and why? An experienced teacher's in‐the‐moment pedagogical reasoning about facilitating student sense‐making discussions",
+    "categories": [
+     "교사학습공동체·교사 학습",
+     "과학 논변·소집단 담화"
+    ]
+   },
+   {
+    "title": "고등학생의 그린 급식 관련 사회 속 과학 쟁점(SSI) 수업에서 나타난 담화 내 특징 및 의사결정 변화 양상 탐색",
+    "categories": [
+     "과학 논변·소집단 담화"
+    ]
+   },
+   {
+    "title": "과학적 실행에서 학생들이 경험하는 불확실성에 대한 이론적 고찰",
+    "categories": [
+     "모형 구성·불확실성"
+    ]
+   },
+   {
+    "title": "소집단 논변 활동에서 학생들이 제기하는 불확실성의 유형과 불확실성을 다루는 과정 탐색",
+    "categories": [
+     "과학 논변·소집단 담화",
+     "모형 구성·불확실성"
+    ]
+   },
+   {
+    "title": "소집단 모형구성 수업 진행에서 나타난 초임 과학 교사의 인식론적 프레이밍 변화 탐색 -‘빈칸 채우기’에서 ‘사회적 추론 구성’으로-",
+    "categories": [
+     "교사학습공동체·교사 학습",
+     "과학 논변·소집단 담화",
+     "인식론적 프레이밍·행위주체성",
+     "모형 구성·불확실성"
+    ]
+   },
+   {
+    "title": "전문적학습공동체에서 수행 평가를 개발할 때 교사들이 긴장을 다루는 양상 탐색",
+    "categories": [
+     "교사학습공동체·교사 학습"
+    ]
+   },
+   {
+    "title": "Teacher Noticing for Supporting Students’ Epistemic Agency in Science Sensemaking Discussions",
+    "categories": [
+     "교사학습공동체·교사 학습",
+     "과학 논변·소집단 담화",
+     "인식론적 프레이밍·행위주체성"
+    ]
+   },
+   {
+    "title": "생산적 교사학습공동체에서 나타난 반복적 탐구의 유형과 전문적 학습 기회의 특징",
+    "categories": [
+     "교사학습공동체·교사 학습"
+    ]
+   },
+   {
+    "title": "Expanding the interpretive functions of framing for understanding marginalized students’ participation in collaboration and learning",
+    "categories": [
+     "인식론적 프레이밍·행위주체성"
+    ]
+   },
+   {
+    "title": "Four years of collaboration in a professional learning community: Shifting toward supporting students' epistemic practices",
+    "categories": [
+     "교사학습공동체·교사 학습",
+     "과학 논변·소집단 담화",
+     "인식론적 프레이밍·행위주체성"
+    ]
+   }
+  ],
+  "international": 6
+ },
+ "yoo-junhee": {
+  "total": 4,
+  "categories": [
+   {
+    "label": "AI 챗봇·질의응답 분석",
+    "count": 3
+   },
+   {
+    "label": "과학 평가·인지 진단",
+    "count": 1
+   },
+   {
+    "label": "물리 개념 학습",
+    "count": 1
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "중등 과학교육용 챗봇 대화 로그 기반의 학생 연속 질의응답 분석",
+    "categories": [
+     "AI 챗봇·질의응답 분석"
+    ]
+   },
+   {
+    "title": "인공지능 문장 분류 모델 Sentence-BERT 기반 학교 맞춤형 고등학교 통합과학 질문-답변 챗봇 -개발 및 1년간 사용 분석-",
+    "categories": [
+     "AI 챗봇·질의응답 분석"
+    ]
+   },
+   {
+    "title": "인지 진단 이론을 활용한 중학교 2학년 옴의 법칙 형성 평가 결과 분석",
+    "categories": [
+     "과학 평가·인지 진단",
+     "물리 개념 학습"
+    ]
+   },
+   {
+    "title": "Doc2Vec을 이용한 중학교 과학 질문-답변 챗봇 개발 및 학생 질의 분석",
+    "categories": [
+     "AI 챗봇·질의응답 분석"
+    ]
+   }
+  ],
+  "international": "N.A."
+ }
+}

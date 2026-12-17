@@ -9,18 +9,27 @@
 //   6. 목록 카드: 연구자 수, 총 연구논문 수(7번), 연구자별 확인일(lastUpdatedAt), 상단 '최신 자료 반영'(asOf)이 데이터와 같아야 함.
 //   7. 목록 카드 '논문 키워드': data/research-categories.json 이 분류 규칙(research-categories.yaml)으로 다시 셌을 때와 같고,
 //      카드 표시(키워드·국제학술지 논문 수)가 그 파일과 같으며, KCI·해외 목록 논문이 모두 분류에 들어 있어야 함(빠지면 gen-categories.cjs 를 다시 돌림).
+//   8. 별도 목록(researchers.json 에 yearFrom 이 있는 폴더): 목록의 모든 논문이 yearFrom 이후.
+//   9. 별도 목록의 공유 연구자(shared: true)는 본 목록 기록과 같아야 함(sync-subset.mjs --check).
+//   1~7번은 폴더마다 따로 검사합니다.
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
-import { portfolioDir, loadData, readBlocks, listFiles, norm, dupKeys } from './lib.mjs';
+import { portfolioDirs, loadData, readBlocks, listFiles, norm, dupKeys } from './lib.mjs';
 const { loadRules, classify, cardHtml, intlHtml, totalHtml } = createRequire(import.meta.url)('./categories.cjs');
 
-const dir = portfolioDir();
+import { run as syncCheck } from './sync-subset.mjs';
 const errors = [];
 const warnings = [];
-const rel = (f) => path.relative(dir, f);
 const dot = (d) => d.replaceAll('-', '.');
 
+// 폴더마다 검사합니다(본 목록 + 별도 목록). 별도 목록(researchers.json 의 yearFrom)은 아래 8·9번도 검사합니다.
+let totalPeople = 0;
+const dirs = portfolioDirs();
+for (const dir of dirs) {
+const rel = (f) => path.relative(dir, f);
+const label = dirs.length > 1 ? `[폴더 ${dirs.indexOf(dir) + 1}] ` : '';
+const errCount = errors.length;
 // 1·2. 파일 전체 검사
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]));
 const files = walk(dir);
@@ -123,10 +132,27 @@ for (const r of recs) {
   }
 }
 
+
+// 8. 별도 목록: yearFrom 이전 논문이 없어야 함
+if (data.yearFrom != null) {
+  for (const r of recs) {
+    const lf = listFiles(dir, r.slug);
+    for (const f of [lf.kci, lf.intl].filter(Boolean)) {
+      if (!fs.existsSync(path.join(dir, f))) continue;
+      for (const [, arr] of Object.entries(readBlocks(path.join(dir, f)).blocks)) for (const p of arr) if (!(p.year >= data.yearFrom)) errors.push(`${f}: "${p.title.slice(0, 40)}"(${p.year})는 이 목록의 기간(${data.yearFrom}년 이후) 밖입니다.`);
+    }
+  }
+}
+for (let i = errCount; i < errors.length; i++) errors[i] = label + errors[i];
+totalPeople += recs.length;
+}
+// 9. 별도 목록의 공유 연구자가 본 목록과 같은지
+errors.push(...syncCheck(true));
+
 for (const w of warnings) console.warn('경고  ' + w);
 if (errors.length) {
   for (const e of errors) console.error('오류  ' + e);
   console.error(`\n연구자 포트폴리오: ${errors.length}건의 문제가 있습니다.`);
   process.exit(1);
 }
-console.log(`연구자 포트폴리오 ${recs.length}명 검사 통과 (경고 ${warnings.length}건).`);
+console.log(`연구자 포트폴리오 ${dirs.length}개 목록, ${totalPeople}명 검사 통과 (경고 ${warnings.length}건).`);

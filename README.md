@@ -155,6 +155,15 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
   - 바꾼 연구자 카드의 "자료 확인·반영일"과 `index.html` 상단 "최신 자료 반영" 날짜를 고칩니다.
   - 페이지 주소(폴더 이름)는 이슈·커밋 메시지·보고에 쓰지 않습니다. 스크립트도 폴더 이름을 적지 않고 `public/r/` 아래에서 찾습니다.
 
+### 별도 연구자 목록: 인포스피어 사업단 (2026-12-17)
+
+- 정대홍 교수 요청으로 만든 두 번째 숨김 목록입니다. `public/r/` 아래 다른 폴더에 있고, 본 목록과 같은 구조·디자인이지만 주소가 따로입니다(주소는 정대홍 교수만 압니다. 이슈·커밋·보고에 폴더 이름을 쓰지 않습니다).
+- 대상: 서울대 물리·화학·생물·지구과학교육과 교수 20명, 학과별로 묶어 표시. **최근 5년(2022~2026) 학술연구논문만** 싣습니다(정대홍 교수 결정). 학위논문·저술·특허는 조사하지 않습니다. 이 폴더의 `data/researchers.json`에 `yearFrom: 2022`가 있으면 별도 목록으로 봅니다.
+- 본 목록에 이미 있는 연구자 6명(정대홍·박진균·김진영·심지민·하민수·심수연)은 `shared: true`입니다. 새로 조사하지 않고 `node scripts/portfolio/sync-subset.mjs`가 본 목록의 KCI·해외 목록(정대홍 교수는 OpenAlex 스냅샷)에서 2022년 이후 논문만 옮겨 씁니다. 본 목록을 고친 뒤에는 이 스크립트를 돌립니다(월간 Actions도 돌림). 검사가 두 목록이 다르면 멈춥니다.
+- 나머지 14명은 이 폴더에서 직접 관리합니다: 학과·과학교육연구소 교수 소개 → KCI OpenAPI 저자 검색(서울대 소속, 또는 OpenAlex 본인 기록과 DOI가 같은 논문) → ORCID 연결 OpenAlex 기록(이름이 같은 다른 사람 논문은 `excluded.yaml`). 파일 이름은 `<slug>-kci-publications.js`, `<slug>-international-publications.js`. 키워드 규칙은 같은 `research-categories.yaml`(slug별)을 씁니다.
+- 결정(정대홍 교수, 2026-12-17): 조정효 교수는 서울대 OpenAlex 기록 우선. 저자 30명이 넘는 대형 공동연구 논문(최변각·권우진 등)은 싣되 저자를 앞 10명으로 줄이고 "대형 공동연구"로 표시합니다.
+- 검사·분석·월간 스크립트는 폴더마다 따로 돕니다. `gen-analysis.cjs`·`gen-categories.cjs`는 폴더를 주지 않으면 폴더마다 실행하고, 하나만 할 때는 `PORTFOLIO_DIR=<폴더>`를 줍니다. `update-openalex.mjs`는 별도 목록에만 있는 연구자의 OpenAlex 피인용·새 논문 후보(2022년 이후)도 다룹니다. `apply_monthly.py`는 본 목록만 고칩니다.
+
 ### 포트폴리오 자동 검사 (`scripts/portfolio/check.mjs`)
 
 `npm run check`, Pull Request 검사, 배포 때 함께 돌고, 어기면 배포가 멈춥니다.

@@ -107,3 +107,148 @@ excluded:
     title: "Sample Pretreatment and HRGC/HRMS Analysis for Determination of Dioxins in Environmental Samples"
     reason: "같은 OpenAlex 저자 기록(A5014750400)에 섞인 다른 김진영 논문 — 연구실 논문 목록에 없고 분야(유기발광소자·전기화학 촉매·환경·경영 등)가 다름"
     decided: "2026-12-16"
+  # ── 인포스피어 사업단 목록(별도 목록)에만 있는 연구자 (2026-12-17) ──
+  - researcher: noh-taehee
+    title: "Enhanced analog switching in Ta2O5/HfO2 bilayer resistive switching device for improved synaptic behavior in neuromorphic computing"
+    reason: "동명이인(주제·소속 불일치)"
+    decided: "2026-12-17"
+  - researcher: noh-taehee
+    title: "An Analysis of Self-Assessment in the Matter Units of 7th-Grade Science Textbooks Developed under the 2015 and 2022 Revised National Curricula"
+    reason: "KCI 목록에 국문 기록으로 이미 있는 논문의 영문 OpenAlex 기록(중복)"
+    decided: "2026-12-17"
+  - researcher: noh-taehee
+    title: "Science Teachers Analyses of Contrasting Questioning Video Cases"
+    reason: "KCI 목록에 국문 기록으로 이미 있는 논문의 영문 OpenAlex 기록(중복)"
+    decided: "2026-12-17"
+  - researcher: noh-taehee
+    title: "Chemistry Teachers Noticing of Students Essay-Type Test Results: A Comparative Analysis before and after the Presentation of a Four-Stage Problem-Solving Strategy"
+    reason: "KCI 목록에 국문 기록으로 이미 있는 논문의 영문 OpenAlex 기록(중복)"
+    decided: "2026-12-17"
+  - researcher: noh-taehee
+    title: "Pulse program for improving learning accuracy and reducing programming energy consumption of ferroelectric synaptic transistor"
+    reason: "동명이인(주제·소속 불일치)"
+    decided: "2026-12-17"
+  - researcher: noh-taehee
+    title: "Preservice Chemistry Teachers’ Knowledge and Educational Needs Regarding High School Students’ Views on Science-Technology-Society"
+    reason: "KCI 목록에 국문 기록으로 이미 있는 논문의 영문 OpenAlex 기록(중복)"
+    decided: "2026-12-17"
+  - researcher: noh-taehee
+    title: "Exploring Changes in Pre-service Science Teachers’ Questioning Purposes and Classroom Discourse through the Reflective Activity of Questioning Considering the Context of Discourse"
+    reason: "KCI 목록에 국문 기록으로 이미 있는 논문의 영문 OpenAlex 기록(중복)"
+    decided: "2026-12-17"
+  - researcher: noh-taehee
+    title: "Electrical cycling induced evolution of internal resistance and interfacial capacitance distributions in PZT thin-film capacitors"
+    reason: "동명이인(주제·소속 불일치)"
+    decided: "2026-12-17"
+  - researcher: lee-joonkyu
+    title: "Reduced expression of Pss gene in Drosophila cortex glia causes dopaminergic cell death"
+    reason: "동명이인(주제·소속 불일치)"
+    decided: "2026-12-17"
+  - researcher: lee-joonkyu
+    title: "자중효과를 고려한 말뚝의 좌굴하중"
+    reason: "동명이인(주제·소속 불일치)"
+    decided: "2026-12-17"
+  - researcher: lee-joonkyu
+    title: "지반보강용 그라우팅 말뚝의 응력분담비에 대한 수치해석적 연구"
+    reason: "동명이인(주제·소속 불일치)"
+    decided: "2026-12-17"
+  - researcher: kim-jaegeun
+    title: "Effects of Vitamin E Intake and Voluntary Wheel Running on Whole-Body and Skeletal Muscle Metabolism in Ovariectomized Mice"
+    reason: "소속 확인 안 됨(Incheon National University, Nutrients)"
+    decided: "2026-12-17"
+  - researcher: kim-jaegeun
+    title: "Role of cold-inducible RNA-binding protein in hypothalamic regulation of feeding behavior during fasting and cold exposure"
+    reason: "소속 확인 안 됨(Incheon National University, Biochemical and Biophysical Research Communications)"
+    decided: "2026-12-17"
+  - researcher: kim-jaegeun
+    title: "Exploring Financial Education as Citizenship Education"
+    reason: "소속 확인 안 됨(소속 없음, The SNU Journal of Education Research)"
+    decided: "2026-12-17"
+  - researcher: kim-jaegeun
+    title: "An Analysis of CSAT Economics of 2009 National Curriculum Period"
+    reason: "소속 확인 안 됨(소속 없음, 경제교육연구)"
+    decided: "2026-12-17"
+  - researcher: kim-jaegeun
+    title: "Prediction of Daylight Illuminance on Classroom Desk Surface Using Machine Learning Model and Illuminance Sensor"
+    reason: "소속 확인 안 됨(소속 없음, Korean Science Education Society for the Gifted)"
+    decided: "2026-12-17"
+  - researcher: kim-jaegeun
+    title: "Tax Education as Citizenship Education: Exploring the Concepts and Possibilities"
+    reason: "소속 확인 안 됨(소속 없음, 경제교육연구)"
+    decided: "2026-12-17"
+  - researcher: kim-jaegeun
+    title: "A Study on the Morphological Characteristics of the New Variety Carex bostrychostgma ‘Seolmaek’"
+    reason: "소속 확인 안 됨(소속 없음, Journal of Agriculture & Life Science)"
+    decided: "2026-12-17"
+  - researcher: kim-jaegeun
+    title: "An exploratory study of content elements in elementary social studies financial education"
+    reason: "소속 확인 안 됨(소속 없음, Korean Association For Learner-Centered Curriculum And Instruction)"
+    decided: "2026-12-17"
+  - researcher: kim-jaegeun
+    title: "Influence of Seawater Inundation and Combined Ecosystem Engineering on the Spatial Variability of Soil Properties in a Salt Marsh"
+    reason: "소속 확인 안 됨(소속 없음, JOURNAL OF THE KOREAN GEOMORPHOLOGICAL ASSOCIATION)"
+    decided: "2026-12-17"
+  - researcher: park-kyungae
+    title: "Lower socioeconomic status associated with higher tuberculosis rate in South Korea"
+    reason: "소속 확인 안 됨(Chosun University, BMC Pulmonary Medicine)"
+    decided: "2026-12-17"
+  - researcher: park-kyungae
+    title: "Validation of the Effectiveness of Empathetic Communication Program using Play: Focusing on Children's Emotional Regulation Ability, Emotionality, and Peer Relationship Skills Perceived by Teachers"
+    reason: "소속 확인 안 됨(소속 없음, Korean Association For Learner-Centered Curriculum And Instruction)"
+    decided: "2026-12-17"
+  - researcher: park-kyungae
+    title: "Experiences of Self-employed Women Confirmed With Coronavirus Disease 2019 in the Early Stages of the Pandemic: An Interpretative Phenomenological Analysis Study"
+    reason: "소속 확인 안 됨(Kwangwoon University, Korean Association for Qualitative Research)"
+    decided: "2026-12-17"
+  - researcher: park-kyungae
+    title: "Effectiveness and Treatment Mechanism of Self-compassion in the Treatment of Depression in Korea: Systematic Literature Review"
+    reason: "소속 확인 안 됨(소속 없음, 한국REBT인지행동치료연구)"
+    decided: "2026-12-17"
+  - researcher: park-kyungae
+    title: "A Study on the Validation of the Korean version of the irrational Performance Beliefs Inventory (iPBIK)"
+    reason: "소속 확인 안 됨(소속 없음, Korean Association For Learner-Centered Curriculum And Instruction)"
+    decided: "2026-12-17"
+  - researcher: park-kyungae
+    title: "Comparison of Growth and Nutritional Status between Children in North Korean Refugee Families and South Korean Children"
+    reason: "소속 확인 안 됨(Chosun University, JOURNAL OF THE KOREAN SOCIETY OF MATERNAL AND CHILD HEALTH)"
+    decided: "2026-12-17"
+  - researcher: park-kyungae
+    title: "An Interpretative Phenomenological Analysis (IPA) Study on the Formation and Change Process of Irrational Beliefs of REBT Psychotherapists"
+    reason: "소속 확인 안 됨(Kwangwoon University, Korean Association for Qualitative Research)"
+    decided: "2026-12-17"
+  - researcher: park-kyungae
+    title: "A Study on the Learning Experiences in Later Life Learners majoring Korean Traditional Performing Arts"
+    reason: "소속 확인 안 됨(소속 없음, Journal of Convergence and Consilience(JCC))"
+    decided: "2026-12-17"
+  - researcher: park-kyungae
+    title: "A study on the Design Characteristics of the Houses Built on Gap as a Urban Architectural Typology -focusing on ‘Void Metabolism’of Atelier Bow-Wow-"
+    reason: "소속 확인 안 됨(소속 없음, Journal of Basic Design & Art)"
+    decided: "2026-12-17"
+  - researcher: park-kyungae
+    title: "Exploratory Approach to Development of Tea Culture Education Curriculum on Metaverse: Focusing on Platform Zepeto"
+    reason: "소속 확인 안 됨(소속 없음, 한국차학회지)"
+    decided: "2026-12-17"
+  - researcher: park-kyungae
+    title: "A development of parent education model for child abusive parents as conducting Delphi survey"
+    reason: "소속 확인 안 됨(소속 없음, 아동과 권리)"
+    decided: "2026-12-17"
+  - researcher: park-kyungae
+    title: "A Systematic Literature Review on Conflicts and Conflicts Resolution Methods Experienced by Grandparents in Raising Grandchildren : Focusing on Qualitative Research"
+    reason: "소속 확인 안 됨(소속 없음, 한국REBT인지행동치료연구)"
+    decided: "2026-12-17"
+  - researcher: park-kyungae
+    title: "Prevalence of Malnutrition and Obesity Among Children and Adolescents From Immigrant Families Living in Korea"
+    reason: "소속 확인 안 됨(Chosun University, Journal of Korean Maternal and Child Health)"
+    decided: "2026-12-17"
+  - researcher: seo-kiweon
+    title: "Intranasal immunization with the recombinant measles virus encoding the spike protein of SARS-CoV-2 confers protective immunity against COVID-19 in hamsters"
+    reason: "동명이인(주제·소속 불일치)"
+    decided: "2026-12-17"
+  - researcher: seo-kiweon
+    title: "Recombinant measles virus encoding the spike protein of SARS-CoV-2 efficiently induces Th1 responses and neutralizing antibodies that block SARS-CoV-2 variants"
+    reason: "동명이인(주제·소속 불일치)"
+    decided: "2026-12-17"
+  - researcher: kwon-woojin
+    title: "자율주행 버스의 주행 안전을 위한 차량 간 통신 및 모델 예측 제어 기반 종 방향 거동 계획"
+    reason: "동명이인(주제·소속 불일치)"
+    decided: "2026-12-17"

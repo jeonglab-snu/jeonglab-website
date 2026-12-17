@@ -9,15 +9,20 @@ const {chromium} = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
-const findDir = () => {
+// public/r/ 아래 포트폴리오 폴더 전부(본 목록 + 별도 목록). 폴더를 주지 않으면 폴더마다 따로 실행합니다.
+const findDirs = () => {
   const base = path.resolve('public/r');
-  const d = fs.readdirSync(base).filter(x => fs.existsSync(path.join(base, x, 'data/researchers.json')));
-  if (d.length !== 1) throw new Error('public/r/ 아래 포트폴리오 폴더를 하나로 특정하지 못했습니다.');
-  return path.join(base, d[0]);
+  return fs.readdirSync(base).filter(x => fs.existsSync(path.join(base, x, 'data/researchers.json'))).sort().map(x => path.join(base, x));
+};
+const findDir = () => {
+  const d = findDirs();
+  if (d.length !== 1) throw new Error('public/r/ 아래 포트폴리오 폴더가 여러 개입니다. 폴더를 지정하세요(PORTFOLIO_DIR 또는 첫 인자).');
+  return d[0];
 };
 const MAIN = require.main === module;
-const BUILD = MAIN && process.argv[2] ? path.resolve(process.argv[2]) : findDir();
-const OUT = path.resolve(process.argv[3] || BUILD);
+const MULTI = !process.env.PORTFOLIO_DIR && !(MAIN && process.argv[2]) && findDirs().length > 1;
+const BUILD = process.env.PORTFOLIO_DIR ? path.resolve(process.env.PORTFOLIO_DIR) : MAIN && process.argv[2] ? path.resolve(process.argv[2]) : MULTI ? null : findDir();
+const OUT = BUILD && path.resolve((MAIN && process.argv[3]) || BUILD);
 const DATE = process.argv[4] || new Date().toISOString().slice(0, 10);
 const COLORS = ['#101c2d', '#087a5d', '#5b7fa6', '#a98b4e', '#7a6b9b', '#9aa6b4'];
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -240,9 +245,16 @@ function updateCategories(slugs, data, dir = OUT) {
   for (const [s, r] of Object.entries(out)) console.log(s, r.total, r.categories.map(c => `${c.label} ${c.count}`).join(' · '), r.other ? `· 기타 ${r.other}` : '');
 }
 
-module.exports = {collectAll, updateCategories, BUILD};
+module.exports = {collectAll, updateCategories, BUILD, MULTI, findDirs};
 
-if (MAIN) (async () => {
+// 폴더가 여러 개이면 폴더마다 다시 실행
+if (MAIN && MULTI) {
+  const dirs = findDirs();
+  for (const [i, d] of dirs.entries()) {
+    console.log(`== 포트폴리오 폴더 ${i + 1}/${dirs.length}`);
+    require('child_process').execFileSync(process.execPath, [__filename], {stdio: 'inherit', env: {...process.env, PORTFOLIO_DIR: d}});
+  }
+} else if (MAIN) (async () => {
   const {slugs, data} = await collectAll();
   const al = aliases();
   const names = Object.fromEntries(slugs.map(s => [s, data[s].name]));

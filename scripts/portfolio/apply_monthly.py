@@ -21,9 +21,13 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-_found = [p.parent.parent for p in (ROOT / "public/r").glob("*/data/researchers.json")]
+# 본 목록 폴더만 고친다(별도 목록 = researchers.json 에 yearFrom 이 있는 폴더). 별도 목록의 공유 연구자는
+# 반영 뒤 node scripts/portfolio/sync-subset.mjs 로 맞추고, 별도 목록에만 있는 연구자는 별도 목록 폴더를 직접 고친다.
+import json as _json
+_found = [p.parent.parent for p in (ROOT / "public/r").glob("*/data/researchers.json")
+          if _json.loads(p.read_text(encoding="utf-8")).get("yearFrom") is None]
 if len(_found) != 1:
-    sys.exit(f"public/r/ 아래 포트폴리오 폴더를 하나로 특정하지 못했다 ({len(_found)}개).")
+    sys.exit(f"public/r/ 아래 본 포트폴리오 폴더를 하나로 특정하지 못했다 ({len(_found)}개).")
 DIST = _found[0]
 DATE = sys.argv[1]
 DOT = DATE.replace("-", ".")

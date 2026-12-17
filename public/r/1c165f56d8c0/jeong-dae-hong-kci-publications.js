@@ -1,0 +1,200 @@
+window.KCI_PUBLICATIONS = [
+  {
+    "title": "UV-Visible 분광 분석에서 시료의 산란이 Beer-Lambert 법칙에 미치는 영향 가시화 연구",
+    "authors": "전웅일, 곽성준, 정대홍",
+    "year": 2026,
+    "venue": "현장과학교육, 20(5), 568–577",
+    "doi": "",
+    "citations": 0,
+    "citationDatabase": "KCI",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003401920",
+    "citationCheckedAt": "2026-12-16"
+  },
+  {
+    "title": "스마트폰 이미지 센서를 활용한 화학 평형의 온도 의존성 정량 측정 실험 장치 개발: 코발트(Ⅱ) 착물 평형 반응에 적용",
+    "authors": "은창우, 정대홍",
+    "year": 2026,
+    "venue": "현장과학교육, 20(5), 507–518",
+    "doi": "",
+    "citations": 0,
+    "citationDatabase": "KCI",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003401894",
+    "citationCheckedAt": "2026-12-16"
+  },
+  {
+    "title": "아이오딘 표준용액 제조 시 실험 안전을 고려한 산성 조건 완화 탐색 연구",
+    "authors": "하승주, 정대홍",
+    "year": 2026,
+    "venue": "현장과학교육, 20(5), 519–530",
+    "doi": "",
+    "citations": 0,
+    "citationDatabase": "KCI",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003401895",
+    "citationCheckedAt": "2026-12-16"
+  },
+  {
+    "title": "헤스 법칙 관련 실험 상황 해석 과정에서 나타나는 예비 화학 교사의 개념 자원 활성화 분석 -자원기반관점을 중심으로-",
+    "authors": "이가은, 정대홍, 손미현",
+    "year": 2026,
+    "venue": "한국과학교육학회지, 46(4), 577–594",
+    "doi": "",
+    "citations": 0,
+    "citationDatabase": "KCI",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375274",
+    "citationCheckedAt": "2026-12-16"
+  },
+  {
+    "title": "2022 개정 교육과정의 ‘통합과학 1, 2’에 대한 과학 교사 인식",
+    "authors": "고은정, 정대홍",
+    "year": 2025,
+    "venue": "현장과학교육, 19(5), 373–389",
+    "doi": "10.15737/ssj.19.5.202510.373",
+    "citations": 0,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003262564",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-16"
+  },
+  {
+    "title": "전기력 이용한 이온 이동 실험의주요 변인에 대한 실험적 탐색 연구",
+    "authors": "이다은, 이성균, 배중연, 정대홍",
+    "year": 2025,
+    "venue": "현장과학교육, 19(1), 1–12",
+    "doi": "10.15737/ssj.19.1.202502.1",
+    "citations": 0,
+    "citationDatabase": "KCI",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003179704",
+    "citationCheckedAt": "2026-12-16"
+  },
+  {
+    "title": "기체압력 센서를 이용한 화학 반응 속도 측정의 개선 방안 연구",
+    "authors": "하희연, 정대홍, 손미현",
+    "year": 2024,
+    "venue": "현장과학교육, 18(3), 208–216",
+    "doi": "10.15737/ssj.18.3.202408.208",
+    "citations": 1,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115982",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-16"
+  },
+  {
+    "title": "등압 조건 아래 Graham 확산을 위한 실험 방법 개발 연구",
+    "authors": "서은희, 정대홍",
+    "year": 2024,
+    "venue": "현장과학교육, 18(3), 217–226",
+    "doi": "10.15737/ssj.18.3.202408.217",
+    "citations": 0,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115986",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-16"
+  },
+  {
+    "title": "어는점 내림 실험의 온도 측정 장치 연구 -여러 개의 센서와 이중시험관 활용-",
+    "authors": "백명주, 정대홍",
+    "year": 2024,
+    "venue": "현장과학교육, 18(5), 552–564",
+    "doi": "10.15737/ssj.18.5.202412.552",
+    "citations": 0,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003163734",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-16"
+  },
+  {
+    "title": "일반계 고등학교 화학 실험 교과 운영경험에서 나타난 교사의 인식 분석 및 수업 개선 방안 탐색",
+    "authors": "이지은, 정대홍",
+    "year": 2024,
+    "venue": "현장과학교육, 18(5), 468–483",
+    "doi": "10.15737/ssj.18.5.202412.468",
+    "citations": 0,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003163700",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-16"
+  },
+  {
+    "title": "일반화학 아스피린 합성 실험에서 라만 분광학을 이용한 정량 방법 연구",
+    "authors": "백두현, 손원기, 정대홍",
+    "year": 2024,
+    "venue": "현장과학교육, 18(4), 322–329",
+    "doi": "10.15737/ssj.18.4.202410.322",
+    "citations": 0,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003135922",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-16"
+  },
+  {
+    "title": "강산과 강염기의 중화 반응에서 BTB 지시약 색 변화 관찰의 한계점 분석 및 개선 방안 제안",
+    "authors": "김세진, 정대홍",
+    "year": 2024,
+    "venue": "현장과학교육, 18(3), 227–237",
+    "doi": "10.15737/ssj.18.3.202408.227",
+    "citations": 1,
+    "citationDatabase": "KCI",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115987",
+    "citationCheckedAt": "2026-12-16"
+  },
+  {
+    "title": "입자 거동에 대한 미시적 관점과 과정적 관점에서의 교과서 설명 분석 -샤를 법칙을 중심으로-",
+    "authors": "하희연, 정대홍, 손미현",
+    "year": 2024,
+    "venue": "한국과학교육학회지, 44(6), 559–567",
+    "doi": "10.14697/jkase.2024.44.6.559",
+    "citations": 0,
+    "citationDatabase": "KCI",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003150565",
+    "citationCheckedAt": "2026-12-16"
+  },
+  {
+    "title": "끓는점 오름에 대한 실증적 고찰",
+    "authors": "손미현, 정대홍",
+    "year": 2023,
+    "venue": "현장과학교육, 17(1), 25–33",
+    "doi": "10.15737/ssj.17.1.202302.25",
+    "citations": 0,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938598",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-16"
+  },
+  {
+    "title": "끓음에 대한 교과서 설명과 실험 관찰 간 불일치 상황의 실증적 고찰",
+    "authors": "공소영, 정대홍, 손미현",
+    "year": 2023,
+    "venue": "현장과학교육, 17(5), 523–536",
+    "doi": "10.15737/ssj.17.5.202312.523",
+    "citations": 0,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003041194",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-16"
+  },
+  {
+    "title": "AI 융합교육이 학습자의 인공지능 가치 인식에 미치는 영향 – 방송미디어 분야 특성화고 학생 사례 중심으로",
+    "authors": "박정범, 정대홍",
+    "year": 2023,
+    "venue": "인공지능연구 논문지, 4(2), 15–29",
+    "doi": "10.52618/aied.2023.4.2.2",
+    "citations": 1,
+    "citationDatabase": "KCI",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003059155",
+    "citationCheckedAt": "2026-12-16"
+  },
+  {
+    "title": "데이터 기반 과학 탐구 사례 연구",
+    "authors": "한미영, 김현정, 정대홍",
+    "year": 2022,
+    "venue": "현장과학교육, 16(2), 165–178",
+    "doi": "10.15737/ssj.16.2.202205.165",
+    "citations": 17,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002846680",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-16"
+  },
+  {
+    "title": "무선 온도 센서를 활용한 샤를 법칙 실험 개선",
+    "authors": "백명주, 정대홍",
+    "year": 2022,
+    "venue": "현장과학교육, 16(3), 425–438",
+    "doi": "10.15737/ssj.16.3.202208.425",
+    "citations": 5,
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002875675",
+    "citationDatabase": "KCI",
+    "citationCheckedAt": "2026-12-16"
+  }
+];

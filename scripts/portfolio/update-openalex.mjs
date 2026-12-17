@@ -12,7 +12,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import yaml from 'js-yaml';
 import { openalex } from '../lib/openalex.mjs';
-import { portfolioDir, reviewDir, loadData, saveData, readBlocks, writeBlocks, listFiles, dupKeys, norm, today } from './lib.mjs';
+import { portfolioDir, subsetDirs, reviewDir, loadData, saveData, readBlocks, writeBlocks, listFiles, dupKeys, norm, today } from './lib.mjs';
 
 const dir = portfolioDir();
 const DATE = today();
@@ -22,14 +22,16 @@ const failures = [];
 const doiOf = (s) => (s ?? '').toString().toLowerCase().replace(/^https?:\/\/(dx\.)?doi\.org\//, '').trim();
 
 // 1. 피인용 (DOI 기준)
+// 본 목록과, 별도 목록에만 있는 연구자(shared 아님)의 해외 목록. 별도 목록의 공유 연구자는 sync-subset.mjs 가 본 목록에서 다시 만듭니다.
+const lists = [{ dir, data }, ...subsetDirs().map((d) => ({ dir: d, data: loadData(d) }))];
 const files = new Map();
-for (const r of data.researchers) {
-  const { intl } = listFiles(dir, r.slug);
-  if (intl && fs.existsSync(path.join(dir, intl))) files.set(intl, { ...readBlocks(path.join(dir, intl)), slug: r.slug });
+for (const L of lists) for (const r of L.data.researchers.filter((x) => !x.shared)) {
+  const { intl } = listFiles(L.dir, r.slug);
+  if (intl && fs.existsSync(path.join(L.dir, intl))) files.set(path.join(L.dir, intl), { ...readBlocks(path.join(L.dir, intl)), slug: r.slug });
 }
 const wanted = new Set();
 for (const f of files.values()) for (const [k, arr] of Object.entries(f.blocks)) if (k.includes('INTERNATIONAL')) for (const p of arr) if (p.citationDatabase === 'OpenAlex' && doiOf(p.doi)) wanted.add(doiOf(p.doi));
-for (const r of data.researchers) for (const p of r.publications ?? []) if (p.citationDatabase === 'OpenAlex' && doiOf(p.doi)) wanted.add(doiOf(p.doi));
+for (const L of lists) for (const r of L.data.researchers.filter((x) => !x.shared)) for (const p of r.publications ?? []) if (p.citationDatabase === 'OpenAlex' && doiOf(p.doi)) wanted.add(doiOf(p.doi));
 const found = new Map();
 try {
   const list = [...wanted];
@@ -51,14 +53,16 @@ if (found.size) {
         p.citations = n.cites; p.citationUrl = n.work; p.citationCheckedAt = DATE;
       }
     }
-    writeBlocks(path.join(dir, file), f.text, f.blocks);
+    writeBlocks(file, f.text, f.blocks);
   }
-  for (const r of data.researchers) for (const p of r.publications ?? []) {
-    const n = p.citationDatabase === 'OpenAlex' && found.get(doiOf(p.doi));
-    if (!n) continue;
-    p.citationCount = n.cites; p.citationUrl = n.work; p.citationCheckedAt = DATE;
+  for (const L of lists) {
+    for (const r of L.data.researchers.filter((x) => !x.shared)) for (const p of r.publications ?? []) {
+      const n = p.citationDatabase === 'OpenAlex' && found.get(doiOf(p.doi));
+      if (!n) continue;
+      p.citationCount = n.cites; p.citationUrl = n.work; p.citationCheckedAt = DATE;
+    }
+    saveData(L.dir, L.data);
   }
-  saveData(dir, data);
 }
 log.push(`피인용: OpenAlex 기록 ${wanted.size}편 중 ${found.size}편 확인, ${citeChanged}편 바뀜`);
 
@@ -118,15 +122,17 @@ if (fs.existsSync(snapFile)) {
 const exFile = path.join(reviewDir, 'excluded.yaml');
 const excluded = (fs.existsSync(exFile) ? yaml.load(fs.readFileSync(exFile, 'utf8'))?.excluded : null) ?? [];
 const candidates = [];
-for (const r of data.researchers.filter((x) => x.openalexAuthorId)) {
-  const { kci, intl } = listFiles(dir, r.slug);
+for (const { dir: ldir, data: ldata } of lists) for (const r of ldata.researchers.filter((x) => x.openalexAuthorId && !x.shared)) {
+  const sub = ldata.yearFrom != null;
+  const { kci, intl } = listFiles(ldir, r.slug);
   const shown = [];
-  for (const f of [kci, intl].filter(Boolean)) for (const [, arr] of Object.entries(readBlocks(path.join(dir, f)).blocks)) shown.push(...arr);
+  for (const f of [kci, intl].filter(Boolean)) for (const [, arr] of Object.entries(readBlocks(path.join(ldir, f)).blocks)) shown.push(...arr);
   const known = new Set(shown.flatMap(dupKeys));
   const ex = excluded.filter((x) => x.researcher === r.slug);
   try {
     const works = (await openalex(`https://api.openalex.org/works?filter=authorships.author.id:${r.openalexAuthorId}&per-page=200&sort=publication_year:desc`)).results.filter(keep);
     for (const w of works) {
+      if (sub && !(w.publication_year >= ldata.yearFrom)) continue;
       const b = w.biblio ?? {};
       const venue = [w.primary_location?.source?.display_name, b.volume && (b.issue ? `${b.volume}(${b.issue})` : b.volume), b.first_page && (b.last_page && b.last_page !== b.first_page ? `${b.first_page}–${b.last_page}` : b.first_page)].filter(Boolean).join(', ');
       const cand = { title: w.title, year: w.publication_year, venue, doi: doiOf(w.doi) };
@@ -135,7 +141,7 @@ for (const r of data.researchers.filter((x) => x.openalexAuthorId)) {
       const me = w.authorships.find((a) => a.author?.id?.endsWith(r.openalexAuthorId));
       const orcid = (me?.author?.orcid ?? '').replace('https://orcid.org/', '');
       candidates.push({
-        researcher: r.slug, name: r.name, ...cand,
+        researcher: r.slug, name: r.name, ...(sub ? { list: ldata.collection ?? '별도 목록' } : {}), ...cand,
         authors: w.authorships.map((a) => a.raw_author_name || a.author?.display_name).join(', '),
         citations: w.cited_by_count, openalex: w.id,
         affiliation: (me?.raw_affiliation_strings ?? []).join(' | '),

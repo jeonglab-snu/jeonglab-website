@@ -6,14 +6,21 @@ import path from 'node:path';
 export const root = process.cwd();
 export const reviewDir = path.join(root, 'scripts/review/portfolio');
 
-export function portfolioDir() {
+// public/r/ 아래 포트폴리오 폴더 전부. 본 목록(원본) 하나와, 일부 연구자·기간만 싣는 별도 목록(researchers.json 에 yearFrom)이 있을 수 있습니다.
+export function portfolioDirs() {
   const base = path.join(root, 'public/r');
-  const dirs = fs.existsSync(base)
-    ? fs.readdirSync(base).filter((d) => fs.existsSync(path.join(base, d, 'data/researchers.json')))
+  return fs.existsSync(base)
+    ? fs.readdirSync(base).filter((d) => fs.existsSync(path.join(base, d, 'data/researchers.json'))).sort().map((d) => path.join(base, d))
     : [];
-  if (dirs.length !== 1) throw new Error(`public/r/ 아래 포트폴리오 폴더를 하나로 특정하지 못했습니다 (${dirs.length}개).`);
-  return path.join(base, dirs[0]);
 }
+export const isSubset = (dir) => loadData(dir).yearFrom != null;
+// 본 목록 폴더(yearFrom 이 없는 폴더). 월간 반영 스크립트는 이 폴더를 고치고, 별도 목록은 sync-subset.mjs 가 맞춥니다.
+export function portfolioDir() {
+  const dirs = portfolioDirs().filter((d) => !isSubset(d));
+  if (dirs.length !== 1) throw new Error(`public/r/ 아래 본 포트폴리오 폴더를 하나로 특정하지 못했습니다 (${dirs.length}개).`);
+  return dirs[0];
+}
+export const subsetDirs = () => portfolioDirs().filter(isSubset);
 
 export const today = () => new Date().toISOString().slice(0, 10);
 

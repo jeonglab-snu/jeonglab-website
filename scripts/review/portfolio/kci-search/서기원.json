@@ -1,0 +1,1791 @@
+{
+ "name": "서기원",
+ "checkedAt": "2026-12-17",
+ "total": 43,
+ "records": [
+  {
+   "id": "ART003157341",
+   "title": "실환경에서 공기청정기와 환기장치 운전에 따른 초미세먼지와 유해가스 제거 성능 평가",
+   "title_en": "Evaluation of performance removal of PM2.5 and chemicals with respect to the operation of air cleaner and ventilation device",
+   "journal": "PARTICLE AND AEROSOL RESEARCH",
+   "year": 2024,
+   "volume": "20",
+   "issue": "4",
+   "fpage": "161",
+   "lpage": "167",
+   "biblio": "20(4), 161–167",
+   "doi": "10.11629/jpaar.2024.20.4.161",
+   "authors": [
+    {
+     "name": "노광철",
+     "affiliation": "에어랩 주식회사",
+     "english": "Noh, Kwang-Chul"
+    },
+    {
+     "name": "박동률",
+     "affiliation": "공기과학연구소, LG전자",
+     "english": ""
+    },
+    {
+     "name": "서기원",
+     "affiliation": "공기과학연구소, LG전자",
+     "english": ""
+    },
+    {
+     "name": "박형호",
+     "affiliation": "공기과학연구소, LG전자",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003157341"
+  },
+  {
+   "id": "ART001430813",
+   "title": "국제금융환경의 변화와 우리의 대응",
+   "title_en": "",
+   "journal": "전문경영인연구",
+   "year": 1998,
+   "volume": "1",
+   "issue": "1",
+   "fpage": "139",
+   "lpage": "162",
+   "biblio": "1(1), 139–162",
+   "doi": "",
+   "authors": [
+    {
+     "name": "서기원",
+     "affiliation": "순천향대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001430813"
+  },
+  {
+   "id": "ART001601889",
+   "title": "Gravity Recovery and Climate Experiment (GRACE) 중력자료 해석을 위한 자료 처리 및 응용",
+   "title_en": "Data Reductions of Gravity Recovery and Climate Experiment (GRACE) Gravity Solutions and Their Applications",
+   "journal": "한국지구과학회지",
+   "year": 2011,
+   "volume": "32",
+   "issue": "6",
+   "fpage": "586",
+   "lpage": "594",
+   "biblio": "32(6), 586–594",
+   "doi": "",
+   "authors": [
+    {
+     "name": "서기원",
+     "affiliation": "극지연구소",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001601889"
+  },
+  {
+   "id": "ART002055576",
+   "title": "이동통신 대역통과 여파기용 압전 박막 음향공진기의 유한차분 시간영역법에 의한 해석",
+   "title_en": "Finite-Difference Time-Domain (FDTD) Analysis of Thin Film Bulk Acoustic Resonator (TFBAR) for Mobile Communication Bandpass Filter",
+   "journal": "Telecommunications Review",
+   "year": 2002,
+   "volume": "12",
+   "issue": "2",
+   "fpage": "291",
+   "lpage": "296",
+   "biblio": "12(2), 291–296",
+   "doi": "",
+   "authors": [
+    {
+     "name": "서기원",
+     "affiliation": "LG 전자",
+     "english": ""
+    },
+    {
+     "name": "주세훈",
+     "affiliation": "한양대학교",
+     "english": ""
+    },
+    {
+     "name": "김형동",
+     "affiliation": "한양대학교",
+     "english": "Hyeongdong Kim"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002055576"
+  },
+  {
+   "id": "ART001172563",
+   "title": "멀티미디어 이동형 단말을 위한 축구경기 비디오의 지능적 디스플에이 방법",
+   "title_en": "An Intelligent Display Scheme of Soccer Video for Multimedia Mobile Devices",
+   "journal": "방송공학회 논문지",
+   "year": 2006,
+   "volume": "11",
+   "issue": "2",
+   "fpage": "207",
+   "lpage": "221",
+   "biblio": "11(2), 207–221",
+   "doi": "",
+   "authors": [
+    {
+     "name": "서기원",
+     "affiliation": "한국정보통신대학교",
+     "english": ""
+    },
+    {
+     "name": "김창익",
+     "affiliation": "한국과학기술원",
+     "english": "Changick Kim"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001172563"
+  },
+  {
+   "id": "ART001720607",
+   "title": "플라즈마 중합된 아크릴산 및 하이드록시아파타이트 필름이 코팅된 3 차원 폴리카프로락톤 스캐폴드의 특성 및 생체적합성 평가",
+   "title_en": "Characteristics and Biocompatibility of Three-Dimensional (3D) Polycaprolactone (PCL) Scaffold Coated with Plasma-Polymerized Acrylic Acid (PPAAc) and Hydroxyapatite (HAp) Film",
+   "journal": "대한치과재료학회지",
+   "year": 2012,
+   "volume": "39",
+   "issue": "4",
+   "fpage": "339",
+   "lpage": "346",
+   "biblio": "39(4), 339–346",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이상준",
+     "affiliation": "조선대학교",
+     "english": ""
+    },
+    {
+     "name": "서기원",
+     "affiliation": "조선대학교",
+     "english": ""
+    },
+    {
+     "name": "고영무",
+     "affiliation": "조선대학교",
+     "english": "YEONG-MU KO"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001720607"
+  },
+  {
+   "id": "ART001773090",
+   "title": "특성화고등학교의 체육교사가 직무 수행 중에 경험하는 정서",
+   "title_en": "A study of Experienced by Physical Education Teachers in a Specialized High School",
+   "journal": "한국체육교육학회지",
+   "year": 2013,
+   "volume": "18",
+   "issue": "1",
+   "fpage": "65",
+   "lpage": "79",
+   "biblio": "18(1), 65–79",
+   "doi": "",
+   "authors": [
+    {
+     "name": "서기원",
+     "affiliation": "한국교원대학교",
+     "english": ""
+    },
+    {
+     "name": "정구인",
+     "affiliation": "한국교원대학교",
+     "english": "Jung, Koo-in"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001773090"
+  },
+  {
+   "id": "ART001221768",
+   "title": "Effect of surface treatment methods on the shear bond strength of resincement to zirconia ceramic",
+   "title_en": "Effect of surface treatment methods on the shear bond strength of resincement to zirconia ceramic",
+   "journal": "대한치과보철학회지",
+   "year": 2007,
+   "volume": "45",
+   "issue": "6",
+   "fpage": "743",
+   "lpage": "752",
+   "biblio": "45(6), 743–752",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이호정",
+     "affiliation": "고려의대",
+     "english": ""
+    },
+    {
+     "name": "류재준",
+     "affiliation": "고려의대",
+     "english": ""
+    },
+    {
+     "name": "신상완",
+     "affiliation": "고려대학교",
+     "english": ""
+    },
+    {
+     "name": "서기원",
+     "affiliation": "고려의대",
+     "english": ""
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001221768"
+  },
+  {
+   "id": "ART002196572",
+   "title": "계단 보행 근력 보조를 위한 착용형 로봇의 설계 및 제어",
+   "title_en": "Design and Control of a Wearable Robot for Stair-Climbing Assistance",
+   "journal": "한국생산제조학회지",
+   "year": 2017,
+   "volume": "26",
+   "issue": "1",
+   "fpage": "89",
+   "lpage": "99",
+   "biblio": "26(1), 89–99",
+   "doi": "10.7735/ksmte.2017.26.1.89",
+   "authors": [
+    {
+     "name": "김명주",
+     "affiliation": "서울과학기술대학교",
+     "english": ""
+    },
+    {
+     "name": "강병현",
+     "affiliation": "서울과학기술대학교",
+     "english": ""
+    },
+    {
+     "name": "김옥식",
+     "affiliation": "서울과학기술대학교",
+     "english": ""
+    },
+    {
+     "name": "서기원",
+     "affiliation": "서울과학기술대학교",
+     "english": ""
+    },
+    {
+     "name": "김정엽",
+     "affiliation": "서울과학기술대학교",
+     "english": "Jung-Yup Kim"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002196572"
+  },
+  {
+   "id": "ART001215221",
+   "title": "일개 대학병원 외래에서 Women's Health Initiative(WHI) 연구발표 이후 골다공증 관련 약물의 처방 변화",
+   "title_en": "Change in Medication of Osteoporosis in a University Hospital after Women's Health Initiative (WHI) Clinical Trial",
+   "journal": "Korean Journal of Family Medicine",
+   "year": 2007,
+   "volume": "28",
+   "issue": "11",
+   "fpage": "824",
+   "lpage": "829",
+   "biblio": "28(11), 824–829",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김태훈",
+     "affiliation": "울산대학교",
+     "english": "Taehoon Kim"
+    },
+    {
+     "name": "김영식",
+     "affiliation": "울산대학교",
+     "english": "KIM， YOUNG-SIK"
+    },
+    {
+     "name": "선우성",
+     "affiliation": "울산대학교",
+     "english": "Sung SUNWOO"
+    },
+    {
+     "name": "서기원",
+     "affiliation": "울산대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001215221"
+  },
+  {
+   "id": "ART002036167",
+   "title": "약물 서방 방출형 다공성 수산화인회석",
+   "title_en": "Porous Hydroxyapatite for Sustained Drug Release",
+   "journal": "대한치과재료학회지",
+   "year": 2015,
+   "volume": "42",
+   "issue": "3",
+   "fpage": "217",
+   "lpage": "228",
+   "biblio": "42(3), 217–228",
+   "doi": "10.14815/kjdm.2015.42.3.217",
+   "authors": [
+    {
+     "name": "서기원",
+     "affiliation": "조선대학교",
+     "english": ""
+    },
+    {
+     "name": "강동호",
+     "affiliation": "조선대학교 치과대학 치과재료학교실",
+     "english": "Dong-Ho Kang"
+    },
+    {
+     "name": "고영무",
+     "affiliation": "조선대학교",
+     "english": "YEONG-MU KO"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002036167"
+  },
+  {
+   "id": "ART001362306",
+   "title": "지구측지관측시스템(GGOS) 연구동향",
+   "title_en": "Introduction of the Global Geodetic Observing System",
+   "journal": "한국지구과학회지",
+   "year": 2009,
+   "volume": "30",
+   "issue": "3",
+   "fpage": "381",
+   "lpage": "397",
+   "biblio": "30(3), 381–397",
+   "doi": "",
+   "authors": [
+    {
+     "name": "신영홍",
+     "affiliation": "한국천문연구원",
+     "english": ""
+    },
+    {
+     "name": "박종욱",
+     "affiliation": "한국천문연구원",
+     "english": "Jong-Uk Park"
+    },
+    {
+     "name": "서기원",
+     "affiliation": "극지연구소",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001362306"
+  },
+  {
+   "id": "ART001479613",
+   "title": "경구백신의 효율적인 적용을 위한 면역 보조제 개발",
+   "title_en": "Development of adjuvant for effective oral vaccine application",
+   "journal": "Journal of Plant Biotechnology",
+   "year": 2010,
+   "volume": "37",
+   "issue": "3",
+   "fpage": "283",
+   "lpage": "291",
+   "biblio": "37(3), 283–291",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김새해",
+     "affiliation": "전북대학교",
+     "english": ""
+    },
+    {
+     "name": "장용석",
+     "affiliation": "전북대학교",
+     "english": "Yong-Suk Jang"
+    },
+    {
+     "name": "서기원",
+     "affiliation": "전북대학교",
+     "english": ""
+    },
+    {
+     "name": "김주",
+     "affiliation": "전전생물소재연구소",
+     "english": "Ju Kim"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001479613"
+  },
+  {
+   "id": "ART001462425",
+   "title": "슬롯/T-슬롯 커패시티브 커플링을 이용한 마이크로스트립 패치 안테나의 특성 연구",
+   "title_en": "A Study on the Characteristics of Microstrip Patch Antenna with Slot/T-Slot Capacitive Coupling",
+   "journal": "전기학회논문지ABCD",
+   "year": 2010,
+   "volume": "59",
+   "issue": "7",
+   "fpage": "1282",
+   "lpage": "1288",
+   "biblio": "59(7), 1282–1288",
+   "doi": "",
+   "authors": [
+    {
+     "name": "서기원",
+     "affiliation": "국민대학교",
+     "english": ""
+    },
+    {
+     "name": "노형환",
+     "affiliation": "국민대학교",
+     "english": ""
+    },
+    {
+     "name": "성영락",
+     "affiliation": "국민대학교",
+     "english": "Young-Rak Seong"
+    },
+    {
+     "name": "오하령",
+     "affiliation": "국민대학교",
+     "english": "Ha-Ryoung Oh"
+    },
+    {
+     "name": "박준석",
+     "affiliation": "국민대학교",
+     "english": "Junseok Park"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001462425"
+  },
+  {
+   "id": "ART002103718",
+   "title": "소셜 네트워크에서 모바일 사용자 이동 패턴을 이용한 친구 추천 기법",
+   "title_en": "Friend Recommendation Scheme Using Moving Patterns of Mobile Users in Social Networks",
+   "journal": "한국콘텐츠학회 논문지",
+   "year": 2016,
+   "volume": "16",
+   "issue": "4",
+   "fpage": "56",
+   "lpage": "64",
+   "biblio": "16(4), 56–64",
+   "doi": "10.5392/jkca.2016.16.04.056",
+   "authors": [
+    {
+     "name": "복경수",
+     "affiliation": "충북대학교",
+     "english": "Kyoungsoo Bok"
+    },
+    {
+     "name": "서기원",
+     "affiliation": "충북대학교",
+     "english": ""
+    },
+    {
+     "name": "임종태",
+     "affiliation": "충북대학교",
+     "english": "Jongtae Lim"
+    },
+    {
+     "name": "유재수",
+     "affiliation": "충북대학교",
+     "english": "Yoo, Jae-soo"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002103718"
+  },
+  {
+   "id": "ART001499410",
+   "title": "이중대역/이중편파 패치 안테나를 이용한 렉테나 설계",
+   "title_en": "Design of a Rectenna Using Dual Band/Dual Polarization Microstrip Patch Antenna",
+   "journal": "전기학회논문지ABCD",
+   "year": 2010,
+   "volume": "59",
+   "issue": "12",
+   "fpage": "2268",
+   "lpage": "2272",
+   "biblio": "59(12), 2268–2272",
+   "doi": "",
+   "authors": [
+    {
+     "name": "서기원",
+     "affiliation": "국민대학교",
+     "english": ""
+    },
+    {
+     "name": "김정한",
+     "affiliation": "국민대학교",
+     "english": ""
+    },
+    {
+     "name": "노형환",
+     "affiliation": "국민대학교",
+     "english": ""
+    },
+    {
+     "name": "성영락",
+     "affiliation": "국민대학교",
+     "english": "Young-Rak Seong"
+    },
+    {
+     "name": "오하령",
+     "affiliation": "국민대학교",
+     "english": "Ha-Ryoung Oh"
+    },
+    {
+     "name": "박준석",
+     "affiliation": "국민대학교",
+     "english": "Junseok Park"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001499410"
+  },
+  {
+   "id": "ART001864917",
+   "title": "고관절 주변에 발생한 요독성 종양성 석회증",
+   "title_en": "Uremic Tumoral Calcinosis around the Hip Joint in a Patient on Hemodialysis",
+   "journal": "Hip and Pelvis",
+   "year": 2014,
+   "volume": "26",
+   "issue": "1",
+   "fpage": "55",
+   "lpage": "61",
+   "biblio": "26(1), 55–61",
+   "doi": "10.5371/hp.2014.26.1.55",
+   "authors": [
+    {
+     "name": "서유성",
+     "affiliation": "순천향대학교",
+     "english": "You-Sung Suh"
+    },
+    {
+     "name": "천동일",
+     "affiliation": "순천향대학교",
+     "english": "Dong-il Chun"
+    },
+    {
+     "name": "최성우",
+     "affiliation": "순천향대학교 의과대학",
+     "english": "Sung-Woo Choi"
+    },
+    {
+     "name": "김용범",
+     "affiliation": "순천향대학교 의과대학",
+     "english": ""
+    },
+    {
+     "name": "장병웅",
+     "affiliation": "순천향대학교 의과대학",
+     "english": "Byung-Woong Jang"
+    },
+    {
+     "name": "서기원",
+     "affiliation": "순천향대학교 의과대학",
+     "english": ""
+    },
+    {
+     "name": "최형석",
+     "affiliation": "순천향대학교",
+     "english": "Hyungsuk Choi"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001864917"
+  },
+  {
+   "id": "ART001924858",
+   "title": "빅데이터 환경에서 연속 질의 처리를 위한 리버스 k-최근접 질의 처리 기법",
+   "title_en": "Reverse k-Nearest Neighbor Query Processing Method for Continuous Query Processing in Bigdata Environments",
+   "journal": "한국콘텐츠학회 논문지",
+   "year": 2014,
+   "volume": "14",
+   "issue": "10",
+   "fpage": "454",
+   "lpage": "462",
+   "biblio": "14(10), 454–462",
+   "doi": "10.5392/jkca.2014.14.10.454",
+   "authors": [
+    {
+     "name": "임종태",
+     "affiliation": "충북대학교",
+     "english": "Jongtae Lim"
+    },
+    {
+     "name": "박선용",
+     "affiliation": "충북대학교",
+     "english": ""
+    },
+    {
+     "name": "서기원",
+     "affiliation": "충북대학교",
+     "english": ""
+    },
+    {
+     "name": "이민호",
+     "affiliation": "한국과학기술정보연구원",
+     "english": "MIN-HO LEE"
+    },
+    {
+     "name": "복경수",
+     "affiliation": "충북대학교",
+     "english": "Kyoungsoo Bok"
+    },
+    {
+     "name": "유재수",
+     "affiliation": "충북대학교",
+     "english": "Yoo, Jae-soo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001924858"
+  },
+  {
+   "id": "ART001033454",
+   "title": "이동형 단말기에서의 축구경기 시청을 위한 해상도 및 관심 영역 크기에 관한 사용자 만족도 조사",
+   "title_en": "Studying the Viewers' Acceptability on the Image Resolutions andAssessing the ROI-Based Scheme for Mobile Displays",
+   "journal": "방송공학회 논문지",
+   "year": 2006,
+   "volume": "11",
+   "issue": "3",
+   "fpage": "336",
+   "lpage": "348",
+   "biblio": "11(3), 336–348",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김창익",
+     "affiliation": "한국과학기술원",
+     "english": "Changick Kim"
+    },
+    {
+     "name": "고재승",
+     "affiliation": "한국정보통신대학교",
+     "english": ""
+    },
+    {
+     "name": "안일구",
+     "affiliation": "한국정보통신대학교",
+     "english": ""
+    },
+    {
+     "name": "이재호",
+     "affiliation": "한국정보통신대학교",
+     "english": ""
+    },
+    {
+     "name": "서기원",
+     "affiliation": "WRG",
+     "english": ""
+    },
+    {
+     "name": "권재훈",
+     "affiliation": "삼성전자",
+     "english": ""
+    },
+    {
+     "name": "주영훈",
+     "affiliation": "삼성전자",
+     "english": ""
+    },
+    {
+     "name": "오윤제",
+     "affiliation": "삼성전자",
+     "english": ""
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001033454"
+  },
+  {
+   "id": "ART001688372",
+   "title": "Installation of Very Broadband Seismic Stations to Observe Seismic and Cryogenic Signals, Antarctica",
+   "title_en": "Installation of Very Broadband Seismic Stations to Observe Seismic and Cryogenic Signals, Antarctica",
+   "journal": "지구물리와 물리탐사",
+   "year": 2012,
+   "volume": "15",
+   "issue": "3",
+   "fpage": "144",
+   "lpage": "149",
+   "biblio": "15(3), 144–149",
+   "doi": "10.7582/gge.2012.15.3.144",
+   "authors": [
+    {
+     "name": "이원상",
+     "affiliation": "극지연구소",
+     "english": ""
+    },
+    {
+     "name": "박용철",
+     "affiliation": "극지연구소",
+     "english": ""
+    },
+    {
+     "name": "윤숙영",
+     "affiliation": "극지연구소",
+     "english": ""
+    },
+    {
+     "name": "서기원",
+     "affiliation": "극지연구소",
+     "english": ""
+    },
+    {
+     "name": "이태규",
+     "affiliation": "서울대학교",
+     "english": "Tae-Gyu Yee"
+    },
+    {
+     "name": "최한진",
+     "affiliation": "극지연구소",
+     "english": ""
+    },
+    {
+     "name": "윤호일",
+     "affiliation": "극지연구소",
+     "english": ""
+    },
+    {
+     "name": "채남이",
+     "affiliation": "극지연구소",
+     "english": "Chae， Namyi"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001688372"
+  },
+  {
+   "id": "ART001150011",
+   "title": "라만 분광법을 이용한 위의 정상 조직과 암 조직 분석",
+   "title_en": "Analysis of Normal and Cancer Tissue in the Stomach Using Raman Spectroscopy",
+   "journal": "Annals of Surgical Treatment and Research",
+   "year": 2005,
+   "volume": "69",
+   "issue": "2",
+   "fpage": "113",
+   "lpage": "119",
+   "biblio": "69(2), 113–119",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이상협",
+     "affiliation": "부산대학교",
+     "english": ""
+    },
+    {
+     "name": "서기원",
+     "affiliation": "부산대학교",
+     "english": ""
+    },
+    {
+     "name": "이시학",
+     "affiliation": "부산대학교",
+     "english": ""
+    },
+    {
+     "name": "전태용",
+     "affiliation": "부산대학교",
+     "english": ""
+    },
+    {
+     "name": "심문섭",
+     "affiliation": "부산대학교",
+     "english": ""
+    },
+    {
+     "name": "김형회",
+     "affiliation": "부산대학교",
+     "english": ""
+    },
+    {
+     "name": "이상엽",
+     "affiliation": "부산대학교",
+     "english": ""
+    },
+    {
+     "name": "정의덕",
+     "affiliation": "한국기초과학지원연구원",
+     "english": "Euh Duck Jeong"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001150011"
+  },
+  {
+   "id": "ART001079654",
+   "title": "극지 생물의 저온적응 기작과 저온 생물학적 응용 연구",
+   "title_en": "Cryobiological Perspectives on the Cold Adaptation of Polar Organisms",
+   "journal": "Ocean and Polar Research",
+   "year": 2007,
+   "volume": "29",
+   "issue": "3",
+   "fpage": "263",
+   "lpage": "271",
+   "biblio": "29(3), 263–271",
+   "doi": "",
+   "authors": [
+    {
+     "name": "강성호",
+     "affiliation": "극지연구소",
+     "english": "Sung-Ho Kang"
+    },
+    {
+     "name": "주형민",
+     "affiliation": "극지연구소",
+     "english": "Hyoung-Min JOO"
+    },
+    {
+     "name": "박승일",
+     "affiliation": "극지연구소",
+     "english": ""
+    },
+    {
+     "name": "정웅식",
+     "affiliation": "극지연구소",
+     "english": ""
+    },
+    {
+     "name": "홍성수",
+     "affiliation": "극지연구소",
+     "english": ""
+    },
+    {
+     "name": "서기원",
+     "affiliation": "극지연구소",
+     "english": ""
+    },
+    {
+     "name": "전미사",
+     "affiliation": "극지연구소",
+     "english": ""
+    },
+    {
+     "name": "최한구",
+     "affiliation": "극지연구소",
+     "english": ""
+    },
+    {
+     "name": "김학준",
+     "affiliation": "한국해양연구원부설극지연구소",
+     "english": "Hak Jun Kim"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001079654"
+  },
+  {
+   "id": "ART003071417",
+   "title": "유아·놀이 중심 교육과정에서 유아의 물감 놀이 다시 보기",
+   "title_en": "Rethinking Children's Paint Play in Child-Centered & Play-Based Curriculum",
+   "journal": "영유아교육과정연구",
+   "year": 2024,
+   "volume": "14",
+   "issue": "2",
+   "fpage": "21",
+   "lpage": "46",
+   "biblio": "14(2), 21–46",
+   "doi": "",
+   "authors": [
+    {
+     "name": "서기원",
+     "affiliation": "어린이집안전공제회",
+     "english": "Seo, Gi-won"
+    },
+    {
+     "name": "김유미",
+     "affiliation": "숙명여자대학교 교육대학원",
+     "english": "Kim, Yu-mi"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003071417"
+  },
+  {
+   "id": "ART003180308",
+   "title": "1차원 지체구조와 유한 단층 모델을 이용한 난카이 지진 단층 모델에 의한 한반도 변위장 예측",
+   "title_en": "Seismic displacements in the Korean peninsula due to the Nankai earthquake estimated by using a finite fault model with 1-D Earth structure",
+   "journal": "지질학회지",
+   "year": 2025,
+   "volume": "61",
+   "issue": "1",
+   "fpage": "29",
+   "lpage": "42",
+   "biblio": "61(1), 29–42",
+   "doi": "10.14770/jgsk.2024.039",
+   "authors": [
+    {
+     "name": "전태환",
+     "affiliation": "서울대학교 교육종합연구원",
+     "english": "Taehwan Jeon"
+    },
+    {
+     "name": "서기원",
+     "affiliation": "서울대학교",
+     "english": "Ki-Weon Seo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003180308"
+  },
+  {
+   "id": "ART003017078",
+   "title": "소셜그래프를 활용한 효율적 행렬채움 알고리즘",
+   "title_en": "Efficient Matrix Completion Algorithm Using Social Graph",
+   "journal": "한국정보통신학회논문지",
+   "year": 2023,
+   "volume": "27",
+   "issue": "11",
+   "fpage": "1327",
+   "lpage": "1333",
+   "biblio": "27(11), 1327–1333",
+   "doi": "",
+   "authors": [
+    {
+     "name": "서기원",
+     "affiliation": "KAIST",
+     "english": "Geewon Suh"
+    },
+    {
+     "name": "신유경",
+     "affiliation": "한화시스템",
+     "english": "Yukyung Shin"
+    },
+    {
+     "name": "진소연",
+     "affiliation": "한화시스템",
+     "english": "Soyeon Jin"
+    },
+    {
+     "name": "안종철",
+     "affiliation": "한화 시스템",
+     "english": "Jongchul Ahn"
+    },
+    {
+     "name": "서창호",
+     "affiliation": "KAIST",
+     "english": "Changho Suh"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003017078"
+  },
+  {
+   "id": "ART003135620",
+   "title": "Estimations of River Discharge of the Congo and Orinoco Basins using Gravity-based Remote Sensing Technique",
+   "title_en": "Estimations of River Discharge of the Congo and Orinoco Basins using Gravity-based Remote Sensing Technique",
+   "journal": "한국지구과학회지",
+   "year": 2024,
+   "volume": "45",
+   "issue": "5",
+   "fpage": "456",
+   "lpage": "468",
+   "biblio": "45(5), 456–468",
+   "doi": "10.5467/jkess.2024.45.5.456",
+   "authors": [
+    {
+     "name": "임영경",
+     "affiliation": "Department of Science Education, Seoul National University",
+     "english": "Younggyeong Lim"
+    },
+    {
+     "name": "엄주영",
+     "affiliation": "Department of Earth Science Education, Kyungpook National University",
+     "english": "Jooyoung Eom"
+    },
+    {
+     "name": "염국현",
+     "affiliation": "Department of Science Education, Seoul National University",
+     "english": "Kookhyoun Youm"
+    },
+    {
+     "name": "전태환",
+     "affiliation": "Department of Science Education, Seoul National University",
+     "english": "Taehwan Jeon"
+    },
+    {
+     "name": "서기원",
+     "affiliation": "Department of Earth Science Education, Seoul National University",
+     "english": "Ki-Weon Seo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 1,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003135620"
+  },
+  {
+   "id": "ART002927601",
+   "title": "샴 네트워크 기반 전장상황 분석을 위한 추천 학습모델",
+   "title_en": "Recommendation Model for Battlefield Analysis based on Siamese Network",
+   "journal": "한국컴퓨터정보학회논문지",
+   "year": 2023,
+   "volume": "28",
+   "issue": "1",
+   "fpage": "1",
+   "lpage": "8",
+   "biblio": "28(1), 1–8",
+   "doi": "10.9708/jksci.2023.28.01.001",
+   "authors": [
+    {
+     "name": "서기원",
+     "affiliation": "한국과학기술원",
+     "english": "Geewon Suh"
+    },
+    {
+     "name": "신유경",
+     "affiliation": "한화시스템",
+     "english": "Yukyung Shin"
+    },
+    {
+     "name": "진소연",
+     "affiliation": "한화시스템",
+     "english": "Soyeon Jin"
+    },
+    {
+     "name": "이우신",
+     "affiliation": "광운대학교",
+     "english": "Woosin Lee"
+    },
+    {
+     "name": "안종철",
+     "affiliation": "한화 시스템",
+     "english": "Jongchul Ahn"
+    },
+    {
+     "name": "서창호",
+     "affiliation": "한국과학기술원",
+     "english": "Changho Suh"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002927601"
+  },
+  {
+   "id": "ART003102878",
+   "title": "지휘결심을 위한 자동 방책평가",
+   "title_en": "Automated Course of Action Evaluation for Military Decision-Making",
+   "journal": "한국군사과학기술학회지",
+   "year": 2024,
+   "volume": "27",
+   "issue": "4",
+   "fpage": "437",
+   "lpage": "445",
+   "biblio": "27(4), 437–445",
+   "doi": "10.9766/kimst.2024.27.4.437",
+   "authors": [
+    {
+     "name": "서기원",
+     "affiliation": "한국과학기술원",
+     "english": "Geewon Suh"
+    },
+    {
+     "name": "서창호",
+     "affiliation": "한국과학기술원",
+     "english": "Changho Suh"
+    },
+    {
+     "name": "이형근",
+     "affiliation": "한화시스템(주)",
+     "english": "Hyungkeun Yi"
+    },
+    {
+     "name": "김민혁",
+     "affiliation": "한화시스템(주)",
+     "english": "Kim, Min-Hyuk"
+    },
+    {
+     "name": "김병주",
+     "affiliation": "한화시스템(주)",
+     "english": "Byungjoo Kim"
+    },
+    {
+     "name": "이문현",
+     "affiliation": "한화시스템(주)",
+     "english": "Moonhyun Lee"
+    },
+    {
+     "name": "백재우",
+     "affiliation": "한화시스템(주)",
+     "english": "Jae-Woo Baek"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003102878"
+  },
+  {
+   "id": "ART002170604",
+   "title": "국외 대규모 지진과 최근 발생한 국내지진에 의한 이온층 총 전자수 변",
+   "title_en": "Changes of Ionospheric Total Electron Content Caused by Large-scale Earthquakes and Recent Earthquakes Occurred Around the Korean Peninsula",
+   "journal": "지구물리와 물리탐사",
+   "year": 2016,
+   "volume": "19",
+   "issue": "4",
+   "fpage": "228",
+   "lpage": "235",
+   "biblio": "19(4), 228–235",
+   "doi": "10.7582/gge.2016.19.4.228",
+   "authors": [
+    {
+     "name": "김병훈",
+     "affiliation": "서울대학교",
+     "english": "Byeong-Hoon Kim"
+    },
+    {
+     "name": "서기원",
+     "affiliation": "서울대학교",
+     "english": "Ki-Weon Seo"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002170604"
+  },
+  {
+   "id": "ART002400514",
+   "title": "Application of the Empirical Orthogonal Functions on the GRACE Spherical Harmonic Solutions",
+   "title_en": "Application of the Empirical Orthogonal Functions on the GRACE Spherical Harmonic Solutions",
+   "journal": "한국지구과학회지",
+   "year": 2018,
+   "volume": "39",
+   "issue": "5",
+   "fpage": "473",
+   "lpage": "482",
+   "biblio": "39(5), 473–482",
+   "doi": "10.5467/jkess.2018.39.5.473",
+   "authors": [
+    {
+     "name": "엄주영",
+     "affiliation": "경북대학교",
+     "english": "Jooyoung Eom"
+    },
+    {
+     "name": "서기원",
+     "affiliation": "서울대학교",
+     "english": "Ki-Weon Seo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002400514"
+  },
+  {
+   "id": "ART002529267",
+   "title": "Trends in the Diagnosis of Osteoporosis in Patients with Distal Radius Fractures Based on a National Claims Database",
+   "title_en": "Trends in the Diagnosis of Osteoporosis in Patients with Distal Radius Fractures Based on a National Claims Database",
+   "journal": "대한골대사학회지",
+   "year": 2019,
+   "volume": "26",
+   "issue": "4",
+   "fpage": "247",
+   "lpage": "252",
+   "biblio": "26(4), 247–252",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김대근",
+     "affiliation": "순천향대학교",
+     "english": "Kim Dae Geun"
+    },
+    {
+     "name": "서기원",
+     "affiliation": "순천향대학교",
+     "english": "Gi-Won Seo"
+    },
+    {
+     "name": "남혜원",
+     "affiliation": "한미약품(주)",
+     "english": "Hye-Won Nam"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002529267"
+  },
+  {
+   "id": "ART002087039",
+   "title": "고등학교 지구과학 교과서에 제시된 판 이동의 주된 원동력에 대한 고찰",
+   "title_en": "A Study on the Dominant Driving Force of Plate Movement presented in the High School Earth Science Textbooks",
+   "journal": "한국지구과학회지",
+   "year": 2016,
+   "volume": "37",
+   "issue": "1",
+   "fpage": "62",
+   "lpage": "77",
+   "biblio": "37(1), 62–77",
+   "doi": "",
+   "authors": [
+    {
+     "name": "전태환",
+     "affiliation": "서울대학교",
+     "english": "Taehwan Jeon"
+    },
+    {
+     "name": "서기원",
+     "affiliation": "서울대학교",
+     "english": "Ki-Weon Seo"
+    },
+    {
+     "name": "이규호",
+     "affiliation": "경인교육대학교",
+     "english": "Lee Gyuho"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002087039"
+  },
+  {
+   "id": "ART001951728",
+   "title": "지구 평균 질량 변화를 포함한 GRACE 중력 모델 보정",
+   "title_en": "Refinement of GRACE Gravity Model Including Earth’s Mean Mass Variations",
+   "journal": "한국지구과학회지",
+   "year": 2014,
+   "volume": "35",
+   "issue": "7",
+   "fpage": "537",
+   "lpage": "542",
+   "biblio": "35(7), 537–542",
+   "doi": "",
+   "authors": [
+    {
+     "name": "서기원",
+     "affiliation": "서울대학교",
+     "english": "Ki-Weon Seo"
+    },
+    {
+     "name": "엄주영",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "권병두",
+     "affiliation": "서울대학교",
+     "english": "Kwon,   Byung Doo"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001951728"
+  },
+  {
+   "id": "ART002522351",
+   "title": "가정에서의 물 절약 인식이 절수제품 구매의도에 미치는 영향",
+   "title_en": "A Study on the Effect of Water Saving Awareness on Purchasing Intention of Water Saving Product at Home",
+   "journal": "산업진흥연구",
+   "year": 2016,
+   "volume": "1",
+   "issue": "1",
+   "fpage": "123",
+   "lpage": "128",
+   "biblio": "1(1), 123–128",
+   "doi": "",
+   "authors": [
+    {
+     "name": "최태월",
+     "affiliation": "(주)물사랑",
+     "english": "Choi, Tae Wol"
+    },
+    {
+     "name": "서기원",
+     "affiliation": "대림대학교",
+     "english": "Suh， Kee Won"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002522351"
+  },
+  {
+   "id": "ART002753386",
+   "title": "Reconstruction of Terrestrial Water Storage of GRACE/GFO Using Convolutional Neural Network and Climate Data",
+   "title_en": "Reconstruction of Terrestrial Water Storage of GRACE/GFO Using Convolutional Neural Network and Climate Data",
+   "journal": "한국지구과학회지",
+   "year": 2021,
+   "volume": "42",
+   "issue": "4",
+   "fpage": "445",
+   "lpage": "458",
+   "biblio": "42(4), 445–458",
+   "doi": "",
+   "authors": [
+    {
+     "name": "전우휴",
+     "affiliation": "서울대학교",
+     "english": "Woohyu Jeon"
+    },
+    {
+     "name": "김재승",
+     "affiliation": "서울대학교",
+     "english": "Jae-Seung Kim"
+    },
+    {
+     "name": "서기원",
+     "affiliation": "서울대학교",
+     "english": "Ki-Weon Seo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002753386"
+  },
+  {
+   "id": "ART002693996",
+   "title": "진앙 위치 및 진원 깊이 결정 탐구 프로그램 개발",
+   "title_en": "New inquiry program to determine epicenter and focal depth",
+   "journal": "현장과학교육",
+   "year": 2021,
+   "volume": "15",
+   "issue": "1",
+   "fpage": "1",
+   "lpage": "11",
+   "biblio": "15(1), 1–11",
+   "doi": "10.15737/ssj.15.1.202102.1",
+   "authors": [
+    {
+     "name": "엄주영",
+     "affiliation": "경북대학교",
+     "english": "Jooyoung Eom"
+    },
+    {
+     "name": "박용철",
+     "affiliation": "한국해양과학기술원 부설 극지연구소",
+     "english": "Yongcheol Park"
+    },
+    {
+     "name": "이규호",
+     "affiliation": "경인교육대학교",
+     "english": "Lee Gyuho"
+    },
+    {
+     "name": "임영경",
+     "affiliation": "경북대학교",
+     "english": "Young-Kyung Lim"
+    },
+    {
+     "name": "서기원",
+     "affiliation": "서울대학교",
+     "english": "Ki-Weon Seo"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002693996"
+  },
+  {
+   "id": "ART000925424",
+   "title": "무심 삼태아 1예",
+   "title_en": "",
+   "journal": "Obstetrics & Gynecology Science",
+   "year": 2001,
+   "volume": "44",
+   "issue": "7",
+   "fpage": "1366",
+   "lpage": "1371",
+   "biblio": "44(7), 1366–1371",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유정완",
+     "affiliation": "순천향대학교",
+     "english": ""
+    },
+    {
+     "name": "최규연",
+     "affiliation": "순천향대학교",
+     "english": ""
+    },
+    {
+     "name": "서기원",
+     "affiliation": "순천향대학교",
+     "english": "Gi-Won Seo"
+    },
+    {
+     "name": "조현철",
+     "affiliation": "순천향대학교",
+     "english": ""
+    },
+    {
+     "name": "배동한",
+     "affiliation": "순천향대학교",
+     "english": "BAE DONG HAN"
+    },
+    {
+     "name": "김영화",
+     "affiliation": "순천향대학교",
+     "english": ""
+    },
+    {
+     "name": "전이경",
+     "affiliation": "성균관대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000925424"
+  },
+  {
+   "id": "ART001728752",
+   "title": "고령의 고관절 골절 환자의 수술 후 사망률 및 관련 인자",
+   "title_en": "Postoperative Mortality and the Associated Factors in Elderly Patients with Hip Fracture",
+   "journal": "대한정형외과학회지",
+   "year": 2012,
+   "volume": "47",
+   "issue": "6",
+   "fpage": "445",
+   "lpage": "451",
+   "biblio": "47(6), 445–451",
+   "doi": "",
+   "authors": [
+    {
+     "name": "서유성",
+     "affiliation": "순천향대학교",
+     "english": "You-Sung Suh"
+    },
+    {
+     "name": "김용범",
+     "affiliation": "순천향대학교",
+     "english": "Yong-Beom Kim"
+    },
+    {
+     "name": "최형석",
+     "affiliation": "순천향대학교",
+     "english": "Hyungsuk Choi"
+    },
+    {
+     "name": "윤홍기",
+     "affiliation": "순천향대학교",
+     "english": "Hong-Kee Yoon"
+    },
+    {
+     "name": "서기원",
+     "affiliation": "순천향대학교",
+     "english": "Gi-Won Seo"
+    },
+    {
+     "name": "이병일",
+     "affiliation": "순천향대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 10,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001728752"
+  },
+  {
+   "id": "ART002766311",
+   "title": "트래픽 서비스 품질을 보장하기 위한 보안 자원 처리율 기반 매핑 알고리즘",
+   "title_en": "Security Resource Throughput-Based Mapping Algorithm for Guaranteeing Quality-of-Service of Traffic",
+   "journal": "한국통신학회논문지",
+   "year": 2021,
+   "volume": "46",
+   "issue": "10",
+   "fpage": "1632",
+   "lpage": "1645",
+   "biblio": "46(10), 1632–1645",
+   "doi": "10.7840/kics.2021.46.10.1632",
+   "authors": [
+    {
+     "name": "서기원",
+     "affiliation": "광주과학기술원",
+     "english": "Giwon Sur"
+    },
+    {
+     "name": "배재원",
+     "affiliation": "광주과학기술원",
+     "english": "Bae， Jaewon"
+    },
+    {
+     "name": "류선열",
+     "affiliation": "국방과학연구소",
+     "english": "Shunyuel Ryu"
+    },
+    {
+     "name": "김종원",
+     "affiliation": "광주과학기술원",
+     "english": "JongWon Kim"
+    },
+    {
+     "name": "임혁",
+     "affiliation": "광주과학기술원",
+     "english": "Hyuk Lim"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002766311"
+  },
+  {
+   "id": "ART001968719",
+   "title": "Detection of Long Period Seismic Events by Using a Portable Gravity Meter, gPhone",
+   "title_en": "Detection of Long Period Seismic Events by Using a Portable Gravity Meter, gPhone",
+   "journal": "지구물리와 물리탐사",
+   "year": 2015,
+   "volume": "18",
+   "issue": "1",
+   "fpage": "31",
+   "lpage": "34",
+   "biblio": "18(1), 31–34",
+   "doi": "10.7582/gge.2015.18.1.031",
+   "authors": [
+    {
+     "name": "이원상",
+     "affiliation": "한국해양과학기술원 부설 극지연구소",
+     "english": ""
+    },
+    {
+     "name": "서기원",
+     "affiliation": "서울대학교",
+     "english": "Ki-Weon Seo"
+    },
+    {
+     "name": "엄주영",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "신동훈",
+     "affiliation": "전남대학교",
+     "english": "SHEEN DONG HOON"
+    },
+    {
+     "name": "이춘기",
+     "affiliation": "극지연구소",
+     "english": "Choon-Ki Lee"
+    },
+    {
+     "name": "박용철",
+     "affiliation": "극지연구소",
+     "english": ""
+    },
+    {
+     "name": "윤숙영",
+     "affiliation": "한국해양과학기술원 부설 극지연구소",
+     "english": ""
+    },
+    {
+     "name": "유현재",
+     "affiliation": "극지연구소 극지지구시스넴연구부",
+     "english": "Hyun Jae Yoo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001968719"
+  },
+  {
+   "id": "ART002174203",
+   "title": "Changes in the Earth’s Spin Rotation due to the Atmospheric Effects and Reduction in Glaciers",
+   "title_en": "Changes in the Earth’s Spin Rotation due to the Atmospheric Effects and Reduction in Glaciers",
+   "journal": "Journal of Astronomy and Space Sciences",
+   "year": 2016,
+   "volume": "33",
+   "issue": "4",
+   "fpage": "295",
+   "lpage": "304",
+   "biblio": "33(4), 295–304",
+   "doi": "10.5140/jass.2016.33.4.295",
+   "authors": [
+    {
+     "name": "나성호",
+     "affiliation": "아주대학교",
+     "english": "Sung-Ho Na"
+    },
+    {
+     "name": "조정호",
+     "affiliation": "한국천문연구원",
+     "english": "Jungho Cho"
+    },
+    {
+     "name": "김두환",
+     "affiliation": "아주대학교",
+     "english": "Kim, Tuhwan"
+    },
+    {
+     "name": "서기원",
+     "affiliation": "서울대학교",
+     "english": "Ki-Weon Seo"
+    },
+    {
+     "name": "염국현",
+     "affiliation": "서울대학교",
+     "english": "Kookhyoun Youm"
+    },
+    {
+     "name": "유성문",
+     "affiliation": "한국천문연구원",
+     "english": "Sung-Moon Yoo，"
+    },
+    {
+     "name": "최병규",
+     "affiliation": "한국천문연구원",
+     "english": "Byung-Kyu Choi"
+    },
+    {
+     "name": "윤하수",
+     "affiliation": "한국천문연구원",
+     "english": "Yoon Ha Su"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002174203"
+  },
+  {
+   "id": "ART001664362",
+   "title": "Evidence of the Recent Decade Change in Global Fresh Water Discharge and Evapotranspiration Revealed by Reanalysis and Satellite Observations",
+   "title_en": "Evidence of the Recent Decade Change in Global Fresh Water Discharge and Evapotranspiration Revealed by Reanalysis and Satellite Observations",
+   "journal": "Asia-Pacific Journal of Atmospheric Sciences",
+   "year": 2012,
+   "volume": "48",
+   "issue": "2",
+   "fpage": "153",
+   "lpage": "158",
+   "biblio": "48(2), 153–158",
+   "doi": "",
+   "authors": [
+    {
+     "name": "서기원",
+     "affiliation": "극지연구소",
+     "english": "Ki-Weon Seo"
+    },
+    {
+     "name": "Duane E. Waliser",
+     "affiliation": "Jet Propulsion Laboratory",
+     "english": ""
+    },
+    {
+     "name": "Baijun Tian",
+     "affiliation": "Seoul National University",
+     "english": ""
+    },
+    {
+     "name": "김백민",
+     "affiliation": "부경대학교",
+     "english": "BaekMin Kim"
+    },
+    {
+     "name": "박성찬",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "Steve Cocke",
+     "affiliation": "Florida State University",
+     "english": ""
+    },
+    {
+     "name": "손병주",
+     "affiliation": "서울대학교",
+     "english": "Sohn， ByungJu"
+    },
+    {
+     "name": "Masayoshi Ishii",
+     "affiliation": "Climate Research Department, Meteorological Research Institute, Tsukuba, Japan",
+     "english": ""
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 5,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001664362"
+  },
+  {
+   "id": "ART002550222",
+   "title": "Outcome Differences of Remnant-Preserving versus Non-Preserving Methods in Arthroscopic Anterior Cruciate Ligament Reconstruction: A Meta-analysis with Subgroup analysis",
+   "title_en": "Outcome Differences of Remnant-Preserving versus Non-Preserving Methods in Arthroscopic Anterior Cruciate Ligament Reconstruction: A Meta-analysis with Subgroup analysis",
+   "journal": "Knee Surgery and Related Research",
+   "year": 2020,
+   "volume": "32",
+   "issue": "",
+   "fpage": "7",
+   "lpage": "7",
+   "biblio": "32, 7",
+   "doi": "10.1186/s43019-019-0017-z",
+   "authors": [
+    {
+     "name": "원성훈",
+     "affiliation": "순천향대학교",
+     "english": "Sung Hun Won"
+    },
+    {
+     "name": "Byung-Il Lee",
+     "affiliation": "Soonchunhyang University Hospital Seoul",
+     "english": ""
+    },
+    {
+     "name": "Su Yeon Park",
+     "affiliation": "Department of Biostatistics, Soonchunhyang University College of Medicine, Seoul, Korea",
+     "english": ""
+    },
+    {
+     "name": "Kyung-Dae Min",
+     "affiliation": "Soonchunhyang University Hospital, Bucheon",
+     "english": ""
+    },
+    {
+     "name": "김준범",
+     "affiliation": "순천향대학교",
+     "english": "Kim jun beom"
+    },
+    {
+     "name": "권세원",
+     "affiliation": "순천향대학교",
+     "english": "Kwon Sai-Won"
+    },
+    {
+     "name": "김용범",
+     "affiliation": "Soonchunhyang University Hospital Seoul",
+     "english": "Yong-Beom Kim"
+    },
+    {
+     "name": "서기원",
+     "affiliation": "순천향대학교",
+     "english": "Seo Gi-won"
+    },
+    {
+     "name": "Jae-Hyung Kim",
+     "affiliation": "Soonchunhyang University Hospital Seoul",
+     "english": ""
+    },
+    {
+     "name": "최형석",
+     "affiliation": "Soonchunhyang University Hospital Seoul",
+     "english": "Hyungsuk Choi"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002550222"
+  }
+ ]
+}

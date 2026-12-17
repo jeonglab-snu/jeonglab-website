@@ -1,0 +1,288 @@
+{
+ "name": "최변각",
+ "checkedAt": "2026-12-17",
+ "total": 9,
+ "records": [
+  {
+   "id": "ART003271095",
+   "title": "화성의 지형, 지질, 지구화학적 특징 개관",
+   "title_en": "Topography, geology and geochemistry of Mars: an Overview",
+   "journal": "지질학회지",
+   "year": 2025,
+   "volume": "61",
+   "issue": "4",
+   "fpage": "439",
+   "lpage": "457",
+   "biblio": "61(4), 439–457",
+   "doi": "10.14770/jgsk.2025.036",
+   "authors": [],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003271095"
+  },
+  {
+   "id": "ART001340835",
+   "title": "운석의 분류와 암석학적, 지구화학적 특징",
+   "title_en": "Clasification and petrological and geochemical characteristics of meteorites",
+   "journal": "지질학회지",
+   "year": 2009,
+   "volume": "45",
+   "issue": "2",
+   "fpage": "173",
+   "lpage": "186",
+   "biblio": "45(2), 173–186",
+   "doi": "",
+   "authors": [
+    {
+     "name": "최변각",
+     "affiliation": "서울대학교",
+     "english": "Byeon-Gak Choi"
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001340835"
+  },
+  {
+   "id": "ART001274996",
+   "title": "태양계 구성물질의 산소동위원소 조성",
+   "title_en": "Oxygen isotopes of the solar system materials",
+   "journal": "지질학회지",
+   "year": 2008,
+   "volume": "44",
+   "issue": "4",
+   "fpage": "541",
+   "lpage": "556",
+   "biblio": "44(4), 541–556",
+   "doi": "",
+   "authors": [
+    {
+     "name": "최변각",
+     "affiliation": "서울대학교",
+     "english": "Byeon-Gak Choi"
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001274996"
+  },
+  {
+   "id": "ART001160016",
+   "title": "두원운석의 희토류원소 존재도 및 지구화학적 의의",
+   "title_en": "Abundance of Rara Earth Element in Duwon Meteorite and Its Geochemical Significance",
+   "journal": "암석학회지",
+   "year": 2004,
+   "volume": "13",
+   "issue": "4",
+   "fpage": "238",
+   "lpage": "243",
+   "biblio": "13(4), 238–243",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이승구",
+     "affiliation": "한국지질자원연구원",
+     "english": "SEUNG-GU LEE"
+    },
+    {
+     "name": "김건한",
+     "affiliation": "한국지질자원연구원",
+     "english": "Kun-Han Kim"
+    },
+    {
+     "name": "최변각",
+     "affiliation": "서울대학교",
+     "english": "Byeon-Gak Choi"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001160016"
+  },
+  {
+   "id": "ART001340834",
+   "title": "제 1, 2차 대한민국 남극운석 탐사에 의해 수집된 O-콘드라이트의 변성온도",
+   "title_en": "Metamorpihic Temperatures of Equilibrated Ordinary Chondrites Revovered by the 1st and 2nd Korea Expedition for Antarctic Meteorites",
+   "journal": "지질학회지",
+   "year": 2009,
+   "volume": "45",
+   "issue": "2",
+   "fpage": "157",
+   "lpage": "171",
+   "biblio": "45(2), 157–171",
+   "doi": "",
+   "authors": [
+    {
+     "name": "한장미",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "최변각",
+     "affiliation": "서울대학교",
+     "english": "Byeon-Gak Choi"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001340834"
+  },
+  {
+   "id": "ART001412632",
+   "title": "제 1, 2, 3차 대한민국 남극운석의 분류와 암석학적, 지구화학적 특징",
+   "title_en": "Classification and petrological and geochemical characteristics of Antarctic meteorites found by 1st, 2nd and 3rd KOREAMET",
+   "journal": "지질학회지",
+   "year": 2009,
+   "volume": "45",
+   "issue": "6",
+   "fpage": "593",
+   "lpage": "605",
+   "biblio": "45(6), 593–605",
+   "doi": "",
+   "authors": [
+    {
+     "name": "최변각",
+     "affiliation": "서울대학교",
+     "english": "Byeon-Gak Choi"
+    },
+    {
+     "name": "박창근",
+     "affiliation": "서울대학교",
+     "english": "Changkun Park"
+    },
+    {
+     "name": "안인수",
+     "affiliation": "한국해양연구원 부설 극지연구소",
+     "english": ""
+    },
+    {
+     "name": "이종익",
+     "affiliation": "한국해양연구원부설극지연구소",
+     "english": "LEE JONG IK"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001412632"
+  },
+  {
+   "id": "ART001197773",
+   "title": "Thermal and shock metamorphic episodes of the Duwun L6 chondrite: Petrological evidence",
+   "title_en": "Thermal and shock metamorphic episodes of the Duwun L6 chondrite: Petrological evidence",
+   "journal": "Geosciences Journal",
+   "year": 2002,
+   "volume": "6",
+   "issue": "3",
+   "fpage": "161",
+   "lpage": "167",
+   "biblio": "6(3), 161–167",
+   "doi": "",
+   "authors": [
+    {
+     "name": "최변각",
+     "affiliation": "서울대학교",
+     "english": "Byeon-Gak Choi"
+    },
+    {
+     "name": "Insoo Ahn",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "이민성",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "신홍자",
+     "affiliation": "한국지질자원연구원",
+     "english": "Hongja Shin"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001197773"
+  },
+  {
+   "id": "ART001647317",
+   "title": "Oxygen isotope measurements of terrestrial silicates using a CO2-laser BrF5 fluorination technique and the slope of terrestrial fractionation line",
+   "title_en": "Oxygen isotope measurements of terrestrial silicates using a CO2-laser BrF5 fluorination technique and the slope of terrestrial fractionation line",
+   "journal": "Geosciences Journal",
+   "year": 2012,
+   "volume": "16",
+   "issue": "1",
+   "fpage": "7",
+   "lpage": "16",
+   "biblio": "16(1), 7–16",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Insu Ahn",
+     "affiliation": "Korea Polar Research Institute, R.O. Korea",
+     "english": ""
+    },
+    {
+     "name": "이종익",
+     "affiliation": "Korea Polar Research Institute",
+     "english": "LEE JONG IK"
+    },
+    {
+     "name": "Minoru Kusakabe",
+     "affiliation": "University of Toyama, Japan",
+     "english": ""
+    },
+    {
+     "name": "최변각",
+     "affiliation": "서울대학교",
+     "english": "Byeon-Gak Choi"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 35,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001647317"
+  },
+  {
+   "id": "ART001200265",
+   "title": "지구과학 교사 연구 모임 참여 교사의 야외 지질 학습 지도에 대한 인식과 실행에 대한 사례 연구",
+   "title_en": "Perceptions and Practices of Teachers in an Earth Science Teachers' Research Group About Teaching Geologic Field Trip: A Case Study",
+   "journal": "한국지구과학회지",
+   "year": 2007,
+   "volume": "28",
+   "issue": "6",
+   "fpage": "686",
+   "lpage": "698",
+   "biblio": "28(6), 686–698",
+   "doi": "",
+   "authors": [
+    {
+     "name": "전영호",
+     "affiliation": "광성고등학교",
+     "english": ""
+    },
+    {
+     "name": "권홍진",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "최변각",
+     "affiliation": "서울대학교",
+     "english": "Byeon-Gak Choi"
+    },
+    {
+     "name": "박정웅",
+     "affiliation": "숭문고등학교",
+     "english": "Jeong-Woong Park"
+    },
+    {
+     "name": "김찬종",
+     "affiliation": "서울대학교",
+     "english": "Chan-Jong Kim"
+    }
+   ],
+   "citations_kci": 20,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001200265"
+  }
+ ]
+}

@@ -1,0 +1,456 @@
+{
+ "name": "채승철",
+ "checkedAt": "2026-12-17",
+ "total": 13,
+ "records": [
+  {
+   "id": "ART001863864",
+   "title": "포항 조사리 해빈의 형성 과정과 계절적 변화",
+   "title_en": "Geomorphological processes and seasonal changes at Josa-ri beach in Pohang",
+   "journal": "한국지형학회지",
+   "year": 2014,
+   "volume": "21",
+   "issue": "1",
+   "fpage": "121",
+   "lpage": "131",
+   "biblio": "21(1), 121–131",
+   "doi": "10.18339/jkga.2014.21.1.121",
+   "authors": [
+    {
+     "name": "채승철",
+     "affiliation": "포항고등학교",
+     "english": ""
+    },
+    {
+     "name": "이광률",
+     "affiliation": "경북대학교",
+     "english": "Gwang-Ryul Lee"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001863864"
+  },
+  {
+   "id": "ART003044947",
+   "title": "차세대 메모리 장치를 위한 강유전성 HfO2의 잠재력: 강유전성 특성 및 응용",
+   "title_en": "The Potential of ferroelectric HfO2 for Next-Generation Memory Device: Ferroelectric Properties and Applications",
+   "journal": "세라미스트",
+   "year": 2023,
+   "volume": "26",
+   "issue": "1",
+   "fpage": "121",
+   "lpage": "137",
+   "biblio": "26(1), 121–137",
+   "doi": "10.31613/ceramist.2023.26.1.09",
+   "authors": [
+    {
+     "name": "송명섭",
+     "affiliation": "서울대학교",
+     "english": "Song Myeong Seop"
+    },
+    {
+     "name": "채승철",
+     "affiliation": "서울대학교",
+     "english": "Seungchul Chae"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003044947"
+  },
+  {
+   "id": "ART002938599",
+   "title": "그래픽 워크플로우를 활용한 텍스트 코딩이 필요 없는 AI 융합교육 교육자료 개발:데이터 분석 플랫폼 KNIME을 통하여",
+   "title_en": "Development of No-Code AI Convergence Education Teaching Material Using Graphical Workflow:KNIME-a Data Analysis Platform",
+   "journal": "현장과학교육",
+   "year": 2023,
+   "volume": "17",
+   "issue": "1",
+   "fpage": "34",
+   "lpage": "47",
+   "biblio": "17(1), 34–47",
+   "doi": "10.15737/ssj.17.1.202302.34",
+   "authors": [
+    {
+     "name": "홍의정",
+     "affiliation": "서울대학교 물리교육과",
+     "english": "Uijeong Hong"
+    },
+    {
+     "name": "장진섭",
+     "affiliation": "서울대학교 물리교육과",
+     "english": "Jin Seop Jang"
+    },
+    {
+     "name": "채승철",
+     "affiliation": "서울대학교",
+     "english": "Seungchul Chae"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938599"
+  },
+  {
+   "id": "ART002965417",
+   "title": "인공신경망 코딩을 활용한 수학·과학·정보 융합 교육자료 개발",
+   "title_en": "Development of Mathematics, Science, and Information Convergence Educational Materials Based on Coding of Artificial Neural Network",
+   "journal": "현장과학교육",
+   "year": 2023,
+   "volume": "17",
+   "issue": "2",
+   "fpage": "174",
+   "lpage": "191",
+   "biblio": "17(2), 174–191",
+   "doi": "10.15737/ssj.17.2.202305.174",
+   "authors": [
+    {
+     "name": "장진섭",
+     "affiliation": "서울대학교 물리교육과",
+     "english": "Jin Seop Jang"
+    },
+    {
+     "name": "홍의정",
+     "affiliation": "서울대학교 물리교육과",
+     "english": "Uijeong Hong"
+    },
+    {
+     "name": "채승철",
+     "affiliation": "서울대학교",
+     "english": "Seungchul Chae"
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002965417"
+  },
+  {
+   "id": "ART003078642",
+   "title": "과학중점학교 학생의 블록코딩 플랫폼 KNIME을 활용한 과학-AI 융합 수업 경험 분석",
+   "title_en": "An Analysis of Students’ Experiences Using the Block Coding Platform KNIME in a Science-AI Convergence Class at a Science Core High School",
+   "journal": "한국과학교육학회지",
+   "year": 2024,
+   "volume": "44",
+   "issue": "2",
+   "fpage": "141",
+   "lpage": "153",
+   "biblio": "44(2), 141–153",
+   "doi": "10.14697/jkase.2024.44.2.141",
+   "authors": [
+    {
+     "name": "홍의정",
+     "affiliation": "서울대학교",
+     "english": "Uijeong Hong"
+    },
+    {
+     "name": "신은혜",
+     "affiliation": "부천공업고등학교",
+     "english": "Eunhye Shin"
+    },
+    {
+     "name": "장진섭",
+     "affiliation": "서울대학교",
+     "english": "Jinseop Jang"
+    },
+    {
+     "name": "채승철",
+     "affiliation": "서울대학교",
+     "english": "Seungchul Chae"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003078642"
+  },
+  {
+   "id": "ART001991041",
+   "title": "Domain Patterns and Electric Properties at Domain Walls in a Surface Normal to the Direction of Ferroelectric Polarization in h-ErMnO3",
+   "title_en": "Domain Patterns and Electric Properties at Domain Walls in a Surface Normal to the Direction of Ferroelectric Polarization in h-ErMnO3",
+   "journal": "Journal of the Korean Physical Society",
+   "year": 2015,
+   "volume": "66",
+   "issue": "9",
+   "fpage": "1381",
+   "lpage": "1385",
+   "biblio": "66(9), 1381–1385",
+   "doi": "",
+   "authors": [
+    {
+     "name": "채승철",
+     "affiliation": "서울대학교",
+     "english": "Seungchul Chae"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 2,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001991041"
+  },
+  {
+   "id": "ART001292109",
+   "title": "전압에 의한 저항스위칭 현상의 연구 현황과 미래",
+   "title_en": "Current Progress and Future of Research on Electric-field-induced Resistance-switching Phenomena",
+   "journal": "새물리",
+   "year": 2008,
+   "volume": "57",
+   "issue": "5",
+   "fpage": "303",
+   "lpage": "317",
+   "biblio": "57(5), 303–317",
+   "doi": "",
+   "authors": [
+    {
+     "name": "채승철",
+     "affiliation": "서울대학교",
+     "english": "Seung Chul Chae"
+    },
+    {
+     "name": "노태원",
+     "affiliation": "서울대학교",
+     "english": "Noh， Tae Won"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001292109"
+  },
+  {
+   "id": "ART002467197",
+   "title": "프로그래밍 기반 물리 학습을 위한 교수자료 개발의 사례연구 예비교사가 개발한 교수자료의 평가 및 개발 경험에 대한 인식 분석을 중심으로",
+   "title_en": "Case Study on the Development of Teaching Materials for Programming-Based Physics Learning with a Focus on the Evaluation of Teaching Materials Developed by Pre-service Teachers and by using Perception Analysis of Development Experience",
+   "journal": "새물리",
+   "year": 2019,
+   "volume": "69",
+   "issue": "5",
+   "fpage": "532",
+   "lpage": "546",
+   "biblio": "69(5), 532–546",
+   "doi": "10.3938/npsm.69.532",
+   "authors": [
+    {
+     "name": "이준행",
+     "affiliation": "서울대학교",
+     "english": "Lee Jun Haeng"
+    },
+    {
+     "name": "지영래",
+     "affiliation": "서울대학교",
+     "english": "Youngrae Ji"
+    },
+    {
+     "name": "채승철",
+     "affiliation": "서울대학교",
+     "english": "Seungchul Chae"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002467197"
+  },
+  {
+   "id": "ART001886897",
+   "title": "Effect of Deposition Temperature on the Formation of Defect Phases in BiFeO3 Thin Films",
+   "title_en": "Effect of Deposition Temperature on the Formation of Defect Phases in BiFeO3 Thin Films",
+   "journal": "Journal of the Korean Physical Society",
+   "year": 2014,
+   "volume": "64",
+   "issue": "12",
+   "fpage": "1848",
+   "lpage": "1853",
+   "biblio": "64(12), 1848–1853",
+   "doi": "",
+   "authors": [
+    {
+     "name": "전병철",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "채승철",
+     "affiliation": "서울대학교",
+     "english": "Seungchul Chae"
+    },
+    {
+     "name": "강태동",
+     "affiliation": "서울대학교",
+     "english": "Tae Dong Kang"
+    },
+    {
+     "name": "문순재",
+     "affiliation": "한양대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 1,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001886897"
+  },
+  {
+   "id": "ART002324712",
+   "title": "과학교육에서 Python을 이용한 기호연산, 시각화, 그리고 확률적 시뮬레이션의 활용방안",
+   "title_en": "Application of Symbolic Computation, Visualization, and Stochastic Simulation by using Python in Science Education",
+   "journal": "현장과학교육",
+   "year": 2018,
+   "volume": "12",
+   "issue": "1",
+   "fpage": "85",
+   "lpage": "96",
+   "biblio": "12(1), 85–96",
+   "doi": "10.15737/ssj.12.1.201802.85",
+   "authors": [
+    {
+     "name": "이준행",
+     "affiliation": "서울대학교",
+     "english": "Lee Jun Haeng"
+    },
+    {
+     "name": "지영래",
+     "affiliation": "서울대학교",
+     "english": "Youngrae Ji"
+    },
+    {
+     "name": "채승철",
+     "affiliation": "서울대학교",
+     "english": "Seungchul Chae"
+    }
+   ],
+   "citations_kci": 10,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002324712"
+  },
+  {
+   "id": "ART002723818",
+   "title": "인공지능 융합교육을 위한 데이터 기반 교육자료 개발: 감쇠진동을 중심으로",
+   "title_en": "Development of Data-driven Teaching Material for AI Convergence Education: Focused on Damped Oscillation",
+   "journal": "현장과학교육",
+   "year": 2021,
+   "volume": "15",
+   "issue": "2",
+   "fpage": "121",
+   "lpage": "134",
+   "biblio": "15(2), 121–134",
+   "doi": "10.15737/ssj.15.2.202105.121",
+   "authors": [
+    {
+     "name": "채승철",
+     "affiliation": "서울대학교",
+     "english": "Seungchul Chae"
+    },
+    {
+     "name": "조정효",
+     "affiliation": "서울대학교",
+     "english": "Junghyo Jo"
+    },
+    {
+     "name": "이준행",
+     "affiliation": "서울대학교",
+     "english": "Lee Jun Haeng"
+    }
+   ],
+   "citations_kci": 18,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002723818"
+  },
+  {
+   "id": "ART001449494",
+   "title": "Effects of electrode polarity on filament ruptures during unipolar resistance switchings",
+   "title_en": "Effects of electrode polarity on filament ruptures during unipolar resistance switchings",
+   "journal": "Current Applied Physics",
+   "year": 2010,
+   "volume": "10",
+   "issue": "3",
+   "fpage": "817",
+   "lpage": "820",
+   "biblio": "10(3), 817–820",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Jay Hyun Jo",
+     "affiliation": "Seoul National University",
+     "english": ""
+    },
+    {
+     "name": "이신범",
+     "affiliation": "서울대학교",
+     "english": "Shinbuhm Lee"
+    },
+    {
+     "name": "Jonathan Hanjin Lee",
+     "affiliation": "Seoul Foreign High School",
+     "english": ""
+    },
+    {
+     "name": "장서형",
+     "affiliation": "Seoul National University",
+     "english": "Seo Hyoung Chang"
+    },
+    {
+     "name": "채승철",
+     "affiliation": "서울대학교",
+     "english": "Seung Chul Chae"
+    },
+    {
+     "name": "정창욱",
+     "affiliation": "한국외국어대학교",
+     "english": "ChangUk JUNG"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001449494"
+  },
+  {
+   "id": "ART000974608",
+   "title": "Growth and characterization of epitaxial barium titanate and cobalt ferrite composite film",
+   "title_en": "Growth and characterization of epitaxial barium titanate and cobalt ferrite composite film",
+   "journal": "Journal of the Korean Physical Society",
+   "year": 2005,
+   "volume": "47",
+   "issue": "2",
+   "fpage": "345",
+   "lpage": "348",
+   "biblio": "47(2), 345–348",
+   "doi": "",
+   "authors": [
+    {
+     "name": "채승철",
+     "affiliation": "서울대학교",
+     "english": "Seungchul Chae"
+    },
+    {
+     "name": "노태원",
+     "affiliation": "서울대학교",
+     "english": "Noh， Tae Won"
+    },
+    {
+     "name": "C. Bae",
+     "affiliation": "성균관대학교",
+     "english": ""
+    },
+    {
+     "name": "H.J. Ryu",
+     "affiliation": "Seoul Nat'l Univ.",
+     "english": ""
+    },
+    {
+     "name": "박제근",
+     "affiliation": "서울대학교",
+     "english": "Park, Je Geun"
+    },
+    {
+     "name": "J.H. Lee",
+     "affiliation": "Seoul Nat'l Univ.",
+     "english": ""
+    },
+    {
+     "name": "P. Muruavel",
+     "affiliation": "Seoul Nat'l Univ.",
+     "english": ""
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 9,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000974608"
+  }
+ ]
+}

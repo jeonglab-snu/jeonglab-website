@@ -1,0 +1,195 @@
+{
+ "name": "석효준",
+ "checkedAt": "2026-12-17",
+ "total": 6,
+ "records": [
+  {
+   "id": "ART003347519",
+   "title": "레이저에 의한 유사 무리(Halo) 현상에 대한 초등예비교사의 이해",
+   "title_en": "Elementary preservice teachers' understanding of a halo-like phenomenon produced by a laser",
+   "journal": "새물리",
+   "year": 2026,
+   "volume": "76",
+   "issue": "6",
+   "fpage": "531",
+   "lpage": "544",
+   "biblio": "76(6), 531–544",
+   "doi": "10.3938/npsm.76.531",
+   "authors": [
+    {
+     "name": "박정우",
+     "affiliation": "제주대학교",
+     "english": "Park Jeongwoo"
+    },
+    {
+     "name": "석효준",
+     "affiliation": "서울대학교",
+     "english": "Seok Hyojun"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003347519"
+  },
+  {
+   "id": "ART002843722",
+   "title": "전기 회로에 대한 물 회로 비유 모형의 비교 분석",
+   "title_en": "Comparative Analysis of the Two Paradigms in the Hydraulic Analogy",
+   "journal": "새물리",
+   "year": 2022,
+   "volume": "72",
+   "issue": "5",
+   "fpage": "419",
+   "lpage": "428",
+   "biblio": "72(5), 419–428",
+   "doi": "10.3938/npsm.72.419",
+   "authors": [
+    {
+     "name": "신혜인",
+     "affiliation": "Kongju National University",
+     "english": "Shin Hyein"
+    },
+    {
+     "name": "석효준",
+     "affiliation": "서울대학교",
+     "english": "Hyojun Seok"
+    },
+    {
+     "name": "박정우",
+     "affiliation": "Jeju National University",
+     "english": "Jeongwoo Park"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002843722"
+  },
+  {
+   "id": "ART002843713",
+   "title": "2015 개정 교육과정 물리학 II 교과서의 트랜지스터에 관한 내용 분석",
+   "title_en": "Analysis of the Contents of Transistors in Physics II Textbooks of the 2015 Revised Curriculum",
+   "journal": "새물리",
+   "year": 2022,
+   "volume": "72",
+   "issue": "5",
+   "fpage": "409",
+   "lpage": "418",
+   "biblio": "72(5), 409–418",
+   "doi": "10.3938/npsm.72.409",
+   "authors": [
+    {
+     "name": "이권아",
+     "affiliation": "Kongju National University",
+     "english": "Lee Kwona"
+    },
+    {
+     "name": "석효준",
+     "affiliation": "서울대학교",
+     "english": "Hyojun Seok"
+    },
+    {
+     "name": "하상우",
+     "affiliation": "경북대학교",
+     "english": "Ha Sangwoo"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002843713"
+  },
+  {
+   "id": "ART002502297",
+   "title": "스마트폰 보호 필름을 이용한 빛의 편광 실험",
+   "title_en": "Light Polarization Experiments using a Smartphone Screen Protector",
+   "journal": "현장과학교육",
+   "year": 2019,
+   "volume": "13",
+   "issue": "3",
+   "fpage": "203",
+   "lpage": "210",
+   "biblio": "13(3), 203–210",
+   "doi": "10.15737/ssj.13.3.201908.203",
+   "authors": [
+    {
+     "name": "이장규",
+     "affiliation": "공주대학교",
+     "english": "Lee Jangkyu"
+    },
+    {
+     "name": "석효준",
+     "affiliation": "공주대학교",
+     "english": "Hyojun Seok"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002502297"
+  },
+  {
+   "id": "ART002787917",
+   "title": "대학 물리학 교재에 제시된 반도체와 다이오드의 원리에 관한 내용 분석",
+   "title_en": "Analysis of the Principle of Semiconductor and Diode Presented in University Physics Textbooks",
+   "journal": "새물리",
+   "year": 2021,
+   "volume": "71",
+   "issue": "12",
+   "fpage": "1044",
+   "lpage": "1057",
+   "biblio": "71(12), 1044–1057",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하상우",
+     "affiliation": "경북대학교",
+     "english": "Ha Sangwoo"
+    },
+    {
+     "name": "석효준",
+     "affiliation": "공주대학교",
+     "english": "Hyojun Seok"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002787917"
+  },
+  {
+   "id": "ART002292382",
+   "title": "굴절률에 대한 과학교사들의 인식",
+   "title_en": "Science Teachers’ Perception of the Refractive Index of Media",
+   "journal": "한국광학회지",
+   "year": 2017,
+   "volume": "28",
+   "issue": "6",
+   "fpage": "334",
+   "lpage": "338",
+   "biblio": "28(6), 334–338",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박상태",
+     "affiliation": "공주대학교",
+     "english": ""
+    },
+    {
+     "name": "염준혁",
+     "affiliation": "공주대학교",
+     "english": ""
+    },
+    {
+     "name": "윤여원",
+     "affiliation": "공주대학교",
+     "english": ""
+    },
+    {
+     "name": "석효준",
+     "affiliation": "공주대학교",
+     "english": "Hyojun Seok"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002292382"
+  }
+ ]
+}

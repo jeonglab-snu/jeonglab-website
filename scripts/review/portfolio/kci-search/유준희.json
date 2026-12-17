@@ -1,0 +1,2395 @@
+{
+ "name": "유준희",
+ "checkedAt": "2026-12-17",
+ "total": 61,
+ "records": [
+  {
+   "id": "ART001006808",
+   "title": "편경의 진동모드 분석",
+   "title_en": "Vibrational Modes of Pyeongeong",
+   "journal": "한국음향학회지",
+   "year": 2006,
+   "volume": "25",
+   "issue": "3",
+   "fpage": "121",
+   "lpage": "128",
+   "biblio": "25(3), 121–128",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 10,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001006808"
+  },
+  {
+   "id": "ART001167307",
+   "title": "과학 고등학교 학생을 대상으로 한 DNA 재조합 기술 적용의 탐색",
+   "title_en": "Exploration for the Application of Recombinant DNA Technology \r\nto Science High School Students",
+   "journal": "생물교육",
+   "year": 2004,
+   "volume": "32",
+   "issue": "4",
+   "fpage": "370",
+   "lpage": "380",
+   "biblio": "32(4), 370–380",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유준희",
+     "affiliation": "한양대학교",
+     "english": ""
+    },
+    {
+     "name": "김학현",
+     "affiliation": "서울과학고등학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 9,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001167307"
+  },
+  {
+   "id": "ART001008913",
+   "title": "과학 영재 학생들의 진로 선택 과정에영향을 주는 과학 영재 캠프의 요인 분석",
+   "title_en": "An Analysis of the Factors in Science Gifted Camp \r\nAffecting Career Choice For Science Gifted Students",
+   "journal": "한국과학교육학회지",
+   "year": 2006,
+   "volume": "26",
+   "issue": "2",
+   "fpage": "268",
+   "lpage": "278",
+   "biblio": "26(2), 268–278",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김현정",
+     "affiliation": "서울대학교",
+     "english": "Hyun Jeong Kim"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 32,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001008913"
+  },
+  {
+   "id": "ART001587646",
+   "title": "물리1 교과서의 관내 정상파 삽화에 대한 고등학생의 해석과 이해",
+   "title_en": "High School Students' Interpretations and Understandings of Physics Textbooks' Illustrations of Standing Waves in a Pipe",
+   "journal": "새물리",
+   "year": 2011,
+   "volume": "61",
+   "issue": "9",
+   "fpage": "862",
+   "lpage": "875",
+   "biblio": "61(9), 862–875",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박정우",
+     "affiliation": "서울대학교",
+     "english": "Jeongwoo Park"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 9,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001587646"
+  },
+  {
+   "id": "ART001739365",
+   "title": "진화 파티클필터를 이용한 비디오 세그먼트 전환점 추정",
+   "title_en": "Inference of Video Segment Changepoints with Evolutionary Particle Filters",
+   "journal": "정보과학회 컴퓨팅의 실제 논문지",
+   "year": 2013,
+   "volume": "19",
+   "issue": "1",
+   "fpage": "61",
+   "lpage": "65",
+   "biblio": "19(1), 61–65",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "장병탁",
+     "affiliation": "서울대학교",
+     "english": "Zhang, Byoung-Tak"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001739365"
+  },
+  {
+   "id": "ART001652147",
+   "title": "드라마 배경 변환 탐지를 위한 베이지안 필터링 방법",
+   "title_en": "Bayesian Filtering for Background Change Detection in TV Dramas",
+   "journal": "정보과학회 컴퓨팅의 실제 논문지",
+   "year": 2012,
+   "volume": "18",
+   "issue": "4",
+   "fpage": "341",
+   "lpage": "345",
+   "biblio": "18(4), 341–345",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "석호식",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "장병탁",
+     "affiliation": "서울대학교",
+     "english": "Zhang, Byoung-Tak"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001652147"
+  },
+  {
+   "id": "ART001921101",
+   "title": "브레이크포인트를 이용한 범용 워크로드 프리페칭 프레임워크",
+   "title_en": "Prefetching Framework for General Workloads Using Breakpoint",
+   "journal": "정보과학회논문지",
+   "year": 2014,
+   "volume": "41",
+   "issue": "10",
+   "fpage": "832",
+   "lpage": "837",
+   "biblio": "41(10), 832–837",
+   "doi": "",
+   "authors": [
+    {
+     "name": "고광진",
+     "affiliation": "서울대학교 컴퓨터공학부",
+     "english": ""
+    },
+    {
+     "name": "신현식",
+     "affiliation": "서울대학교",
+     "english": "Heonshik Shin"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "강경태",
+     "affiliation": "한양대학교",
+     "english": "Kyungtae Kang"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001921101"
+  },
+  {
+   "id": "ART001667206",
+   "title": "DietAdviser: 스마트폰 상에서의 개인 건강 관리 어플리케이션",
+   "title_en": "DietAdviser: A Personalized eHealth Agent in a Mobile Computing Enviroment",
+   "journal": "정보과학회 컴퓨팅의 실제 논문지",
+   "year": 2012,
+   "volume": "18",
+   "issue": "6",
+   "fpage": "459",
+   "lpage": "463",
+   "biblio": "18(6), 459–463",
+   "doi": "",
+   "authors": [
+    {
+     "name": "임병권",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "김지섭",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "장병탁",
+     "affiliation": "서울대학교",
+     "english": "Zhang, Byoung-Tak"
+    }
+   ],
+   "citations_kci": 11,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001667206"
+  },
+  {
+   "id": "ART001997478",
+   "title": "응용프로그램의 기동시간 단축을 위한 파일 시스템 수준의 SSD 캐싱 기법",
+   "title_en": "File-System-Level SSD Caching for Improving Application Launch Time",
+   "journal": "정보과학회논문지",
+   "year": 2015,
+   "volume": "42",
+   "issue": "6",
+   "fpage": "691",
+   "lpage": "698",
+   "biblio": "42(6), 691–698",
+   "doi": "",
+   "authors": [
+    {
+     "name": "한창희",
+     "affiliation": "LG전자",
+     "english": ""
+    },
+    {
+     "name": "유준희",
+     "affiliation": "삼성전자",
+     "english": ""
+    },
+    {
+     "name": "이동은",
+     "affiliation": "울산과학기술대학교",
+     "english": ""
+    },
+    {
+     "name": "강경태",
+     "affiliation": "한양대학교",
+     "english": "Kyungtae Kang"
+    },
+    {
+     "name": "신현식",
+     "affiliation": "서울대학교",
+     "english": "Heonshik Shin"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001997478"
+  },
+  {
+   "id": "ART001293565",
+   "title": "2-Arch 도로터널에 적용된 표준지보패턴의 적정성 검토",
+   "title_en": "A Evaluation of Standard Support Pattern for Two-Arch Road Tunnel",
+   "journal": "한국지반환경공학회 논문집",
+   "year": 2008,
+   "volume": "9",
+   "issue": "7",
+   "fpage": "25",
+   "lpage": "35",
+   "biblio": "9(7), 25–35",
+   "doi": "",
+   "authors": [
+    {
+     "name": "천병식",
+     "affiliation": "한양대학교",
+     "english": "Chun Byung Sik"
+    },
+    {
+     "name": "최광보",
+     "affiliation": "내경엔지니어링",
+     "english": ""
+    },
+    {
+     "name": "김혜양",
+     "affiliation": "한양대학교",
+     "english": ""
+    },
+    {
+     "name": "유준희",
+     "affiliation": "한양대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001293565"
+  },
+  {
+   "id": "ART001259174",
+   "title": "토양정화법을 이용한 하·오수 및 폐수 처리의 현장적용성에 관한 연구",
+   "title_en": "The Application of the Sewage, Sanitary Sewage and Wastewater Processing by Soil Purification Theory",
+   "journal": "한국지반환경공학회 논문집",
+   "year": 2008,
+   "volume": "9",
+   "issue": "4",
+   "fpage": "77",
+   "lpage": "84",
+   "biblio": "9(4), 77–84",
+   "doi": "",
+   "authors": [
+    {
+     "name": "천병식",
+     "affiliation": "한양대학교",
+     "english": "Chun Byung Sik"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "한양대학교",
+     "english": ""
+    },
+    {
+     "name": "김정용",
+     "affiliation": "토우건설㈜",
+     "english": ""
+    },
+    {
+     "name": "Kumar.S",
+     "affiliation": "Southern Illinois Univ.",
+     "english": ""
+    },
+    {
+     "name": "신상욱",
+     "affiliation": "Southern Illinois Univ.",
+     "english": ""
+    },
+    {
+     "name": "신방웅",
+     "affiliation": "한양대학교",
+     "english": "Shin,Bang-Woong"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001259174"
+  },
+  {
+   "id": "ART003367880",
+   "title": "넷플릭스 한국 드라마 일본어 자막의 정보 압축과 재구성",
+   "title_en": "Information compression and reconstruction in Japanese subtitles of Korean dramas on Netflix",
+   "journal": "통역과 번역",
+   "year": 2026,
+   "volume": "28",
+   "issue": "2",
+   "fpage": "135",
+   "lpage": "161",
+   "biblio": "28(2), 135–161",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유준희",
+     "affiliation": "인천대학교",
+     "english": "YOO, JUNHEE"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003367880"
+  },
+  {
+   "id": "ART001606654",
+   "title": "유물 편경의 음향 분석을 통한 아악 황종음고의 추정",
+   "title_en": "Estimation of Nominal Frequency of Whangjongeum by Acoustical Analysis of Old Pyeongyeongs",
+   "journal": "한국음향학회지",
+   "year": 2011,
+   "volume": "30",
+   "issue": "8",
+   "fpage": "421",
+   "lpage": "427",
+   "biblio": "30(8), 421–427",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "박정우",
+     "affiliation": "서울대학교",
+     "english": "Jeongwoo Park"
+    },
+    {
+     "name": "배대성",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "김형준",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "성굉모",
+     "affiliation": "서울대학교",
+     "english": "Koeng-Mo Sung"
+    },
+    {
+     "name": "노정욱",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "고현우",
+     "affiliation": "서울대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001606654"
+  },
+  {
+   "id": "ART003406208",
+   "title": "Why Did They Take to the Square? Participants’ Experiences in the 2024 Dongduk Women’s University Protest and Their Perceptions of Its Media Representation",
+   "title_en": "Why Did They Take to the Square? Participants’ Experiences in the 2024 Dongduk Women’s University Protest and Their Perceptions of Its Media Representation",
+   "journal": "커뮤니케이션학 연구",
+   "year": 2026,
+   "volume": "34",
+   "issue": "4",
+   "fpage": "87",
+   "lpage": "112",
+   "biblio": "34(4), 87–112",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유준희",
+     "affiliation": "고려대학교",
+     "english": "JUNHEE YU"
+    },
+    {
+     "name": "김성태",
+     "affiliation": "고려대학교",
+     "english": "KIM, SUNG TAE"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406208"
+  },
+  {
+   "id": "ART003310285",
+   "title": "노벨 엔지니어링을 활용한 초등 과학 교과의 SSI 교육 적용 가능성 탐구",
+   "title_en": "An Exploration of the Applicability of Novel Engineering on SSI Education in Elementary Science Subject",
+   "journal": "실천공학교육논문지",
+   "year": 2026,
+   "volume": "18",
+   "issue": "1",
+   "fpage": "49",
+   "lpage": "56",
+   "biblio": "18(1), 49–56",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유준희",
+     "affiliation": "전주완산초등학교",
+     "english": "Jun-Hee Yoo"
+    },
+    {
+     "name": "홍기천",
+     "affiliation": "전주교육대학교",
+     "english": "Hong  Ki-Cheon"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003310285"
+  },
+  {
+   "id": "ART002827526",
+   "title": "커뮤니케이션 형태에 따른 자막번역전략의 차이—영화 <기생충>의 한일한영 자막의 비교 분석을 통하여",
+   "title_en": "A Study of the Influence of Communication Style on Subtitling Strategies: Comparison between Japanese and English Subtitles of Parasite",
+   "journal": "번역학연구",
+   "year": 2022,
+   "volume": "23",
+   "issue": "1",
+   "fpage": "193",
+   "lpage": "223",
+   "biblio": "23(1), 193–223",
+   "doi": "10.15749/jts.2022.23.1.007",
+   "authors": [
+    {
+     "name": "유준희",
+     "affiliation": "이화여자대학교",
+     "english": "YOO, JUNHEE"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002827526"
+  },
+  {
+   "id": "ART003319197",
+   "title": "중등 과학교육용 챗봇 대화 로그 기반의 학생 연속 질의응답 분석",
+   "title_en": "An Analysis of Students’ Sequential Q–A Based on Conversation Logs from a Science Education Chatbot",
+   "journal": "The SNU Journal of Education Research",
+   "year": 2026,
+   "volume": "35",
+   "issue": "1",
+   "fpage": "115",
+   "lpage": "140",
+   "biblio": "35(1), 115–140",
+   "doi": "10.54346/sjer.2026.35.1.115",
+   "authors": [
+    {
+     "name": "박지웅",
+     "affiliation": "서울대학교",
+     "english": "Park Jiwoong"
+    },
+    {
+     "name": "민경모",
+     "affiliation": "범박고등학교",
+     "english": "Kung Mo Min"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003319197"
+  },
+  {
+   "id": "ART003014465",
+   "title": "인지 진단 이론을 활용한 중학교 2학년 옴의 법칙 형성 평가 결과 분석",
+   "title_en": "Analysis of Formative Assessment Result of Ohm's Law in Second Grade Middle School Using Cognitive Diagnostic Theory",
+   "journal": "현장과학교육",
+   "year": 2023,
+   "volume": "17",
+   "issue": "4",
+   "fpage": "453",
+   "lpage": "470",
+   "biblio": "17(4), 453–470",
+   "doi": "10.15737/ssj.17.4.202310.453",
+   "authors": [
+    {
+     "name": "민태호",
+     "affiliation": "서울대학교",
+     "english": "Taeho Min"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014465"
+  },
+  {
+   "id": "ART001691676",
+   "title": "스마트폰 어플리케이션을 활용한 전문심폐소생술 시뮬레이션 재학습이 간호사의 지식 및 교육 만족도에 미치는 효과",
+   "title_en": "The Effects of an Advanced Cardiac Life Support Training via Smartphone's Simulation Application on Nurses' Knowledge and Learning Satisfaction",
+   "journal": "임상간호연구",
+   "year": 2012,
+   "volume": "18",
+   "issue": "2",
+   "fpage": "228",
+   "lpage": "238",
+   "biblio": "18(2), 228–238",
+   "doi": "",
+   "authors": [
+    {
+     "name": "표미연",
+     "affiliation": "세브란스병원",
+     "english": ""
+    },
+    {
+     "name": "김정연",
+     "affiliation": "세브란스병원",
+     "english": ""
+    },
+    {
+     "name": "손주온",
+     "affiliation": "세브란스병원",
+     "english": ""
+    },
+    {
+     "name": "이은숙",
+     "affiliation": "세브란스병원",
+     "english": ""
+    },
+    {
+     "name": "김향숙",
+     "affiliation": "세브란스병원",
+     "english": "Kim， Hyang Sook"
+    },
+    {
+     "name": "김계옥",
+     "affiliation": "세브란스병원",
+     "english": ""
+    },
+    {
+     "name": "박혜정",
+     "affiliation": "세브란스병원",
+     "english": ""
+    },
+    {
+     "name": "김민주",
+     "affiliation": "세브란스병원",
+     "english": ""
+    },
+    {
+     "name": "안기현",
+     "affiliation": "세브란스병원",
+     "english": ""
+    },
+    {
+     "name": "양정란",
+     "affiliation": "세브란스병원",
+     "english": ""
+    },
+    {
+     "name": "유준희",
+     "affiliation": "세브란스병원",
+     "english": ""
+    },
+    {
+     "name": "김영아",
+     "affiliation": "세브란스병원",
+     "english": ""
+    },
+    {
+     "name": "김효진",
+     "affiliation": "세브란스병원",
+     "english": ""
+    },
+    {
+     "name": "최모나",
+     "affiliation": "연세대학교",
+     "english": "Mona Choi"
+    }
+   ],
+   "citations_kci": 30,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001691676"
+  },
+  {
+   "id": "ART002880561",
+   "title": "Doc2Vec을 이용한 중학교 과학 질문-답변 챗봇 개발 및 학생 질의 분석",
+   "title_en": "Development of a middle school science Q&A chatbot using Doc2Vec and analysis of student’s queries",
+   "journal": "The SNU Journal of Education Research",
+   "year": 2022,
+   "volume": "31",
+   "issue": "3",
+   "fpage": "115",
+   "lpage": "145",
+   "biblio": "31(3), 115–145",
+   "doi": "10.54346/sjer.2022.31.3.115",
+   "authors": [
+    {
+     "name": "민경모",
+     "affiliation": "서울대학교",
+     "english": "Gyeongmo Min"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 9,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002880561"
+  },
+  {
+   "id": "ART003092078",
+   "title": "인공지능 문장 분류 모델 Sentence-BERT 기반 학교 맞춤형 고등학교 통합과학 질문-답변 챗봇 -개발 및 1년간 사용 분석-",
+   "title_en": "A School-tailored High School Integrated Science Q&A Chatbot with Sentence-BERT: Development and One-Year Usage Analysis",
+   "journal": "한국과학교육학회지",
+   "year": 2024,
+   "volume": "44",
+   "issue": "3",
+   "fpage": "231",
+   "lpage": "248",
+   "biblio": "44(3), 231–248",
+   "doi": "10.14697/jkase.2024.44.3.231",
+   "authors": [
+    {
+     "name": "민경모",
+     "affiliation": "서울대학교 물리교육과",
+     "english": "Gyeongmo Min"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교 물리교육과",
+     "english": "Junehee Yoo"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003092078"
+  },
+  {
+   "id": "ART001340569",
+   "title": "세종대왕기념관의 유물 편종과 현대 편종의 음향 스펙트럼 비교",
+   "title_en": "Comparison of Sound Spectrums of Pyeonjong Remains at the King Sejong Memorial Museum and Pyeonjong Replica",
+   "journal": "한국음향학회지",
+   "year": 2009,
+   "volume": "28",
+   "issue": "3",
+   "fpage": "222",
+   "lpage": "228",
+   "biblio": "28(3), 222–228",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001340569"
+  },
+  {
+   "id": "ART002662547",
+   "title": "직역에 관한 재고: 한일 번역에 나타난 동형한자어 ‘人間’의 문제를 중심으로",
+   "title_en": "Re-considering literal translation between Korean and Japanese: the problems caused by Sinoxenic vocabulary, ‘ningen’",
+   "journal": "T&I REVIEW",
+   "year": 2020,
+   "volume": "10",
+   "issue": "2",
+   "fpage": "91",
+   "lpage": "110",
+   "biblio": "10(2), 91–110",
+   "doi": "10.22962/tnirvw.2020.10.2.005",
+   "authors": [
+    {
+     "name": "유준희",
+     "affiliation": "이화여자대학교",
+     "english": "YOO, JUNHEE"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002662547"
+  },
+  {
+   "id": "ART001441551",
+   "title": "중학생 과학탐구활동 수행평가 시 채점 방식 및 척도의 수에 따른 신뢰도 분석",
+   "title_en": "An Analysis on Reliabilities of Scoring Methods and Rubric Ratings Number for Performance Assessments of Middle School Students' Science Investigation Activities",
+   "journal": "한국과학교육학회지",
+   "year": 2010,
+   "volume": "30",
+   "issue": "2",
+   "fpage": "275",
+   "lpage": "290",
+   "biblio": "30(2), 275–290",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김형준",
+     "affiliation": "기산중학교",
+     "english": ""
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001441551"
+  },
+  {
+   "id": "ART001486554",
+   "title": "구체적 대 추상적, 거시적 대 미시적 관점에서 분석한 소리 나는 관 안의 공기 운동에 대한 물리1 교과서와 교사의 설명 분석",
+   "title_en": "An Analysis of Physics Textbooks’ and of Teachers’ Representations of Sound Waves in Pipes from the Views of Concrete vs. Abstract and Microscopic vs. Macroscopic",
+   "journal": "새물리",
+   "year": 2010,
+   "volume": "60",
+   "issue": "9",
+   "fpage": "960",
+   "lpage": "975",
+   "biblio": "60(9), 960–975",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박정우",
+     "affiliation": "서울대학교",
+     "english": "Jeongwoo Park"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001486554"
+  },
+  {
+   "id": "ART001386109",
+   "title": "관 내 공기 진동 및 종파에 대한 중학교 상위권 학생들의 이해",
+   "title_en": "Middle-school High-achievers' Understandings of Air-particles' Vibrational Motions and Longitudinal Waves in a Pipe",
+   "journal": "새물리",
+   "year": 2009,
+   "volume": "59",
+   "issue": "4",
+   "fpage": "320",
+   "lpage": "328",
+   "biblio": "59(4), 320–328",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박정우",
+     "affiliation": "서울대학교",
+     "english": "Jeongwoo Park"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001386109"
+  },
+  {
+   "id": "ART001857804",
+   "title": "표면전하분포모형을 강조한 전기회로에 대한 중등학생의 이해",
+   "title_en": "Secondary-students’ Understandings of Electric Circuits Focusing on the Surface Charge Model",
+   "journal": "새물리",
+   "year": 2014,
+   "volume": "64",
+   "issue": "2",
+   "fpage": "136",
+   "lpage": "151",
+   "biblio": "64(2), 136–151",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김승만",
+     "affiliation": "사상고등학교",
+     "english": ""
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001857804"
+  },
+  {
+   "id": "ART001691382",
+   "title": "중학생의 소집단 자유탐구활동 중 물리 영역 탐구문제의 구성과 변인 추출 및 명료화 과정",
+   "title_en": "Middle School Students' Construction of Physics Inquiry Problems and Variables Isolation and Clarification during Small Group Open-inquiry Activities",
+   "journal": "한국과학교육학회지",
+   "year": 2012,
+   "volume": "32",
+   "issue": "5",
+   "fpage": "903",
+   "lpage": "927",
+   "biblio": "32(5), 903–927",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    },
+    {
+     "name": "김종숙",
+     "affiliation": "장원중학교",
+     "english": "Kim, Jongsook"
+    }
+   ],
+   "citations_kci": 17,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001691382"
+  },
+  {
+   "id": "ART001687087",
+   "title": "중학생의 힘과 운동 현상 관련 과학적 모형구성 수준의 상세화",
+   "title_en": "Middle School Students' Learning Progressions for Scientific Modeling Force and Motion",
+   "journal": "새물리",
+   "year": 2012,
+   "volume": "62",
+   "issue": "8",
+   "fpage": "809",
+   "lpage": "825",
+   "biblio": "62(8), 809–825",
+   "doi": "",
+   "authors": [
+    {
+     "name": "배대성",
+     "affiliation": "군자중학교",
+     "english": ""
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 11,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001687087"
+  },
+  {
+   "id": "ART001637943",
+   "title": "중학생 과학탐구활동 수행평가 시 총체적 채점에서 나타나는 채점자간 불일치 유형 분석",
+   "title_en": "An Analysis on Rater Error in Holistic Scoring for Performance Assessments of Middle School Students' Science Investigation Activities",
+   "journal": "한국과학교육학회지",
+   "year": 2012,
+   "volume": "32",
+   "issue": "1",
+   "fpage": "160",
+   "lpage": "181",
+   "biblio": "32(1), 160–181",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김형준",
+     "affiliation": "기산중학교",
+     "english": ""
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001637943"
+  },
+  {
+   "id": "ART002445820",
+   "title": "자생적 온라인 교사 공동체의 질문분석을 통한 초등교사의 과학 교수 관련 어려움 탐색 -인디스쿨의 물리 관련 질문 게시글을 중심으로-",
+   "title_en": "Exploring Elementary Teachers’ Difficulties on Teaching Science by Analyzing Questions in an Autonomous Online Teacher Community : Focusing on Physics Questions in Indischool",
+   "journal": "한국과학교육학회지",
+   "year": 2019,
+   "volume": "39",
+   "issue": "1",
+   "fpage": "73",
+   "lpage": "88",
+   "biblio": "39(1), 73–88",
+   "doi": "10.14697/jkase.2019.39.1.73",
+   "authors": [
+    {
+     "name": "김윤화",
+     "affiliation": "서울대학교",
+     "english": "Yunhwa Kim"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 15,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002445820"
+  },
+  {
+   "id": "ART002366965",
+   "title": "소리의 전달 모형구성 수업에서 나타난 개인모형 구성 단계 중 정보의 흐름과 모둠모형 구성의 유형",
+   "title_en": "Information Flow During Individual Model Construction and Group Model Construction Type in the Sound Propagation Model Co-Construction Class",
+   "journal": "한국과학교육학회지",
+   "year": 2018,
+   "volume": "38",
+   "issue": "3",
+   "fpage": "393",
+   "lpage": "405",
+   "biblio": "38(3), 393–405",
+   "doi": "10.14697/jkase.2018.38.3.393",
+   "authors": [
+    {
+     "name": "박정우",
+     "affiliation": "서울대학교",
+     "english": "Jeongwoo Park"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002366965"
+  },
+  {
+   "id": "ART002168607",
+   "title": "학교 현장 보급을 위한 저가형 ESPI의 구성",
+   "title_en": "Development of Low-Cost ESPI for a School Environment",
+   "journal": "새물리",
+   "year": 2016,
+   "volume": "66",
+   "issue": "11",
+   "fpage": "1420",
+   "lpage": "1425",
+   "biblio": "66(11), 1420–1425",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박정우",
+     "affiliation": "서울대학교",
+     "english": "Jeongwoo Park"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002168607"
+  },
+  {
+   "id": "ART002118912",
+   "title": "열음향 냉각 현상에 대한 대학생의 모형구성",
+   "title_en": "College-Students’ Modeling of Thermoacoustic Refrigeration Phenomena",
+   "journal": "새물리",
+   "year": 2016,
+   "volume": "66",
+   "issue": "6",
+   "fpage": "719",
+   "lpage": "733",
+   "biblio": "66(6), 719–733",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이동욱",
+     "affiliation": "서울대학교 물리교육과",
+     "english": ""
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002118912"
+  },
+  {
+   "id": "ART001371167",
+   "title": "중학교 통합학급에서 과학 수업 중 정신 지체 학생의 학습 활동 분석",
+   "title_en": "Analysis of Learning Activities of Mentally Retarded Students in Inclusive Middle School Science Classes",
+   "journal": "한국과학교육학회지",
+   "year": 2009,
+   "volume": "29",
+   "issue": "5",
+   "fpage": "477",
+   "lpage": "491",
+   "biblio": "29(5), 477–491",
+   "doi": "",
+   "authors": [
+    {
+     "name": "장상경",
+     "affiliation": "상인천중학교",
+     "english": "Sangkyung Chang"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001371167"
+  },
+  {
+   "id": "ART001849194",
+   "title": "일반 직업 영역에서 물리 전공의 유용성에 대한 물리 전공자의 인식 조사",
+   "title_en": "Physics Majors' Perceptions of the Usefulness of Majoring in Physics for the Workplace",
+   "journal": "새물리",
+   "year": 2014,
+   "volume": "64",
+   "issue": "1",
+   "fpage": "35",
+   "lpage": "45",
+   "biblio": "64(1), 35–45",
+   "doi": "",
+   "authors": [
+    {
+     "name": "진수영",
+     "affiliation": "배문고등학교",
+     "english": ""
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001849194"
+  },
+  {
+   "id": "ART002460161",
+   "title": "고등학생의 불확정성원리에 대한 인식 및 학습의 어려움",
+   "title_en": "High School Students’ Perceptions and Difficulties in Learning the Uncertainty Principle",
+   "journal": "새물리",
+   "year": 2019,
+   "volume": "69",
+   "issue": "4",
+   "fpage": "380",
+   "lpage": "400",
+   "biblio": "69(4), 380–400",
+   "doi": "10.3938/npsm.69.380",
+   "authors": [
+    {
+     "name": "민경모",
+     "affiliation": "서울대학교",
+     "english": "Gyeongmo Min"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002460161"
+  },
+  {
+   "id": "ART002757383",
+   "title": "코로나19로 인한 원격수업 중 교사제작 유튜브 수업 영상에 대한 중학생의 전략적 시청 형태 분석",
+   "title_en": "Analysis on middle school students' strategic viewing patterns of teacher-made YouTube class videos during remote classes due to COVID-19",
+   "journal": "The SNU Journal of Education Research",
+   "year": 2021,
+   "volume": "30",
+   "issue": "3",
+   "fpage": "1",
+   "lpage": "27",
+   "biblio": "30(3), 1–27",
+   "doi": "10.54346/sjer.2021.30.3.1",
+   "authors": [
+    {
+     "name": "민경모",
+     "affiliation": "서울대학교",
+     "english": "Gyeongmo Min"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002757383"
+  },
+  {
+   "id": "ART002286142",
+   "title": "뉴턴의 운동법칙에 대한 문제 해결에서 동료 교수(peer instruction)는 학습 진전에 어떠한 방식으로 기여하는가?",
+   "title_en": "How Does Peer Instruction Contribute to Learning Advancement in Solving Problems Involving Newton's Second Law?",
+   "journal": "새물리",
+   "year": 2017,
+   "volume": "67",
+   "issue": "11",
+   "fpage": "1327",
+   "lpage": "1341",
+   "biblio": "67(11), 1327–1341",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이일",
+     "affiliation": "광명고등학교",
+     "english": "Il Lee"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002286142"
+  },
+  {
+   "id": "ART002143203",
+   "title": "중학교 과학수업에서 과학적 모형의 사회적 구성을 촉진하는 교사 스캐폴딩 분석",
+   "title_en": "An Analysis of Teacher’s Scaffolding for Promoting Social Construction of Scientific Models in Middle School Science Classes",
+   "journal": "한국과학교육학회지",
+   "year": 2016,
+   "volume": "36",
+   "issue": "4",
+   "fpage": "643",
+   "lpage": "655",
+   "biblio": "36(4), 643–655",
+   "doi": "10.14697/jkase.2016.36.4.0643",
+   "authors": [
+    {
+     "name": "도하영",
+     "affiliation": "대전판암초등학교",
+     "english": ""
+    },
+    {
+     "name": "박정우",
+     "affiliation": "서울대학교",
+     "english": "Jeongwoo Park"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002143203"
+  },
+  {
+   "id": "ART002685514",
+   "title": "블렌디드 노벨 엔지니어링이 창의적 문제해결력 향상에 미치는 영향",
+   "title_en": "An Effects of Blended Novel Engineering on Improving Creative Problem-Solving Ability",
+   "journal": "산업융합연구",
+   "year": 2021,
+   "volume": "19",
+   "issue": "1",
+   "fpage": "27",
+   "lpage": "32",
+   "biblio": "19(1), 27–32",
+   "doi": "10.22678/jic.2021.19.1.027",
+   "authors": [
+    {
+     "name": "홍기천",
+     "affiliation": "전주교육대학교",
+     "english": "Hong  Ki-Cheon"
+    },
+    {
+     "name": "이우진",
+     "affiliation": "전주진북초등학교",
+     "english": "Woo-Jin Lee"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "전주용덕초등학교",
+     "english": "Jun-Hee Yoo"
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002685514"
+  },
+  {
+   "id": "ART001637887",
+   "title": "국립과천과학관의 테슬라코일 전시물 설명판에 대한 관람객의 주목도 분석",
+   "title_en": "An Analysis in Visitors' Attentions on Exhibit Panels of a Tesla Coil in the Gwacheon National Science Museum",
+   "journal": "한국과학교육학회지",
+   "year": 2012,
+   "volume": "32",
+   "issue": "1",
+   "fpage": "46",
+   "lpage": "63",
+   "biblio": "32(1), 46–63",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이일",
+     "affiliation": "서울대학교",
+     "english": "Lee, Il"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    },
+    {
+     "name": "정광훈",
+     "affiliation": "국립과천과학관",
+     "english": "Kwanghoon Chung"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001637887"
+  },
+  {
+   "id": "ART002467201",
+   "title": "아두이노를 이용한 저가형 분광광도계 개발 및 교육적 활용 방안",
+   "title_en": "Development of a Low-Cost Spectrophotometer Using Arduino for Educational Utilization",
+   "journal": "새물리",
+   "year": 2019,
+   "volume": "69",
+   "issue": "5",
+   "fpage": "559",
+   "lpage": "567",
+   "biblio": "69(5), 559–567",
+   "doi": "10.3938/npsm.69.559",
+   "authors": [
+    {
+     "name": "민경모",
+     "affiliation": "서울대학교",
+     "english": "Gyeongmo Min"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    },
+    {
+     "name": "문현주",
+     "affiliation": "광양중학교",
+     "english": "Hyunjoo Moon"
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002467201"
+  },
+  {
+   "id": "ART002143200",
+   "title": "2009 개정 과학과 교육과정의 성취기준에 사용된 서술어 분석 -TIMSS 인지적 영역 평가틀을 중심으로-",
+   "title_en": "Analysis of the Verbs in the 2009 Revised National Science Curriculum-from the Viewpoint of Cognitive Domain of TIMSS Assessment Framework",
+   "journal": "한국과학교육학회지",
+   "year": 2016,
+   "volume": "36",
+   "issue": "4",
+   "fpage": "607",
+   "lpage": "616",
+   "biblio": "36(4), 607–616",
+   "doi": "10.14697/jkase.2016.36.4.0607",
+   "authors": [
+    {
+     "name": "송은정",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "제민경",
+     "affiliation": "서울대학교",
+     "english": "Je, Min-kyeong"
+    },
+    {
+     "name": "차경미",
+     "affiliation": "서울대학교",
+     "english": "Cha Kyungmi"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 24,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002143200"
+  },
+  {
+   "id": "ART001667748",
+   "title": "중학교 과학 교과서 물질 영역의 과학적 모형 유형 분석",
+   "title_en": "Analysis of Scientific Models in Science Textbooks for the 7th Grade",
+   "journal": "대한화학회지",
+   "year": 2012,
+   "volume": "56",
+   "issue": "3",
+   "fpage": "363",
+   "lpage": "370",
+   "biblio": "56(3), 363–370",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김애정",
+     "affiliation": "조선대학교",
+     "english": ""
+    },
+    {
+     "name": "박현주",
+     "affiliation": "조선대학교",
+     "english": "Park,Hyun-Ju"
+    },
+    {
+     "name": "김찬종",
+     "affiliation": "서울대학교",
+     "english": "Chan-Jong Kim"
+    },
+    {
+     "name": "김희백",
+     "affiliation": "서울대학교",
+     "english": "Kim,   Heui-Baik"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    },
+    {
+     "name": "최승언",
+     "affiliation": "서울대학교",
+     "english": "SEUNG-URN CHOE"
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001667748"
+  },
+  {
+   "id": "ART002223360",
+   "title": "과학과 교육과정 성취기준의 인지적 영역에 대한 국어교육전공자와 과학교육전공자의 해석 차이:설명하기를 중심으로",
+   "title_en": "The Difference between the Interpretations of Korean Language Experts and Science Education Experts on the Cognitive Domain of Science Achievement Standards: Focus on ‘Explain’",
+   "journal": "한국과학교육학회지",
+   "year": 2017,
+   "volume": "37",
+   "issue": "2",
+   "fpage": "371",
+   "lpage": "382",
+   "biblio": "37(2), 371–382",
+   "doi": "10.14697/jkase.2017.37.2.0371",
+   "authors": [
+    {
+     "name": "송은정",
+     "affiliation": "고림고등학교",
+     "english": ""
+    },
+    {
+     "name": "제민경",
+     "affiliation": "춘천교육대학교",
+     "english": "Je, Min-kyeong"
+    },
+    {
+     "name": "차경미",
+     "affiliation": "서울대학교",
+     "english": "Cha Kyungmi"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 11,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002223360"
+  },
+  {
+   "id": "ART002047769",
+   "title": "초등 4학년 학생들의 과학 관련 진로 포부와 과학 정체성 관계의 변화",
+   "title_en": "The Change of the Relationship between Korean 4th Graders’ Career Aspirations in Science and Science Identities",
+   "journal": "한국과학교육학회지",
+   "year": 2015,
+   "volume": "35",
+   "issue": "5",
+   "fpage": "841",
+   "lpage": "856",
+   "biblio": "35(5), 841–856",
+   "doi": "10.14697/jkase.2015.35.5.0841",
+   "authors": [
+    {
+     "name": "강은희",
+     "affiliation": "서울대학교",
+     "english": "Kang, Eunhee"
+    },
+    {
+     "name": "김찬종",
+     "affiliation": "서울대학교",
+     "english": "Chan-Jong Kim"
+    },
+    {
+     "name": "최승언",
+     "affiliation": "서울대학교",
+     "english": "SEUNG-URN CHOE"
+    },
+    {
+     "name": "노태희",
+     "affiliation": "서울대학교",
+     "english": "Noh, Taehee"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    },
+    {
+     "name": "김희백",
+     "affiliation": "서울대학교",
+     "english": "Kim,   Heui-Baik"
+    }
+   ],
+   "citations_kci": 11,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002047769"
+  },
+  {
+   "id": "ART001691375",
+   "title": "소집단 상호작용에 따른 심장 내 혈액 흐름에 대한 소집단 모델 발달 유형과 추론 과정 탐색",
+   "title_en": "Exploring the Patterns of Group model Development about Blood Flow in the Heart and Reasoning Process by Small Group Interaction",
+   "journal": "한국과학교육학회지",
+   "year": 2012,
+   "volume": "32",
+   "issue": "5",
+   "fpage": "805",
+   "lpage": "822",
+   "biblio": "32(5), 805–822",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이신영",
+     "affiliation": "서울대학교",
+     "english": "Shinyoung Lee"
+    },
+    {
+     "name": "김찬종",
+     "affiliation": "서울대학교",
+     "english": "Chan-Jong Kim"
+    },
+    {
+     "name": "최승언",
+     "affiliation": "서울대학교",
+     "english": "SEUNG-URN CHOE"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    },
+    {
+     "name": "박현주",
+     "affiliation": "조선대학교",
+     "english": "Park,Hyun-Ju"
+    },
+    {
+     "name": "강은희",
+     "affiliation": "서울대학교",
+     "english": "Kang, Eunhee"
+    },
+    {
+     "name": "김희백",
+     "affiliation": "서울대학교",
+     "english": "Kim,   Heui-Baik"
+    }
+   ],
+   "citations_kci": 37,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001691375"
+  },
+  {
+   "id": "ART001655892",
+   "title": "심장 혈액 흐름의 모형 구성 과정에서 나타난 소집단 상호작용과 소집단 규범",
+   "title_en": "Small Group Interaction and Norms in the Process of Constructing a Model for Blood Flow in the Heart",
+   "journal": "한국과학교육학회지",
+   "year": 2012,
+   "volume": "32",
+   "issue": "2",
+   "fpage": "372",
+   "lpage": "387",
+   "biblio": "32(2), 372–387",
+   "doi": "",
+   "authors": [
+    {
+     "name": "강은희",
+     "affiliation": "서울대학교",
+     "english": "Kang, Eunhee"
+    },
+    {
+     "name": "김찬종",
+     "affiliation": "서울대학교",
+     "english": "Chan-Jong Kim"
+    },
+    {
+     "name": "최승언",
+     "affiliation": "서울대학교",
+     "english": "SEUNG-URN CHOE"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    },
+    {
+     "name": "박현주",
+     "affiliation": "조선대학교",
+     "english": "Park,Hyun-Ju"
+    },
+    {
+     "name": "이신영",
+     "affiliation": "서울대학교",
+     "english": "Shinyoung Lee"
+    },
+    {
+     "name": "김희백",
+     "affiliation": "서울대학교",
+     "english": "Kim,   Heui-Baik"
+    }
+   ],
+   "citations_kci": 36,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001655892"
+  },
+  {
+   "id": "ART001927787",
+   "title": "과학 관련 진로에 대한 포부가 낮은 초등 4학년 학생들의 과학 정체성 탐색",
+   "title_en": "Exploring Korean 4th Graders’ Career Aspirations in Science with a Focus on Science Identity",
+   "journal": "한국과학교육학회지",
+   "year": 2014,
+   "volume": "34",
+   "issue": "7",
+   "fpage": "613",
+   "lpage": "624",
+   "biblio": "34(7), 613–624",
+   "doi": "10.14697/jkase.2014.34.7.0613",
+   "authors": [
+    {
+     "name": "강은희",
+     "affiliation": "서울대학교",
+     "english": "Kang, Eunhee"
+    },
+    {
+     "name": "김찬종",
+     "affiliation": "서울대학교",
+     "english": "Chan-Jong Kim"
+    },
+    {
+     "name": "최승언",
+     "affiliation": "서울대학교",
+     "english": "SEUNG-URN CHOE"
+    },
+    {
+     "name": "노태희",
+     "affiliation": "서울대학교",
+     "english": "Noh, Taehee"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    },
+    {
+     "name": "심수연",
+     "affiliation": "서울대학교",
+     "english": "Soo-Yean Shim"
+    },
+    {
+     "name": "김희백",
+     "affiliation": "서울대학교",
+     "english": "Kim,   Heui-Baik"
+    }
+   ],
+   "citations_kci": 13,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001927787"
+  },
+  {
+   "id": "ART002088753",
+   "title": "과학적 모델의 사회적 구성 수업을 통한 과학 영재 학생들의 모델링 능력 변화",
+   "title_en": "The Change in Modeling Ability of Science-Gifted Students through the Co-construction of Scientific Model",
+   "journal": "한국과학교육학회지",
+   "year": 2016,
+   "volume": "36",
+   "issue": "1",
+   "fpage": "15",
+   "lpage": "28",
+   "biblio": "36(1), 15–28",
+   "doi": "10.14697/jkase.2016.36.1.0015",
+   "authors": [
+    {
+     "name": "박희경",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "최종림",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "김찬종",
+     "affiliation": "서울대학교",
+     "english": "Chan-Jong Kim"
+    },
+    {
+     "name": "김희백",
+     "affiliation": "서울대학교",
+     "english": "Kim,   Heui-Baik"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    },
+    {
+     "name": "장신호",
+     "affiliation": "서울교육대학교",
+     "english": "Jang, Shinho"
+    },
+    {
+     "name": "최승언",
+     "affiliation": "서울대학교",
+     "english": "SEUNG-URN CHOE"
+    }
+   ],
+   "citations_kci": 22,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002088753"
+  },
+  {
+   "id": "ART001965223",
+   "title": "2009 개정 물리I의 지도 교사가 인식한 물리I 내용 적정성 및 어려움",
+   "title_en": "Physics Teachers’ Perceptions about the Content Relevance of the 2009 Revised ‘Physics I’ Curriculum and Difficulties in Teaching",
+   "journal": "새물리",
+   "year": 2015,
+   "volume": "65",
+   "issue": "2",
+   "fpage": "152",
+   "lpage": "169",
+   "biblio": "65(2), 152–169",
+   "doi": "",
+   "authors": [
+    {
+     "name": "강현식",
+     "affiliation": "동북고등학교",
+     "english": ""
+    },
+    {
+     "name": "이일",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "진수영",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "안재익",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001965223"
+  },
+  {
+   "id": "ART001953774",
+   "title": "이공계와 의약계 진로 희망 초등학생의 진로 선택 이유, 과학과목과 수학과목 선호도, 과학에 대한 흥미, 과학적 포부 비교",
+   "title_en": "Comparison of Four Factors: Reasons for Jobs, Science and Math Preferences, Interests in Science, and Science Aspirations for Children Hoping for Careers in Science, Engineering or Medicine",
+   "journal": "한국과학교육학회지",
+   "year": 2014,
+   "volume": "34",
+   "issue": "8",
+   "fpage": "779",
+   "lpage": "786",
+   "biblio": "34(8), 779–786",
+   "doi": "10.14697/jkase.2014.34.8.0779",
+   "authors": [
+    {
+     "name": "김은숙",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "안유민",
+     "affiliation": "한국교육과정평가원",
+     "english": "AHN YUMIN"
+    },
+    {
+     "name": "정원영",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "계영희",
+     "affiliation": "고신대학교",
+     "english": "YoungHee Kye"
+    },
+    {
+     "name": "김희백",
+     "affiliation": "서울대학교",
+     "english": "Kim,   Heui-Baik"
+    },
+    {
+     "name": "노태희",
+     "affiliation": "서울대학교",
+     "english": "Noh, Taehee"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    },
+    {
+     "name": "이경우",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "최승언",
+     "affiliation": "서울대학교",
+     "english": "SEUNG-URN CHOE"
+    },
+    {
+     "name": "김찬종",
+     "affiliation": "서울대학교",
+     "english": "Chan-Jong Kim"
+    }
+   ],
+   "citations_kci": 30,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001953774"
+  },
+  {
+   "id": "ART001897003",
+   "title": "연소의 과학적 모형형성 수업에서 나타난 중학생의 사회적 상호작용 특징",
+   "title_en": "Characteristics of Social Interaction in Scientific Modeling Instruction on Combustion in Middle School",
+   "journal": "대한화학회지",
+   "year": 2014,
+   "volume": "58",
+   "issue": "4",
+   "fpage": "393",
+   "lpage": "405",
+   "biblio": "58(4), 393–405",
+   "doi": "10.5012/jkcs.2014.58.4.393",
+   "authors": [
+    {
+     "name": "박현주",
+     "affiliation": "조선대학교",
+     "english": "Park,Hyun-Ju"
+    },
+    {
+     "name": "김혜영",
+     "affiliation": "조선대학교",
+     "english": ""
+    },
+    {
+     "name": "장신호",
+     "affiliation": "서울교육대학교",
+     "english": "Jang, Shinho"
+    },
+    {
+     "name": "심영숙",
+     "affiliation": "서울교육대학교 과학교육과",
+     "english": ""
+    },
+    {
+     "name": "김찬종",
+     "affiliation": "서울대학교",
+     "english": "Chan-Jong Kim"
+    },
+    {
+     "name": "김희백",
+     "affiliation": "서울대학교",
+     "english": "Kim,   Heui-Baik"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    },
+    {
+     "name": "최승언",
+     "affiliation": "서울대학교",
+     "english": "SEUNG-URN CHOE"
+    },
+    {
+     "name": "박경미",
+     "affiliation": "울사대부설중학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 9,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001897003"
+  },
+  {
+   "id": "ART001823478",
+   "title": "초등학생들이 인식하는 과학 관련 활동에 대한 조사",
+   "title_en": "An Investigation of Science-related Activities Perceived by Elementary School Students",
+   "journal": "초등과학교육",
+   "year": 2013,
+   "volume": "32",
+   "issue": "4",
+   "fpage": "515",
+   "lpage": "526",
+   "biblio": "32(4), 515–526",
+   "doi": "",
+   "authors": [
+    {
+     "name": "양찬호",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "배유진",
+     "affiliation": "서울대학교",
+     "english": "Yoo-Jin Bae"
+    },
+    {
+     "name": "김찬종",
+     "affiliation": "서울대학교",
+     "english": "Chan-Jong Kim"
+    },
+    {
+     "name": "최승언",
+     "affiliation": "서울대학교",
+     "english": "SEUNG-URN CHOE"
+    },
+    {
+     "name": "김희백",
+     "affiliation": "서울대학교",
+     "english": "Kim,   Heui-Baik"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    },
+    {
+     "name": "이경우",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "계영희",
+     "affiliation": "고신대학교",
+     "english": "YoungHee Kye"
+    },
+    {
+     "name": "노태희",
+     "affiliation": "서울대학교",
+     "english": "Noh, Taehee"
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001823478"
+  },
+  {
+   "id": "ART001680203",
+   "title": "과학적 모형의 사회적 공동구성 수업에서 나타나는 과학 영재 학생들의 상호작용 역할과 개인의 내적, 관계적 요인 사이의 관련성",
+   "title_en": "Relation between the Personal and Social Factors and the Interacting Role of Science Gifted Students in Social Co-construction of Scientific Model Class",
+   "journal": "영재교육연구",
+   "year": 2012,
+   "volume": "22",
+   "issue": "2",
+   "fpage": "265",
+   "lpage": "290",
+   "biblio": "22(2), 265–290",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유희원",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "차현정",
+     "affiliation": "서울대학교",
+     "english": "Cha, Hyun-Jung"
+    },
+    {
+     "name": "김민석",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "함동철",
+     "affiliation": "평촌고등학교",
+     "english": ""
+    },
+    {
+     "name": "김희백",
+     "affiliation": "서울대학교",
+     "english": "Kim,   Heui-Baik"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    },
+    {
+     "name": "박현주",
+     "affiliation": "조선대학교",
+     "english": "Park,Hyun-Ju"
+    },
+    {
+     "name": "김찬종",
+     "affiliation": "서울대학교",
+     "english": "Chan-Jong Kim"
+    },
+    {
+     "name": "최승언",
+     "affiliation": "서울대학교",
+     "english": "SEUNG-URN CHOE"
+    }
+   ],
+   "citations_kci": 12,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001680203"
+  },
+  {
+   "id": "ART001856059",
+   "title": "비형식 환경에서 초등학생의 과학관련 참여 현황과 특징- 빈도와 동반인을 중심으로 -",
+   "title_en": "The Current Conditions and the Characteristics of Elementary Students’ Science-Related Engagement in Informal Setting- Focusing on Frequency and Companion -",
+   "journal": "초등과학교육",
+   "year": 2014,
+   "volume": "33",
+   "issue": "1",
+   "fpage": "1",
+   "lpage": "20",
+   "biblio": "33(1), 1–20",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이정아",
+     "affiliation": "서울대학교",
+     "english": "JeoungA Lee"
+    },
+    {
+     "name": "최종림",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "박은지",
+     "affiliation": "서울대학교",
+     "english": "Eun Ji Park"
+    },
+    {
+     "name": "최승언",
+     "affiliation": "서울대학교",
+     "english": "SEUNG-URN CHOE"
+    },
+    {
+     "name": "김희백",
+     "affiliation": "서울대학교",
+     "english": "Kim,   Heui-Baik"
+    },
+    {
+     "name": "노태희",
+     "affiliation": "서울대학교",
+     "english": "Noh, Taehee"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    },
+    {
+     "name": "이경우",
+     "affiliation": "서울대학교",
+     "english": "Yi Kyung-Woo"
+    },
+    {
+     "name": "계영희",
+     "affiliation": "고신대학교",
+     "english": "YoungHee Kye"
+    },
+    {
+     "name": "김찬종",
+     "affiliation": "서울대학교",
+     "english": "Chan-Jong Kim"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001856059"
+  },
+  {
+   "id": "ART001680225",
+   "title": "달의 위상 변화에 대한 과학적 모형 구성 수업에서 나타나는 과학 영재들의 모형 생성 및 발달 과정",
+   "title_en": "Model Creation and Model Developing Process of Science Gifted Students in Scientific Model Constructing Class for Phase Change of the Moon",
+   "journal": "영재교육연구",
+   "year": 2012,
+   "volume": "22",
+   "issue": "2",
+   "fpage": "291",
+   "lpage": "315",
+   "biblio": "22(2), 291–315",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유희원",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "함동철",
+     "affiliation": "평촌고등학교",
+     "english": ""
+    },
+    {
+     "name": "차현정",
+     "affiliation": "서울대학교",
+     "english": "Cha, Hyun-Jung"
+    },
+    {
+     "name": "김민석",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "김희백",
+     "affiliation": "서울대학교",
+     "english": "Kim,   Heui-Baik"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    },
+    {
+     "name": "박현주",
+     "affiliation": "조선대학교",
+     "english": "Park,Hyun-Ju"
+    },
+    {
+     "name": "김찬종",
+     "affiliation": "서울대학교",
+     "english": "Chan-Jong Kim"
+    },
+    {
+     "name": "최승언",
+     "affiliation": "서울대학교",
+     "english": "SEUNG-URN CHOE"
+    }
+   ],
+   "citations_kci": 20,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001680225"
+  },
+  {
+   "id": "ART001906836",
+   "title": "과학 관련 활동에 대한 초등학생의 선호 및 참여와 관련된 요인 탐색",
+   "title_en": "An Exploration of the Factors Related with Preference for and Participation in Science-related Activities of Elementary School Student",
+   "journal": "초등과학교육",
+   "year": 2014,
+   "volume": "33",
+   "issue": "3",
+   "fpage": "427",
+   "lpage": "438",
+   "biblio": "33(3), 427–438",
+   "doi": "10.15267/keses.2014.33.3.427",
+   "authors": [
+    {
+     "name": "양찬호",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "조준모",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "김찬종",
+     "affiliation": "서울대학교",
+     "english": "Chan-Jong Kim"
+    },
+    {
+     "name": "최승언",
+     "affiliation": "서울대학교",
+     "english": "SEUNG-URN CHOE"
+    },
+    {
+     "name": "김희백",
+     "affiliation": "서울대학교",
+     "english": "Kim,   Heui-Baik"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    },
+    {
+     "name": "이경우",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "계영희",
+     "affiliation": "고신대학교",
+     "english": "YoungHee Kye"
+    },
+    {
+     "name": "노태희",
+     "affiliation": "서울대학교",
+     "english": "Noh, Taehee"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001906836"
+  },
+  {
+   "id": "ART001990381",
+   "title": "연소 모델의 사회적 구성과정에서 나타나는 소집단 활동 특징 탐색",
+   "title_en": "Exploring Small Group Features of the Social-Construction Process of Scientific Model in a Combustion Class",
+   "journal": "한국과학교육학회지",
+   "year": 2015,
+   "volume": "35",
+   "issue": "2",
+   "fpage": "217",
+   "lpage": "229",
+   "biblio": "35(2), 217–229",
+   "doi": "10.14697/jkase.2015.35.2.0217",
+   "authors": [
+    {
+     "name": "심영숙",
+     "affiliation": "서울교육대학교",
+     "english": ""
+    },
+    {
+     "name": "김찬종",
+     "affiliation": "서울대학교",
+     "english": "Chan-Jong Kim"
+    },
+    {
+     "name": "최승언",
+     "affiliation": "서울대학교",
+     "english": "SEUNG-URN CHOE"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    },
+    {
+     "name": "박현주",
+     "affiliation": "조선대학교",
+     "english": "Park,Hyun-Ju"
+    },
+    {
+     "name": "김혜영",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "박경미",
+     "affiliation": "서울사대부설중학교",
+     "english": ""
+    },
+    {
+     "name": "장신호",
+     "affiliation": "서울교육대학교",
+     "english": "Jang, Shinho"
+    },
+    {
+     "name": "김희백",
+     "affiliation": "서울대학교",
+     "english": "Kim,   Heui-Baik"
+    }
+   ],
+   "citations_kci": 10,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001990381"
+  },
+  {
+   "id": "ART002060830",
+   "title": "수학, 과학 교과 중등교원양성 교육과정의 현장 적합성 분석",
+   "title_en": "A Study on Site Suitability of the Secondary School Teacher Education Curriculum Focusing on Science and Math Subject",
+   "journal": "아시아교육연구",
+   "year": 2015,
+   "volume": "16",
+   "issue": "4",
+   "fpage": "1",
+   "lpage": "30",
+   "biblio": "16(4), 1–30",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김승정",
+     "affiliation": "서울대학교",
+     "english": "Seung Jeong Kim"
+    },
+    {
+     "name": "이수정",
+     "affiliation": "세종대학교",
+     "english": "Lee, Soo Jeung"
+    },
+    {
+     "name": "신정철",
+     "affiliation": "서울대학교",
+     "english": "Shin，  Jungcheol"
+    },
+    {
+     "name": "김재근",
+     "affiliation": "서울대학교",
+     "english": "Jae Geun Kim"
+    },
+    {
+     "name": "유준희",
+     "affiliation": "서울대학교",
+     "english": "Yoo, Junehee"
+    },
+    {
+     "name": "이경화",
+     "affiliation": "서울대학교",
+     "english": "Kyeong-Hwa, Lee"
+    },
+    {
+     "name": "홍훈기",
+     "affiliation": "서울대학교",
+     "english": "Hong, Hun-Gi"
+    },
+    {
+     "name": "강은정",
+     "affiliation": "서울신관중학교",
+     "english": "Kang, Eun Jeong†"
+    },
+    {
+     "name": "권정희",
+     "affiliation": "서울신도림고등학교",
+     "english": "Kwon, Joung Hee"
+    },
+    {
+     "name": "김은경",
+     "affiliation": "인천함박중학교",
+     "english": "Kim, Eun Kyoung"
+    },
+    {
+     "name": "김지애",
+     "affiliation": "선린인터넷고등학교",
+     "english": "Kim, Jee Ae"
+    },
+    {
+     "name": "김현숙",
+     "affiliation": "경기당동중학교",
+     "english": "Kim, Hyun Sook"
+    },
+    {
+     "name": "이일",
+     "affiliation": "경기명문고등학교",
+     "english": "Lee, il"
+    },
+    {
+     "name": "정태실",
+     "affiliation": "서울대학교",
+     "english": "Jeong, Tae Sil‡"
+    }
+   ],
+   "citations_kci": 28,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002060830"
+  }
+ ]
+}

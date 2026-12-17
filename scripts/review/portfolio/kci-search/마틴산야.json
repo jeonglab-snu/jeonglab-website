@@ -1,0 +1,116 @@
+{
+ "name": "마틴산야",
+ "checkedAt": "2026-12-17",
+ "total": 3,
+ "records": [
+  {
+   "id": "ART003260749",
+   "title": "디지털 시대의 과학 읽기 문해력 - 디지털 과학 텍스트 읽기 문해력(DSTRL)의 개념 및 핵심 역량 정립과 프로그램 개발 -",
+   "title_en": "Science Reading Literacy in the Digital Age: Developing a Digital Science Text Reading Literacy Program through Concept and Core Competencies",
+   "journal": "초등과학교육",
+   "year": 2025,
+   "volume": "44",
+   "issue": "4",
+   "fpage": "581",
+   "lpage": "610",
+   "biblio": "44(4), 581–610",
+   "doi": "10.15267/keses.2025.44.4.581",
+   "authors": [
+    {
+     "name": "이주연",
+     "affiliation": "서울대학교",
+     "english": "Lee, Juyeon"
+    },
+    {
+     "name": "조은별",
+     "affiliation": "서울대학교",
+     "english": "Cho, Eunbyul"
+    },
+    {
+     "name": "주혜은",
+     "affiliation": "Macquarie University",
+     "english": "Chu, Hye-Eun"
+    },
+    {
+     "name": "마틴산야",
+     "affiliation": "서울대학교",
+     "english": "Martin, Sonya N."
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003260749"
+  },
+  {
+   "id": "ART002363082",
+   "title": "다문화학생들을 위한 과학디지털교과서구성 원리의 제안 및 교과서 사례 탐색: 초등학교 3-4학년 교과서를 중심으로",
+   "title_en": "Developing principles for use of science digital textbooks with Multicultural Students: Cases using Grades 3 and 4 textbooks",
+   "journal": "학습자중심교과교육연구",
+   "year": 2018,
+   "volume": "18",
+   "issue": "12",
+   "fpage": "315",
+   "lpage": "344",
+   "biblio": "18(12), 315–344",
+   "doi": "10.22251/jlcci.2018.18.12.315",
+   "authors": [
+    {
+     "name": "강다연",
+     "affiliation": "서울대학교",
+     "english": "Da Yeon Kang"
+    },
+    {
+     "name": "장진아",
+     "affiliation": "서울대학교 교육종합연구원",
+     "english": "Chang, Jina"
+    },
+    {
+     "name": "마틴산야",
+     "affiliation": "서울대학교",
+     "english": "Martin, Sonya N."
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002363082"
+  },
+  {
+   "id": "ART003285563",
+   "title": "Exploring multicultural and environmental education in South Korean elementary science textbooks: development and application of the MCEE framework",
+   "title_en": "Exploring multicultural and environmental education in South Korean elementary science textbooks: development and application of the MCEE framework",
+   "journal": "Multicultural Education Review",
+   "year": 2025,
+   "volume": "17",
+   "issue": "4",
+   "fpage": "421",
+   "lpage": "450",
+   "biblio": "17(4), 421–450",
+   "doi": "10.1080/2005615x.2025.2592802",
+   "authors": [
+    {
+     "name": "조은별",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "이 주 연",
+     "affiliation": "서울대학교 과학교육과 지구과학 전공 박사과정",
+     "english": "Lee, Juyeon"
+    },
+    {
+     "name": "노정민",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "마틴 산야",
+     "affiliation": "서울대학교",
+     "english": "Sonya Martin"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003285563"
+  }
+ ]
+}

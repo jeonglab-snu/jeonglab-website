@@ -1,5 +1,17 @@
 window.INTERNATIONAL_PUBLICATIONS = [
   {
+    "title": "NADH-recycling and NADH-free strategies for formate dehydrogenase-driven electrocatalytic CO2 reduction",
+    "authors": "Jiin Choi, Yerin Bang, Keerthana Shanmuganathan, Sieun Kim, Seung-Ryong Kwon, Seol Baek",
+    "year": 2026,
+    "venue": "Journal of CO2 Utilization, 112, 103583",
+    "doi": "10.1016/j.jcou.2026.103583",
+    "citations": 0,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1016/j.jcou.2026.103583",
+    "citationCheckedAt": "2026-12-17",
+    "citationUrl": "https://openalex.org/W7216372306"
+  },
+  {
     "title": "Flower‐Like SnSe@rGO Composite With Enhanced Reaction Kinetics for Stable Sodium‐Ion Batteries",
     "authors": "Byeong Hwi An, Honggyu Seong, Youngho Jin, Chaeweon Lee, Hyunbhin Kim, Joon Ha Moon, Geongil Kim, Hyebeen Kim, June Young Jang, Deukhyeon Nam, Seung‐Ryong Kwon, Jaewon Choi",
     "year": 2026,

@@ -4730,7 +4730,7 @@
   "international": 0
  },
  "kwon-seungryong": {
-  "total": 40,
+  "total": 41,
   "categories": [
    {
     "label": "나노포어·나노채널 전기화학",
@@ -4749,8 +4749,12 @@
     "count": 12
    }
   ],
-  "other": 1,
+  "other": 2,
   "papers": [
+   {
+    "title": "NADH-recycling and NADH-free strategies for formate dehydrogenase-driven electrocatalytic CO2 reduction",
+    "categories": []
+   },
    {
     "title": "Flower‐Like SnSe@rGO Composite With Enhanced Reaction Kinetics for Stable Sodium‐Ion Batteries",
     "categories": [
@@ -5002,7 +5006,7 @@
     ]
    }
   ],
-  "international": 40
+  "international": 41
  },
  "lee-gyeong-geon": {
   "total": 42,

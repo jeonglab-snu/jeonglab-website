@@ -146,7 +146,7 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
 
 - 정대홍 교수가 조사한 연구자 18명(정대홍 교수 본인 포함, 2026-12-16)의 학술 실적 페이지입니다. `public/r/` 아래 폴더 하나에 정적 파일 그대로 들어 있고, 메뉴·사이트맵에 없으며 모든 HTML에 `noindex,nofollow`가 있어 검색엔진에 나오지 않습니다. 주소는 정대홍 교수만 압니다.
 - 주의: 공개 저장소 + GitHub Pages라서 **주소를 아는 사람은 누구나 볼 수 있고 저장소에서도 파일이 보입니다.** 비밀 자료는 넣지 않습니다.
-- 정대홍 교수 본인 페이지(`researchers/jeong-dae-hong`, `kci-publications.js`·`jeong-publication-tabs.js`, OpenAlex 스냅샷 A5006933139)도 넣습니다(정대홍 교수 결정, 2026-12-16. 예전에는 넣지 않았음). 다른 연구자 분석에 나오는 "정대홍"은 지금처럼 링크 없이 글자로만 둡니다.
+- 정대홍 교수 본인 페이지(`researchers/jeong-dae-hong`, `kci-publications.js`·`jeong-publication-tabs.js`, OpenAlex 스냅샷 A5006933139)도 넣습니다(정대홍 교수 결정, 2026-12-16. 예전에는 넣지 않았음). 서지 분석의 '함께 등재'에도 정대홍 교수를 포함하고 정대홍 교수 페이지로 링크합니다(정대홍 교수 결정, 2026-12-17).
 - 연구자를 추가할 때(2026-12-16 김진영·심지민·박진균·권승룡 추가 방식): 기관·연구실 페이지에서 이메일·경력·ORCID 확인 → ORCID가 연결된 OpenAlex 저자 기록의 학술지 논문을 `*-international-publications.js`로 큐레이션(같은 이름의 다른 사람 논문이 섞이면 연구실 논문 목록으로 걸러 `excluded.yaml`에 기록) → Actions `Portfolio KCI author search`(Run workflow, 이름 입력)로 KCI OpenAPI 저자 검색 결과를 `scripts/review/portfolio/kci-search/<이름>.json`에 받아 소속으로 본인 논문만 `*-kci-publications.js`에 반영 → `index.html` 카드, `data/researchers.json`(`orcid`, `openalexAuthorId` 포함), `researchers/<slug>/`, `other-publication-tabs.js` 이름 목록, `research-categories.yaml` 규칙 추가 → `gen-analysis.cjs` → `check.mjs`.
 - 원본은 이 폴더입니다(처음 자료는 Claude 아티팩트 "연구자 학술 포트폴리오"에서 가져옴). 갱신은 Claude 프로젝트 "연구자 포트폴리오 관리"가 이 폴더를 직접 고쳐 main에 push합니다.
   - 연구자별 `*-kci-publications.js`(KCI 국내 논문·피인용), `*-international-publications.js`(해외 논문), `openalex-snapshot.js`(OpenAlex 저자 ID별 논문 목록), `data/researchers.json`(소속·이메일·분야·asOf), `researchers/<slug>/` 페이지를 고칩니다. 상대 경로만 씁니다.
@@ -160,7 +160,7 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
 `npm run check`, Pull Request 검사, 배포 때 함께 돌고, 어기면 배포가 멈춥니다.
 
 1. 모든 HTML에 `noindex,nofollow`, 내부 링크는 상대 경로, API 키·토큰 없음.
-2. 다른 연구자 페이지의 "정대홍"에 링크가 없음. 서지 분석의 '함께 등재'에 정대홍 교수가 없음. (2026-12-16부터 정대홍 교수 페이지는 허용)
+2. (없앰, 2026-12-17) 정대홍 교수 페이지와 '함께 등재'의 정대홍 교수 포함은 허용.
 3. 피인용: 확인한 수(0 포함)는 0 이상의 정수 + 출처(`citationDatabase`) + 근거 주소. 확인 불가는 `null` 또는 `"N.A."`. 학위논문에는 피인용이 없음.
 4. 한 연구자의 화면 목록(KCI + 해외)에 같은 논문이 두 번 없음: DOI, 같은 해의 같은 제목, 같은 해의 같은 권(호)·시작 쪽.
 5. KCI 목록 js와 `data/researchers.json`의 KCI 목록·피인용이 같음.
@@ -189,5 +189,5 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
    - 검사·빌드를 통과하면 main에 커밋하고 배포가 이어집니다. 실패하면 기존 값을 두고 이슈로 알립니다. 기록은 `scripts/review/portfolio/openalex-log.txt`.
 2. **같은 날 09:47 (Claude 예약 작업)**: KCI 피인용·새 논문을 확인합니다. 2026-12-16부터 KCI OpenAPI 사용 가능(정대홍 교수 결정, 예전 'KCI API 금지' 규칙 해제): Actions `Portfolio KCI author search`로 이름별 결과를 받아 씁니다. 1단계 후보도 검토합니다.
    - 입력 `scripts/review/portfolio/runs/<날짜>/kci-citations-<날짜>.json`, `update-input-<날짜>.json` → `python3 scripts/portfolio/apply_monthly.py <날짜>` (목록 js·researchers.json·카드 확인일을 함께 바꿈)
-   - `node scripts/portfolio/gen-analysis.cjs` 로 서지 분석 페이지와 카드의 논문 키워드를 다시 만듭니다(playwright 필요, 로그의 `기타(...)` 논문 검토). '함께 등재'는 정대홍 교수를 뺀 명단 사이만 세고, 정대홍 교수와의 함께 등재는 넣지 않습니다(정대홍 교수 결정, 2026-12-05. 정대홍 교수 페이지가 생긴 뒤에도 그대로).
+   - `node scripts/portfolio/gen-analysis.cjs` 로 서지 분석 페이지와 카드의 논문 키워드를 다시 만듭니다(playwright 필요, 로그의 `기타(...)` 논문 검토). '함께 등재'는 정대홍 교수를 포함한 명단 전체 사이를 셉니다(정대홍 교수 결정, 2026-12-17; 예전 2026-12-05 제외 결정은 바뀜).
    - `node scripts/portfolio/check.mjs` → `npm run build` → main push → 배포 확인.

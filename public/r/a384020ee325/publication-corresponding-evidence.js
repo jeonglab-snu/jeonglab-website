@@ -122,6 +122,7 @@ window.PUBLICATION_CORRESPONDING_EVIDENCE = {
     "10.1039/c4gc00684d": "W1991946476"
   },
   "kwon-seungryong": {
+    "10.1016/j.jcou.2026.103583": "W7216372306",
     "10.1002/celc.70356": "W7241635445",
     "10.1021/acs.analchem.6c02827": "W7214323855",
     "10.1002/anie.8733637": "W7165751219",

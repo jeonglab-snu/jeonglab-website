@@ -2,8 +2,7 @@
 //   node scripts/portfolio/check.mjs
 // 규칙 (README '연구자 포트폴리오' 절)
 //   1. 모든 HTML에 noindex,nofollow. 내부 링크는 상대 경로만. API 키·토큰을 넣지 않음.
-//   2. (2026-12-16 정대홍 교수 결정으로 정대홍 교수 본인 페이지도 넣음.) 다른 연구자 페이지의 "정대홍"은 링크 없는 글자로.
-//      서지 분석의 '함께 등재'에 정대홍 교수를 넣지 않음(2026-12-05 결정).
+//   2. (없앰) 정대홍 교수 페이지(2026-12-16)와 서지 분석 '함께 등재'의 정대홍 교수 포함·링크(2026-12-17)는 정대홍 교수 결정으로 허용.
 //   3. 피인용: 확인한 수(0 포함)는 숫자 + 출처(citationDatabase) + 근거 주소, 확인 불가는 null 또는 "N.A.". 학위논문은 피인용 없음.
 //   4. 같은 논문이 한 연구자 목록에 두 번 나오면 안 됨: DOI, 같은 해의 같은 제목, 같은 해의 같은 권(호)·시작 쪽.
 //   5. 목록 파일(*-kci-publications.js)과 data/researchers.json 의 KCI 목록·피인용이 같아야 함.
@@ -32,8 +31,6 @@ for (const f of files) {
   if (f.endsWith('.html') && !/<meta name="robots" content="noindex,nofollow">/.test(t)) errors.push(`${r}: noindex,nofollow 메타 태그가 없습니다.`);
   for (const m of t.matchAll(/\b(?:href|src)="(\/(?!\/)[^"]*)"/g)) errors.push(`${r}: 절대 경로 ${m[1]} — 상대 경로로 바꾸세요.`);
   if (/api[_-]?key\s*[=:]|\bsk-[A-Za-z0-9_-]{16,}|\bbearer\s+[A-Za-z0-9._-]{16,}|\bgh[pousr]_[A-Za-z0-9]{20,}/i.test(t)) errors.push(`${r}: API 키·토큰으로 보이는 문자열이 있습니다.`);
-  if (f.endsWith('analysis.html') && /함께 등재된 관계는[^<]*?정대홍|정대홍(<\/a>)? \d+편/.test(t)) errors.push(`${r}: '정대홍과 함께 등재' 분석은 넣지 않습니다(정대홍 교수 결정, 2026-12-05).`);
-  for (const m of t.matchAll(/<a\b[^>]*>((?:(?!<\/a>)[\s\S])*?)<\/a>/g)) if (m[1].includes('정대홍')) errors.push(`${r}: "정대홍"에 링크가 걸려 있습니다. 글자로만 두세요.`);
 }
 
 // 데이터

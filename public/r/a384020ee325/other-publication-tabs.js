@@ -4,6 +4,7 @@
 
   const slug = section.dataset.leadProfile;
   const aliases = {
+    'jeong-dae-hong': ['정대홍', 'Dae Hong Jeong', 'Dae-Hong Jeong', 'Daehong Jeong'],
     'kim-jinyeong': ['김진영', 'Jin Yeong Kim', 'Jin-Yeong Kim', 'Jinyeong Kim'],
     'shim-jimin': ['심지민', 'Jimin Shim', 'Ji Min Shim', 'Ji-Min Shim'],
     'park-jinkyoon': ['박진균', 'Jin Kyoon Park', 'Jin-Kyoon Park', 'Jinkyoon Park'],

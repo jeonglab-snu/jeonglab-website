@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-16",
+ "asOf": "2026-12-17",
  "updateStatus": "2026-12-02 12월 갱신: 14명 KCI 국내 논문 피인용을 KCI 개별 서지 페이지에서 재확인, KCI 저자명 검색(2025~2026)으로 신규 논문 보완, OpenAlex 피인용·ORCID 기록 대조 · KCI API 미사용 · 하민수·심수연 추가(2026-12-02) · 김민환·박지훈 국제 학술지 검색(2026-12-05, 확인된 논문 없음)",
  "researchers": [
   {
@@ -17211,6 +17211,18 @@
    "kciPublications": [],
    "publications": [
     {
+     "title": "NADH-recycling and NADH-free strategies for formate dehydrogenase-driven electrocatalytic CO2 reduction",
+     "authors": "Jiin Choi, Yerin Bang, Keerthana Shanmuganathan, Sieun Kim, Seung-Ryong Kwon, Seol Baek",
+     "year": 2026,
+     "venue": "Journal of CO2 Utilization, 112, 103583",
+     "doi": "10.1016/j.jcou.2026.103583",
+     "kind": "해외 학술논문",
+     "citationCount": 0,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W7216372306",
+     "citationCheckedAt": "2026-12-17"
+    },
+    {
      "title": "Flower‐Like SnSe@rGO Composite With Enhanced Reaction Kinetics for Stable Sodium‐Ion Batteries",
      "authors": "Byeong Hwi An, Honggyu Seong, Youngho Jin, Chaeweon Lee, Hyunbhin Kim, Joon Ha Moon, Geongil Kim, Hyebeen Kim, June Young Jang, Deukhyeon Nam, Seung‐Ryong Kwon, Jaewon Choi",
      "year": 2026,
@@ -17692,7 +17704,7 @@
     }
    ],
    "kciSupplementCount": 0,
-   "lastUpdatedAt": "2026-12-16",
+   "lastUpdatedAt": "2026-12-17",
    "writings": {
     "korean": [],
     "chapters": [],
@@ -17715,7 +17727,7 @@
     "source": "기관 프로필·연구실 홈페이지·KCI OpenAPI·ORCID 연결 OpenAlex",
     "url": "https://sites.google.com/view/nanoechem-gnu/professor",
     "asOf": "2026-12-16",
-    "note": "연구실 홈페이지(Nano Electrochemistry Laboratory, 이메일 srkwon@gnu.ac.kr)의 경력과 ORCID 0000-0002-0890-523X를 기준으로, 같은 ORCID가 연결된 OpenAlex 저자 기록 A5058579430의 학술지 논문·리뷰를 실었고, 연구실 홈페이지 논문 목록(41건)과 대조했습니다. ORCID가 없는 별도 OpenAlex 기록(A5155205001)의 2026년 Journal of CO2 Utilization 논문은 연구실 목록에는 있으나 저자 연결 근거가 따로 없어 아직 싣지 않았습니다. KCI OpenAPI 저자명 검색(권승룡 1건)은 육종학 분야 동명이인이라 국내 논문은 0건입니다."
+    "note": "연구실 홈페이지(Nano Electrochemistry Laboratory, 이메일 srkwon@gnu.ac.kr)의 경력과 ORCID 0000-0002-0890-523X를 기준으로, 같은 ORCID가 연결된 OpenAlex 저자 기록 A5058579430의 학술지 논문·리뷰를 실었고, 연구실 홈페이지 논문 목록(41건)과 대조했습니다. ORCID가 없는 별도 OpenAlex 기록(A5155205001)의 2026년 Journal of CO2 Utilization 논문(경상국립대 소속, 교신저자)은 연구실 목록과 일치하고 정대홍 교수 확인(2026-12-17)을 받아 실었습니다. KCI OpenAPI 저자명 검색(권승룡 1건)은 육종학 분야 동명이인이라 국내 논문은 0건입니다."
    }
   }
  ],

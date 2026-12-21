@@ -11,12 +11,14 @@
 //      카드 표시(키워드·국제학술지 논문 수)가 그 파일과 같으며, KCI·해외 목록 논문이 모두 분류에 들어 있어야 함(빠지면 gen-categories.cjs 를 다시 돌림).
 //   8. 별도 목록(researchers.json 에 yearFrom 이 있는 폴더): 목록의 모든 논문이 yearFrom 이후.
 //   9. 별도 목록의 공유 연구자(shared: true)는 본 목록 기록과 같아야 함(sync-subset.mjs --check).
+//  10. 분야 구분(2026-12-21): 폴더마다 같은 publication-fields.js, 연구자 기록 페이지가 publication-fields.js·field-groups.js 를 불러옴,
+//      카드의 '과학 분야 N편 · 교육 분야 N편'이 data/research-categories.json 의 fields 와 같고 합이 총 연구논문 수.
 //   1~7번은 폴더마다 따로 검사합니다.
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { portfolioDirs, loadData, readBlocks, listFiles, norm, dupKeys } from './lib.mjs';
-const { loadRules, classify, cardHtml, intlHtml, totalHtml } = createRequire(import.meta.url)('./categories.cjs');
+const { loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml } = createRequire(import.meta.url)('./categories.cjs');
 
 import { run as syncCheck } from './sync-subset.mjs';
 const errors = [];
@@ -69,6 +71,8 @@ for (const r of recs) {
   const s = r.slug;
   for (const f of ['index.html', 'analysis.html']) if (!fs.existsSync(path.join(dir, 'researchers', s, f))) errors.push(`researchers/${s}/${f} 가 없습니다.`);
   if (!fs.existsSync(path.join(dir, 'researchers', s, 'index.html'))) continue;
+  { const page = fs.readFileSync(path.join(dir, 'researchers', s, 'index.html'), 'utf8');
+    if (!page.includes('src="../../publication-fields.js"') || !page.includes('src="../../field-groups.js"')) errors.push(`researchers/${s}/index.html: publication-fields.js·field-groups.js 를 불러오지 않습니다(과학·교육 분야 묶음).`); }
   const card = cards.find((c) => c.includes(`data-person="${r.name} `) || c.includes(`researchers/${s}/`));
   if (!card) errors.push(`index.html: ${r.name}(${s}) 카드가 없습니다.`);
   else {
@@ -108,7 +112,7 @@ for (const r of recs) {
     const n = catRules[s].categories?.length ?? 0;
     if (n < 3 || n > 5) errors.push(`research-categories.yaml: ${s} 카테고리는 3~5개입니다(지금 ${n}개).`);
     const again = classify(catRules[s], cat.papers.map((p) => p.title));
-    const { international, ...catOnly } = cat;
+    const { international, fields, ...catOnly } = cat;
     if (JSON.stringify(again) !== JSON.stringify(catOnly)) errors.push(`data/research-categories.json: ${s} 분류가 규칙과 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
     if (card && /<div class="(?:fields|paper-topics)"/.test(card)) errors.push(`index.html: ${r.name} 카드에 예전 분야 태그가 남아 있습니다. 논문 키워드로 대체합니다.`);
     if (card && !card.includes(cardHtml(cat))) errors.push(`index.html: ${r.name} 카드의 논문 키워드가 data/research-categories.json 과 다릅니다.`);
@@ -117,6 +121,8 @@ for (const r of recs) {
     if (international === undefined) errors.push(`data/research-categories.json: ${s} 국제학술지 논문 수가 없습니다.`);
     else if ((international === 'N.A.') === intlSource) errors.push(`${s}: 국제학술지 논문 수는 해외 목록을 실은 연구자만 숫자, 아니면 N.A.입니다(지금 ${international}).`);
     else if (card && !card.includes(intlHtml(international))) errors.push(`index.html: ${r.name} 카드의 국제학술지 논문 수가 data/research-categories.json(${international})과 다릅니다.`);
+    if (!fields || fields.science + fields.education !== cat.total) errors.push(`data/research-categories.json: ${s} 분야별 논문 수(fields)가 없거나 합이 총 ${cat.total}편과 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
+    else if (card && !card.includes(fieldsHtml(fields))) errors.push(`index.html: ${r.name} 카드의 분야별 논문 수가 data/research-categories.json 과 다릅니다.`);
     const titles = new Set(cat.papers.map((p) => norm(p.title)));
     const missing = shown.filter((p) => !titles.has(norm(p.title)));
     if (missing.length > Math.max(0, shown.length - cat.total)) errors.push(`${s}: 목록 논문 ${missing.length}건(예: "${missing[0].title.slice(0, 30)}")이 논문 키워드 분류에 없습니다. gen-categories.cjs 를 다시 실행하세요.`);
@@ -146,6 +152,10 @@ if (data.yearFrom != null) {
 for (let i = errCount; i < errors.length; i++) errors[i] = label + errors[i];
 totalPeople += recs.length;
 }
+// 10. 분야 구분 규칙 파일은 폴더마다 같아야 함
+{ const texts = dirs.map((d) => { const f = path.join(d, 'publication-fields.js'); return fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : null; });
+  if (texts.some((x) => x === null)) errors.push('publication-fields.js 가 없는 포트폴리오 폴더가 있습니다.');
+  else if (new Set(texts).size > 1) errors.push('publication-fields.js 가 폴더마다 다릅니다. 같은 내용으로 맞추세요.'); }
 // 9. 별도 목록의 공유 연구자가 본 목록과 같은지
 errors.push(...syncCheck(true));
 

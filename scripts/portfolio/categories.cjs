@@ -39,7 +39,7 @@ const cardHtml = r => `<div class="fields paper-topics" aria-label="논문 키�
   (r.other ? `<span class="tag other">기타 <b>${r.other}</b></span>` : '') +
   `<span class="topics-total" title="한 논문이 여러 키워드에 겹쳐 셀 수 있습니다">전체 ${r.total}편 · 겹쳐 셈</span></div>`;
 
-// 카드의 국제학술지 논문 수: 화면 목록에서 '해외 학술논문' 배지가 붙은 논문 수.
+// 카드의 국제학술지 논문 수: 화면 목록에서 '국제학술지' 배지(예전 '해외 학술논문')가 붙은 논문 수.
 // 기록 페이지가 해외 목록(*-international-publications.js·openalex-snapshot.js)을 싣지 않으면 조사하지 않은 것이므로 N.A.
 const intlHtml = n => n === 'N.A.'
   ? `<span class="paper-count intl" title="국제학술지 논문은 조사하지 않았습니다">국제학술지 N.A.</span>`
@@ -48,4 +48,7 @@ const intlHtml = n => n === 'N.A.'
 // 카드 우상단 총 연구논문 수: 화면 목록(기록 페이지 '전체' 탭, KCI·해외 중복 제거)의 학술연구논문 수.
 const totalHtml = n => `<span class="paper-count total">연구논문 총 ${n}편</span>`;
 
-module.exports = {loadRules, classify, cardHtml, intlHtml, totalHtml, normTitle};
+// 카드의 분야별 논문 수(정대홍 교수 결정, 2026-12-21): 화면 목록을 publication-fields.js 기준으로 나눈 과학·교육 분야 편수.
+const fieldsHtml = f => `<span class="paper-count fields">과학 분야 ${f.science}편 · 교육 분야 ${f.education}편</span>`;
+
+module.exports = {loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, normTitle};

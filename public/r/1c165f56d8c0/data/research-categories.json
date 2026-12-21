@@ -124,12 +124,6 @@
     ]
    },
    {
-    "title": "과학중점학교 학생의 블록코딩 플랫폼 KNIME을 활용한 과학-AI 융합 수업 경험 분석",
-    "categories": [
-     "AI 융합교육"
-    ]
-   },
-   {
     "title": "Reliable Accessibility of Intermediate Polarization States in Textured Ferroelectric Al0.66Sc0.34N Thin Film",
     "categories": [
      "강유전체 박막(HfO₂·ZrO₂)"
@@ -140,18 +134,6 @@
     "categories": [
      "강유전체 박막(HfO₂·ZrO₂)",
      "박막 성장·결함 분석"
-    ]
-   },
-   {
-    "title": "그래픽 워크플로우를 활용한 텍스트 코딩이 필요 없는 AI 융합교육 교육자료 개발:데이터 분석 플랫폼 KNIME을 통하여",
-    "categories": [
-     "AI 융합교육"
-    ]
-   },
-   {
-    "title": "인공신경망 코딩을 활용한 수학·과학·정보 융합 교육자료 개발",
-    "categories": [
-     "AI 융합교육"
     ]
    },
    {
@@ -174,9 +156,31 @@
      "강유전체 박막(HfO₂·ZrO₂)",
      "박막 성장·결함 분석"
     ]
+   },
+   {
+    "title": "과학중점학교 학생의 블록코딩 플랫폼 KNIME을 활용한 과학-AI 융합 수업 경험 분석",
+    "categories": [
+     "AI 융합교육"
+    ]
+   },
+   {
+    "title": "그래픽 워크플로우를 활용한 텍스트 코딩이 필요 없는 AI 융합교육 교육자료 개발:데이터 분석 플랫폼 KNIME을 통하여",
+    "categories": [
+     "AI 융합교육"
+    ]
+   },
+   {
+    "title": "인공신경망 코딩을 활용한 수학·과학·정보 융합 교육자료 개발",
+    "categories": [
+     "AI 융합교육"
+    ]
    }
   ],
-  "international": 19
+  "international": 19,
+  "fields": {
+   "science": 20,
+   "education": 3
+  }
  },
  "choi-byeongak": {
   "total": 24,
@@ -374,7 +378,11 @@
     ]
    }
   ],
-  "international": 23
+  "international": 23,
+  "fields": {
+   "science": 24,
+   "education": 0
+  }
  },
  "ha-minsu": {
   "total": 49,
@@ -714,7 +722,11 @@
     ]
    }
   ],
-  "international": 22
+  "international": 22,
+  "fields": {
+   "science": 0,
+   "education": 49
+  }
  },
  "jeong-dae-hong": {
   "total": 38,
@@ -771,30 +783,6 @@
     ]
    },
    {
-    "title": "UV-Visible 분광 분석에서 시료의 산란이 Beer-Lambert 법칙에 미치는 영향 가시화 연구",
-    "categories": [
-     "표면증강 라만 분광(SERS)"
-    ]
-   },
-   {
-    "title": "스마트폰 이미지 센서를 활용한 화학 평형의 온도 의존성 정량 측정 실험 장치 개발: 코발트(Ⅱ) 착물 평형 반응에 적용",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "아이오딘 표준용액 제조 시 실험 안전을 고려한 산성 조건 완화 탐색 연구",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "헤스 법칙 관련 실험 상황 해석 과정에서 나타나는 예비 화학 교사의 개념 자원 활성화 분석 -자원기반관점을 중심으로-",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
     "title": "Conformational Equilibrium of Cysteamine on Silver Metal Surface Studied by Surface‐Enhanced Raman Scattering",
     "categories": [
      "표면증강 라만 분광(SERS)",
@@ -834,18 +822,6 @@
     ]
    },
    {
-    "title": "2022 개정 교육과정의 ‘통합과학 1, 2’에 대한 과학 교사 인식",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "전기력 이용한 이온 이동 실험의주요 변인에 대한 실험적 탐색 연구",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
     "title": "Chiral-Induced Surface-Enhanced Raman Optical Activity on a Single-Particle Substrate",
     "categories": [
      "표면증강 라만 분광(SERS)"
@@ -856,6 +832,83 @@
     "categories": [
      "표면증강 라만 분광(SERS)",
      "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Enhancement of the signal-to-noise ratio in fiber-optics based SERS detection by rough-cutting the end surface",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Mercury Ion-Responsive Coalescence of Silver Nanoparticles on a Silica Nanoparticle Core for Surface-Enhanced Raman Scattering Sensing",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "SERS detection of shikonin dye by metal-coordinated tethering on gold nanofilm",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Highly sensitive near-infrared SERS nanoprobes for in vivo imaging using gold-assembled silica nanoparticles with controllable nanogaps",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "In vivo surface-enhanced Raman scattering nanosensor for the real-time monitoring of multiple stress signalling molecules in plants",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Iridium-cobalt mixed oxide electrode for efficient chlorine evolution in dilute chloride solutions",
+    "categories": [
+     "이차전지·에너지 소재"
+    ]
+   },
+   {
+    "title": "UV-Visible 분광 분석에서 시료의 산란이 Beer-Lambert 법칙에 미치는 영향 가시화 연구",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "스마트폰 이미지 센서를 활용한 화학 평형의 온도 의존성 정량 측정 실험 장치 개발: 코발트(Ⅱ) 착물 평형 반응에 적용",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "아이오딘 표준용액 제조 시 실험 안전을 고려한 산성 조건 완화 탐색 연구",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "헤스 법칙 관련 실험 상황 해석 과정에서 나타나는 예비 화학 교사의 개념 자원 활성화 분석 -자원기반관점을 중심으로-",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "2022 개정 교육과정의 ‘통합과학 1, 2’에 대한 과학 교사 인식",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "전기력 이용한 이온 이동 실험의주요 변인에 대한 실험적 탐색 연구",
+    "categories": [
+     "과학교육·과학탐구"
     ]
    },
    {
@@ -898,27 +951,6 @@
     ]
    },
    {
-    "title": "Enhancement of the signal-to-noise ratio in fiber-optics based SERS detection by rough-cutting the end surface",
-    "categories": [
-     "표면증강 라만 분광(SERS)",
-     "플라즈모닉 나노소재·바이오 센싱"
-    ]
-   },
-   {
-    "title": "Mercury Ion-Responsive Coalescence of Silver Nanoparticles on a Silica Nanoparticle Core for Surface-Enhanced Raman Scattering Sensing",
-    "categories": [
-     "표면증강 라만 분광(SERS)",
-     "플라즈모닉 나노소재·바이오 센싱"
-    ]
-   },
-   {
-    "title": "SERS detection of shikonin dye by metal-coordinated tethering on gold nanofilm",
-    "categories": [
-     "표면증강 라만 분광(SERS)",
-     "플라즈모닉 나노소재·바이오 센싱"
-    ]
-   },
-   {
     "title": "끓는점 오름에 대한 실증적 고찰",
     "categories": []
    },
@@ -932,26 +964,6 @@
     "title": "AI 융합교육이 학습자의 인공지능 가치 인식에 미치는 영향 – 방송미디어 분야 특성화고 학생 사례 중심으로",
     "categories": [
      "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "Highly sensitive near-infrared SERS nanoprobes for in vivo imaging using gold-assembled silica nanoparticles with controllable nanogaps",
-    "categories": [
-     "표면증강 라만 분광(SERS)",
-     "플라즈모닉 나노소재·바이오 센싱"
-    ]
-   },
-   {
-    "title": "In vivo surface-enhanced Raman scattering nanosensor for the real-time monitoring of multiple stress signalling molecules in plants",
-    "categories": [
-     "표면증강 라만 분광(SERS)",
-     "플라즈모닉 나노소재·바이오 센싱"
-    ]
-   },
-   {
-    "title": "Iridium-cobalt mixed oxide electrode for efficient chlorine evolution in dilute chloride solutions",
-    "categories": [
-     "이차전지·에너지 소재"
     ]
    },
    {
@@ -971,7 +983,11 @@
     ]
    }
   ],
-  "international": 20
+  "international": 20,
+  "fields": {
+   "science": 19,
+   "education": 19
+  }
  },
  "jo-duseong": {
   "total": 22,
@@ -1136,7 +1152,11 @@
     ]
    }
   ],
-  "international": 21
+  "international": 21,
+  "fields": {
+   "science": 22,
+   "education": 0
+  }
  },
  "jo-junghyo": {
   "total": 17,
@@ -1212,33 +1232,9 @@
     ]
    },
    {
-    "title": "과학교육을 위한 과학 불확실성의 분류틀 탐색 및 제안 -고등학교 과학탐구실험 교과 내용을 중심으로-",
-    "categories": [
-     "물리교육·과학교육"
-    ]
-   },
-   {
-    "title": "기호 회귀를 활용한 수학적 모델링 기반 물리 수업이 메타 모델링 지식에 미치는 영향 탐색",
-    "categories": [
-     "물리교육·과학교육"
-    ]
-   },
-   {
     "title": "Annealing approach to root finding",
     "categories": [
      "통계물리·최적화"
-    ]
-   },
-   {
-    "title": "Exploring the Lived Experience of Graduate Students in an Introductory AI Course",
-    "categories": [
-     "기계학습·인공지능"
-    ]
-   },
-   {
-    "title": "Physics Education and Symbolic Regression",
-    "categories": [
-     "물리교육·과학교육"
     ]
    },
    {
@@ -1264,9 +1260,37 @@
     "categories": [
      "복잡계·생명 현상"
     ]
+   },
+   {
+    "title": "과학교육을 위한 과학 불확실성의 분류틀 탐색 및 제안 -고등학교 과학탐구실험 교과 내용을 중심으로-",
+    "categories": [
+     "물리교육·과학교육"
+    ]
+   },
+   {
+    "title": "기호 회귀를 활용한 수학적 모델링 기반 물리 수업이 메타 모델링 지식에 미치는 영향 탐색",
+    "categories": [
+     "물리교육·과학교육"
+    ]
+   },
+   {
+    "title": "Exploring the Lived Experience of Graduate Students in an Introductory AI Course",
+    "categories": [
+     "기계학습·인공지능"
+    ]
+   },
+   {
+    "title": "Physics Education and Symbolic Regression",
+    "categories": [
+     "물리교육·과학교육"
+    ]
    }
   ],
-  "international": 13
+  "international": 13,
+  "fields": {
+   "science": 13,
+   "education": 4
+  }
  },
  "kim-jaegeun": {
   "total": 42,
@@ -1286,18 +1310,6 @@
   ],
   "other": 0,
   "papers": [
-   {
-    "title": "A Mixed‐Methods Study of a Short‐Term Professional Development as an Entry Point to School‐Based Participatory Science",
-    "categories": [
-     "생물·생태 교육"
-    ]
-   },
-   {
-    "title": "A Systematic Review of Participatory Science Approaches in K–12 Ecological Monitoring",
-    "categories": [
-     "생물·생태 교육"
-    ]
-   },
    {
     "title": "Development of a trait-based resilience indicator: a case study of Aristolochia contorta under drought and elevated CO2 conditions",
     "categories": [
@@ -1337,12 +1349,6 @@
     ]
    },
    {
-    "title": "Understanding Ecological Literacy Development Types in Elementary Students",
-    "categories": [
-     "생물·생태 교육"
-    ]
-   },
-   {
     "title": "Design and validation of a low-cost open-top chamber for plant climate change experiments",
     "categories": [
      "식물생태·식물-곤충 상호작용",
@@ -1351,18 +1357,6 @@
    },
    {
     "title": "Niche partitioning of Sericinus montela and Atrophaneura alcinous in small scale riverside habitats",
-    "categories": [
-     "식물생태·식물-곤충 상호작용"
-    ]
-   },
-   {
-    "title": "초⋅중등 연합 과학탐구에서 나타난 학생들의 상호 인식과 위치 짓기 양상 탐색",
-    "categories": [
-     "생물·생태 교육"
-    ]
-   },
-   {
-    "title": "Addressing plant awareness disparity in early adolescence through an inquiry-based programme with Oxalis corniculata L",
     "categories": [
      "식물생태·식물-곤충 상호작용"
     ]
@@ -1381,12 +1375,6 @@
     ]
    },
    {
-    "title": "Examining the use of ecology-related socio-scientific issue debate class using generative AI to improve middle school students’ science and AI literacy",
-    "categories": [
-     "생물·생태 교육"
-    ]
-   },
-   {
     "title": "Intraspecific seed competition and genetic diversity within the capsule fruits of Aristolochia contorta",
     "categories": [
      "식물생태·식물-곤충 상호작용"
@@ -1397,13 +1385,6 @@
     "categories": [
      "식물생태·식물-곤충 상호작용",
      "습지·탄소·기후변화"
-    ]
-   },
-   {
-    "title": "교체실험 시리즈를 이용한식물의 상호작용에 대한 실험 프로그램 개발",
-    "categories": [
-     "식물생태·식물-곤충 상호작용",
-     "생물·생태 교육"
     ]
    },
    {
@@ -1445,25 +1426,6 @@
     ]
    },
    {
-    "title": "생태학 NetLogo 실습 프로그램 개발을 위해 예비 생물교사들이 겪은 어려움 및 개선점 탐색",
-    "categories": [
-     "생물·생태 교육"
-    ]
-   },
-   {
-    "title": "예비 생물 교사들의 생태학 참탐구 수행 및 논문 작성에 관한 사례연구",
-    "categories": [
-     "생물·생태 교육"
-    ]
-   },
-   {
-    "title": "환경교육 교재에서 나타난 식물과 동물 예시 불균형",
-    "categories": [
-     "식물생태·식물-곤충 상호작용",
-     "생물·생태 교육"
-    ]
-   },
-   {
     "title": "Age-dependent resistance of a perennial herb, Aristolochia contorta against specialist and generalist leaf-chewing herbivores",
     "categories": [
      "식물생태·식물-곤충 상호작용"
@@ -1479,12 +1441,6 @@
     "title": "Mechanistic understanding of perianth traits hindering pollination in Aristolochia contorta Bunge",
     "categories": [
      "식물생태·식물-곤충 상호작용"
-    ]
-   },
-   {
-    "title": "참과학 탐구를 위한 영재수업에서 Giere의 과학 모델 계층 구조와 NetLogo 시뮬레이션의 유용성 탐색",
-    "categories": [
-     "생물·생태 교육"
     ]
    },
    {
@@ -1532,6 +1488,74 @@
     ]
    },
    {
+    "title": "A Mixed‐Methods Study of a Short‐Term Professional Development as an Entry Point to School‐Based Participatory Science",
+    "categories": [
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "A Systematic Review of Participatory Science Approaches in K–12 Ecological Monitoring",
+    "categories": [
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "Understanding Ecological Literacy Development Types in Elementary Students",
+    "categories": [
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "초⋅중등 연합 과학탐구에서 나타난 학생들의 상호 인식과 위치 짓기 양상 탐색",
+    "categories": [
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "Addressing plant awareness disparity in early adolescence through an inquiry-based programme with Oxalis corniculata L",
+    "categories": [
+     "식물생태·식물-곤충 상호작용"
+    ]
+   },
+   {
+    "title": "Examining the use of ecology-related socio-scientific issue debate class using generative AI to improve middle school students’ science and AI literacy",
+    "categories": [
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "교체실험 시리즈를 이용한식물의 상호작용에 대한 실험 프로그램 개발",
+    "categories": [
+     "식물생태·식물-곤충 상호작용",
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "생태학 NetLogo 실습 프로그램 개발을 위해 예비 생물교사들이 겪은 어려움 및 개선점 탐색",
+    "categories": [
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "예비 생물 교사들의 생태학 참탐구 수행 및 논문 작성에 관한 사례연구",
+    "categories": [
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "환경교육 교재에서 나타난 식물과 동물 예시 불균형",
+    "categories": [
+     "식물생태·식물-곤충 상호작용",
+     "생물·생태 교육"
+    ]
+   },
+   {
+    "title": "참과학 탐구를 위한 영재수업에서 Giere의 과학 모델 계층 구조와 NetLogo 시뮬레이션의 유용성 탐색",
+    "categories": [
+     "생물·생태 교육"
+    ]
+   },
+   {
     "title": "RAPD를 활용한 유전적 다양성 탐구 프로그램 개발",
     "categories": [
      "생물·생태 교육"
@@ -1551,7 +1575,11 @@
     ]
    }
   ],
-  "international": 27
+  "international": 27,
+  "fields": {
+   "science": 28,
+   "education": 14
+  }
  },
  "kim-jinyeong": {
   "total": 12,
@@ -1601,18 +1629,6 @@
     ]
    },
    {
-    "title": "물의 냉각에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
-    "categories": [
-     "화학교육·실험"
-    ]
-   },
-   {
-    "title": "금속의 산화 환원 반응에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
-    "categories": [
-     "화학교육·실험"
-    ]
-   },
-   {
     "title": "Recent advances on MOF-based colorimetric sensors",
     "categories": [
      "금속-유기 골격체(MOF)·다공성 소재",
@@ -1659,9 +1675,25 @@
     "categories": [
      "금속-유기 골격체(MOF)·다공성 소재"
     ]
+   },
+   {
+    "title": "물의 냉각에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
+    "categories": [
+     "화학교육·실험"
+    ]
+   },
+   {
+    "title": "금속의 산화 환원 반응에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
+    "categories": [
+     "화학교육·실험"
+    ]
    }
   ],
-  "international": 9
+  "international": 9,
+  "fields": {
+   "science": 10,
+   "education": 2
+  }
  },
  "kwon-woojin": {
   "total": 80,
@@ -1848,12 +1880,6 @@
     "title": "The Protostars in Orion: Characterizing the Properties of Their Magnetized Envelopes",
     "categories": [
      "원시별·원반과 행성 형성"
-    ]
-   },
-   {
-    "title": "시뮬레이션 기반 지구과학 천문 영역 디지털 콘텐츠 개발 및 적용 가능성 탐색",
-    "categories": [
-     "천문 교육"
     ]
    },
    {
@@ -2105,12 +2131,6 @@
     ]
    },
    {
-    "title": "한국 과학과 교육과정 내 천문학 내용 분석",
-    "categories": [
-     "천문 교육"
-    ]
-   },
-   {
     "title": "A VLA View of the Flared, Asymmetric Disk around the Class 0 Protostar L1527 IRS",
     "categories": [
      "원시별·원반과 행성 형성"
@@ -2194,13 +2214,29 @@
     ]
    },
    {
+    "title": "시뮬레이션 기반 지구과학 천문 영역 디지털 콘텐츠 개발 및 적용 가능성 탐색",
+    "categories": [
+     "천문 교육"
+    ]
+   },
+   {
+    "title": "한국 과학과 교육과정 내 천문학 내용 분석",
+    "categories": [
+     "천문 교육"
+    ]
+   },
+   {
     "title": "최근 천문학 연구 키워드와 천체 분야 교육과정 내용 요소 비교 분석",
     "categories": [
      "천문 교육"
     ]
    }
   ],
-  "international": 77
+  "international": 77,
+  "fields": {
+   "science": 77,
+   "education": 3
+  }
  },
  "lee-joonkyu": {
   "total": 2,
@@ -2234,7 +2270,11 @@
     ]
    }
   ],
-  "international": 2
+  "international": 2,
+  "fields": {
+   "science": 2,
+   "education": 0
+  }
  },
  "martin-sonya": {
   "total": 25,
@@ -2415,7 +2455,11 @@
     ]
    }
   ],
-  "international": 21
+  "international": 21,
+  "fields": {
+   "science": 0,
+   "education": 25
+  }
  },
  "noh-taehee": {
   "total": 45,
@@ -2732,7 +2776,11 @@
     ]
    }
   ],
-  "international": 0
+  "international": 0,
+  "fields": {
+   "science": 0,
+   "education": 45
+  }
  },
  "park-jinkyoon": {
   "total": 26,
@@ -2916,7 +2964,11 @@
     ]
    }
   ],
-  "international": 25
+  "international": 25,
+  "fields": {
+   "science": 26,
+   "education": 0
+  }
  },
  "park-kyungae": {
   "total": 45,
@@ -2954,34 +3006,10 @@
     ]
    },
    {
-    "title": "게이미피케이션 기반 ARCS 동기이론을 적용한 박물관 전시연계 교육프로그램 개발 연구: 국립인천해양박물관 사례를 중심으로",
-    "categories": [
-     "지구과학 교육·STEAM 자료"
-    ]
-   },
-   {
     "title": "광학 위성영상을 활용한 클러스터링 기반 선박탐지 및 크기 추정",
     "categories": [
      "위성 해양 원격탐사",
      "해양 위험물질·선박 탐지"
-    ]
-   },
-   {
-    "title": "북극항로 기반 해양 STEAM 교육프로그램 개발 및 적용: 데이터 기반 탐구와 생성형 인공지능 활용을 중심으로",
-    "categories": [
-     "지구과학 교육·STEAM 자료"
-    ]
-   },
-   {
-    "title": "주제범위 문헌고찰을 통한 국내 박물관‧미술관 어린이 교육 연구 동향 분석",
-    "categories": [
-     "지구과학 교육·STEAM 자료"
-    ]
-   },
-   {
-    "title": "해양 AI-STEAM 교수·학습 자료 개발: 이어도 해양과학기지 주변 해역의 부유물질 탐구를 중심으로",
-    "categories": [
-     "지구과학 교육·STEAM 자료"
     ]
    },
    {
@@ -3013,12 +3041,6 @@
     ]
    },
    {
-    "title": "대학부설 및 교육청 영재교육원의 중학생 연구지도 현황 비교 분석",
-    "categories": [
-     "지구과학 교육·STEAM 자료"
-    ]
-   },
-   {
     "title": "동해 및 이어도 해양과학기지 주변 해역에서 SWOT 위성 기반 아중규모 표층 해류와 OSCAR 자료의 비교",
     "categories": [
      "위성 해양 원격탐사",
@@ -3033,32 +3055,10 @@
     ]
    },
    {
-    "title": "인공위성 데이터 기반 RGB 합성 영상 제작 다학제간 탐구 활동 개발",
-    "categories": [
-     "위성 해양 원격탐사",
-     "지구과학 교육·STEAM 자료"
-    ]
-   },
-   {
-    "title": "해수 탁도 기반 STEAM 탐구 활동 자료 개발-인공위성 자료와 현장 센서 활용을 중심으로-",
-    "categories": [
-     "위성 해양 원격탐사",
-     "해양 물리·해양환경",
-     "지구과학 교육·STEAM 자료"
-    ]
-   },
-   {
     "title": "해양 실측 및 위성자료를 활용한 한반도 서해 연안탁도 변화와 수직 수중시야 연구",
     "categories": [
      "위성 해양 원격탐사",
      "해양 물리·해양환경"
-    ]
-   },
-   {
-    "title": "Earth Nullschool과 온라인 협업 도구를 활용한 태풍 탐구 활동 자료 개발",
-    "categories": [
-     "해양 물리·해양환경",
-     "지구과학 교육·STEAM 자료"
     ]
    },
    {
@@ -3071,22 +3071,6 @@
     "title": "Sea Water Turbidity Variability and Relation to Tides and Environmental Factors in the Korean Coastal Region of the Yellow Sea",
     "categories": [
      "해양 물리·해양환경"
-    ]
-   },
-   {
-    "title": "인공위성 RGB 영상 기반 중등학교 교과서태풍 풍속 산출 및 데이터 시각화 프로그램 개발",
-    "categories": [
-     "위성 해양 원격탐사",
-     "해양 물리·해양환경",
-     "지구과학 교육·STEAM 자료"
-    ]
-   },
-   {
-    "title": "천리안 위성 2A호 영상을 활용한 태풍 경로 시각화탐구활동 수업자료 개발",
-    "categories": [
-     "위성 해양 원격탐사",
-     "해양 물리·해양환경",
-     "지구과학 교육·STEAM 자료"
     ]
    },
    {
@@ -3139,13 +3123,6 @@
     ]
    },
    {
-    "title": "위성 영상 및 모형 실험 기반 유체 소용돌이STEAM 교수-학습 자료 개발",
-    "categories": [
-     "위성 해양 원격탐사",
-     "지구과학 교육·STEAM 자료"
-    ]
-   },
-   {
     "title": "인공위성 Sentinel-2 자료를 이용한 경기만 수중 탁도 산출",
     "categories": [
      "위성 해양 원격탐사",
@@ -3153,29 +3130,10 @@
     ]
    },
    {
-    "title": "중등학교 교과서 기후변화 관련 온실 기체 데이터 시각화 수업 활동 자료 개발",
-    "categories": [
-     "지구과학 교육·STEAM 자료"
-    ]
-   },
-   {
-    "title": "중등학교 교과서 황해난류 오개념 분석 및해류 데이터 시각화 수업자료 개발",
-    "categories": [
-     "해양 물리·해양환경",
-     "지구과학 교육·STEAM 자료"
-    ]
-   },
-   {
     "title": "한반도 주변해역에서의 NOAA-20/VIIRS 해수면온도 검증과 오차 특성",
     "categories": [
      "위성 해양 원격탐사",
      "해양 물리·해양환경"
-    ]
-   },
-   {
-    "title": "해양 수치모델 데이터를 활용한 데이터 시각화 수업 자료 개발",
-    "categories": [
-     "지구과학 교육·STEAM 자료"
     ]
    },
    {
@@ -3206,13 +3164,6 @@
     ]
    },
    {
-    "title": "공공 플랫폼 기반 중학교 과학 교과서 해양 조석 데이터 시각화 탐구 활동 개발",
-    "categories": [
-     "해양 물리·해양환경",
-     "지구과학 교육·STEAM 자료"
-    ]
-   },
-   {
     "title": "분광정합 및 혼합 분석 방법을 활용한 위험·유해물질 스티렌 탐지",
     "categories": [
      "해양 위험물질·선박 탐지"
@@ -3223,6 +3174,114 @@
     "categories": [
      "위성 해양 원격탐사",
      "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "한반도 주변해 GMI 마이크로파 해수면온도 검증과 환경적 요인",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경"
+    ]
+   },
+   {
+    "title": "게이미피케이션 기반 ARCS 동기이론을 적용한 박물관 전시연계 교육프로그램 개발 연구: 국립인천해양박물관 사례를 중심으로",
+    "categories": [
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "북극항로 기반 해양 STEAM 교육프로그램 개발 및 적용: 데이터 기반 탐구와 생성형 인공지능 활용을 중심으로",
+    "categories": [
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "주제범위 문헌고찰을 통한 국내 박물관‧미술관 어린이 교육 연구 동향 분석",
+    "categories": [
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "해양 AI-STEAM 교수·학습 자료 개발: 이어도 해양과학기지 주변 해역의 부유물질 탐구를 중심으로",
+    "categories": [
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "대학부설 및 교육청 영재교육원의 중학생 연구지도 현황 비교 분석",
+    "categories": [
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "인공위성 데이터 기반 RGB 합성 영상 제작 다학제간 탐구 활동 개발",
+    "categories": [
+     "위성 해양 원격탐사",
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "해수 탁도 기반 STEAM 탐구 활동 자료 개발-인공위성 자료와 현장 센서 활용을 중심으로-",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경",
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "Earth Nullschool과 온라인 협업 도구를 활용한 태풍 탐구 활동 자료 개발",
+    "categories": [
+     "해양 물리·해양환경",
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "인공위성 RGB 영상 기반 중등학교 교과서태풍 풍속 산출 및 데이터 시각화 프로그램 개발",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경",
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "천리안 위성 2A호 영상을 활용한 태풍 경로 시각화탐구활동 수업자료 개발",
+    "categories": [
+     "위성 해양 원격탐사",
+     "해양 물리·해양환경",
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "위성 영상 및 모형 실험 기반 유체 소용돌이STEAM 교수-학습 자료 개발",
+    "categories": [
+     "위성 해양 원격탐사",
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "중등학교 교과서 기후변화 관련 온실 기체 데이터 시각화 수업 활동 자료 개발",
+    "categories": [
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "중등학교 교과서 황해난류 오개념 분석 및해류 데이터 시각화 수업자료 개발",
+    "categories": [
+     "해양 물리·해양환경",
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "해양 수치모델 데이터를 활용한 데이터 시각화 수업 자료 개발",
+    "categories": [
+     "지구과학 교육·STEAM 자료"
+    ]
+   },
+   {
+    "title": "공공 플랫폼 기반 중학교 과학 교과서 해양 조석 데이터 시각화 탐구 활동 개발",
+    "categories": [
+     "해양 물리·해양환경",
+     "지구과학 교육·STEAM 자료"
     ]
    },
    {
@@ -3239,16 +3298,13 @@
      "해양 물리·해양환경",
      "지구과학 교육·STEAM 자료"
     ]
-   },
-   {
-    "title": "한반도 주변해 GMI 마이크로파 해수면온도 검증과 환경적 요인",
-    "categories": [
-     "위성 해양 원격탐사",
-     "해양 물리·해양환경"
-    ]
    }
   ],
-  "international": 12
+  "international": 12,
+  "fields": {
+   "science": 28,
+   "education": 17
+  }
  },
  "ryu-eunjin": {
   "total": 6,
@@ -3307,7 +3363,11 @@
     ]
    }
   ],
-  "international": 6
+  "international": 6,
+  "fields": {
+   "science": 6,
+   "education": 0
+  }
  },
  "seo-kiweon": {
   "total": 26,
@@ -3507,7 +3567,11 @@
     ]
    }
   ],
-  "international": 24
+  "international": 24,
+  "fields": {
+   "science": 26,
+   "education": 0
+  }
  },
  "seok-hyojun": {
   "total": 7,
@@ -3546,15 +3610,21 @@
     ]
    },
    {
-    "title": "레이저에 의한 유사 무리(Halo) 현상에 대한 초등예비교사의 이해",
-    "categories": [
-     "물리 교과서·개념 이해"
-    ]
-   },
-   {
     "title": "Quantum fisher information of an optomechanical force sensor driven by a squeezed vacuum field",
     "categories": [
      "양자광학·광역학"
+    ]
+   },
+   {
+    "title": "전기 회로에 대한 물 회로 비유 모형의 비교 분석",
+    "categories": [
+     "전기 회로·비유 모형"
+    ]
+   },
+   {
+    "title": "레이저에 의한 유사 무리(Halo) 현상에 대한 초등예비교사의 이해",
+    "categories": [
+     "물리 교과서·개념 이해"
     ]
    },
    {
@@ -3563,15 +3633,13 @@
      "물리 교과서·개념 이해",
      "전기 회로·비유 모형"
     ]
-   },
-   {
-    "title": "전기 회로에 대한 물 회로 비유 모형의 비교 분석",
-    "categories": [
-     "전기 회로·비유 모형"
-    ]
    }
   ],
-  "international": 4
+  "international": 4,
+  "fields": {
+   "science": 5,
+   "education": 2
+  }
  },
  "shim-jimin": {
   "total": 21,
@@ -3691,12 +3759,6 @@
     ]
    },
    {
-    "title": "A Multiweek Experimental Project Bringing Real-World Lithium Batteries into a Third-Year Undergraduate Analytical Chemistry Laboratory",
-    "categories": [
-     "고분자 전해질·전극 계면"
-    ]
-   },
-   {
     "title": "Bilayer Interphase for Air‐Stable and Dendrite‐Free Lithium Metal Anode Cycling in Carbonate Electrolytes",
     "categories": [
      "고분자 전해질·전극 계면"
@@ -3734,9 +3796,19 @@
     "categories": [
      "고분자 전해질·전극 계면"
     ]
+   },
+   {
+    "title": "A Multiweek Experimental Project Bringing Real-World Lithium Batteries into a Third-Year Undergraduate Analytical Chemistry Laboratory",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
    }
   ],
-  "international": 21
+  "international": 21,
+  "fields": {
+   "science": 20,
+   "education": 1
+  }
  },
  "shim-sooyean": {
   "total": 18,
@@ -3886,7 +3958,11 @@
     ]
    }
   ],
-  "international": 6
+  "international": 6,
+  "fields": {
+   "science": 0,
+   "education": 18
+  }
  },
  "yoo-junhee": {
   "total": 4,
@@ -3932,6 +4008,10 @@
     ]
    }
   ],
-  "international": "N.A."
+  "international": "N.A.",
+  "fields": {
+   "science": 0,
+   "education": 4
+  }
  }
 }

@@ -192,7 +192,11 @@
     ]
    }
   ],
-  "international": 1
+  "international": 1,
+  "fields": {
+   "science": 0,
+   "education": 27
+  }
  },
  "ha-minsu": {
   "total": 207,
@@ -1556,7 +1560,11 @@
     ]
    }
   ],
-  "international": 64
+  "international": 64,
+  "fields": {
+   "science": 0,
+   "education": 207
+  }
  },
  "hyesun-you": {
   "total": 27,
@@ -1752,7 +1760,11 @@
     ]
    }
   ],
-  "international": 25
+  "international": 25,
+  "fields": {
+   "science": 0,
+   "education": 27
+  }
  },
  "jeong-dae-hong": {
   "total": 229,
@@ -1809,36 +1821,6 @@
     ]
    },
    {
-    "title": "UV-Visible 분광 분석에서 시료의 산란이 Beer-Lambert 법칙에 미치는 영향 가시화 연구",
-    "categories": [
-     "표면증강 라만 분광(SERS)"
-    ]
-   },
-   {
-    "title": "스마트폰 이미지 센서를 활용한 화학 평형의 온도 의존성 정량 측정 실험 장치 개발: 코발트(Ⅱ) 착물 평형 반응에 적용",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "아이오딘 표준용액 제조 시 실험 안전을 고려한 산성 조건 완화 탐색 연구",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "헤스 법칙 관련 실험 상황 해석 과정에서 나타나는 예비 화학 교사의 개념 자원 활성화 분석 -자원기반관점을 중심으로-",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "2022 개정 교육과정의 ‘통합과학 1, 2’에 대한 과학 교사 인식",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
     "title": "Conformational Equilibrium of Cysteamine on Silver Metal Surface Studied by Surface‐Enhanced Raman Scattering",
     "categories": [
      "표면증강 라만 분광(SERS)",
@@ -1878,12 +1860,6 @@
     ]
    },
    {
-    "title": "전기력 이용한 이온 이동 실험의주요 변인에 대한 실험적 탐색 연구",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
     "title": "Chiral-Induced Surface-Enhanced Raman Optical Activity on a Single-Particle Substrate",
     "categories": [
      "표면증강 라만 분광(SERS)"
@@ -1894,51 +1870,6 @@
     "categories": [
      "표면증강 라만 분광(SERS)",
      "플라즈모닉 나노소재·바이오 센싱"
-    ]
-   },
-   {
-    "title": "강산과 강염기의 중화 반응에서 BTB 지시약 색 변화 관찰의 한계점 분석 및 개선 방안 제안",
-    "categories": []
-   },
-   {
-    "title": "기체압력 센서를 이용한 화학 반응 속도 측정의 개선 방안 연구",
-    "categories": []
-   },
-   {
-    "title": "등압 조건 아래 Graham 확산을 위한 실험 방법 개발 연구",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "어는점 내림 실험의 온도 측정 장치 연구 -여러 개의 센서와 이중시험관 활용-",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "일반계 고등학교 화학 실험 교과 운영경험에서 나타난 교사의 인식 분석 및 수업 개선 방안 탐색",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "일반화학 아스피린 합성 실험에서 라만 분광학을 이용한 정량 방법 연구",
-    "categories": [
-     "과학교육·과학탐구",
-     "표면증강 라만 분광(SERS)"
-    ]
-   },
-   {
-    "title": "입자 거동에 대한 미시적 관점과 과정적 관점에서의 교과서 설명 분석 -샤를 법칙을 중심으로-",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "AI 융합교육이 학습자의 인공지능 가치 인식에 미치는 영향 – 방송미디어 분야 특성화고 학생 사례 중심으로",
-    "categories": [
-     "과학교육·과학탐구"
     ]
    },
    {
@@ -1963,16 +1894,6 @@
     ]
    },
    {
-    "title": "끓는점 오름에 대한 실증적 고찰",
-    "categories": []
-   },
-   {
-    "title": "끓음에 대한 교과서 설명과 실험 관찰 간 불일치 상황의 실증적 고찰",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
     "title": "Highly sensitive near-infrared SERS nanoprobes for in vivo imaging using gold-assembled silica nanoparticles with controllable nanogaps",
     "categories": [
      "표면증강 라만 분광(SERS)",
@@ -1990,22 +1911,6 @@
     "title": "Iridium-cobalt mixed oxide electrode for efficient chlorine evolution in dilute chloride solutions",
     "categories": [
      "이차전지·에너지 소재"
-    ]
-   },
-   {
-    "title": "The Suitability and Characteristics Analysis of Key Science Inquiry Activities in the 2015 National Science Curriculum in Korea",
-    "categories": []
-   },
-   {
-    "title": "데이터 기반 과학 탐구 사례 연구",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "무선 온도 센서를 활용한 샤를 법칙 실험 개선",
-    "categories": [
-     "과학교육·과학탐구"
     ]
    },
    {
@@ -2078,30 +1983,6 @@
     ]
    },
    {
-    "title": "중학교 ‘분자운동과 상태변화’에 대한 수업에서 스마트 기기 활용 모델링 학습의 효과",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "지식정보처리역량 함양을 위한 데이터 기반 과학탐구 모형 개발",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "지식정보화 사회에서의 과학탐구 교육 방향성 탐색",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "한국 STEAM 교사연구회의 특징 분석 :우수 교사연구회 보고서를 중심으로",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
     "title": "Characterization and validation of multimodal annihilation-gamma/near-infrared/visible laparoscopic system",
     "categories": []
    },
@@ -2145,50 +2026,10 @@
     ]
    },
    {
-    "title": "STEAM 교육의 한계와 개선방향 -STEAM 교육 전문성을 가진 교사의 견해를 바탕으로-",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
     "title": "Two-dimensional SERS encoding method for on-bead peptide sequencing in high-throughput bioanalysis",
     "categories": [
      "표면증강 라만 분광(SERS)",
      "플라즈모닉 나노소재·바이오 센싱"
-    ]
-   },
-   {
-    "title": "과학교과에서 모델링 활동의 학습진행과정 구성 연구: 중학교 분자운동과 상태변화 영역을 중심으로",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "미래세대를 위한 ‘과학교육표준’의 주요 내용과 특징",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "시스템 사고력 평가를 위한 활동지와 루부릭 개발-통합과학 지구 시스템 단원을 중심으로",
-    "categories": []
-   },
-   {
-    "title": "실제적 맥락을 적용한 중학교 과학 탐구 학습이 학습자 질문 수준에 미치는 영향",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "융합 사례 분석을 통한 융합교육의 방향성 모색",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "핵심역량 관련 국내 과학 교육 연구 동향 분석",
-    "categories": [
-     "과학교육·과학탐구"
     ]
    },
    {
@@ -2241,52 +2082,6 @@
     "categories": [
      "표면증강 라만 분광(SERS)",
      "플라즈모닉 나노소재·바이오 센싱"
-    ]
-   },
-   {
-    "title": "과학담화에서 과학자와 중학생의 제스처 비교 -분자운동과 물질의 상태변화를 중심으로-",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "끓는점 오름의 비이상성 관찰과 입자적 관점의 설명",
-    "categories": []
-   },
-   {
-    "title": "어포던스 관점에서 살펴본 디지털 탐구도구의 역할과 특징: 과학탐구 활동 사례를 중심으로",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "연잎 구조의 초발수 특성을 구현한 실험자료 개발",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "중학교 교과서에 도입된 용해도 측정 실험의 한계점 분석 및 대체 실험 제안",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "지식정보처리역량 관점에서 중학생들의 과학탐구활동 어려움 분석",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "지식정보처리역량에 대한 과학교사의 인식 조사",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "화학교과 실험교육 연구의 최근 사례 리뷰 및 현장교육 활용 방안 제안",
-    "categories": [
-     "과학교육·과학탐구"
     ]
    },
    {
@@ -2345,12 +2140,6 @@
     ]
    },
    {
-    "title": "Profile Analysis of Elementary School Students’ Smart Device Usage",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
     "title": "Screening of Pro–Asp Sequences Exposed on Bacteriophage M13 as an Ideal Anchor for Gold Nanocubes",
     "categories": [
      "플라즈모닉 나노소재·바이오 센싱"
@@ -2387,13 +2176,6 @@
    {
     "title": "Ultrasensitive NIR‐SERRS Probes with Multiplexed Ratiometric Quantification for In Vivo Antibody Leads Validation",
     "categories": [
-     "플라즈모닉 나노소재·바이오 센싱"
-    ]
-   },
-   {
-    "title": "나노 STEAM 프로그램의 적용이 자유학기제 학생들의 정의적 측면에 미치는 영향",
-    "categories": [
-     "과학교육·과학탐구",
      "플라즈모닉 나노소재·바이오 센싱"
     ]
    },
@@ -2448,25 +2230,6 @@
     "title": "β-CD Dimer-immobilized Ag Assembly Embedded Silica Nanoparticles for Sensitive Detection of Polycyclic Aromatic Hydrocarbons",
     "categories": [
      "플라즈모닉 나노소재·바이오 센싱"
-    ]
-   },
-   {
-    "title": "과학탐구와 디자인 융합교육 프로그램 개발: 부력의 원리와 수영복 만들기",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "나노과학 기반의 STEAM 프로그램 개발과정에서 개발자 교사들이 경험하는 어려움과 극복 방안 사례 연구",
-    "categories": [
-     "과학교육·과학탐구",
-     "플라즈모닉 나노소재·바이오 센싱"
-    ]
-   },
-   {
-    "title": "순수한 원소 불꽃색 관찰을 위한 불꽃 반응 실험 방법 개선 - 물질의 용해도를 고려하여 -",
-    "categories": [
-     "과학교육·과학탐구"
     ]
    },
    {
@@ -2577,18 +2340,6 @@
     "categories": []
    },
    {
-    "title": "문제 해결 중심 탐구실험에서 예비 화학교사들이 경험한 어려움에 대한 연구",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "한국과 동티모르 과학교사 세미나: 봉사, 갈등, 그리고 과학교육",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
     "title": "Ag Shell–Au Satellite Hetero-Nanostructure for Ultra-Sensitive, Reproducible, and Homogeneous NIR SERS Activity",
     "categories": [
      "표면증강 라만 분광(SERS)",
@@ -2616,12 +2367,6 @@
     "title": "Identification of Metalloporphyrins with High Sensitivity Using Graphene-Enhanced Resonance Raman Scattering",
     "categories": [
      "표면증강 라만 분광(SERS)"
-    ]
-   },
-   {
-    "title": "Learning Progression을 적용한 중·고등학생의 ‘물질의 입자성’에 관한 지식과 미시적 표상에 대한 특성 분석",
-    "categories": [
-     "과학교육·과학탐구"
     ]
    },
    {
@@ -2655,24 +2400,6 @@
     "categories": [
      "표면증강 라만 분광(SERS)",
      "플라즈모닉 나노소재·바이오 센싱"
-    ]
-   },
-   {
-    "title": "과학교과에서의 핵심역량에 대한 세계의 동향에 준거하여 우리나라 현장 교사들의 인식 연구",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "탐구 실험을 활용한 과학교사 논변 과제 개발과정에서 드러난 쟁점 및 수정 효과: 기체에 대한 샤를의 법칙 실험 사례",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "학교 과학의 관점에서 물과 에탄올 혼합 시기체 발생 원인에 대한 탐구",
-    "categories": [
-     "과학교육·과학탐구"
     ]
    },
    {
@@ -2713,12 +2440,6 @@
     "title": "Strong optical coupling between mutually orthogonal plasmon oscillations in a silver nanosphere–nanowire joined system",
     "categories": [
      "플라즈모닉 나노소재·바이오 센싱"
-    ]
-   },
-   {
-    "title": "기체발생 과정에서 질량 확인 실험의 문제 및 개선 방안",
-    "categories": [
-     "과학교육·과학탐구"
     ]
    },
    {
@@ -2772,10 +2493,6 @@
     ]
    },
    {
-    "title": "주사기와 압력계를 이용한 액체의 증기압 측정방법 연구 : 25℃에서 80℃ 범위에 적용",
-    "categories": []
-   },
-   {
     "title": "Base Effects on Fabrication of Silver Nanoparticles Embedded Silica Nanocomposite for Surface-Enhanced Raman Scattering (SERS)",
     "categories": [
      "표면증강 라만 분광(SERS)",
@@ -2796,12 +2513,6 @@
     ]
    },
    {
-    "title": "HCl(g)과 NH_3(g)를 이용한 ‘기체 확산 속도’에 관한 실험의 분석 및 개선 연구 -고등학교 화학 Ⅱ 단원에서-",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
     "title": "Magnetic field induced aggregation of nanoparticles for sensitive molecular detection",
     "categories": [
      "플라즈모닉 나노소재·바이오 센싱"
@@ -2819,18 +2530,6 @@
     "categories": [
      "표면증강 라만 분광(SERS)",
      "플라즈모닉 나노소재·바이오 센싱"
-    ]
-   },
-   {
-    "title": "과학과 행동영역에 대한 과학 교사들의 인식 조사",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "수업에 대한 멘토링이 초임화학교사의 교수실행에 미치는 영향",
-    "categories": [
-     "과학교육·과학탐구"
     ]
    },
    {
@@ -2856,10 +2555,6 @@
     "categories": []
    },
    {
-    "title": "HCl(aq) + Mg(s) 반응의 반응속도 정량 측정 방법 개선 -조작의 편이성과 재현성을 고려하여-",
-    "categories": []
-   },
-   {
     "title": "Preparation of polydiacetylene immobilized optically encoded beads",
     "categories": []
    },
@@ -2867,18 +2562,6 @@
     "title": "Toxicity and Clearance of Intratracheally Administered Multiwalled Carbon Nanotubes from Murine Lung",
     "categories": [
      "플라즈모닉 나노소재·바이오 센싱"
-    ]
-   },
-   {
-    "title": "분자확산에 대한 이론적 고찰과 탐구실험을 통한 예비교사의 개념변화",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "'반응 속도' 단원의 학습 내용에 적합한 탐구 실험의 제안 : 묽은 염산과 마그네슘 리본의 반응을 중심으로",
-    "categories": [
-     "과학교육·과학탐구"
     ]
    },
    {
@@ -2913,30 +2596,6 @@
     ]
    },
    {
-    "title": "고등학교 과학 교과서에서「pH가 효소의 작용에 미치는 영향」실험의 문제점 분석 -녹말과 요오드 반응을 중심으로-",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "학교 현장에 적용 가능한 ‘샤를의 법칙’ 실험방법의 분석 및 개발",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "화학 교사에게 필요한 실험 능력",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "화학Ⅰ 금속의 반응성 실험의 문제점 분석 및 개선방안",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
     "title": "Electrochemical behaviour of Heusler alloy Co2MnSi for secondary lithium batteries",
     "categories": [
      "이차전지·에너지 소재"
@@ -2947,24 +2606,6 @@
     "categories": [
      "표면증강 라만 분광(SERS)",
      "플라즈모닉 나노소재·바이오 센싱"
-    ]
-   },
-   {
-    "title": "Na 불꽃반응 실험에서 관찰된 색과 파장의 관계 분석",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "과학영재 선발을 위한 선발문항 분석: 서울대학교 과학영재센터 중학교 심화과정의 화학영역 중심",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "중학교 과학 교과서의 ‘물질 영역’ 실험 활동에 포함된 실험 수행 능력",
-    "categories": [
-     "과학교육·과학탐구"
     ]
    },
    {
@@ -3005,30 +2646,6 @@
     "categories": [
      "표면증강 라만 분광(SERS)",
      "플라즈모닉 나노소재·바이오 센싱"
-    ]
-   },
-   {
-    "title": "개방적 가설검증 학습모형을 적용한 과학 탐구학습의 효과:화학 I ‘금속과 그 이용’ 단원을 중심으로",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "기체 부피변화를 이용한 화학반응속도 측정 실험의 이해 및 개선 연구: HCl 수용액과 고체 Mg의 반응에 대하여",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "끓는점 오름 현상에 대한 학생, 예비교사, 화학교사의 개념 분석",
-    "categories": [
-     "과학교육·과학탐구"
-    ]
-   },
-   {
-    "title": "중학교 과학영재 학생들의 성취목적과 학습전략에 관한 조사 연구 - 과학영재와 일반학생의 비교 -",
-    "categories": [
-     "과학교육·과학탐구"
     ]
    },
    {
@@ -3163,9 +2780,408 @@
     "categories": [
      "플라즈모닉 나노소재·바이오 센싱"
     ]
+   },
+   {
+    "title": "UV-Visible 분광 분석에서 시료의 산란이 Beer-Lambert 법칙에 미치는 영향 가시화 연구",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "스마트폰 이미지 센서를 활용한 화학 평형의 온도 의존성 정량 측정 실험 장치 개발: 코발트(Ⅱ) 착물 평형 반응에 적용",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "아이오딘 표준용액 제조 시 실험 안전을 고려한 산성 조건 완화 탐색 연구",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "헤스 법칙 관련 실험 상황 해석 과정에서 나타나는 예비 화학 교사의 개념 자원 활성화 분석 -자원기반관점을 중심으로-",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "2022 개정 교육과정의 ‘통합과학 1, 2’에 대한 과학 교사 인식",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "전기력 이용한 이온 이동 실험의주요 변인에 대한 실험적 탐색 연구",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "강산과 강염기의 중화 반응에서 BTB 지시약 색 변화 관찰의 한계점 분석 및 개선 방안 제안",
+    "categories": []
+   },
+   {
+    "title": "기체압력 센서를 이용한 화학 반응 속도 측정의 개선 방안 연구",
+    "categories": []
+   },
+   {
+    "title": "등압 조건 아래 Graham 확산을 위한 실험 방법 개발 연구",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "어는점 내림 실험의 온도 측정 장치 연구 -여러 개의 센서와 이중시험관 활용-",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "일반계 고등학교 화학 실험 교과 운영경험에서 나타난 교사의 인식 분석 및 수업 개선 방안 탐색",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "일반화학 아스피린 합성 실험에서 라만 분광학을 이용한 정량 방법 연구",
+    "categories": [
+     "과학교육·과학탐구",
+     "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "입자 거동에 대한 미시적 관점과 과정적 관점에서의 교과서 설명 분석 -샤를 법칙을 중심으로-",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "AI 융합교육이 학습자의 인공지능 가치 인식에 미치는 영향 – 방송미디어 분야 특성화고 학생 사례 중심으로",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "끓는점 오름에 대한 실증적 고찰",
+    "categories": []
+   },
+   {
+    "title": "끓음에 대한 교과서 설명과 실험 관찰 간 불일치 상황의 실증적 고찰",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "The Suitability and Characteristics Analysis of Key Science Inquiry Activities in the 2015 National Science Curriculum in Korea",
+    "categories": []
+   },
+   {
+    "title": "데이터 기반 과학 탐구 사례 연구",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "무선 온도 센서를 활용한 샤를 법칙 실험 개선",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "중학교 ‘분자운동과 상태변화’에 대한 수업에서 스마트 기기 활용 모델링 학습의 효과",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "지식정보처리역량 함양을 위한 데이터 기반 과학탐구 모형 개발",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "지식정보화 사회에서의 과학탐구 교육 방향성 탐색",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "한국 STEAM 교사연구회의 특징 분석 :우수 교사연구회 보고서를 중심으로",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "STEAM 교육의 한계와 개선방향 -STEAM 교육 전문성을 가진 교사의 견해를 바탕으로-",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "과학교과에서 모델링 활동의 학습진행과정 구성 연구: 중학교 분자운동과 상태변화 영역을 중심으로",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "미래세대를 위한 ‘과학교육표준’의 주요 내용과 특징",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "시스템 사고력 평가를 위한 활동지와 루부릭 개발-통합과학 지구 시스템 단원을 중심으로",
+    "categories": []
+   },
+   {
+    "title": "실제적 맥락을 적용한 중학교 과학 탐구 학습이 학습자 질문 수준에 미치는 영향",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "융합 사례 분석을 통한 융합교육의 방향성 모색",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "핵심역량 관련 국내 과학 교육 연구 동향 분석",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "과학담화에서 과학자와 중학생의 제스처 비교 -분자운동과 물질의 상태변화를 중심으로-",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "끓는점 오름의 비이상성 관찰과 입자적 관점의 설명",
+    "categories": []
+   },
+   {
+    "title": "어포던스 관점에서 살펴본 디지털 탐구도구의 역할과 특징: 과학탐구 활동 사례를 중심으로",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "연잎 구조의 초발수 특성을 구현한 실험자료 개발",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "중학교 교과서에 도입된 용해도 측정 실험의 한계점 분석 및 대체 실험 제안",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "지식정보처리역량 관점에서 중학생들의 과학탐구활동 어려움 분석",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "지식정보처리역량에 대한 과학교사의 인식 조사",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "화학교과 실험교육 연구의 최근 사례 리뷰 및 현장교육 활용 방안 제안",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Profile Analysis of Elementary School Students’ Smart Device Usage",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "나노 STEAM 프로그램의 적용이 자유학기제 학생들의 정의적 측면에 미치는 영향",
+    "categories": [
+     "과학교육·과학탐구",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "과학탐구와 디자인 융합교육 프로그램 개발: 부력의 원리와 수영복 만들기",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "나노과학 기반의 STEAM 프로그램 개발과정에서 개발자 교사들이 경험하는 어려움과 극복 방안 사례 연구",
+    "categories": [
+     "과학교육·과학탐구",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "순수한 원소 불꽃색 관찰을 위한 불꽃 반응 실험 방법 개선 - 물질의 용해도를 고려하여 -",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "문제 해결 중심 탐구실험에서 예비 화학교사들이 경험한 어려움에 대한 연구",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "한국과 동티모르 과학교사 세미나: 봉사, 갈등, 그리고 과학교육",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Learning Progression을 적용한 중·고등학생의 ‘물질의 입자성’에 관한 지식과 미시적 표상에 대한 특성 분석",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "과학교과에서의 핵심역량에 대한 세계의 동향에 준거하여 우리나라 현장 교사들의 인식 연구",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "탐구 실험을 활용한 과학교사 논변 과제 개발과정에서 드러난 쟁점 및 수정 효과: 기체에 대한 샤를의 법칙 실험 사례",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "학교 과학의 관점에서 물과 에탄올 혼합 시기체 발생 원인에 대한 탐구",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "기체발생 과정에서 질량 확인 실험의 문제 및 개선 방안",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "주사기와 압력계를 이용한 액체의 증기압 측정방법 연구 : 25℃에서 80℃ 범위에 적용",
+    "categories": []
+   },
+   {
+    "title": "HCl(g)과 NH_3(g)를 이용한 ‘기체 확산 속도’에 관한 실험의 분석 및 개선 연구 -고등학교 화학 Ⅱ 단원에서-",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "과학과 행동영역에 대한 과학 교사들의 인식 조사",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "수업에 대한 멘토링이 초임화학교사의 교수실행에 미치는 영향",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "HCl(aq) + Mg(s) 반응의 반응속도 정량 측정 방법 개선 -조작의 편이성과 재현성을 고려하여-",
+    "categories": []
+   },
+   {
+    "title": "분자확산에 대한 이론적 고찰과 탐구실험을 통한 예비교사의 개념변화",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "'반응 속도' 단원의 학습 내용에 적합한 탐구 실험의 제안 : 묽은 염산과 마그네슘 리본의 반응을 중심으로",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "고등학교 과학 교과서에서「pH가 효소의 작용에 미치는 영향」실험의 문제점 분석 -녹말과 요오드 반응을 중심으로-",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "학교 현장에 적용 가능한 ‘샤를의 법칙’ 실험방법의 분석 및 개발",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "화학 교사에게 필요한 실험 능력",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "화학Ⅰ 금속의 반응성 실험의 문제점 분석 및 개선방안",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "Na 불꽃반응 실험에서 관찰된 색과 파장의 관계 분석",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "과학영재 선발을 위한 선발문항 분석: 서울대학교 과학영재센터 중학교 심화과정의 화학영역 중심",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "중학교 과학 교과서의 ‘물질 영역’ 실험 활동에 포함된 실험 수행 능력",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "개방적 가설검증 학습모형을 적용한 과학 탐구학습의 효과:화학 I ‘금속과 그 이용’ 단원을 중심으로",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "기체 부피변화를 이용한 화학반응속도 측정 실험의 이해 및 개선 연구: HCl 수용액과 고체 Mg의 반응에 대하여",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "끓는점 오름 현상에 대한 학생, 예비교사, 화학교사의 개념 분석",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
+   },
+   {
+    "title": "중학교 과학영재 학생들의 성취목적과 학습전략에 관한 조사 연구 - 과학영재와 일반학생의 비교 -",
+    "categories": [
+     "과학교육·과학탐구"
+    ]
    }
   ],
-  "international": 151
+  "international": 151,
+  "fields": {
+   "science": 161,
+   "education": 68
+  }
  },
  "kang-hunsik": {
   "total": 131,
@@ -4035,7 +4051,11 @@
     ]
    }
   ],
-  "international": 2
+  "international": 2,
+  "fields": {
+   "science": 0,
+   "education": 131
+  }
  },
  "kim-hyunjung": {
   "total": 34,
@@ -4277,7 +4297,11 @@
     ]
    }
   ],
-  "international": 2
+  "international": 2,
+  "fields": {
+   "science": 0,
+   "education": 34
+  }
  },
  "kim-jinyeong": {
   "total": 25,
@@ -4324,18 +4348,6 @@
     "categories": [
      "금속-유기 골격체(MOF)·다공성 소재",
      "감지·촉매 응용"
-    ]
-   },
-   {
-    "title": "물의 냉각에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
-    "categories": [
-     "화학교육·실험"
-    ]
-   },
-   {
-    "title": "금속의 산화 환원 반응에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
-    "categories": [
-     "화학교육·실험"
     ]
    },
    {
@@ -4474,9 +4486,25 @@
      "금속-유기 골격체(MOF)·다공성 소재",
      "감지·촉매 응용"
     ]
+   },
+   {
+    "title": "물의 냉각에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
+    "categories": [
+     "화학교육·실험"
+    ]
+   },
+   {
+    "title": "금속의 산화 환원 반응에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
+    "categories": [
+     "화학교육·실험"
+    ]
    }
   ],
-  "international": 22
+  "international": 22,
+  "fields": {
+   "science": 23,
+   "education": 2
+  }
  },
  "kim-minhwan": {
   "total": 37,
@@ -4727,7 +4755,11 @@
     ]
    }
   ],
-  "international": 0
+  "international": 0,
+  "fields": {
+   "science": 0,
+   "education": 37
+  }
  },
  "kwon-seungryong": {
   "total": 41,
@@ -5006,7 +5038,11 @@
     ]
    }
   ],
-  "international": 41
+  "international": 41,
+  "fields": {
+   "science": 41,
+   "education": 0
+  }
  },
  "lee-gyeong-geon": {
   "total": 42,
@@ -5030,6 +5066,10 @@
   ],
   "other": 2,
   "papers": [
+   {
+    "title": "Catalytically Synthesized Prussian Blue by a One-Step Copolymerization of Polydopamine-Polypyrrole for Electrochemical Sensing of Hydrogen Peroxide",
+    "categories": []
+   },
    {
     "title": "Transforming science teacher education in the era of generative artificial intelligence: global perspectives",
     "categories": [
@@ -5168,10 +5208,6 @@
     ]
    },
    {
-    "title": "Catalytically Synthesized Prussian Blue by a One-Step Copolymerization of Polydopamine-Polypyrrole for Electrochemical Sensing of Hydrogen Peroxide",
-    "categories": []
-   },
-   {
     "title": "「현장과학교육」 학술지 연구논문 및 교육자료의 동향 분석",
     "categories": [
      "과학교육학 이론·교사 교육"
@@ -5287,7 +5323,11 @@
     ]
    }
   ],
-  "international": 23
+  "international": 23,
+  "fields": {
+   "science": 1,
+   "education": 41
+  }
  },
  "park-chulkyu": {
   "total": 18,
@@ -5426,7 +5466,11 @@
     ]
    }
   ],
-  "international": 4
+  "international": 4,
+  "fields": {
+   "science": 0,
+   "education": 18
+  }
  },
  "park-jihun": {
   "total": 31,
@@ -5649,7 +5693,11 @@
     ]
    }
   ],
-  "international": 0
+  "international": 0,
+  "fields": {
+   "science": 0,
+   "education": 31
+  }
  },
  "park-jinkyoon": {
   "total": 60,
@@ -6051,7 +6099,11 @@
     ]
    }
   ],
-  "international": 58
+  "international": 58,
+  "fields": {
+   "science": 60,
+   "education": 0
+  }
  },
  "shim-jimin": {
   "total": 43,
@@ -6168,12 +6220,6 @@
     "categories": [
      "고분자 전해질·전극 계면",
      "분리막·난연·안전성"
-    ]
-   },
-   {
-    "title": "A Multiweek Experimental Project Bringing Real-World Lithium Batteries into a Third-Year Undergraduate Analytical Chemistry Laboratory",
-    "categories": [
-     "고분자 전해질·전극 계면"
     ]
    },
    {
@@ -6344,9 +6390,19 @@
     "categories": [
      "고분자 전해질·전극 계면"
     ]
+   },
+   {
+    "title": "A Multiweek Experimental Project Bringing Real-World Lithium Batteries into a Third-Year Undergraduate Analytical Chemistry Laboratory",
+    "categories": [
+     "고분자 전해질·전극 계면"
+    ]
    }
   ],
-  "international": 43
+  "international": 43,
+  "fields": {
+   "science": 42,
+   "education": 1
+  }
  },
  "shim-sooyean": {
   "total": 26,
@@ -6547,7 +6603,11 @@
     ]
    }
   ],
-  "international": 10
+  "international": 10,
+  "fields": {
+   "science": 0,
+   "education": 26
+  }
  },
  "son-mi-hyun": {
   "total": 36,
@@ -6779,7 +6839,11 @@
     ]
    }
   ],
-  "international": 6
+  "international": 6,
+  "fields": {
+   "science": 0,
+   "education": 36
+  }
  },
  "song-nayoon": {
   "total": 28,
@@ -6977,7 +7041,11 @@
     ]
    }
   ],
-  "international": 0
+  "international": 0,
+  "fields": {
+   "science": 0,
+   "education": 28
+  }
  },
  "yoon-jihyun": {
   "total": 66,
@@ -7434,6 +7502,10 @@
     ]
    }
   ],
-  "international": 5
+  "international": 5,
+  "fields": {
+   "science": 0,
+   "education": 66
+  }
  }
 }

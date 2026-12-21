@@ -62,6 +62,7 @@ async function collect(page, slug) {
         venue: el.querySelector('.paper-meta')?.textContent.trim() || '',
         authors: el.querySelector('.paper-authors')?.textContent.trim() || '',
         kind: el.querySelector('.kind-badge')?.textContent.trim() || '',
+        field: el.dataset.field || '',
         cites: m ? parseInt(m[1].replace(/,/g, '')) : null,
         source: (ct.match(/^(.*?)\s*피인용/) || [])[1] || (cite?.href ? new URL(cite.href).hostname : ''),
         link: el.querySelector('.doi-link')?.href || cite?.href || '',
@@ -133,7 +134,12 @@ function render(slug, d, all, names, al) {
   const corr = d.lead.filter(p => !p.roles.includes('제1저자') && p.roles.includes('교신저자')).length;
   const recentFrom = Number(DATE.slice(0, 4)) - 4;
   const recent = P.filter(p => p.year >= recentFrom).length;
-  const dom = P.filter(p => p.kind.includes('국내')).length, intl = N - dom;
+  const isIntl = p => /국제|해외/.test(p.kind);
+  // 분야(과학·교육)별 국제·국내 학술지 구성(정대홍 교수 결정, 2026-12-21: 국제·국내 대신 분야로 나누고 국제·국내는 표시)
+  const FIELDS = [['science', '과학 분야'], ['education', '교육 분야']];
+  const fieldStat = FIELDS.map(([f, label]) => { const L = P.filter(p => p.field === f); const i = L.filter(isIntl).length; return {f, label, n: L.length, intl: i, dom: L.length - i}; });
+  const [sci, edu] = fieldStat;
+  const fieldRows = fieldStat.flatMap(x => [[`${x.label} · 국제학술지`, x.intl], [`${x.label} · 국내학술지`, x.dom]]).filter(r => r[1]);
   const venues = tally(P.map(p => venueOf(p.venue)).filter(Boolean)).slice(0, 8);
   const sources = tally(P.map(p => SRC[p.source] || p.source).filter(Boolean));
   const top = P.filter(p => p.cites !== null).sort((a, b) => b.cites - a.cites).slice(0, 8);
@@ -153,7 +159,7 @@ function render(slug, d, all, names, al) {
   // 정대홍 교수도 함께 등재에 포함합니다(정대홍 교수 결정, 2026-12-17; 2026-12-05의 제외 결정을 바꿈).
   co.sort((a, b) => b[1] - a[1] || a[2] - b[2]);
   const coText = co.length ? co.map(([s, n]) => `<a class="text-link" href="../${s}/analysis.html">${esc(names[s] || s)}</a> ${n}편`).join(' · ') : '확인된 공저 없음';
-  const comp = [['학술연구논문', N], ['저술·북 챕터', d.writings], ['특허', d.patents], ['박사학위논문', d.dissertations]].filter(x => x[1]);
+  const comp = [['학술연구논문', N], ['저술·교재', d.writings], ['특허', d.patents], ['박사학위논문', d.dissertations]].filter(x => x[1]);
   const compTotal = comp.reduce((a, b) => a + b[1], 0);
   const name = d.name;
   return `<!doctype html><html lang="ko"><head><meta charset="utf-8">
@@ -183,14 +189,15 @@ ${d.meta}
  <div class="an-card"><div class="k">최근 5년</div><div class="v">${recent}</div><div class="n">${recentFrom}–${recentFrom + 4}</div></div>
 </div>
 <p>기록에 실린 학술연구논문은 ${N}건(${y0}–${y1})이고 피인용 합계는 ${fmt(sum)}회입니다.
-국내 학술논문 ${dom}건, 해외 학술논문 ${intl}건으로
-${Math.abs(dom - intl) <= Math.max(dom, intl) * 0.2 ? '국내·해외가 비슷한 비중입니다.' : (dom > intl ? '국내' : '해외') + ' 학술지 중심입니다.'}
+${fieldStat.map(x => `${x.label} ${x.n}건(국제학술지 ${x.intl} · 국내학술지 ${x.dom})`).join(', ')}으로
+${Math.abs(sci.n - edu.n) <= Math.max(sci.n, edu.n) * 0.2 ? '두 분야가 비슷한 비중입니다.' : (sci.n > edu.n ? '과학' : '교육') + ' 분야 중심입니다.'}
 편당 피인용 중앙값은 ${median}회, 기록 기준 h-index는 ${hAll}이고, 아직 피인용이 집계되지 않은 논문이 ${zero}건입니다.
 이 명단 안에서 함께 등재된 관계는 ${coText}.</p>
 <h3 class="subsection-title">연도별 발표 추이</h3>
 <div class="an-chart">${chart(P)}</div>
-<h3 class="subsection-title">국내·해외 구성</h3>
-${rows([['국내 학술논문', dom], ['해외 학술논문', intl]], N)}
+<h3 class="subsection-title">분야별 구성</h3>
+${rows(fieldRows, N)}
+<p class="publication-view-note">과학 분야·교육 분야는 게재 학술지(교육 학술지면 교육)와 논문 제목(학생·교사·수업·교육과정 등 교육 연구)으로 나눴습니다. 기준과 예외 목록은 <code>publication-fields.js</code>에 있습니다.</p>
 <h3 class="subsection-title">주 게재지</h3>
 ${rows(venues, N)}
 <h3 class="subsection-title">피인용 확인 출처</h3>
@@ -220,7 +227,7 @@ async function collectAll() {
 
 // 목록 카드의 '논문 키워드'와 data/research-categories.json 갱신
 function updateCategories(slugs, data, dir = OUT) {
-  const {loadRules, classify, cardHtml, intlHtml, totalHtml} = require('./categories.cjs');
+  const {loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml} = require('./categories.cjs');
   const rules = loadRules();
   const out = {};
   let html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
@@ -229,14 +236,15 @@ function updateCategories(slugs, data, dir = OUT) {
     const r = classify(rules[s], data[s].papers.map(p => p.title));
     const page = fs.readFileSync(path.join(BUILD, 'researchers', s, 'index.html'), 'utf8');
     const intlSource = /src="[^"]*(?:-international-publications|openalex-snapshot)\.js"/.test(page);
-    r.international = intlSource ? data[s].papers.filter(p => (p.kind || '').includes('해외')).length : 'N.A.';
+    r.international = intlSource ? data[s].papers.filter(p => /국제|해외/.test(p.kind || '')).length : 'N.A.';
+    r.fields = {science: data[s].papers.filter(p => p.field === 'science').length, education: data[s].papers.filter(p => p.field === 'education').length};
     out[s] = r;
     const re = new RegExp(`<article class="person-card"(?:(?!</article>)[\\s\\S])*?researchers/${s}/(?:(?!</article>)[\\s\\S])*?</article>`);
     const m = html.match(re);
     if (!m) { console.warn(`목록 카드 없음: ${s}`); continue; }
     // 예전 초록색 분야 태그(.fields)와 이전 키워드 줄을 지우고 새 키워드를 카드 끝에 넣음
     // 우상단: 예전 'KCI 논문 N건 확인'·'Google Scholar 공개 목록' 표기를 총 연구논문 수로 바꾸고 그 아래 국제학술지 수
-    const card = m[0].replace(/<span class="paper-count intl"[^>]*>[^<]*<\/span>/g, '').replace(/<span class="paper-count(?: total)?">[^<]*<\/span>/, `${totalHtml(r.total)}${intlHtml(r.international)}`).replace(/<div class="(?:fields|paper-topics)[^"]*"[^>]*>[\s\S]*?<\/div>\n?/g, '').replace(/\n?<\/article>$/, `\n${cardHtml(r)}\n</article>`);
+    const card = m[0].replace(/<div class="paper-counts">((?:<span[^>]*>[^<]*<\/span>)*)<\/div>/, '$1').replace(/<span class="paper-count (?:intl|fields)"[^>]*>[^<]*<\/span>/g, '').replace(/<span class="paper-count(?: total)?">[^<]*<\/span>/, `<div class="paper-counts">${totalHtml(r.total)}${fieldsHtml(r.fields)}${intlHtml(r.international)}</div>`).replace(/<div class="(?:fields|paper-topics)[^"]*"[^>]*>[\s\S]*?<\/div>\n?/g, '').replace(/\n?<\/article>$/, `\n${cardHtml(r)}\n</article>`);
     html = html.replace(m[0], card);
     for (const p of r.papers.filter(p => !p.categories.length)) console.log(`  기타(${s}): ${p.title}`);
   }

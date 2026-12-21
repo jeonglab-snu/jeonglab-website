@@ -34,8 +34,8 @@
     const footer = document.createElement('div');
     footer.className = 'paper-footer';
     const kind = document.createElement('span');
-    kind.className = 'kind-badge';
-    kind.textContent = isDomestic(work) ? '국내 학술논문' : '해외 학술논문';
+    kind.className = isDomestic(work) ? 'kind-badge' : 'kind-badge intl';
+    kind.textContent = isDomestic(work) ? '국내학술지' : '국제학술지';
     footer.append(kind);
     const citation = document.createElement('a');
     citation.className = 'citation-link';

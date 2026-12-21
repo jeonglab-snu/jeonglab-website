@@ -32,3 +32,20 @@ main>.analysis-link:first-child{margin-left:0}
 .directory .dept-heading{grid-column:1/-1;margin:18px 0 0;font-size:1.05rem;font-weight:700;color:#101c2d;border-bottom:1px solid #e3e9ef;padding-bottom:6px}
 .directory .dept-heading:first-child{margin-top:0}
 .scope-note{margin:0 0 18px;padding:12px 16px;border-radius:10px;background:#f3f6f9;color:#334155;font-size:.95rem}
+
+/* 학술연구논문: 과학 분야·교육 분야 묶음 (2026-12-21) */
+.field-group+.field-group{margin-top:22px}
+.field-heading{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line,#e3e9ef);font-size:15px;color:var(--ink,#101c2d)}
+.field-heading small{font-weight:400;font-size:12px;color:var(--muted,#657287)}
+.field-group[data-field="science"] .field-heading span{color:#2f5d8a}
+.field-group[data-field="education"] .field-heading span{color:#087a5d}
+.kind-badge.intl{background:#edf2fa;color:#3c5c83}
+/* 저술·교재: 유형별 묶음 */
+.writing-badges{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.writing-badges span{padding:3px 8px;border-radius:99px;font-size:11px;background:#f3eee2;color:#7a5f22}
+.writing-badges span.region{background:#e8f6f0;color:#23634f}
+.writing-badges span.region.intl{background:#edf2fa;color:#3c5c83}
+/* 목록 카드: 총 편수·분야별 편수·국제학술지 수를 한 묶음으로 */
+.paper-counts{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.paper-counts .paper-count{margin:0}
+@media(max-width:520px),(min-width:781px) and (max-width:1120px){.paper-counts{flex-direction:row;flex-wrap:wrap;align-items:center}}

@@ -38,6 +38,16 @@ jobs:
         run: node scripts/portfolio/update-openalex.mjs
       - name: 별도 목록의 공유 연구자를 본 목록에 맞추기
         run: node scripts/portfolio/sync-subset.mjs
+      - name: 새 논문의 제1·교신저자 구분 확인
+        continue-on-error: true
+        env:
+          KCI_API_KEY: ${{ secrets.KCI_API_KEY }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: |
+          node scripts/portfolio/kci-roles.mjs || echo "KCI 저자 구분 확인 실패: 기존 값 사용"
+          node scripts/portfolio/gen-roles.mjs --openalex
+      - name: 주저자 근거 파일 맞추기
+        run: node scripts/portfolio/gen-roles.mjs
       - name: 포트폴리오 검사
         run: node scripts/portfolio/check.mjs
       - name: 빌드 확인

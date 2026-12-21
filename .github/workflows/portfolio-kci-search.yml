@@ -7,8 +7,12 @@ on:
     inputs:
       names:
         description: '저자 이름(한글), 쉼표로 구분'
-        required: true
+        required: false
         type: string
+      roles:
+        description: '목록에 실린 KCI 논문의 제1·교신저자 구분 확인'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -26,16 +30,22 @@ jobs:
         with:
           node-version: 22.23
       - name: KCI 저자 검색
+        if: ${{ inputs.names != '' }}
         env:
           KCI_API_KEY: ${{ secrets.KCI_API_KEY }}
           NAMES: ${{ inputs.names }}
         run: node scripts/portfolio/kci-search.mjs "$NAMES"
+      - name: KCI 제1·교신저자 구분 확인
+        if: ${{ inputs.roles }}
+        env:
+          KCI_API_KEY: ${{ secrets.KCI_API_KEY }}
+        run: node scripts/portfolio/kci-roles.mjs
       - name: 결과 저장
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add scripts/review/portfolio/kci-search
+          git add scripts/review/portfolio
           if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
           git commit -m "Research portfolio: KCI author search results ($(date -u +%F))"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

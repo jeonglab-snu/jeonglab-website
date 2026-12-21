@@ -1,0 +1,75 @@
+# 연구자 포트폴리오: 논문 원문에서 직접 확인한 저자 역할 (정대홍 교수 결정, 2026-12-21)
+# 주저자 = 제1저자 또는 교신저자. 교신저자는 논문에 적힌 표기(각주, * 표시, 출판사 저자 정보)로 확인하고, 마지막 저자라는 이유로 추정하지 않습니다.
+# KCI에 '제1·교신' 구분이 있는 논문은 kci-roles.json, OpenAlex 교신저자 표시는 openalex-roles.json 이 맡고,
+# 여기에는 그 둘에 없거나 원문과 다른 것만 적습니다. 화면 반영은 node scripts/portfolio/gen-roles.mjs.
+#   slug → 논문(KCI 번호 ART… 또는 DOI): 역할. corr=교신저자, first=제1저자
+checkedAt: 2026-12-21
+
+# KCI 원문 PDF 첫 쪽의 교신저자 각주·* 표시·연락 전자우편으로 확인
+kci_pdf:
+  kang-hunsik:
+    ART001265116: [corr]
+    ART001271353: [corr]
+    ART001337762: [corr]
+    ART001374566: [corr]
+    ART001449553: [corr]
+    ART001459519: [corr]
+    ART001473560: [corr]
+    ART001534681: [corr]
+    ART001549965: [corr]
+    ART001559197: [corr]
+    ART001599926: [corr]
+    ART001612977: [corr]
+    ART001655854: [corr]
+    ART001655911: [corr]
+    ART001675141: [corr]
+    ART001675148: [corr]
+    ART001708771: [corr]
+    ART001708779: [corr]
+    ART001748265: [corr]
+    ART001995737: [corr]
+    # KCI 저자 순서와 달리 원문에는 강훈식이 첫 번째 저자(교신저자는 노태희)
+    ART001038465: [first]
+    ART001041671: [first]
+    ART001043026: [first]
+    ART001054882: [first]
+    ART001065126: [first]
+    ART001112825: [first]
+    ART001113040: [first]
+    ART001207538: [first]
+  jeong-dae-hong:
+    ART001029127: [corr]
+    ART001035923: [corr]
+    ART001114381: [corr]
+    ART001252813: [corr]
+    ART001403138: [corr]
+    ART001444395: [corr]
+    ART001508694: [corr]
+    ART001524169: [corr]
+    ART001524212: [corr]
+    ART001526231: [corr]
+    ART001530175: [corr]
+    ART001709391: [corr]
+    ART002624727: [corr]
+    ART003401920: [corr]
+  ha-minsu:
+    # KCI에는 이준기·하민수 2명만 있으나 원문은 하민수, 김현송, 길이종, 이준기*
+    ART002047148: [first]
+  park-jihun:
+    ART003241570: [corr]
+
+# 출판사 논문 페이지·PubMed 저자 정보로 확인
+publisher:
+  jeong-dae-hong:
+    10.1364/oe.485021: { roles: [corr], url: 'https://opg.optica.org/oe/fulltext.cfm?uri=oe-31-8-12645', label: 출판사 }
+  seok-hyojun:
+    10.1364/oe.456731: { roles: [corr], url: 'https://opg.optica.org/oe/fulltext.cfm?uri=oe-30-14-25249', label: 출판사 }
+  kim-jinyeong:
+    10.3791/65619: { roles: [corr], url: 'https://pubmed.ncbi.nlm.nih.gov/37427952/', label: PubMed }
+
+# 출판사 페이지를 열 수 없어 연구실 논문 목록의 교신저자(*) 표시로 확인
+lab_list:
+  shim-jimin:
+    10.1039/d5ta05133a: { roles: [corr], url: 'https://www.pseml.com/publications', label: 연구실 논문 목록 }
+    10.1039/d6ta02169g: { roles: [corr], url: 'https://www.pseml.com/publications', label: 연구실 논문 목록 }
+    10.1039/d6ta01734g: { roles: [corr], url: 'https://www.pseml.com/publications', label: 연구실 논문 목록 }

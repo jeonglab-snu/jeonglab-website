@@ -69,12 +69,13 @@
       || (work?.id ? work.id.replace('https://openalex.org/', 'https://api.openalex.org/works/') : '');
     if (ownNames.has(normalizeName(firstName))) addEvidence(entry, '제1저자', kci ? 'KCI' : '서지', firstSource);
 
-    const checked = window.PUBLICATION_CORRESPONDING_EVIDENCE?.[slug]?.[doi];
-    if (checked) addEvidence(entry, '교신저자', 'OpenAlex', `https://api.openalex.org/works/${checked}`);
+    // 원문·KCI·OpenAlex에서 확인한 역할 근거(gen-roles.mjs 가 만든 파일). 키는 KCI 논문 번호 또는 DOI.
+    const evidence = window.PUBLICATION_ROLE_EVIDENCE?.[slug] || {};
+    const art = (kci?.url?.match(/ART\d+/) || [])[0];
+    for (const item of evidence[art] || evidence[doi] || []) addEvidence(entry, item.role, item.label, item.url);
     if (work) {
       const authorship = (work.authorships || []).find(item => ownNames.has(normalizeName(item.author?.display_name)));
       const url = String(work.id || '').replace('https://openalex.org/', 'https://api.openalex.org/works/');
-      if (authorship?.is_corresponding === true) addEvidence(entry, '교신저자', 'OpenAlex', url);
       if (authorship?.author_position === 'first') addEvidence(entry, '제1저자', 'OpenAlex', url);
     }
     return entry;

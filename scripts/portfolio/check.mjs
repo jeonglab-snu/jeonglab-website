@@ -13,6 +13,7 @@
 //   9. 별도 목록의 공유 연구자(shared: true)는 본 목록 기록과 같아야 함(sync-subset.mjs --check).
 //  11. 별도 목록 첫 화면의 분야별 요약표(2026-12-21)가 data/research-categories.json 과 같음.
 //  12. 별도 목록의 저술·교재 절이 data/books.json·본 목록 기록과 같음(gen-books.mjs --check).
+//  13. 주저자 근거 파일이 저장된 확인 결과와 같음(gen-roles.mjs --check).
 //  10. 분야 구분(2026-12-21): 폴더마다 같은 publication-fields.js, 연구자 기록 페이지가 publication-fields.js·field-groups.js 를 불러옴,
 //      카드의 '과학 분야 N편 · 교육 분야 N편'이 data/research-categories.json 의 fields 와 같고 합이 총 연구논문 수.
 //   1~7번은 폴더마다 따로 검사합니다.
@@ -24,6 +25,7 @@ const { loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, SUMMARY_
 
 import { run as syncCheck } from './sync-subset.mjs';
 import { run as booksCheck } from './gen-books.mjs';
+import { plan as rolePlan } from './gen-roles.mjs';
 const errors = [];
 const warnings = [];
 const dot = (d) => d.replaceAll('-', '.');
@@ -178,6 +180,10 @@ totalPeople += recs.length;
 errors.push(...syncCheck(true));
 // 12. 별도 목록 저술·교재 절이 data/books.json·본 목록과 같은지
 errors.push(...booksCheck(true));
+// 13. 주저자 근거 파일이 저장된 확인 결과(author-roles.yaml·kci-roles.json·openalex-roles.json)와 같은지
+for (const [f, text] of Object.entries(rolePlan())) {
+  if (!fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== text) errors.push('publication-corresponding-evidence.js 가 저장된 저자 역할 근거와 다릅니다. node scripts/portfolio/gen-roles.mjs 를 실행하세요.');
+}
 
 for (const w of warnings) console.warn('경고  ' + w);
 if (errors.length) {

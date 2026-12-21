@@ -24,24 +24,22 @@
     else roleByTitle.set(titleKey(title, year), entry);
   };
 
-  // These four roles were checked against OpenAlex on 2026-11-23 and keep the static fallback useful.
-  const staticCorresponding = {
-    '10.1016/j.dyepig.2026.113786': 'W7153438672',
-    '10.1002/jrs.6843': 'W4410825190',
-    '10.1021/acs.analchem.4c00772': 'W4399359636',
-    '10.1039/d4ra00476k': 'W4396533500'
-  };
+  // 원문·KCI·OpenAlex에서 확인한 역할 근거(gen-roles.mjs 가 만든 파일). 키는 KCI 논문 번호 또는 DOI.
+  const evidence = window.PUBLICATION_ROLE_EVIDENCE?.['jeong-dae-hong'] || {};
 
   const collectRoles = () => {
     roleByDoi.clear();
     roleByTitle.clear();
-    for (const [doi, workId] of Object.entries(staticCorresponding)) {
-      addRole(doi, '', '', '교신저자', 'OpenAlex', `https://api.openalex.org/works/${workId}`);
+    for (const [key, items] of Object.entries(evidence)) {
+      if (key.startsWith('ART')) continue;
+      for (const item of items) addRole(key, '', '', item.role, item.label, item.url);
     }
     for (const record of window.KCI_PUBLICATIONS || []) {
       if (String(record.authors || '').split(/[,，、;]/)[0].trim() === '정대홍') {
         addRole(doiKey(record.doi), record.title, record.year, '제1저자', 'KCI', record.url);
       }
+      const art = (String(record.url || '').match(/ART\d+/) || [])[0];
+      for (const item of evidence[art] || []) addRole(doiKey(record.doi), record.title, record.year, item.role, item.label, item.url);
     }
     for (const work of indexedWorks) {
       const authorship = (work.authorships || []).find(item => item.author?.id === authorId);
@@ -50,7 +48,6 @@
       const url = String(work.id || '').replace('https://openalex.org/', 'https://api.openalex.org/works/');
       if (!url.startsWith('https://api.openalex.org/works/')) continue;
       if (authorship.author_position === 'first') addRole(doi, work.display_name, work.publication_year, '제1저자', 'OpenAlex', url);
-      if (authorship.is_corresponding === true) addRole(doi, work.display_name, work.publication_year, '교신저자', 'OpenAlex', url);
     }
   };
 

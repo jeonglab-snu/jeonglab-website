@@ -180,6 +180,7 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
 10. 분야 구분 파일 `publication-fields.js`가 폴더마다 같고, 모든 연구자 기록 페이지가 `publication-fields.js`·`field-groups.js`를 불러옴.
 11. 별도 목록 첫 화면 요약표의 숫자가 `research-categories.json`·저술 카드 수와 같음.
 12. 별도 목록의 저술·교재 절이 `data/books.json`·본 목록 기록과 같음(`gen-books.mjs --check`).
+13. 주저자 근거 파일(`publication-corresponding-evidence.js`)이 저장된 확인 결과와 같음(`gen-roles.mjs --check`).
 
 ### 논문 키워드 (목록 카드의 연구 분야 카테고리, 2026-12-05)
 
@@ -204,6 +205,16 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
 - **목록 카드**: 총 연구논문 수 아래 '과학 분야 N편 · 교육 분야 N편'(`research-categories.json`의 `fields`, 합 = 총 편수), 그 아래 국제학술지 논문 수. 세 표시는 `.paper-counts` 묶음.
 - **별도 목록 첫 화면 요약표**(인포스피어, 정대홍 교수 요청 2026-12-21): 연구자 카드 위에 학과별로 묶은 '분야별 논문 수 한눈에 보기' 표(과학·교육 편수와 그중 국제학술지, 전체). `gen-categories.cjs`가 `<!-- field-summary:start/end -->` 사이를 다시 만들고(`research-categories.json`의 `fieldIntl` 포함), 검사 11번이 숫자를 확인합니다.
 - **서지 분석**: '국내·해외 구성' 대신 '분야별 구성'(분야 × 국제·국내), 요약 문장도 분야 기준. 기록 구성의 '저술·북 챕터'는 '저술·교재'.
+
+### 주저자 기준과 교신저자 확인 (정대홍 교수 결정, 2026-12-21)
+
+- **주저자 = 제1저자 또는 교신저자.** 교신저자는 논문에 적힌 표기로 확인합니다. 마지막 저자라는 이유만으로 교신저자로 보지 않습니다.
+- 근거는 이 순서로 씁니다. 새 논문을 넣을 때도 똑같이 확인합니다.
+  1. `scripts/review/portfolio/author-roles.yaml`: 논문 원문 첫 쪽(각주 '교신저자', 이름의 * 표시, 연락 전자우편)이나 출판사 저자 정보에서 직접 확인한 것. KCI 저자 순서가 원문과 다르면 여기에 `first`로 적습니다.
+  2. `scripts/review/portfolio/kci-roles.json`: KCI OpenAPI `articleDetail`의 '제1·교신·단독' 구분. Actions `Portfolio KCI author search`를 `roles` 켜고 실행하면 새 논문만 받아 저장합니다. `part`가 비었거나 아무도 '교신'이 아닌 논문은 원문을 열어 확인합니다.
+  3. `scripts/review/portfolio/openalex-roles.json`: OpenAlex `is_corresponding: true`. KCI에 다른 사람이 교신저자로 적혀 있으면 쓰지 않습니다.
+- `node scripts/portfolio/gen-roles.mjs --openalex`가 OpenAlex 표시를 새로 받고 폴더마다 `publication-corresponding-evidence.js`를 다시 만듭니다(직접 고치지 않음). 검사 13번이 근거 파일과 맞는지 확인합니다. 그다음 `gen-analysis.cjs`로 서지 분석의 주저자 수를 맞춥니다.
+- 확인하지 못한 논문은 '주저자' 보기에 넣지 않습니다.
 
 ### 포트폴리오 매월 갱신
 

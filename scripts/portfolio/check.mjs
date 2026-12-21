@@ -11,6 +11,7 @@
 //      카드 표시(키워드·국제학술지 논문 수)가 그 파일과 같으며, KCI·해외 목록 논문이 모두 분류에 들어 있어야 함(빠지면 gen-categories.cjs 를 다시 돌림).
 //   8. 별도 목록(researchers.json 에 yearFrom 이 있는 폴더): 목록의 모든 논문이 yearFrom 이후.
 //   9. 별도 목록의 공유 연구자(shared: true)는 본 목록 기록과 같아야 함(sync-subset.mjs --check).
+//  11. 별도 목록 첫 화면의 분야별 요약표(2026-12-21)가 data/research-categories.json 과 같음.
 //  10. 분야 구분(2026-12-21): 폴더마다 같은 publication-fields.js, 연구자 기록 페이지가 publication-fields.js·field-groups.js 를 불러옴,
 //      카드의 '과학 분야 N편 · 교육 분야 N편'이 data/research-categories.json 의 fields 와 같고 합이 총 연구논문 수.
 //   1~7번은 폴더마다 따로 검사합니다.
@@ -18,7 +19,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { portfolioDirs, loadData, readBlocks, listFiles, norm, dupKeys } from './lib.mjs';
-const { loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml } = createRequire(import.meta.url)('./categories.cjs');
+const { loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, SUMMARY_START, SUMMARY_END } = createRequire(import.meta.url)('./categories.cjs');
 
 import { run as syncCheck } from './sync-subset.mjs';
 const errors = [];
@@ -112,7 +113,7 @@ for (const r of recs) {
     const n = catRules[s].categories?.length ?? 0;
     if (n < 3 || n > 5) errors.push(`research-categories.yaml: ${s} 카테고리는 3~5개입니다(지금 ${n}개).`);
     const again = classify(catRules[s], cat.papers.map((p) => p.title));
-    const { international, fields, ...catOnly } = cat;
+    const { international, fields, fieldIntl, ...catOnly } = cat;
     if (JSON.stringify(again) !== JSON.stringify(catOnly)) errors.push(`data/research-categories.json: ${s} 분류가 규칙과 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
     if (card && /<div class="(?:fields|paper-topics)"/.test(card)) errors.push(`index.html: ${r.name} 카드에 예전 분야 태그가 남아 있습니다. 논문 키워드로 대체합니다.`);
     if (card && !card.includes(cardHtml(cat))) errors.push(`index.html: ${r.name} 카드의 논문 키워드가 data/research-categories.json 과 다릅니다.`);
@@ -141,6 +142,19 @@ for (const r of recs) {
 
 // 8. 별도 목록: yearFrom 이전 논문이 없어야 함
 if (data.yearFrom != null) {
+  // 11. 별도 목록 첫 화면의 분야별 요약표: 연구자마다 한 줄, 숫자가 data/research-categories.json 과 같아야 함
+  const i = index.indexOf(SUMMARY_START), j = index.indexOf(SUMMARY_END);
+  if (i < 0 || j < i) errors.push('index.html: 분야별 요약표가 없습니다. gen-categories.cjs 를 실행하세요.');
+  else {
+    const tbl = index.slice(i, j);
+    for (const r of recs) {
+      const c = catData[r.slug];
+      const row = tbl.match(new RegExp(`<a href="researchers/${r.slug}/index.html">[^<]*</a></th>((?:<td[^>]*>[^<]*</td>){5})`));
+      const nums = row ? [...row[1].matchAll(/<td[^>]*>([^<]*)<\/td>/g)].map((m) => m[1]) : null;
+      const want = c?.fields && c.fieldIntl ? [c.fields.science, c.fieldIntl.science, c.fields.education, c.fieldIntl.education, c.total].map(String) : null;
+      if (!nums || !want || nums.join('|') !== want.join('|')) errors.push(`index.html: 분야별 요약표의 ${r.name} 줄이 data/research-categories.json 과 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
+    }
+  }
   for (const r of recs) {
     const lf = listFiles(dir, r.slug);
     for (const f of [lf.kci, lf.intl].filter(Boolean)) {

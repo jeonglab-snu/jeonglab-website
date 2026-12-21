@@ -49,3 +49,19 @@ main>.analysis-link:first-child{margin-left:0}
 .paper-counts{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
 .paper-counts .paper-count{margin:0}
 @media(max-width:520px),(min-width:781px) and (max-width:1120px){.paper-counts{flex-direction:row;flex-wrap:wrap;align-items:center}}
+
+/* 첫 화면 분야별 요약표 (2026-12-21) */
+.field-summary{margin:8px 0 34px}
+.field-summary .section-caption{margin-bottom:14px}
+.field-summary-wrap{overflow-x:auto;border:1px solid #e3e9ef;border-radius:14px;background:#fff}
+.field-summary-table{width:100%;border-collapse:collapse;font-size:14px;min-width:520px}
+.field-summary-table th,.field-summary-table td{padding:8px 12px;border-bottom:1px solid #eef2f6;text-align:left;white-space:nowrap}
+.field-summary-table thead th{background:#f6f8fa;font-size:12.5px;color:#526176;font-weight:600;text-align:center}
+.field-summary-table thead tr:first-child th:first-child{text-align:left}
+.field-summary-table td.num{text-align:right;font-variant-numeric:tabular-nums}
+.field-summary-table td.sub{color:#657287;font-size:12.5px}
+.field-summary-table td.total{font-weight:700}
+.field-summary-table .dept-row th{background:#fbfcfd;color:#101c2d;font-size:12.5px;font-weight:700;padding-top:10px}
+.field-summary-table tbody th a{color:#101c2d;text-decoration:none;font-weight:600}
+.field-summary-table tbody th a:hover{text-decoration:underline}
+.field-summary-table tfoot th,.field-summary-table tfoot td{background:#f6f8fa;font-weight:700;border-bottom:0}

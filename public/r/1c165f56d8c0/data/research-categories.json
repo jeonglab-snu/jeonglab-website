@@ -180,6 +180,10 @@
   "fields": {
    "science": 20,
    "education": 3
+  },
+  "fieldIntl": {
+   "science": 19,
+   "education": 0
   }
  },
  "choi-byeongak": {
@@ -381,6 +385,10 @@
   "international": 23,
   "fields": {
    "science": 24,
+   "education": 0
+  },
+  "fieldIntl": {
+   "science": 23,
    "education": 0
   }
  },
@@ -726,6 +734,10 @@
   "fields": {
    "science": 0,
    "education": 49
+  },
+  "fieldIntl": {
+   "science": 0,
+   "education": 22
   }
  },
  "jeong-dae-hong": {
@@ -987,6 +999,10 @@
   "fields": {
    "science": 19,
    "education": 19
+  },
+  "fieldIntl": {
+   "science": 19,
+   "education": 1
   }
  },
  "jo-duseong": {
@@ -1156,6 +1172,10 @@
   "fields": {
    "science": 22,
    "education": 0
+  },
+  "fieldIntl": {
+   "science": 21,
+   "education": 0
   }
  },
  "jo-junghyo": {
@@ -1290,6 +1310,10 @@
   "fields": {
    "science": 13,
    "education": 4
+  },
+  "fieldIntl": {
+   "science": 13,
+   "education": 0
   }
  },
  "kim-jaegeun": {
@@ -1579,6 +1603,10 @@
   "fields": {
    "science": 28,
    "education": 14
+  },
+  "fieldIntl": {
+   "science": 22,
+   "education": 5
   }
  },
  "kim-jinyeong": {
@@ -1693,6 +1721,10 @@
   "fields": {
    "science": 10,
    "education": 2
+  },
+  "fieldIntl": {
+   "science": 9,
+   "education": 0
   }
  },
  "kwon-woojin": {
@@ -2236,6 +2268,10 @@
   "fields": {
    "science": 77,
    "education": 3
+  },
+  "fieldIntl": {
+   "science": 77,
+   "education": 0
   }
  },
  "lee-joonkyu": {
@@ -2272,6 +2308,10 @@
   ],
   "international": 2,
   "fields": {
+   "science": 2,
+   "education": 0
+  },
+  "fieldIntl": {
    "science": 2,
    "education": 0
   }
@@ -2459,6 +2499,10 @@
   "fields": {
    "science": 0,
    "education": 25
+  },
+  "fieldIntl": {
+   "science": 0,
+   "education": 21
   }
  },
  "noh-taehee": {
@@ -2780,6 +2824,10 @@
   "fields": {
    "science": 0,
    "education": 45
+  },
+  "fieldIntl": {
+   "science": 0,
+   "education": 0
   }
  },
  "park-jinkyoon": {
@@ -2967,6 +3015,10 @@
   "international": 25,
   "fields": {
    "science": 26,
+   "education": 0
+  },
+  "fieldIntl": {
+   "science": 25,
    "education": 0
   }
  },
@@ -3304,6 +3356,10 @@
   "fields": {
    "science": 28,
    "education": 17
+  },
+  "fieldIntl": {
+   "science": 12,
+   "education": 0
   }
  },
  "ryu-eunjin": {
@@ -3365,6 +3421,10 @@
   ],
   "international": 6,
   "fields": {
+   "science": 6,
+   "education": 0
+  },
+  "fieldIntl": {
    "science": 6,
    "education": 0
   }
@@ -3571,6 +3631,10 @@
   "fields": {
    "science": 26,
    "education": 0
+  },
+  "fieldIntl": {
+   "science": 24,
+   "education": 0
   }
  },
  "seok-hyojun": {
@@ -3639,6 +3703,10 @@
   "fields": {
    "science": 5,
    "education": 2
+  },
+  "fieldIntl": {
+   "science": 4,
+   "education": 0
   }
  },
  "shim-jimin": {
@@ -3808,6 +3876,10 @@
   "fields": {
    "science": 20,
    "education": 1
+  },
+  "fieldIntl": {
+   "science": 20,
+   "education": 1
   }
  },
  "shim-sooyean": {
@@ -3962,6 +4034,10 @@
   "fields": {
    "science": 0,
    "education": 18
+  },
+  "fieldIntl": {
+   "science": 0,
+   "education": 6
   }
  },
  "yoo-junhee": {
@@ -4012,6 +4088,10 @@
   "fields": {
    "science": 0,
    "education": 4
+  },
+  "fieldIntl": {
+   "science": "N.A.",
+   "education": "N.A."
   }
  }
 }

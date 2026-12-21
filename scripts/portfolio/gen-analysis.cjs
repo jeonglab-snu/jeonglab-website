@@ -227,7 +227,7 @@ async function collectAll() {
 
 // 목록 카드의 '논문 키워드'와 data/research-categories.json 갱신
 function updateCategories(slugs, data, dir = OUT) {
-  const {loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml} = require('./categories.cjs');
+  const {loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, summaryHtml, SUMMARY_START, SUMMARY_END} = require('./categories.cjs');
   const rules = loadRules();
   const out = {};
   let html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
@@ -238,6 +238,7 @@ function updateCategories(slugs, data, dir = OUT) {
     const intlSource = /src="[^"]*(?:-international-publications|openalex-snapshot)\.js"/.test(page);
     r.international = intlSource ? data[s].papers.filter(p => /국제|해외/.test(p.kind || '')).length : 'N.A.';
     r.fields = {science: data[s].papers.filter(p => p.field === 'science').length, education: data[s].papers.filter(p => p.field === 'education').length};
+    r.fieldIntl = Object.fromEntries(['science', 'education'].map(f => [f, intlSource ? data[s].papers.filter(p => p.field === f && /국제|해외/.test(p.kind || '')).length : 'N.A.']));
     out[s] = r;
     const re = new RegExp(`<article class="person-card"(?:(?!</article>)[\\s\\S])*?researchers/${s}/(?:(?!</article>)[\\s\\S])*?</article>`);
     const m = html.match(re);
@@ -248,9 +249,25 @@ function updateCategories(slugs, data, dir = OUT) {
     html = html.replace(m[0], card);
     for (const p of r.papers.filter(p => !p.categories.length)) console.log(`  기타(${s}): ${p.title}`);
   }
+  // 별도 목록(researchers.json 에 yearFrom)은 첫 화면에 분야별 요약표를 둡니다(카드 순서·학과 묶음 그대로).
+  if (JSON.parse(fs.readFileSync(path.join(dir, 'data', 'researchers.json'), 'utf8')).yearFrom != null) html = withSummary(html, out, data);
   fs.writeFileSync(path.join(dir, 'index.html'), html);
   fs.writeFileSync(path.join(dir, 'data', 'research-categories.json'), JSON.stringify(out, null, 1) + '\n');
   for (const [s, r] of Object.entries(out)) console.log(s, r.total, r.categories.map(c => `${c.label} ${c.count}`).join(' · '), r.other ? `· 기타 ${r.other}` : '');
+}
+
+function withSummary(html, out, data) {
+  const {summaryHtml, SUMMARY_START, SUMMARY_END} = require('./categories.cjs');
+  const rows = [];
+  let dept = '';
+  for (const m of html.matchAll(/<h3 class="dept-heading">([^<]*)<\/h3>|<article class="person-card"[\s\S]*?researchers\/([a-z-]+)\//g)) {
+    if (m[1]) dept = m[1];
+    else if (out[m[2]] && !rows.some(r => r.slug === m[2])) rows.push({dept, slug: m[2], name: data[m[2]].name, cat: out[m[2]]});
+  }
+  const block = summaryHtml(rows);
+  const i = html.indexOf(SUMMARY_START), j = html.indexOf(SUMMARY_END);
+  if (i >= 0 && j > i) return html.slice(0, i) + block + html.slice(j + SUMMARY_END.length);
+  return html.replace('<section class="toolbar">', block + '\n<section class="toolbar">');
 }
 
 module.exports = {collectAll, updateCategories, BUILD, MULTI, findDirs};

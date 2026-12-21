@@ -12,6 +12,7 @@
 //   8. 별도 목록(researchers.json 에 yearFrom 이 있는 폴더): 목록의 모든 논문이 yearFrom 이후.
 //   9. 별도 목록의 공유 연구자(shared: true)는 본 목록 기록과 같아야 함(sync-subset.mjs --check).
 //  11. 별도 목록 첫 화면의 분야별 요약표(2026-12-21)가 data/research-categories.json 과 같음.
+//  12. 별도 목록의 저술·교재 절이 data/books.json·본 목록 기록과 같음(gen-books.mjs --check).
 //  10. 분야 구분(2026-12-21): 폴더마다 같은 publication-fields.js, 연구자 기록 페이지가 publication-fields.js·field-groups.js 를 불러옴,
 //      카드의 '과학 분야 N편 · 교육 분야 N편'이 data/research-categories.json 의 fields 와 같고 합이 총 연구논문 수.
 //   1~7번은 폴더마다 따로 검사합니다.
@@ -22,6 +23,7 @@ import { portfolioDirs, loadData, readBlocks, listFiles, norm, dupKeys } from '.
 const { loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, SUMMARY_START, SUMMARY_END } = createRequire(import.meta.url)('./categories.cjs');
 
 import { run as syncCheck } from './sync-subset.mjs';
+import { run as booksCheck } from './gen-books.mjs';
 const errors = [];
 const warnings = [];
 const dot = (d) => d.replaceAll('-', '.');
@@ -149,9 +151,11 @@ if (data.yearFrom != null) {
     const tbl = index.slice(i, j);
     for (const r of recs) {
       const c = catData[r.slug];
-      const row = tbl.match(new RegExp(`<a href="researchers/${r.slug}/index.html">[^<]*</a></th>((?:<td[^>]*>[^<]*</td>){5})`));
+      const row = tbl.match(new RegExp(`<a href="researchers/${r.slug}/index.html">[^<]*</a></th>((?:<td[^>]*>[^<]*</td>){6})`));
+      const page = fs.readFileSync(path.join(dir, 'researchers', r.slug, 'index.html'), 'utf8');
+      const books = (page.match(/<section class="detail-section writing-section">[\s\S]*?<\/section>/)?.[0].match(/<article class="writing-card">/g) ?? []).length;
       const nums = row ? [...row[1].matchAll(/<td[^>]*>([^<]*)<\/td>/g)].map((m) => m[1]) : null;
-      const want = c?.fields && c.fieldIntl ? [c.fields.science, c.fieldIntl.science, c.fields.education, c.fieldIntl.education, c.total].map(String) : null;
+      const want = c?.fields && c.fieldIntl ? [c.fields.science, c.fieldIntl.science, c.fields.education, c.fieldIntl.education, c.total, books].map(String) : null;
       if (!nums || !want || nums.join('|') !== want.join('|')) errors.push(`index.html: 분야별 요약표의 ${r.name} 줄이 data/research-categories.json 과 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
     }
   }
@@ -172,6 +176,8 @@ totalPeople += recs.length;
   else if (new Set(texts).size > 1) errors.push('publication-fields.js 가 폴더마다 다릅니다. 같은 내용으로 맞추세요.'); }
 // 9. 별도 목록의 공유 연구자가 본 목록과 같은지
 errors.push(...syncCheck(true));
+// 12. 별도 목록 저술·교재 절이 data/books.json·본 목록과 같은지
+errors.push(...booksCheck(true));
 
 for (const w of warnings) console.warn('경고  ' + w);
 if (errors.length) {

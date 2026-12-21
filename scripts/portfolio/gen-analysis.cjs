@@ -256,13 +256,15 @@ function updateCategories(slugs, data, dir = OUT) {
   for (const [s, r] of Object.entries(out)) console.log(s, r.total, r.categories.map(c => `${c.label} ${c.count}`).join(' · '), r.other ? `· 기타 ${r.other}` : '');
 }
 
+// 연구자 페이지 저술·교재 절의 카드 수(gen-books.mjs 가 만든 절)
+const booksOf = (slug, dir = OUT) => (fs.readFileSync(path.join(dir, 'researchers', slug, 'index.html'), 'utf8').match(/<section class="detail-section writing-section">[\s\S]*?<\/section>/)?.[0].match(/<article class="writing-card">/g) ?? []).length;
 function withSummary(html, out, data) {
   const {summaryHtml, SUMMARY_START, SUMMARY_END} = require('./categories.cjs');
   const rows = [];
   let dept = '';
   for (const m of html.matchAll(/<h3 class="dept-heading">([^<]*)<\/h3>|<article class="person-card"[\s\S]*?researchers\/([a-z-]+)\//g)) {
     if (m[1]) dept = m[1];
-    else if (out[m[2]] && !rows.some(r => r.slug === m[2])) rows.push({dept, slug: m[2], name: data[m[2]].name, cat: out[m[2]]});
+    else if (out[m[2]] && !rows.some(r => r.slug === m[2])) rows.push({dept, slug: m[2], name: data[m[2]].name, cat: out[m[2]], books: booksOf(m[2])});
   }
   const block = summaryHtml(rows);
   const i = html.indexOf(SUMMARY_START), j = html.indexOf(SUMMARY_END);

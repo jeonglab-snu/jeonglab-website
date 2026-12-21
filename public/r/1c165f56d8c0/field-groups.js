@@ -52,6 +52,17 @@
     return allPanel ? [...allPanel.querySelectorAll('article.paper')] : [];
   };
 
+  // '최근 3년' 보기는 쓰지 않습니다(정대홍 교수 요청, 2026-12-21). 탭과 칸은 목록 스크립트가 쓰므로 지우지 않고 숨기고, '전체' 보기를 엽니다.
+  const viewTabs = [...section.querySelectorAll('.publication-tabs [role="tab"]')];
+  const recentTab = viewTabs.find(tab => /최근/.test(tab.textContent));
+  const fullTab = viewTabs.find(tab => /전체/.test(tab.textContent));
+  if (recentTab && fullTab) {
+    recentTab.hidden = true;
+    const recentPanel = document.getElementById(recentTab.getAttribute('aria-controls'));
+    if (recentTab.getAttribute('aria-selected') === 'true') fullTab.click();
+    if (recentPanel) recentPanel.hidden = true;
+  }
+
   // 업적 탭
   const KEYS = [...F.ORDER, 'books'];
   const bar = document.createElement('div');

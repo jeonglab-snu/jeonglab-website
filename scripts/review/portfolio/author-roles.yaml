@@ -73,3 +73,133 @@ lab_list:
     10.1039/d5ta05133a: { roles: [corr], url: 'https://www.pseml.com/publications', label: 연구실 논문 목록 }
     10.1039/d6ta02169g: { roles: [corr], url: 'https://www.pseml.com/publications', label: 연구실 논문 목록 }
     10.1039/d6ta01734g: { roles: [corr], url: 'https://www.pseml.com/publications', label: 연구실 논문 목록 }
+
+# 출판사 페이지 대신 저자 원고·공개 저장소·학술지 PDF에서 확인
+open_copy:
+  park-jinkyoon:
+    10.1002/anie.202116154: { roles: [corr], url: 'https://orca.cardiff.ac.uk/id/eprint/165572/1/PP.pdf', label: 저자 원고 }
+  ha-minsu:
+    10.32890/mjli2023.20.2.5: { roles: [corr], url: 'https://doi.org/10.32890/mjli2023.20.2.5', label: 학술지 PDF }
+
+# 원문을 확인해 끝난 논문: 다른 사람이 교신저자(또는 유일한 연락 저자)이거나 교신저자 표기가 없음.
+# 화면에는 쓰지 않고, 미확인 목록(roles-pending.json)에서만 뺍니다. 키는 DOI·KCI 번호·(DOI가 없으면) 목록의 주소.
+settled:
+  10.1063/1.4917470: 교신 Yung Woo Park·Byung Hoon Kim (Chalmers 저장소 PDF)
+  10.1063/1.4987021: 교신 Yung Woo Park·Byung Hoon Kim (Chalmers 저장소 PDF)
+  10.1063/1.1596854: 연락 전자우편 Dongho Kim·Atsuhiro Osuka (교토대 저장소 PDF)
+  https://openalex.org/W3196676357: 연락 전자우편 Y. H. Kim
+  https://digitalcommons.unl.edu/teachlearnfacpub/379/: Correspondence 노태희 (공개 저장소 PDF)
+  10.32672/jsi.v25i1.1241: 교신 Lilit Rusyati (학술지 PDF)
+  https://ejurnal.stkip-pessel.ac.id/index.php/jmp/article/view/18: 교신 Fanny Rahmatina Rahim (학술지 PDF)
+  10.15700/saje.v39n1a1611: 연락 전자우편 Jisun Park (학술지 PDF)
+  10.1051/0004-6361/202660609: 연락 전자우편 3명, 권우진 아님 (arXiv)
+  10.1039/d5gc05627f: 교신 U Hyeok Choi·Hee Joong Kim (연구실 논문 목록)
+  10.12691/education-2-10-20: 교신 표시 강성주 (학술지 페이지)
+  ART003039238: 연락 전자우편 심현진 (학술지 PDF)
+  10.31764/ijeca.v6i1.13571: 원문에 교신저자 표기 없음
+  10.20533/ijcdse.2042.6364.2014.0258: 원문에 교신저자 표기 없음
+  https://openalex.org/W2544440438: 학술대회 초록, 교신저자 표기 없음
+  ART001163047: 원문에 교신저자 표기 없음
+  10.3847/1538-4357/ac7a3b: 원문에 교신저자 표기 없음
+  10.3847/2041-8213/ac6a53: 원문에 교신저자 표기 없음
+  10.3847/1538-4357/ac99e0: 원문에 교신저자 표기 없음
+  10.3847/1538-4357/acd5c9: 원문에 교신저자 표기 없음
+  10.3847/1538-4357/accd71: 원문에 교신저자 표기 없음
+  10.3847/1538-4357/ad003a: 원문에 교신저자 표기 없음
+  10.3847/1538-4357/acd540: 원문에 교신저자 표기 없음
+  10.3847/1538-4357/ad7e25: 원문에 교신저자 표기 없음
+  10.3847/2041-8213/ad27d4: 원문에 교신저자 표기 없음
+  10.3847/1538-4357/ad4f85: 원문에 교신저자 표기 없음
+  10.3847/1538-4357/ad9275: 원문에 교신저자 표기 없음
+  10.3847/2041-8213/ae0c04: 원문에 교신저자 표기 없음
+  10.3847/1538-4357/aeb6db: 원문에 교신저자 표기 없음
+  10.3847/1538-3881/ae3135: 원문에 교신저자 표기 없음
+  10.3847/1538-3881/ae9bb0: 원문에 교신저자 표기 없음
+  10.3847/1538-4357/ae2865: 원문에 교신저자 표기 없음
+  10.3847/1538-4357/ae23ca: 원문에 교신저자 표기 없음
+  10.24231/rici.2012.16.4.941: 원문에 교신저자 표기 없음
+  10.1088/0957-0233/21/8/085805: 원문에 교신저자 표기 없음
+  10.15737/ssj.12.4.201812.399: 원문에 교신저자 표기 없음
+  ART001112985: 원문에 교신저자 표기 없음
+  # KCI 원문 PDF를 열어 확인한 논문(2026-12-21): 교신저자가 목록의 다른 저자이거나, 위 kci_pdf에 적은 것이 전부
+  ART000909212: KCI 원문 확인
+  ART001038465: KCI 원문 확인
+  ART001041671: KCI 원문 확인
+  ART001043026: KCI 원문 확인
+  ART001044020: KCI 원문 확인
+  ART001046846: KCI 원문 확인
+  ART001054882: KCI 원문 확인
+  ART001065126: KCI 원문 확인
+  ART001069780: KCI 원문 확인
+  ART001091866: KCI 원문 확인
+  ART001112632: KCI 원문 확인
+  ART001112636: KCI 원문 확인
+  ART001112776: KCI 원문 확인
+  ART001112825: KCI 원문 확인
+  ART001113040: KCI 원문 확인
+  ART001113094: KCI 원문 확인
+  ART001113133: KCI 원문 확인
+  ART001114131: KCI 원문 확인
+  ART001160763: KCI 원문 확인
+  ART001199120: KCI 원문 확인
+  ART001204483: KCI 원문 확인
+  ART001207538: KCI 원문 확인
+  ART001232468: KCI 원문 확인
+  ART001260318: KCI 원문 확인
+  ART001271354: KCI 원문 확인
+  ART001273409: KCI 원문 확인
+  ART001283104: KCI 원문 확인
+  ART001287338: KCI 원문 확인
+  ART001301851: KCI 원문 확인
+  ART001306344: KCI 원문 확인
+  ART001324646: KCI 원문 확인
+  ART001337766: KCI 원문 확인
+  ART001356642: KCI 원문 확인
+  ART001419069: KCI 원문 확인
+  ART001427446: KCI 원문 확인
+  ART001478435: KCI 원문 확인
+  ART001486646: KCI 원문 확인
+  ART001486655: KCI 원문 확인
+  ART001524297: KCI 원문 확인
+  ART001524572: KCI 원문 확인
+  ART001529732: KCI 원문 확인
+  ART001555240: KCI 원문 확인
+  ART001589798: KCI 원문 확인
+  ART001599844: KCI 원문 확인
+  ART001612873: KCI 원문 확인
+  ART001612961: KCI 원문 확인
+  ART001635675: KCI 원문 확인
+  ART001641570: KCI 원문 확인
+  ART001647642: KCI 원문 확인
+  ART001655830: KCI 원문 확인
+  ART001670146: KCI 원문 확인
+  ART001680419: KCI 원문 확인
+  ART001691376: KCI 원문 확인
+  ART001691379: KCI 원문 확인
+  ART001702741: KCI 원문 확인
+  ART001704753: KCI 원문 확인
+  ART001728062: KCI 원문 확인
+  ART001763663: KCI 원문 확인
+  ART001768956: KCI 원문 확인
+  ART001797812: KCI 원문 확인
+  ART001798661: KCI 원문 확인
+  ART001989137: KCI 원문 확인
+  ART002047148: KCI 원문 확인
+  ART002047153: KCI 원문 확인
+  ART002078615: KCI 원문 확인
+  ART002432601: KCI 원문 확인
+  ART002502290: KCI 원문 확인
+  ART002802476: KCI 원문 확인
+  ART003262564: KCI 원문 확인
+  ART003304225: KCI 원문 확인
+  # 같은 논문이 KCI 목록에도 있어 그쪽 판정을 씀(OpenAlex 영문 기록)
+  10.14697/jkase.2011.31.1.061: KCI 목록과 같은 논문
+  10.14697/jkase.2011.31.8.1055: KCI 목록과 같은 논문
+  10.5012/jkcs.2006.50.5.385: KCI 목록과 같은 논문
+  10.5012/jkcs.2006.50.5.404: KCI 목록과 같은 논문
+  10.5012/jkcs.2008.52.3.295: KCI 목록과 같은 논문
+  10.5012/jkcs.2009.53.6.765: KCI 목록과 같은 논문
+  https://openalex.org/W2394628467: KCI 목록과 같은 논문
+  https://openalex.org/W2519968032: KCI 목록과 같은 논문
+  https://openalex.org/W2626274275: KCI 목록과 같은 논문
+  https://openalex.org/W3182747730: KCI 목록과 같은 논문

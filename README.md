@@ -214,7 +214,12 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
   2. `scripts/review/portfolio/kci-roles.json`: KCI OpenAPI `articleDetail`의 '제1·교신·단독' 구분. Actions `Portfolio KCI author search`를 `roles` 켜고 실행하면 새 논문만 받아 저장합니다. `part`가 비었거나 아무도 '교신'이 아닌 논문은 원문을 열어 확인합니다.
   3. `scripts/review/portfolio/openalex-roles.json`: OpenAlex `is_corresponding: true`. KCI에 다른 사람이 교신저자로 적혀 있으면 쓰지 않습니다.
 - `node scripts/portfolio/gen-roles.mjs --openalex`가 OpenAlex 표시를 새로 받고 폴더마다 `publication-corresponding-evidence.js`를 다시 만듭니다(직접 고치지 않음). 검사 13번이 근거 파일과 맞는지 확인합니다. 그다음 `gen-analysis.cjs`로 서지 분석의 주저자 수를 맞춥니다.
-- 확인하지 못한 논문은 '주저자' 보기에 넣지 않습니다.
+- 확인은 Claude가 끝까지 맡고, 정대홍 교수에게 논문별로 묻지 않습니다(2026-12-21). 순서:
+  1. 월간 Actions가 KCI·OpenAlex 표시를 다시 받고, 아직 모르는 논문을 `scripts/review/portfolio/roles-pending.json`에 적습니다.
+  2. 월간 Claude 작업이 `roles-pending.json`의 새 논문을 공개된 원문에서 확인합니다: KCI 원문 PDF → 출판사 페이지 → OpenAlex `locations`의 공개본(대학 저장소·arXiv·저자 원고) → 학술지 PDF → 저자 연구실 논문 목록의 * 표시. 이름만 있고 '교신' 표시 없이 연락 전자우편이 한 사람 것만 있으면 그 사람을 연락 저자로 봅니다.
+  3. 우리 연구자가 교신저자면 `author-roles.yaml`의 해당 묶음(`open_copy` 등)에 주소와 함께, 다른 사람이거나 표기가 없으면 `settled`에 이유와 함께 적습니다. `settled`에 적은 논문은 다시 찾지 않습니다.
+  4. 그래도 모르는 논문은 '주저자' 보기에 넣지 않고 `roles-pending.json`에 남겨 다음 달 표시가 생기면 저절로 반영되게 합니다.
+- 자동 접속을 막는 출판사 페이지는 우회하지 않습니다. Scopus는 문서 화면에 교신저자가 나오지만 Elsevier 약관이 자동 프로그램·AI 도구 사용을 제한해 쓰지 않습니다.
 
 ### 포트폴리오 매월 갱신
 
@@ -227,4 +232,5 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
 2. **같은 날 09:47 (Claude 예약 작업)**: KCI 피인용·새 논문을 확인합니다. 2026-12-16부터 KCI OpenAPI 사용 가능(정대홍 교수 결정, 예전 'KCI API 금지' 규칙 해제): Actions `Portfolio KCI author search`로 이름별 결과를 받아 씁니다. 1단계 후보도 검토합니다.
    - 입력 `scripts/review/portfolio/runs/<날짜>/kci-citations-<날짜>.json`, `update-input-<날짜>.json` → `python3 scripts/portfolio/apply_monthly.py <날짜>` (목록 js·researchers.json·카드 확인일을 함께 바꿈)
    - `node scripts/portfolio/gen-analysis.cjs` 로 서지 분석 페이지와 카드의 논문 키워드를 다시 만듭니다(playwright 필요, 로그의 `기타(...)` 논문 검토). '함께 등재'는 정대홍 교수를 포함한 명단 전체 사이를 셉니다(정대홍 교수 결정, 2026-12-17; 예전 2026-12-05 제외 결정은 바뀜).
+   - `roles-pending.json`에 새로 생긴 논문의 교신저자를 공개 원문에서 확인합니다(위 '주저자 기준과 교신저자 확인' 절).
    - `node scripts/portfolio/check.mjs` → `npm run build` → main push → 배포 확인.

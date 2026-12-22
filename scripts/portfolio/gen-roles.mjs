@@ -1,6 +1,7 @@
 // 연구자 포트폴리오: '주저자' 보기에 쓰는 저자 역할 근거(publication-corresponding-evidence.js)를 폴더마다 다시 만듭니다.
 //   node scripts/portfolio/gen-roles.mjs             # 저장된 근거로 다시 만들기
 //   node scripts/portfolio/gen-roles.mjs --openalex  # OpenAlex 교신저자 표시를 먼저 새로 받기
+//   (--check 가 아니면 교신저자를 아직 확인하지 못한 논문 목록 roles-pending.json 도 다시 씁니다)
 //   node scripts/portfolio/gen-roles.mjs --check     # 고치지 않고 다른 곳만 알림(check.mjs 가 씀)
 // 기준(정대홍 교수 결정, 2026-12-21): 주저자 = 제1저자 또는 교신저자. 교신저자는 논문에 적힌 표기로 확인하고,
 // 마지막 저자라는 이유만으로 추정하지 않습니다. 근거 순서:
@@ -72,7 +73,8 @@ export async function refreshOpenalex() {
     for (const w of data.results) {
       const who = Object.entries(people).filter(([, p]) => w.authorships.some((a) => a.is_corresponding === true && (
         (p.id && a.author?.id?.endsWith(`/${p.id}`)) || (p.orcid && a.author?.orcid?.endsWith(p.orcid)) || p.names.has(norm(a.author?.display_name))))).map(([s]) => s);
-      if (who.length) works[doiOf(w.doi)] = { id: w.id.split('/').pop(), corr: who };
+      // corr가 비면 명단 밖의 저자가 교신저자로 표시된 논문(미확인 목록에서 뺄 때 씀)
+      if (w.authorships.some((a) => a.is_corresponding === true)) works[doiOf(w.doi)] = { id: w.id.split('/').pop(), corr: who };
     }
   }
   const lines = Object.entries(works).sort(([a], [b]) => (a < b ? -1 : 1)).map(([k, v]) => `${JSON.stringify(k)}: ${JSON.stringify(v)}`);
@@ -101,7 +103,7 @@ export function plan() {
         const ev = [];
         const add = (role, label, url) => { if (!ev.some((e) => e.role === role)) ev.push({ role, label, url }); };
         for (const [group, slugs] of Object.entries(manual)) {
-          if (typeof slugs !== 'object' || !slugs?.[r.slug]) continue;
+          if (group === 'settled' || typeof slugs !== 'object' || !slugs?.[r.slug]) continue;
           for (const k of keys) {
             const m = slugs[r.slug][k];
             if (!m) continue;
@@ -126,6 +128,33 @@ export function plan() {
   return files;
 }
 
+// 교신저자를 아직 확인하지 못한 논문: KCI·OpenAlex에 교신저자가 없고 author-roles.yaml에도 없는 것
+export function pending() {
+  const articles = json('kci-roles.json').articles ?? {};
+  const openalex = json('openalex-roles.json');
+  const manual = yaml.load(fs.readFileSync(path.join(reviewDir, 'author-roles.yaml'), 'utf8'));
+  const done = new Set(Object.keys(manual.settled ?? {}).map((k) => k.toLowerCase()));
+  for (const [group, slugs] of Object.entries(manual)) {
+    if (group === 'settled' || typeof slugs !== 'object') continue;
+    for (const m of Object.values(slugs ?? {})) for (const [k, v] of Object.entries(m)) if ((Array.isArray(v) ? v : v.roles)?.includes('corr')) done.add(k.toLowerCase());
+  }
+  const byKey = {};
+  for (const [art, a] of Object.entries(articles)) for (const k of [art, a.key, a.doi]) if (k) byKey[k] ??= { art, ...a };
+  const out = {};
+  for (const dir of portfolioDirs()) for (const r of loadData(dir).researchers) for (const p of papersOf(dir, r.slug)) {
+    const doi = doiOf(p.doi);
+    const kci = byKey[artOf(p.url)] ?? byKey[doi] ?? byKey[`${p.year}:${norm(p.title)}`];
+    const keys = [kci?.art, artOf(p.url), doi, p.url].filter(Boolean).map((k) => k.toString().toLowerCase());
+    if (keys.some((k) => done.has(k)) || openalex[doi]) continue;
+    if (kci && (kci.authors.length === 1 || kci.authors.some((a) => /교신|단독/.test(a.part)))) continue;
+    const k = kci?.art ?? (doi || p.url);
+    if (!k) continue; // DOI·주소가 없는 항목은 같은 연구자의 OpenAlex 기록으로 판단
+    out[k] ??= { title: p.title, year: p.year, url: doi ? `https://doi.org/${doi}` : p.url, researchers: [] };
+    if (!out[k].researchers.includes(r.slug)) out[k].researchers.push(r.slug);
+  }
+  return Object.fromEntries(Object.entries(out).sort(([a], [b]) => (a < b ? -1 : 1)));
+}
+
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   if (process.argv.includes('--openalex')) await refreshOpenalex();
   let diff = 0;
@@ -136,4 +165,9 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   }
   console.log(process.argv.includes('--check') ? `저자 역할 근거: 다른 파일 ${diff}개` : `저자 역할 근거: ${diff}개 파일 갱신`);
   if (process.argv.includes('--check') && diff) process.exit(1);
+  if (!process.argv.includes('--check')) {
+    const list = pending();
+    fs.writeFileSync(path.join(reviewDir, 'roles-pending.json'), `${JSON.stringify(list, null, 1)}\n`);
+    console.log(`교신저자 미확인: ${Object.keys(list).length}편 (roles-pending.json)`);
+  }
 }

@@ -112,6 +112,7 @@ window.PUBLICATION_ROLE_EVIDENCE = {
   },
   "park-jinkyoon": {
     "10.1002/adsc.202300357": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4381187361"}],
+    "10.1002/anie.202116154": [{"role":"교신저자","label":"저자 원고","url":"https://orca.cardiff.ac.uk/id/eprint/165572/1/PP.pdf"}],
     "10.1002/anie.202303460": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4366742793"}],
     "10.1002/asia.70735": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W7154474310"}],
     "10.1002/cctc.202201138": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4313533094"}],
@@ -217,6 +218,7 @@ window.PUBLICATION_ROLE_EVIDENCE = {
     "10.1163/23641177-bja10045": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4293069131"}],
     "10.1163/23641177-bja10052": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4312218258"}],
     "10.1163/23641177-bja10080": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4405531373"}],
+    "10.32890/mjli2023.20.2.5": [{"role":"교신저자","label":"학술지 PDF","url":"https://doi.org/10.32890/mjli2023.20.2.5"}],
     "10.33225/jbse/24.23.280": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4394982588"}],
     "ART002818527": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002818527"}],
     "ART002830614": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002830614"}],

@@ -111,8 +111,8 @@
     });
     leadOutput.replaceChildren(...leads);
     tabs[0].textContent = `최근 3년 (${recent.querySelectorAll(':scope > .paper').length}건)`;
-    tabs[1].textContent = `전체 논문 보기 (${cards.length}건)`;
-    tabs[2].textContent = `주저자 논문 보기 (${leads.length}건)`;
+    tabs[1].textContent = `최근 5년 전체 논문 (${cards.length}건)`;
+    tabs[2].textContent = `최근 5년 주저자 논문 (${leads.length}건)`;
   };
   const selectTab = index => {
     tabs.forEach((tab, i) => {

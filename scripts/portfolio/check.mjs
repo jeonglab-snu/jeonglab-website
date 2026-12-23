@@ -120,8 +120,8 @@ for (const r of recs) {
     const { international, fields, fieldIntl, ...catOnly } = cat;
     if (JSON.stringify(again) !== JSON.stringify(catOnly)) errors.push(`data/research-categories.json: ${s} 분류가 규칙과 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
     if (card && /<div class="(?:fields|paper-topics)"/.test(card)) errors.push(`index.html: ${r.name} 카드에 예전 분야 태그가 남아 있습니다. 논문 키워드로 대체합니다.`);
-    if (card && !card.includes(cardHtml(cat))) errors.push(`index.html: ${r.name} 카드의 논문 키워드가 data/research-categories.json 과 다릅니다.`);
-    if (card && !card.includes(totalHtml(cat.total))) errors.push(`index.html: ${r.name} 카드의 총 연구논문 수가 data/research-categories.json(${cat.total})과 다릅니다.`);
+    if (card && !card.includes(cardHtml(cat, data.yearFrom))) errors.push(`index.html: ${r.name} 카드의 논문 키워드가 data/research-categories.json 과 다릅니다.`);
+    if (card && !card.includes(totalHtml(cat.total, data.yearFrom))) errors.push(`index.html: ${r.name} 카드의 총 연구논문 수가 data/research-categories.json(${cat.total})과 다릅니다.`);
     const intlSource = Boolean(lf.intl) || /openalex-snapshot\.js/.test(fs.readFileSync(path.join(dir, 'researchers', s, 'index.html'), 'utf8'));
     if (international === undefined) errors.push(`data/research-categories.json: ${s} 국제학술지 논문 수가 없습니다.`);
     else if ((international === 'N.A.') === intlSource) errors.push(`${s}: 국제학술지 논문 수는 해외 목록을 실은 연구자만 숫자, 아니면 N.A.입니다(지금 ${international}).`);

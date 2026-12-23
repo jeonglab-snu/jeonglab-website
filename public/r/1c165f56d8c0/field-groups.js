@@ -119,7 +119,7 @@
       b.querySelector('small').textContent = k === 'books' ? `${books}건` : `${counts[k].length}편`;
     });
     const summary = document.getElementById('publication-summary');
-    if (summary && all.length) summary.textContent = `전체 ${all.length}편 (국제학술지 ${all.filter(isIntl).length}편) · `
+    if (summary && all.length) summary.textContent = `최근 5년(2022년 이후) ${all.length}편 (국제학술지 ${all.filter(isIntl).length}편) · `
       + F.ORDER.map(f => `${F.LABELS[f]} ${counts[f].length}편`).join(' · ');
     // 목록을 불러오기 전(카드 0편)에는 고르지 않고, 불러온 뒤에 고릅니다.
     if (!current && (all.length || event)) {

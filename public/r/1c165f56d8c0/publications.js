@@ -113,8 +113,8 @@
     recentList.replaceChildren(...recent.map(makeCard));
     olderList.replaceChildren(...older.map(makeCard));
     const domesticCount = all.filter(isDomestic).length;
-    summary.textContent = `최근 3년 ${recent.length}건 · 국내 학술지 ${domesticCount}건 · 전체 확인 ${all.length}건`;
-    details.querySelector('summary').textContent = `전체 논문 보기 (${all.length}건)`;
+    summary.textContent = `최근 3년 ${recent.length}건 · 국내 학술지 ${domesticCount}건 · 최근 5년 전체 ${all.length}건`;
+    details.querySelector('summary').textContent = `최근 5년 전체 논문 (${all.length}건)`;
     if (!recent.length) document.querySelector('.recent-heading').hidden = true;
     return {all, domesticCount};
   };
@@ -184,8 +184,8 @@
       const allCards = [...document.querySelectorAll('.paper-list .paper')];
       const recentCount = [...recentList.querySelectorAll('.paper')].length;
       const domesticCount = [...recentList.querySelectorAll('.kind-badge'), ...olderList.querySelectorAll('.kind-badge')].filter(node => node.textContent.includes('국내')).length;
-      summary.textContent = `최근 3년 ${recentCount}건 · 국내 학술지 ${domesticCount}건 · 전체 확인 ${allCards.length}건`;
-      details.querySelector('summary').textContent = `전체 논문 보기 (${allCards.length}건)`;
+      summary.textContent = `최근 3년 ${recentCount}건 · 국내 학술지 ${domesticCount}건 · 최근 5년 전체 ${allCards.length}건`;
+      details.querySelector('summary').textContent = `최근 5년 전체 논문 (${allCards.length}건)`;
       status.textContent = `KCI 확인 국내 논문 ${kciWorks.length}건과 출판사·DOI 등에서 확인한 해외 논문 ${internationalWorks.length}건을 표시합니다. 논문별로 확인된 인용 횟수를 표시하고, 확인되지 않은 값은 N.A.로 구분했습니다.`;
       document.dispatchEvent(new CustomEvent('publications:rendered', {detail: {sourceWorks: []}}));
     }

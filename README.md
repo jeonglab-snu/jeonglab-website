@@ -167,6 +167,8 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
 
 - **통산 실적판**(정대홍 교수 요청 2026-12-23): 같은 20명·같은 양식으로 통산 논문·저술을 싣는 세 번째 숨김 폴더가 있습니다. `researchers.json`에 `career: true`(기간 필드 없음)와 짝 폴더 상대 주소 `pair`·`pairLabel`이 있고, 최근판 `researchers.json`에도 `pair`가 있습니다. 첫 화면 요약표 제목 옆 단추(`categories.cjs`의 `scope-switch`)와 연구자 페이지 머리의 링크로 두 판을 오갑니다. 공유 6명은 `sync-subset.mjs`가 본 목록 기록을 기간 제한 없이 옮기고, 나머지 14명은 이전 소속(OpenAlex·KCI)까지 넣어 직접 관리합니다. 동명이인이 의심되던 13편은 정대홍 교수 확인 후 실었습니다. 저술은 이 폴더 `data/books.json`(2022년 이전 포함). 최근판에 새 논문을 넣으면 통산판에도 같이 넣습니다.
 
+- **명함의 5년 단위 그림**(통산판 첫 화면, 정대홍 교수 요청 2026-12-24): 연구자 카드의 소속 오른쪽에 5년 단위 과학(왼쪽)·교육(오른쪽) 논문 수를 좌우 대칭 막대로 둡니다. 맨 위가 최근 구간이고, 구간은 '최신 자료 반영' 연도를 끝으로 5년씩입니다. 막대 길이는 연구자마다 자기 최댓값 기준이며 그 막대에만 편수를 적고, 구간별 편수는 마우스를 올리면 보입니다. `gen-categories.cjs`(와 `gen-analysis.cjs`)가 `research-categories.json`의 `trend`와 카드를 함께 다시 만들고(`categories.cjs`의 `trendOf`·`trendHtml`), 검사 14번이 확인합니다. KCI에는 2001년 이전 논문이 거의 없어 그 시기 국내 논문은 빠져 있을 수 있습니다(목록 위에 안내).
+
 ### 포트폴리오 자동 검사 (`scripts/portfolio/check.mjs`)
 
 `npm run check`, Pull Request 검사, 배포 때 함께 돌고, 어기면 배포가 멈춥니다.
@@ -183,6 +185,7 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
 11. 별도 목록 첫 화면 요약표의 숫자가 `research-categories.json`·저술 카드 수와 같음.
 12. 별도 목록의 저술·교재 절이 `data/books.json`·본 목록 기록과 같음(`gen-books.mjs --check`).
 13. 주저자 근거 파일(`publication-corresponding-evidence.js`)이 저장된 확인 결과와 같음(`gen-roles.mjs --check`).
+14. 통산판 카드의 5년 단위 그림이 목록의 연도·분야별 편수와 같음.
 
 ### 논문 키워드 (목록 카드의 연구 분야 카테고리, 2026-12-05)
 

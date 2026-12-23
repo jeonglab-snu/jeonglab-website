@@ -16,6 +16,7 @@
 //  11. 별도 목록 첫 화면의 분야별 요약표(2026-12-21)가 data/research-categories.json 과 같음.
 //  12. 별도 목록의 저술·교재 절이 data/books.json·본 목록 기록과 같음(gen-books.mjs --check).
 //  13. 주저자 근거 파일이 저장된 확인 결과와 같음(gen-roles.mjs --check).
+//  14. 통산 목록(career) 카드의 5년 단위 과학·교육 논문 수 그림(2026-12-24)이 목록의 연도·분야별 편수와 같음.
 //  10. 분야 구분(2026-12-21): 폴더마다 같은 publication-fields.js, 연구자 기록 페이지가 publication-fields.js·field-groups.js 를 불러옴,
 //      카드의 '과학 분야 N편 · 교육 분야 N편'이 data/research-categories.json 의 fields 와 같고 합이 총 연구논문 수.
 //   1~7번은 폴더마다 따로 검사합니다.
@@ -23,7 +24,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { portfolioDirs, loadData, readBlocks, listFiles, norm, dupKeys } from './lib.mjs';
-const { loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, SUMMARY_START, SUMMARY_END } = createRequire(import.meta.url)('./categories.cjs');
+const { loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, trendOf, trendHtml, SUMMARY_START, SUMMARY_END } = createRequire(import.meta.url)('./categories.cjs');
 
 import { run as syncCheck } from './sync-subset.mjs';
 import { run as datesCheck } from './apply-pub-dates.mjs';
@@ -120,7 +121,7 @@ for (const r of recs) {
     const n = catRules[s].categories?.length ?? 0;
     if (n < 3 || n > 5) errors.push(`research-categories.yaml: ${s} 카테고리는 3~5개입니다(지금 ${n}개).`);
     const again = classify(catRules[s], cat.papers.map((p) => p.title));
-    const { international, fields, fieldIntl, ...catOnly } = cat;
+    const { international, fields, fieldIntl, trend, ...catOnly } = cat;
     if (JSON.stringify(again) !== JSON.stringify(catOnly)) errors.push(`data/research-categories.json: ${s} 분류가 규칙과 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
     if (card && /<div class="(?:fields|paper-topics)"/.test(card)) errors.push(`index.html: ${r.name} 카드에 예전 분야 태그가 남아 있습니다. 논문 키워드로 대체합니다.`);
     if (card && !card.includes(cardHtml(cat, data.yearFrom))) errors.push(`index.html: ${r.name} 카드의 논문 키워드가 data/research-categories.json 과 다릅니다.`);
@@ -131,6 +132,15 @@ for (const r of recs) {
     else if (card && !card.includes(intlHtml(international))) errors.push(`index.html: ${r.name} 카드의 국제학술지 논문 수가 data/research-categories.json(${international})과 다릅니다.`);
     if (!fields || fields.science + fields.education !== cat.total) errors.push(`data/research-categories.json: ${s} 분야별 논문 수(fields)가 없거나 합이 총 ${cat.total}편과 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
     else if (card && !card.includes(fieldsHtml(fields))) errors.push(`index.html: ${r.name} 카드의 분야별 논문 수가 data/research-categories.json 과 다릅니다.`);
+    // 14. 통산 목록 카드의 5년 단위 그림: 구간별 편수가 목록의 연도와 같고, 합이 분야별 편수와 같고, 카드 그림이 데이터와 같아야 함
+    if (data.career === true) {
+      const total = (i) => (trend ?? []).reduce((a, t) => a + t[i], 0);
+      const perSpan = (rows) => JSON.stringify(rows.map((t) => [t[0], t[1], t[2] + t[3]]));
+      const years = shown.map((p) => ({ year: p.published ? Number(String(p.published).slice(0, 4)) : p.year }));
+      if (!trend?.length || total(2) !== fields?.science || total(3) !== fields?.education) errors.push(`data/research-categories.json: ${s} 5년 단위 논문 수(trend)가 없거나 합이 분야별 편수와 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
+      else if (shown.length === cat.total && (years.some((p) => !(p.year <= trend[0][1])) || perSpan(trendOf(years, trend[0][1])) !== perSpan(trend))) errors.push(`data/research-categories.json: ${s} 5년 단위 논문 수가 목록의 연도와 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
+      else if (card && !card.includes(trendHtml(cat))) errors.push(`index.html: ${r.name} 카드의 5년 단위 그림이 data/research-categories.json 과 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
+    }
     const titles = new Set(cat.papers.map((p) => norm(p.title)));
     const missing = shown.filter((p) => !titles.has(norm(p.title)));
     if (missing.length > Math.max(0, shown.length - cat.total)) errors.push(`${s}: 목록 논문 ${missing.length}건(예: "${missing[0].title.slice(0, 30)}")이 논문 키워드 분류에 없습니다. gen-categories.cjs 를 다시 실행하세요.`);

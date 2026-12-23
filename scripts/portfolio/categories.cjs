@@ -53,6 +53,38 @@ const totalHtml = (n, y0) => y0 ? `<span class="paper-count total">${scopeLabel(
 // 카드의 분야별 논문 수(정대홍 교수 결정, 2026-12-21): 화면 목록을 publication-fields.js 기준으로 나눈 과학·교육 분야 편수.
 const fieldsHtml = f => `<span class="paper-count fields">과학 분야 ${f.science}편 · 교육 분야 ${f.education}편</span>`;
 
+// 통산 목록(career) 카드의 '5년 단위 과학·교육 논문 수 변화' 작은 그림(정대홍 교수 요청, 2026-12-24): 좌우 대칭 막대.
+// papers: [{year, field}], end: 마지막 구간의 끝 연도 → [[시작, 끝, 과학, 교육], …] (최근 구간이 먼저, 논문이 없는 중간 구간도 둠)
+const TREND_SPAN = 5;
+const trendOf = (papers, end) => {
+  const rows = [];
+  for (const p of papers) {
+    const i = Math.floor((end - p.year) / TREND_SPAN);
+    if (!(i >= 0)) throw new Error(`5년 단위 그림: 연도를 셀 수 없는 논문이 있습니다(${p.year}, 끝 연도 ${end}).`);
+    while (rows.length <= i) { const to = end - rows.length * TREND_SPAN; rows.push([to - TREND_SPAN + 1, to, 0, 0]); }
+    rows[i][p.field === 'education' ? 3 : 2] += 1;
+  }
+  return rows;
+};
+// 막대 길이는 연구자마다 자기 최댓값 기준이고, 그 최댓값 막대에만 편수를 적습니다. 구간별 편수는 title(마우스)·aria-label(화면 읽기)에 모두 있습니다.
+const trendHtml = r => {
+  if (!r.trend?.length) return '';
+  const max = Math.max(...r.trend.flatMap(t => [t[2], t[3]]));
+  const domestic = r.international === 'N.A.' ? ' (국내 논문만)' : '';
+  const text = ([a, b, s, e]) => `${a}~${b}년 과학 ${s}편 · 교육 ${e}편${domestic}`;
+  let labeled = false;
+  const side = (n, cls) => {
+    const peak = n === max && !labeled;
+    if (peak) labeled = true;
+    return `<span class="${cls}">${n ? `<i style="--v:${+(n / max).toFixed(4)}"></i>` : ''}${peak ? `<b>${n}</b>` : ''}</span>`;
+  };
+  const range = t => `${t[0]}~${t[1]}`;
+  return `<div class="card-trend" role="img" aria-label="5년 단위 논문 수: ${r.trend.map(text).join(', ')}">` +
+    `<span class="ct-head"><span>과학</span><span>${range(r.trend[0])}</span><span>교육</span></span>` +
+    r.trend.map(t => `<span class="ct-row" title="${text(t)}">${side(t[2], 'sci')}${side(t[3], 'edu')}</span>`).join('') +
+    (r.trend.length > 1 ? `<span class="ct-end">${range(r.trend.at(-1))}</span>` : '') + `</div>`;
+};
+
 // 별도 목록(인포스피어) 첫 화면의 분야별 요약표(정대홍 교수 요청, 2026-12-21). rows: [{dept, slug, name, cat}] (카드 순서)
 // books(연구자 페이지의 저술·교재 카드 수), cat.fields(분야별 편수)와 cat.fieldIntl(분야별 국제학술지 편수, 해외 목록 미조사면 'N.A.')로 만듭니다.
 const SUMMARY_START = '<!-- field-summary:start -->', SUMMARY_END = '<!-- field-summary:end -->';
@@ -78,4 +110,4 @@ const summaryHtml = (rows, data = {}) => { // rows: [{dept, slug, name, cat, boo
     `<tbody>${body}</tbody><tfoot>${foot}</tfoot></table></div></section>${SUMMARY_END}`;
 };
 
-module.exports = {scopeLabel, loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, summaryHtml, SUMMARY_START, SUMMARY_END, normTitle};
+module.exports = {trendOf, trendHtml, scopeLabel, loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, summaryHtml, SUMMARY_START, SUMMARY_END, normTitle};

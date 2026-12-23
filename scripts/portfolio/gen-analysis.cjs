@@ -234,11 +234,14 @@ async function collectAll() {
 
 // 목록 카드의 '논문 키워드'와 data/research-categories.json 갱신
 function updateCategories(slugs, data, dir = OUT) {
-  const {loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, summaryHtml, SUMMARY_START, SUMMARY_END} = require('./categories.cjs');
+  const {loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, trendOf, trendHtml} = require('./categories.cjs');
   const rules = loadRules();
   const out = {};
   let html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
-  const y0 = JSON.parse(fs.readFileSync(path.join(dir, 'data', 'researchers.json'), 'utf8')).yearFrom ?? null;
+  const meta = JSON.parse(fs.readFileSync(path.join(dir, 'data', 'researchers.json'), 'utf8'));
+  const y0 = meta.yearFrom ?? null;
+  // 5년 단위 그림의 끝 연도: 목록의 '최신 자료 반영' 연도(더 늦은 연도의 논문이 있으면 그 연도). 모든 연구자가 같은 구간을 씁니다.
+  const trendEnd = Math.max(Number(String(meta.asOf).slice(0, 4)), ...slugs.flatMap(s => data[s].papers.map(p => p.year || 0)));
   for (const s of slugs) {
     if (!rules[s]) { console.warn(`논문 키워드 규칙 없음: ${s} (scripts/review/portfolio/research-categories.yaml 에 추가하세요)`); continue; }
     const r = classify(rules[s], data[s].papers.map(p => p.title));
@@ -247,6 +250,7 @@ function updateCategories(slugs, data, dir = OUT) {
     r.international = intlSource ? data[s].papers.filter(p => /국제|해외/.test(p.kind || '')).length : 'N.A.';
     r.fields = {science: data[s].papers.filter(p => p.field === 'science').length, education: data[s].papers.filter(p => p.field === 'education').length};
     r.fieldIntl = Object.fromEntries(['science', 'education'].map(f => [f, intlSource ? data[s].papers.filter(p => p.field === f && /국제|해외/.test(p.kind || '')).length : 'N.A.']));
+    if (meta.career === true) r.trend = trendOf(data[s].papers, trendEnd);
     out[s] = r;
     const re = new RegExp(`<article class="person-card"(?:(?!</article>)[\\s\\S])*?researchers/${s}/(?:(?!</article>)[\\s\\S])*?</article>`);
     const m = html.match(re);
@@ -254,7 +258,8 @@ function updateCategories(slugs, data, dir = OUT) {
     // 예전 초록색 분야 태그(.fields)와 이전 키워드 줄을 지우고 새 키워드를 카드 끝에 넣음
     // 우상단: 예전 'KCI 논문 N건 확인'·'Google Scholar 공개 목록' 표기를 총 연구논문 수로 바꾸고 그 아래 국제학술지 수
     const card = m[0].replace(/<div class="paper-counts">((?:<span[^>]*>[^<]*<\/span>)*)<\/div>/, '$1').replace(/<span class="paper-count (?:intl|fields)"[^>]*>[^<]*<\/span>/g, '').replace(/<span class="paper-count(?: total)?">[^<]*<\/span>/, `<div class="paper-counts">${totalHtml(r.total, y0)}${fieldsHtml(r.fields)}${intlHtml(r.international)}</div>`).replace(/<div class="(?:fields|paper-topics)[^"]*"[^>]*>[\s\S]*?<\/div>\n?/g, '').replace(/\n?<\/article>$/, `\n${cardHtml(r, y0)}\n</article>`);
-    html = html.replace(m[0], card);
+    const withTrend = card.replace(/<div class="card-trend"[\s\S]*?<\/div>/, '').replace(/<div class="profile-updated">[\s\S]*?<\/div>/, x => x + trendHtml(r));
+    html = html.replace(m[0], () => withTrend);
     for (const p of r.papers.filter(p => !p.categories.length)) console.log(`  기타(${s}): ${p.title}`);
   }
   // 별도 목록(researchers.json 에 yearFrom)은 첫 화면에 분야별 요약표를 둡니다(카드 순서·학과 묶음 그대로).

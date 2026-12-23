@@ -78,9 +78,11 @@
     if (work.published) article.dataset.published = work.published;
     return article;
   };
+  // 연도 칸은 게재년월의 연도(권·호, 없으면 온라인 선공개)를 따릅니다. 게재년월이 없으면 목록의 연도.
+  const yearOf = record => (record.published ? Number(String(record.published).slice(0, 4)) : record.year);
   const toKciWork = record => ({
     id: record.url, citationUrl: record.url, paperUrl: record.url,
-    title: record.title, publication_year: record.year,
+    title: record.title, publication_year: yearOf(record),
     doi: record.doi ? `https://doi.org/${record.doi}` : '',
     cited_by_count: record.citations, citationDatabase: 'KCI',
     isDomestic: true, biblioText: record.venue,
@@ -176,7 +178,7 @@
       const cutoff = new Date().getFullYear() - 2;
       const existingTitles = new Set([...document.querySelectorAll('.paper-main h3')].map(node => node.textContent.toLocaleLowerCase()));
       const internationalWorks = (window.INTERNATIONAL_PUBLICATIONS || window.LEE_INTERNATIONAL_PUBLICATIONS || []).map(record => ({
-        title: record.title, authorsText: record.authors, publication_year: record.year,
+        title: record.title, authorsText: record.authors, publication_year: yearOf(record),
         biblioText: record.venue, doi: record.doi ? `https://doi.org/${record.doi}` : '', paperUrl: record.url,
         citationUrl: record.citationUrl || record.url, isDomestic: record.isDomestic === true,
         cited_by_count: record.citations ?? null,

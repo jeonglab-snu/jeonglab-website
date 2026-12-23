@@ -8,7 +8,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333155",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2026-04"
   },
   {
     "title": "2022 개정 과학과 교육과정의 통합과학과 과학탐구실험 이수에 따른 학생들의 과학에 대한 흥미와 과학적 태도, STS에 대한 견해, 과학의 본성에 대한 이해 변화",
@@ -19,7 +20,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003397049",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2026-10"
   },
   {
     "title": "2022 개정 교육과정 초등 과학 교사용 지도서의 발문-응답-피드백 제시 양상 분석 - 물의 상태 변화 단원을 중심으로 -",
@@ -30,7 +32,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003329141",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2026-04"
   },
   {
     "title": "2022 개정 교육과정에 따른 중학교 1학년 과학과 물질 영역의 외적 표상 분석 -서책형교과서와 QR 코드 기반 보조 자료를 중심으로-",
@@ -41,7 +44,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003354546",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2026-06"
   },
   {
     "title": "2022 개정 교육과정에 따른 초등학교 과학과 교사용 지도서에 나타난 노티싱 지원 분석 - ‘용해와 용액’ 단원을 중심으로 -",
@@ -52,7 +56,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003403467",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2026-10"
   },
   {
     "title": "4단계 문제해결 전략에 기반한 해결자⋅청취자 활동 수업에서 나타나는 고등학생의 문제해결에 관한 교사의 노티싱 분석",
@@ -63,7 +68,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003354572",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2026-06"
   },
   {
     "title": "과학교사의 발문 계획에서 나타나는 발문-응답-피드백 특징 분석",
@@ -74,7 +80,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333162",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2026-04"
   },
   {
     "title": "과학교사의 학생 자기 평가 활용 실태 분석",
@@ -85,7 +92,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333150",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2026-04"
   },
   {
     "title": "교육실습에 참여한 예비화학교사의 NOS를 가르치는 수업 실행에서 나타난 PCK에 대한 사례 연구",
@@ -96,7 +104,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308797",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2026-02"
   },
   {
     "title": "담화맥락을 고려한 과학교사의 피드백 활용 양상 및 역할 분석",
@@ -107,7 +116,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308840",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2026-02"
   },
   {
     "title": "담화맥락을 고려한 발문 능력 향상 프로그램이 과학교사의 발문 반성에 미치는 영향",
@@ -118,7 +128,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375362",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2026-08"
   },
   {
     "title": "담화맥락을 고려한 초등과학 탐구 수업에서 교사의 발문 활용 양상",
@@ -129,7 +140,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375299",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2026-08"
   },
   {
     "title": "발성사고법을 활용한 고등학생의 화학 문제해결 과정에 대한 교사의 노티싱(Noticing) 분석",
@@ -140,7 +152,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003327814",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2026-04"
   },
   {
     "title": "초등교사의 과학 탐구 수업 발문에 대한 반성 과정에서 나타나는 특징",
@@ -151,7 +164,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003397050",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2026-10"
   },
   {
     "title": "2015 개정 교육과정과 2022 개정 교육과정에 따른 중학교 1학년 과학 교과서의 물질 영역에 나타난 자기 평가 분석",
@@ -162,7 +176,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003288173",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2025-12"
   },
   {
     "title": "2015 개정 교육과정에 따른 화학 I 교과서에 제시된 자기 평가 분석",
@@ -173,7 +188,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003210249",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2025-06"
   },
   {
     "title": "가상세계형 메타버스를 활용한 입자 개념 역할놀이 비유 수업에서 나타난 중학생의 학습 촉진 요인 탐색",
@@ -184,7 +200,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003236566",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2025-08"
   },
   {
     "title": "과학-기술-사회와 관련된 고등학생의 견해에 대한 예비화학교사의 지식과 교육적 요구",
@@ -195,7 +212,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003189436",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2025-03"
   },
   {
     "title": "과학교사가 발문 대조 비디오 사례를 분석하는 활동에서 나타나는 특징",
@@ -206,7 +224,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003288175",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2025-12"
   },
   {
     "title": "담화맥락 기반 발문 반성 활동을 통한 예비과학교사의 발문 목적과 수업 담화 양상 변화 탐색",
@@ -217,7 +236,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003248844",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2025-09"
   },
   {
     "title": "예비화학교사의 맥락적 NOS 수업 시연에서 나타난 교수전략 분석",
@@ -228,7 +248,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003218190",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2025-06"
   },
   {
     "title": "중학교 과학교사의 과학 수업 발문에 대한 반성 분석",
@@ -239,7 +260,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003218168",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2025-06"
   },
   {
     "title": "학생의 서술형 검사 결과에 대한 화학 교사의 노티싱: 4단계 문제해결 전략 제시 전후 비교 분석",
@@ -250,7 +272,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003288184",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2025-12"
   },
   {
     "title": "2015 개정 교육과정에 따른 초등학교 3학년 과학과 교과서의 물질 영역에 나타난 자기 평가 분석",
@@ -261,7 +284,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003133845",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2024-10"
   },
   {
     "title": "고등학생의 화학 문제해결 산출물에 대한 화학 교사의 노티싱(Noticing) 탐색",
@@ -272,7 +296,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003133374",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2024-10"
   },
   {
     "title": "과학 관련 직업과 진로 교육에 대한 중학교 과학 교사의 인식",
@@ -283,7 +308,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003078646",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2024-04"
   },
   {
     "title": "과학과 교사용 지도서를 활용한 초등 예비교사의 교수 설계에서 나타나는 특징",
@@ -294,7 +320,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003133871",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2024-10"
   },
   {
     "title": "담화맥락을 고려한 과학교사의 발문 활용에서 나타나는 특징과 발문 활용에 영향을 미치는 요인 탐색",
@@ -305,7 +332,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003133393",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2024-10"
   },
   {
     "title": "중학교 과학교사의 발문 유형에 따른 발문 계획 및 활용 실태 조사",
@@ -316,7 +344,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003128683",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2024-10"
   },
   {
     "title": "증강현실을 활용한 소집단 학습에서 도구 공유 정도에 따른 현존감, 몰입, 상황흥미의 차이",
@@ -327,7 +356,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003071480",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2024-04"
   },
   {
     "title": "2015 개정 교육과정에 따른 초등학교 과학과 검정 교사용 지도서에 나타난 교과교육학 지식(PCK) 요소 분석 - 3∼4학년 물질 영역을 중심으로 -",
@@ -338,7 +368,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938695",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2023-02"
   },
   {
     "title": "PCK 관점에서 예비과학교사의 맥락적 NOS 수업 계획 분석",
@@ -349,7 +380,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003037591",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2023-12"
   },
   {
     "title": "과학기술관련 사회쟁점(SSI) 토론 수업에서 예비과학교사들의 정보 탐색에 대한 연구",
@@ -360,7 +392,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002993850",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2023-08"
   },
   {
     "title": "과학탐구실험의 ‘역사 속의 과학 탐구’에서 과학교사의 NOS 평가 실행에 대한 사례 연구",
@@ -371,7 +404,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002971859",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2023-06"
   },
   {
     "title": "중학교 과학 교과서 물질 단원에 제시된 시각적 입자 표상의 활용 방식 분석",
@@ -382,7 +416,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003006763",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2023-10"
   },
   {
     "title": "증강현실을 활용한 소집단 학습에서 나타나는 중학생의 지식 형성 담화 유형과 지식 형성 과정 탐색",
@@ -393,7 +428,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002959350",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2023-04"
   },
   {
     "title": "증강현실을 활용한 소집단 학습에서 도구 사용 환경에 따른 담화 비교",
@@ -404,7 +440,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002959390",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2023-04"
   },
   {
     "title": "2015 개정 교육과정에 따른 초등학교 과학과 디지털교과서의 물질 영역에 나타난 외적 표상의 양식과 제시 방법, 상호작용성 분석",
@@ -415,7 +452,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002845218",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2022-05"
   },
   {
     "title": "과학교사의 과학의 본성(NOS) 수업에서 나타나는 특징 분석 -2015 개정 교육과정에 따른 ‘과학탐구실험’의 맥락에서-",
@@ -426,7 +464,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002888572",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2022-10"
   },
   {
     "title": "과학탐구실험의 ‘역사 속의 과학 탐구’에서 과학교사의 평가 실태와 평가 지향 조사",
@@ -437,7 +476,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002923107",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2022-12"
   },
   {
     "title": "담화 맥락을 고려한 예비과학교사의 발문 반성 과정에서 나타나는 특징",
@@ -448,7 +488,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002924714",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2022-12"
   },
   {
     "title": "소집단 크기에 따른 중학생의 증강현실을 활용한 소집단 학습에서 나타나는 언어적⋅물리적 상호작용",
@@ -459,7 +500,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002896147",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2022-10"
   },
   {
     "title": "예비과학교사의 NOS 수업 계획 및 시연에서 나타나는 NOS-PCK 분석 - 2015 개정 교육과정에 따른 ‘과학탐구실험’ 교과의 맥락에서 -",
@@ -470,18 +512,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002829197",
-    "citationCheckedAt": "2026-12-17"
-  },
-  {
-    "title": "예비과학교사의 교육실습 과학수업에서의 발문에 대한 반성 분석",
-    "authors": "김성훈, 전유선, 강훈식, 노태희",
-    "year": 2022,
-    "venue": "한국과학교육학회지, 42(1), 97–109",
-    "doi": "",
-    "citations": 11,
-    "citationDatabase": "KCI",
-    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002820786",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2022-04"
   },
   {
     "title": "예비화학교사의 교육실습에서 담화 맥락을 고려한 발문 분석",
@@ -492,6 +524,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 8,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002884446",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2022-08"
   }
 ];

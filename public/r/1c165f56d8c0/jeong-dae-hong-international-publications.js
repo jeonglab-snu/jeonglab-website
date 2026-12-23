@@ -8,7 +8,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acsami.6c16379",
-    "citationUrl": "https://openalex.org/W7213624185"
+    "citationUrl": "https://openalex.org/W7213624185",
+    "published": "2026-09-30"
   },
   {
     "title": "Identifying Lithium Percolation Network Connectivity Induced by Fluorination in Mn-Based Disordered Rocksalt Cathodes",
@@ -19,7 +20,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.chemmater.6c00779",
-    "citationUrl": "https://openalex.org/W7169777541"
+    "citationUrl": "https://openalex.org/W7169777541",
+    "published": "2026-08-11"
   },
   {
     "title": "Molecular affinity–driven SERS detection of natural dyes using metal coordination",
@@ -30,7 +32,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.dyepig.2026.113786",
-    "citationUrl": "https://openalex.org/W7153438672"
+    "citationUrl": "https://openalex.org/W7153438672",
+    "published": "2026-09"
   },
   {
     "title": "Robust preprocessing and peak extraction method for machine learning-based classification of surface-enhanced Raman spectroscopy",
@@ -41,7 +44,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.chemolab.2026.105902",
-    "citationUrl": "https://openalex.org/W7213229001"
+    "citationUrl": "https://openalex.org/W7213229001",
+    "published": "2026-12"
   },
   {
     "title": "Structural and electrochemical properties of Mn-based DRX cathodes via metal composition control",
@@ -52,7 +56,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d6ra01437b",
-    "citationUrl": "https://openalex.org/W7207753792"
+    "citationUrl": "https://openalex.org/W7207753792",
+    "published": "2026-09-30"
   },
   {
     "title": "Conformational Equilibrium of Cysteamine on Silver Metal Surface Studied by Surface‐Enhanced Raman Scattering",
@@ -63,7 +68,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/jrs.6843",
-    "citationUrl": "https://openalex.org/W4410825190"
+    "citationUrl": "https://openalex.org/W4410825190",
+    "published": "2025-10"
   },
   {
     "title": "Moisture‐Tolerant, Lithiophilic Artificial Solid Electrolyte Interphase Enables Ambient‐Processable Lithium Metal Anodes",
@@ -74,7 +80,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/aenm.202505981",
-    "citationUrl": "https://openalex.org/W4416732768"
+    "citationUrl": "https://openalex.org/W4416732768",
+    "published": "2026-02"
   },
   {
     "title": "One-Step Synthesis of Roughened Ag Nanoshells with Internal Standards for Label-Free SERS Detection of Environmental Contaminants",
@@ -85,7 +92,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acsanm.5c02071",
-    "citationUrl": "https://openalex.org/W4412391183"
+    "citationUrl": "https://openalex.org/W4412391183",
+    "published": "2025-08-08"
   },
   {
     "title": "Optimized amounts of excess Li in cation-disordered rocksalt cathodes assisted by carbon nanotubes",
@@ -96,7 +104,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 10,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d5ta02962g",
-    "citationUrl": "https://openalex.org/W4412637905"
+    "citationUrl": "https://openalex.org/W4412637905",
+    "published": "2025-08-05"
   },
   {
     "title": "Synthesis of Porous Au-Shell-Coated Silica Nanoparticles (SiO 2 @Au@AuPS) under Mild Conditions for Photothermal Therapy and Chemotherapy of Cancer Cells",
@@ -107,7 +116,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acsanm.4c06900",
-    "citationUrl": "https://openalex.org/W4406864986"
+    "citationUrl": "https://openalex.org/W4406864986",
+    "published": "2025-02-07"
   },
   {
     "title": "Unraveling Two Distinct Spectral Features in the SERS Spectrum of Dopamine",
@@ -118,7 +128,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.jpcc.5c04222",
-    "citationUrl": "https://openalex.org/W4414172682"
+    "citationUrl": "https://openalex.org/W4414172682",
+    "published": "2025-09-18"
   },
   {
     "title": "Chiral-Induced Surface-Enhanced Raman Optical Activity on a Single-Particle Substrate",
@@ -129,7 +140,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 16,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.analchem.4c00772",
-    "citationUrl": "https://openalex.org/W4399359636"
+    "citationUrl": "https://openalex.org/W4399359636",
+    "published": "2024-06-18"
   },
   {
     "title": "SERS detection of dopamine using metal-chelated Ag nanoshell",
@@ -140,7 +152,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 22,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d4ra00476k",
-    "citationUrl": "https://openalex.org/W4396533500"
+    "citationUrl": "https://openalex.org/W4396533500",
+    "published": "2024-04-25"
   },
   {
     "title": "Enhancement of the signal-to-noise ratio in fiber-optics based SERS detection by rough-cutting the end surface",
@@ -151,7 +164,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 13,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1364/oe.485021",
-    "citationUrl": "https://openalex.org/W4327983503"
+    "citationUrl": "https://openalex.org/W4327983503",
+    "published": "2023-04-10"
   },
   {
     "title": "Mercury Ion-Responsive Coalescence of Silver Nanoparticles on a Silica Nanoparticle Core for Surface-Enhanced Raman Scattering Sensing",
@@ -162,7 +176,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 11,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acsanm.3c04843",
-    "citationUrl": "https://openalex.org/W4389330136"
+    "citationUrl": "https://openalex.org/W4389330136",
+    "published": "2023-12-22"
   },
   {
     "title": "SERS detection of shikonin dye by metal-coordinated tethering on gold nanofilm",
@@ -173,7 +188,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.dyepig.2023.111296",
-    "citationUrl": "https://openalex.org/W4362640042"
+    "citationUrl": "https://openalex.org/W4362640042",
+    "published": "2023-07"
   },
   {
     "title": "Highly sensitive near-infrared SERS nanoprobes for in vivo imaging using gold-assembled silica nanoparticles with controllable nanogaps",
@@ -184,7 +200,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 76,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1186/s12951-022-01327-7",
-    "citationUrl": "https://openalex.org/W4221090520"
+    "citationUrl": "https://openalex.org/W4221090520",
+    "published": "2022-12"
   },
   {
     "title": "In vivo surface-enhanced Raman scattering nanosensor for the real-time monitoring of multiple stress signalling molecules in plants",
@@ -195,7 +212,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 188,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41565-022-01274-2",
-    "citationUrl": "https://openalex.org/W4311675337"
+    "citationUrl": "https://openalex.org/W4311675337",
+    "published": "2023-02"
   },
   {
     "title": "Iridium-cobalt mixed oxide electrode for efficient chlorine evolution in dilute chloride solutions",
@@ -206,7 +224,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 33,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.jiec.2022.01.033",
-    "citationUrl": "https://openalex.org/W4210464764"
+    "citationUrl": "https://openalex.org/W4210464764",
+    "published": "2022-04"
   },
   {
     "title": "The Suitability and Characteristics Analysis of Key Science Inquiry Activities in the 2015 National Science Curriculum in Korea",
@@ -217,6 +236,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja10043",
-    "citationUrl": "https://openalex.org/W4293062426"
+    "citationUrl": "https://openalex.org/W4293062426",
+    "published": "2022-05-24"
   }
 ];

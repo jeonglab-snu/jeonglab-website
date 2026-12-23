@@ -9,7 +9,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s40042-026-01697-3",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7197038004"
+    "citationUrl": "https://openalex.org/W7197038004",
+    "published": "2026-11"
   },
   {
     "title": "Hierarchy of collective ordering in swarmalator systems",
@@ -21,7 +22,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1103/8p2h-fzt8",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7206149402"
+    "citationUrl": "https://openalex.org/W7206149402",
+    "published": "2026-10"
   },
   {
     "title": "Neural graph simulator for complex systems",
@@ -33,7 +35,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.jcp.2026.115557",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4404450418"
+    "citationUrl": "https://openalex.org/W4404450418",
+    "published": "2027-02"
   },
   {
     "title": "Query-Adaptive Diffusion Transformer for Efficient Any-Subset Conditional Sampling on Tabular Data and Beyond",
@@ -45,7 +48,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1109/access.2026.3748904",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7225108389"
+    "citationUrl": "https://openalex.org/W7225108389",
+    "published": "2026"
   },
   {
     "title": "Robust preprocessing and peak extraction method for machine learning-based classification of surface-enhanced Raman spectroscopy",
@@ -57,7 +61,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.chemolab.2026.105902",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7213229001"
+    "citationUrl": "https://openalex.org/W7213229001",
+    "published": "2026-12"
   },
   {
     "title": "The genetic code at the balance point of error and demand",
@@ -69,7 +74,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1371/journal.pcbi.1014613",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7202185108"
+    "citationUrl": "https://openalex.org/W7202185108",
+    "published": "2026-08-11"
   },
   {
     "title": "Variational Garrote for sparse inverse problems",
@@ -81,7 +87,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.jocs.2026.102980",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7170031507"
+    "citationUrl": "https://openalex.org/W7170031507",
+    "published": "2026-10"
   },
   {
     "title": "Data augmentation using diffusion models to enhance inverse Ising inference",
@@ -93,7 +100,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1103/physreve.111.045302",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4409292482"
+    "citationUrl": "https://openalex.org/W4409292482",
+    "published": "2025-04"
   },
   {
     "title": "Annealing approach to root finding",
@@ -105,7 +113,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1103/physreve.110.025305",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4395484818"
+    "citationUrl": "https://openalex.org/W4395484818",
+    "published": "2024-08"
   },
   {
     "title": "Mirror Descent of Hopfield Model",
@@ -117,7 +126,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1162/neco_a_01602",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4384008314"
+    "citationUrl": "https://openalex.org/W4384008314",
+    "published": "2023-08-07"
   },
   {
     "title": "Tradeoff of generalization error in unsupervised learning",
@@ -129,7 +139,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/1742-5468/ace42c",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4385616993"
+    "citationUrl": "https://openalex.org/W4385616993",
+    "published": "2023-08-01"
   },
   {
     "title": "Scale-invariant representation of machine learning",
@@ -141,7 +152,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1103/physreve.105.044306",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W3196398106"
+    "citationUrl": "https://openalex.org/W3196398106",
+    "published": "2022-04"
   },
   {
     "title": "Spatial distributions of restaurants emerging from pedestrian behavior and online information sharing",
@@ -153,6 +165,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.physa.2022.127265",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4221069680"
+    "citationUrl": "https://openalex.org/W4221069680",
+    "published": "2022-07"
   }
 ];

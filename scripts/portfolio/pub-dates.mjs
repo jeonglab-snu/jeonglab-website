@@ -22,6 +22,21 @@ export function dateOf(p, saved = loadDates()) {
   return null;
 }
 export const dateFromOf = (data) => data.dateFrom ?? null;
+// 기준일(dateFrom, 예 2022-03-01) 안인지: 날짜가 월까지 있으면 그 달로, 연도만 있거나 날짜가 없으면 연도로 판정하고 unsure 로 알립니다.
+export function scopeOf(p, dateFrom, saved = loadDates()) {
+  const d = dateOf(p, saved);
+  const y0 = Number(dateFrom.slice(0, 4));
+  if (d && d.date.length >= 7) return { d, keep: d.date.slice(0, 7) >= dateFrom.slice(0, 7) };
+  const y = d ? Number(d.date) : p.year;
+  return { d, keep: y >= y0, unsure: y === y0 && dateFrom.slice(5) !== '01-01' };
+}
+// 목록 기록에 게재년월(published)과 온라인 선공개 표시(publishedOnline)를 붙입니다.
+export function stamp(p, d) {
+  const o = { ...p };
+  delete o.published; delete o.publishedOnline;
+  if (d) { o.published = d.date; if (d.online) o.publishedOnline = true; }
+  return o;
+}
 export const dateDirs = () => portfolioDirs().filter((d) => dateFromOf(loadData(d)));
 
 const blocksOf = (dir, f) => (f && fs.existsSync(path.join(dir, f)) ? readBlocks(path.join(dir, f)).blocks : {});
@@ -42,6 +57,17 @@ export function collect() {
       for (const [p, domestic] of [...kci.map((p) => [p, true]), ...intl.map((p) => [p, p.isDomestic === true])]) {
         if (p.year < y - 1 || (!r.shared && p.year < y - 1)) continue;
         out.set(dateKey(p), { p, domestic, slug: r.slug });
+      }
+      // OpenAlex 스냅샷으로 목록을 보여 주는 공유 연구자(정대홍)
+      const snap = path.join(src, 'openalex-snapshot.js');
+      if (r.shared && lf.openalexAuthor && fs.existsSync(snap)) {
+        const t = fs.readFileSync(snap, 'utf8');
+        const works = JSON.parse(t.slice(t.indexOf('{', t.indexOf('=')), t.lastIndexOf('}') + 1)).works?.[lf.openalexAuthor] ?? [];
+        for (const w of works) {
+          if (!(w.publication_year >= y - 1)) continue;
+          const p = { title: String(w.title ?? '').trim(), year: w.publication_year, doi: doiOf(w.doi) };
+          if (!out.has(dateKey(p))) out.set(dateKey(p), { p, domestic: false, slug: r.slug });
+        }
       }
     }
   }

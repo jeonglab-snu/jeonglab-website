@@ -8,7 +8,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003179717",
-    "citationCheckedAt": "2026-12-16"
+    "citationCheckedAt": "2026-12-16",
+    "published": "2025-02"
   },
   {
     "title": "금속의 산화 환원 반응에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
@@ -19,7 +20,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003292798",
-    "citationCheckedAt": "2026-12-16"
+    "citationCheckedAt": "2026-12-16",
+    "published": "2025-12"
   },
   {
     "title": "Recent advances on MOF-based colorimetric sensors",
@@ -30,6 +32,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003256030",
-    "citationCheckedAt": "2026-12-16"
+    "citationCheckedAt": "2026-12-16",
+    "published": "2025-10"
   }
 ];

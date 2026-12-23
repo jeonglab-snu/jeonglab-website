@@ -8,7 +8,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003223303",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2025-06"
   },
   {
     "title": "한국 과학과 교육과정 내 천문학 내용 분석",
@@ -19,7 +20,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003039238",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2023-12"
   },
   {
     "title": "최근 천문학 연구 키워드와 천체 분야 교육과정 내용 요소 비교 분석",
@@ -30,6 +32,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002840439",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2022-04"
   }
 ];

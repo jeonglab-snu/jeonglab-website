@@ -9,7 +9,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1073/pnas.2315759121",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4401611555"
+    "citationUrl": "https://openalex.org/W4401611555",
+    "published": "2024-08-20"
   },
   {
     "title": "ATAD5-BAZ1B interaction modulates PCNA ubiquitination during DNA repair",
@@ -21,7 +22,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41467-024-55005-3",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4404975156"
+    "citationUrl": "https://openalex.org/W4404975156",
+    "published": "2024-12-03"
   },
   {
     "title": "Expanding the genetic and phenotypic landscape of replication factor C complex-related disorders: RFC4 deficiency is linked to a multisystemic disorder",
@@ -33,7 +35,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.ajhg.2024.07.008",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4401335598"
+    "citationUrl": "https://openalex.org/W4401335598",
+    "published": "2024-09"
   },
   {
     "title": "Short-range end resection requires ATAD5-mediated PCNA unloading for faithful homologous recombination",
@@ -45,7 +48,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1093/nar/gkad776",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4386946427"
+    "citationUrl": "https://openalex.org/W4386946427",
+    "published": "2023-10-27"
   },
   {
     "title": "Active DNA damage eviction by HLTF stimulates nucleotide excision repair",
@@ -57,7 +61,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.molcel.2022.02.020",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4220930914"
+    "citationUrl": "https://openalex.org/W4220930914",
+    "published": "2022-04"
   },
   {
     "title": "Distinct Motifs in ATAD5 C-Terminal Domain Modulate PCNA Unloading Process",
@@ -69,6 +74,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3390/cells11111832",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4281623814"
+    "citationUrl": "https://openalex.org/W4281623814",
+    "published": "2022-06-03"
   }
 ];

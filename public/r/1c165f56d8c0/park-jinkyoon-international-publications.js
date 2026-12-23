@@ -9,7 +9,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/asia.70735",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W7154474310"
+    "citationUrl": "https://openalex.org/W7154474310",
+    "published": "2026-04"
   },
   {
     "title": "Hydro/Fluoro-phosphoro(di)thiolation of Allenamides: Toward S N 2-Selective Transition-Metal-Free Formal Hydrocarbonation",
@@ -21,7 +22,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.orglett.5c05174",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W7125679753"
+    "citationUrl": "https://openalex.org/W7125679753",
+    "published": "2026-02-06"
   },
   {
     "title": "In Situ Electrosynthesis of Active Chlorine for Selective Aromatic Chlorination",
@@ -33,7 +35,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acscatal.6c01569",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W7163689254"
+    "citationUrl": "https://openalex.org/W7163689254",
+    "published": "2026-06-19"
   },
   {
     "title": "Tuning MoS2 Interlayer Spacing for Mg2+ Insertion: Navigating the Capacity–Stability Trade-Off in Mg-Ion Batteries",
@@ -45,7 +48,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acsaem.6c02466",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W7225752588"
+    "citationUrl": "https://openalex.org/W7225752588",
+    "published": "2026-11-23"
   },
   {
     "title": "Chemo- and Regioselectivity in Allenamide-Homoenolate Coupling",
@@ -57,7 +61,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.orglett.5c00124",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4407341300"
+    "citationUrl": "https://openalex.org/W4407341300",
+    "published": "2025-02-21"
   },
   {
     "title": "Intermediate Control: Unlocking Hitherto Unknown Reactivity and Selectivity in N-Conjugated Allenes and Alkynes",
@@ -69,7 +74,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.accounts.4c00712",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4406048879"
+    "citationUrl": "https://openalex.org/W4406048879",
+    "published": "2025-01-21"
   },
   {
     "title": "Mechanistic Insights into Atom-Economical Bromoalkynylation of Ynamides: 1,3-Alkynyl Migration Explored through 13 C Kinetic Isotope Effects, X-ray Photoelectron Spectroscopy, and Density Functional Theory Analysis",
@@ -81,7 +87,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acscatal.5c05612",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4417153768"
+    "citationUrl": "https://openalex.org/W4417153768",
+    "published": "2025-12-19"
   },
   {
     "title": "Stable Vinylogous Aminal Salt as a Reactive Synthon for the Synthesis of Homologated β-Fluoroenamides",
@@ -93,7 +100,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.orglett.5c02033",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4411695080"
+    "citationUrl": "https://openalex.org/W4411695080",
+    "published": "2025-07-11"
   },
   {
     "title": "Acetate Assistance in Regioselective Hydroamination of Allenamides: A Combined Experimental and Density Functional Theory Study",
@@ -105,7 +113,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.joc.3c02509",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4395038748"
+    "citationUrl": "https://openalex.org/W4395038748",
+    "published": "2024-05-03"
   },
   {
     "title": "Difluoroenoxysilane: Expanding Allenamide Hydrodifluoroalkylation for Diverse Carbon Frameworks",
@@ -117,7 +126,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.orglett.4c01703",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4400041676"
+    "citationUrl": "https://openalex.org/W4400041676",
+    "published": "2024-07-12"
   },
   {
     "title": "Intermolecular Allene–Alkyne Coupling: A Significantly Useful Synthetic Transformation",
@@ -129,7 +139,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acscatal.4c01333",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4396668677"
+    "citationUrl": "https://openalex.org/W4396668677",
+    "published": "2024-05-17"
   },
   {
     "title": "Synthesis and Utilization of 1H-Indazole N-Oxides in the Production of C3-Functionalized 1H-Indazoles",
@@ -141,7 +152,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1055/a-2317-6730",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4396499054"
+    "citationUrl": "https://openalex.org/W4396499054",
+    "published": "2024-10"
   },
   {
     "title": "Chemoselective Nitro Reduction Using Nitrogen‐Doped Carbon‐Encapsulated Ni Catalyst and Y‐Type Packed Bed Column for Continuous Flow Reaction",
@@ -153,7 +165,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/adsc.202300357",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4381187361"
+    "citationUrl": "https://openalex.org/W4381187361",
+    "published": "2023-07-04"
   },
   {
     "title": "Electrochemically Activated Expanded Graphite with Tailor‐Made Pores for Magnesium–Organocation Hybrid Batteries",
@@ -165,7 +178,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/cssc.202300691",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4364375830"
+    "citationUrl": "https://openalex.org/W4364375830",
+    "published": "2023-06-09"
   },
   {
     "title": "Exploring Synthetic Strategies for 1H‐Indazoles and Their N‐Oxides: Electrochemical Synthesis of 1H‐Indazole N‐Oxides and Their Divergent C−H Functionalizations",
@@ -177,7 +191,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/anie.202303460",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4366742793"
+    "citationUrl": "https://openalex.org/W4366742793",
+    "published": "2023-06-26"
   },
   {
     "title": "General Hydroamination of Allenamides: Mechanistic Insights with an Acetate Adduct and 1,1,1,3,3,3-Hexafluoro-2-propanol",
@@ -189,7 +204,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.orglett.3c01820",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4385230794"
+    "citationUrl": "https://openalex.org/W4385230794",
+    "published": "2023-08-04"
   },
   {
     "title": "N-benzyl-N-methyldecan-1-amine and its derivative mitigate 2,4- dinitrobenzenesulfonic acid-induced colitis and collagen-induced rheumatoid arthritis",
@@ -201,7 +217,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3389/fphar.2023.1095955",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4366588934"
+    "citationUrl": "https://openalex.org/W4366588934",
+    "published": "2023-04-20"
   },
   {
     "title": "Postpolymerization modification of sterically demanding poly(methacrylic acid) with allene sulfonamides",
@@ -213,7 +230,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d2py01363k",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4311355834"
+    "citationUrl": "https://openalex.org/W4311355834",
+    "published": "2023-01-03"
   },
   {
     "title": "Synthesis and Characterization of a Highly Reactive and Robust Chlorine‐Bound Ni Single‐Atom‐Catalyst for the Continuous Flow Ring‐Opening Reaction of Epoxides",
@@ -225,7 +243,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/cctc.202201138",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4313533094"
+    "citationUrl": "https://openalex.org/W4313533094",
+    "published": "2023-02-20"
   },
   {
     "title": "Chemoselective Coupling of π‐Systems to Access Metallated 1,4‐ or 1,5‐Skipped Dienes in Multicomponent Reactions",
@@ -237,7 +256,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/chem.202202120",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4295279235"
+    "citationUrl": "https://openalex.org/W4295279235",
+    "published": "2022-12-09"
   },
   {
     "title": "Photoexcitation dynamics of bromodiphenyl ethers in acetonitrile-d 3 studied by femtosecond time-resolved infrared spectroscopy",
@@ -249,19 +269,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d2cp00063f",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4220929015"
-  },
-  {
-    "title": "Rapid Continuous-Flow Water-Free Synthesis of Ultrapure Ionic Liquids Assisted by Microwaves",
-    "authors": "Lei Cao, Hong Won Kim, Yu Jin Jeong, Seung Chang Han, Jin Kyoon Park",
-    "year": 2022,
-    "venue": "Organic Process Research & Development, 26(1), 207–214",
-    "doi": "10.1021/acs.oprd.1c00412",
-    "citations": 10,
-    "citationDatabase": "OpenAlex",
-    "url": "https://doi.org/10.1021/acs.oprd.1c00412",
-    "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4206518352"
+    "citationUrl": "https://openalex.org/W4220929015",
+    "published": "2022-04-20"
   },
   {
     "title": "Silaborative Assembly of Allenamides and Alkynes: Highly Regio‐ and Stereocontrolled Access to Bi‐ or Trimetallic Skipped Dienes",
@@ -273,7 +282,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/anie.202116154",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4210969685"
+    "citationUrl": "https://openalex.org/W4210969685",
+    "published": "2022-04-19"
   },
   {
     "title": "Unified Electrochemical Synthetic Strategy for [2 + 2 + 2] Cyclotrimerizations: Construction of 1,3,5- and 1,2,4-Trisubstituted Benzenes from Ni(I)-Mediated Reduction of Alkynes",
@@ -285,18 +295,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acscatal.2c01404",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4281550734"
-  },
-  {
-    "title": "Wash-Free, Sandwich-Type Protein Detection Using Direct Electron Transfer and Catalytic Signal Amplification of Multiple Redox Labels",
-    "authors": "Gyeongho Kim, Hyejin Cho, Ponnusamy Nandhakumar, Jin Kyoon Park, Kwang-Sun Kim, Haesik Yang",
-    "year": 2022,
-    "venue": "Analytical Chemistry, 94(4), 2163–2171",
-    "doi": "10.1021/acs.analchem.1c04615",
-    "citations": 28,
-    "citationDatabase": "OpenAlex",
-    "url": "https://doi.org/10.1021/acs.analchem.1c04615",
-    "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4205768018"
+    "citationUrl": "https://openalex.org/W4281550734",
+    "published": "2022-06-17"
   }
 ];

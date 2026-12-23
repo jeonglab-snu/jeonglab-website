@@ -9,7 +9,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/sce.70101",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7204884023"
+    "citationUrl": "https://openalex.org/W7204884023",
+    "published": "2027-01"
   },
   {
     "title": "A Systematic Review of Participatory Science Approaches in K–12 Ecological Monitoring",
@@ -21,7 +22,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/sce.70099",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7204442262"
+    "citationUrl": "https://openalex.org/W7204442262",
+    "published": "2027-01"
   },
   {
     "title": "Development of a trait-based resilience indicator: a case study of Aristolochia contorta under drought and elevated CO2 conditions",
@@ -33,7 +35,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.indic.2026.101399",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7165743253"
+    "citationUrl": "https://openalex.org/W7165743253",
+    "published": "2026-09"
   },
   {
     "title": "Development of biodiversity prediction model for inland wetlands in Korea through Machine learning",
@@ -45,7 +48,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.jnc.2026.127227",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7124714849"
+    "citationUrl": "https://openalex.org/W7124714849",
+    "published": "2026-06"
   },
   {
     "title": "Ecological Drivers of Vertebrate Richness and Implications for Inland Wetland Survey in Korea",
@@ -57,7 +61,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3390/ani16030419",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7126090208"
+    "citationUrl": "https://openalex.org/W7126090208",
+    "published": "2026-01-29"
   },
   {
     "title": "Environmental and growth variation of Peucedanum japonicum in coastal areas of South Korea",
@@ -69,7 +74,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.5141/jee.26.022",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7220851225"
+    "citationUrl": "https://openalex.org/W7220851225",
+    "published": "2026-10-07"
   },
   {
     "title": "Impact of mowing on the dominance of Erigeron annuus",
@@ -81,7 +87,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s10530-026-03912-5",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7204666797"
+    "citationUrl": "https://openalex.org/W7204666797",
+    "published": "2026-09"
   },
   {
     "title": "Increased oviposition but reduced host suitability of Aristolochia contorta for a specialist herbivore under elevated CO2",
@@ -93,7 +100,9 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1186/s12862-026-02618-5",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7241608312"
+    "citationUrl": "https://openalex.org/W7241608312",
+    "published": "2026-11-30",
+    "publishedOnline": true
   },
   {
     "title": "Understanding Ecological Literacy Development Types in Elementary Students",
@@ -105,7 +114,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/tea.70080",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7225302839"
+    "citationUrl": "https://openalex.org/W7225302839",
+    "published": "2026-12"
   },
   {
     "title": "Addressing plant awareness disparity in early adolescence through an inquiry-based programme with Oxalis corniculata L",
@@ -117,7 +127,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/00219266.2025.2533776",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4413066206"
+    "citationUrl": "https://openalex.org/W4413066206",
+    "published": "2026-08-08"
   },
   {
     "title": "Ecological Dynamics of Volatile Organic Compound–Mediated Interactions in Aristolochia Contorta With Parasitoids and Herbivores",
@@ -129,7 +140,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/ece3.71175",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4409147986"
+    "citationUrl": "https://openalex.org/W4409147986",
+    "published": "2025-04"
   },
   {
     "title": "Elevated CO2 alters age-dependent variation in secondary metabolites, C/N ratio and growth of perennial herb, Aristolochia contorta",
@@ -141,7 +153,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.scitotenv.2025.179929",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4411470293"
+    "citationUrl": "https://openalex.org/W4411470293",
+    "published": "2025-08"
   },
   {
     "title": "Examining the use of ecology-related socio-scientific issue debate class using generative AI to improve middle school students’ science and AI literacy",
@@ -153,7 +166,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/00219266.2025.2549086",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4414274904"
+    "citationUrl": "https://openalex.org/W4414274904",
+    "published": "2026-08-08"
   },
   {
     "title": "Intraspecific seed competition and genetic diversity within the capsule fruits of Aristolochia contorta",
@@ -165,7 +179,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1111/1365-2435.70024",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4408748755"
+    "citationUrl": "https://openalex.org/W4408748755",
+    "published": "2025-04"
   },
   {
     "title": "Modeling the Influence of Environmental Factors on Plant Species Composition in Riparian Wetlands",
@@ -177,7 +192,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s13157-025-01955-3",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4411370281"
+    "citationUrl": "https://openalex.org/W4411370281",
+    "published": "2025-08"
   },
   {
     "title": "Osmundastrum cinnamomeum population differences in three habitat types in South Korea",
@@ -189,7 +205,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.heliyon.2024.e33183",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4399715604"
+    "citationUrl": "https://openalex.org/W4399715604",
+    "published": "2024-06"
   },
   {
     "title": "Phenotypic and genetic variations of endangered Lysimachia maritima at global distribution limit",
@@ -201,7 +218,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.gecco.2024.e02910",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4392947337"
+    "citationUrl": "https://openalex.org/W4392947337",
+    "published": "2024-06"
   },
   {
     "title": "Primary Metabolic Response of Aristolochia contorta to Simulated Specialist Herbivory under Elevated CO2 Conditions",
@@ -213,7 +231,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3390/plants13111456",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4398783531"
+    "citationUrl": "https://openalex.org/W4398783531",
+    "published": "2024-05-24"
   },
   {
     "title": "The reduced growth due to elevated CO2 concentration hinders the sexual reproduction of mature Northern pipevine (Aristolochia contorta Bunge)",
@@ -225,7 +244,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3389/fpls.2024.1359783",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4393014215"
+    "citationUrl": "https://openalex.org/W4393014215",
+    "published": "2024-03-20"
   },
   {
     "title": "Age-dependent resistance of a perennial herb, Aristolochia contorta against specialist and generalist leaf-chewing herbivores",
@@ -237,7 +257,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3389/fpls.2023.1145363",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4378902779"
+    "citationUrl": "https://openalex.org/W4378902779",
+    "published": "2023-05-30"
   },
   {
     "title": "Effects of human activities on Sericinus montela and its host plant Aristolochia contorta",
@@ -249,7 +270,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41598-023-35607-5",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4377288176"
+    "citationUrl": "https://openalex.org/W4377288176",
+    "published": "2023-05-22"
   },
   {
     "title": "Mechanistic understanding of perianth traits hindering pollination in Aristolochia contorta Bunge",
@@ -261,7 +283,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3389/fpls.2023.1226331",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4386915353"
+    "citationUrl": "https://openalex.org/W4386915353",
+    "published": "2023-09-21"
   },
   {
     "title": "Carbon sequestration potential in montane wetlands of Korea",
@@ -273,7 +296,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.gecco.2022.e02166",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4281251599"
+    "citationUrl": "https://openalex.org/W4281251599",
+    "published": "2022-09"
   },
   {
     "title": "Implications of realized niche for the conservation and creation of Potentilla anserina habitat",
@@ -285,7 +309,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.ecoleng.2022.106610",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4221062886"
+    "citationUrl": "https://openalex.org/W4221062886",
+    "published": "2022-06"
   },
   {
     "title": "Ontogeny-dependent effects of elevated CO2 and watering frequency on interaction between Aristolochia contorta and its herbivores",
@@ -297,7 +322,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.scitotenv.2022.156065",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4280593688"
+    "citationUrl": "https://openalex.org/W4280593688",
+    "published": "2022-09"
   },
   {
     "title": "Seed bank has potential for the restoration of insectivorous plants in Janggun montane wetland",
@@ -309,7 +335,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.ecoleng.2022.106728",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4285040459"
+    "citationUrl": "https://openalex.org/W4285040459",
+    "published": "2022-09"
   },
   {
     "title": "Soil carbon storage and its economic values of inland wetlands in Korea",
@@ -321,6 +348,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.ecoleng.2022.106731",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4285384605"
+    "citationUrl": "https://openalex.org/W4285384605",
+    "published": "2022-09"
   }
 ];

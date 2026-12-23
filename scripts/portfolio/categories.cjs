@@ -65,8 +65,8 @@ const summaryHtml = rows => { // rows: [{dept, slug, name, cat, books}]
     return `${d}<tr><th scope="row"><a href="researchers/${r.slug}/index.html">${esc(r.name)}</a></th>${cell(r.cat.fields.science, r.cat.fieldIntl.science)}${cell(r.cat.fields.education, r.cat.fieldIntl.education)}<td class="num total">${r.cat.total}</td><td class="num books">${r.books}</td></tr>`;
   }).join('');
   const foot = `<tr><th scope="row">합계 ${rows.length}명</th>${cell(sum('n', 'science'), sum('i', 'science'))}${cell(sum('n', 'education'), sum('i', 'education'))}<td class="num total">${rows.reduce((a, r) => a + r.cat.total, 0)}</td><td class="num books">${rows.reduce((a, r) => a + r.books, 0)}</td></tr>`;
-  return `${SUMMARY_START}<section class="field-summary" aria-labelledby="field-summary-title"><h2 class="section-title" id="field-summary-title">분야별 논문·저술 한눈에 보기 (최근 5년, 2022년 이후)</h2>` +
-    `<p class="section-caption">2022년 이후 학술연구논문을 과학 분야·교육 분야로 나눈 편수입니다(연구자 기록 페이지와 같은 기준). '국제'는 그중 국제학술지 논문 수, N.A.는 국제학술지를 조사하지 않은 경우입니다. 국제학술지 합계에서 N.A.는 뺐습니다. 저술·교재는 분야를 나누지 않은 건수입니다.</p>` +
+  return `${SUMMARY_START}<section class="field-summary" aria-labelledby="field-summary-title"><h2 class="section-title" id="field-summary-title">분야별 논문·저술 한눈에 보기 (2022년 3월 1일 이후)</h2>` +
+    `<p class="section-caption">2022년 3월 1일 이후 발표된 학술연구논문을 과학 분야·교육 분야로 나눈 편수입니다(연구자 기록 페이지와 같은 기준). '국제'는 그중 국제학술지 논문 수, N.A.는 국제학술지를 조사하지 않은 경우입니다. 국제학술지 합계에서 N.A.는 뺐습니다. 저술·교재는 분야를 나누지 않은 건수입니다.</p>` +
     `<div class="field-summary-wrap"><table class="field-summary-table"><thead><tr><th scope="col" rowspan="2">연구자</th><th scope="colgroup" colspan="2">과학 분야</th><th scope="colgroup" colspan="2">교육 분야</th><th scope="col" rowspan="2">논문 합계</th><th scope="col" rowspan="2">저술·교재</th></tr><tr><th scope="col">편수</th><th scope="col">국제</th><th scope="col">편수</th><th scope="col">국제</th></tr></thead>` +
     `<tbody>${body}</tbody><tfoot>${foot}</tfoot></table></div></section>${SUMMARY_END}`;
 };

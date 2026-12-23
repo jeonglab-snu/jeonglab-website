@@ -8,7 +8,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003322864",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2026-03"
   },
   {
     "title": "Niche partitioning of Sericinus montela and Atrophaneura alcinous in small scale riverside habitats",
@@ -19,7 +20,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387598",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2026-09"
   },
   {
     "title": "초⋅중등 연합 과학탐구에서 나타난 학생들의 상호 인식과 위치 짓기 양상 탐색",
@@ -30,7 +32,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003329140",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2026-04"
   },
   {
     "title": "교체실험 시리즈를 이용한식물의 상호작용에 대한 실험 프로그램 개발",
@@ -41,7 +44,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003292846",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2025-12"
   },
   {
     "title": "해수와 복합적 생태계 엔지니어링에 의한 염습지 토양 성질의 공간적 변이",
@@ -52,7 +56,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003223552",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2025-06"
   },
   {
     "title": "Compensatory growth under leaf damage of herbal vine Aristolochia contorta depends on the light availability",
@@ -63,7 +68,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003122569",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2024-09"
   },
   {
     "title": "생태학 NetLogo 실습 프로그램 개발을 위해 예비 생물교사들이 겪은 어려움 및 개선점 탐색",
@@ -74,7 +80,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003069806",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2024-03"
   },
   {
     "title": "예비 생물 교사들의 생태학 참탐구 수행 및 논문 작성에 관한 사례연구",
@@ -85,7 +92,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003069809",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2024-03"
   },
   {
     "title": "환경교육 교재에서 나타난 식물과 동물 예시 불균형",
@@ -96,7 +104,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003070952",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2024-03"
   },
   {
     "title": "참과학 탐구를 위한 영재수업에서 Giere의 과학 모델 계층 구조와 NetLogo 시뮬레이션의 유용성 탐색",
@@ -107,7 +116,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003006422",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2023-09"
   },
   {
     "title": "Effects of light and nutrient on flower formation and vegetative growth of Viola collina",
@@ -118,7 +128,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002873141",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2022-09"
   },
   {
     "title": "Populations of Asarum mandshuricum are Strongly Differentiated Despite a High Outcrossing Rate",
@@ -129,29 +140,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002857159",
-    "citationCheckedAt": "2026-12-17"
-  },
-  {
-    "title": "RAPD를 활용한 유전적 다양성 탐구 프로그램 개발",
-    "authors": "채예은, 김재근",
-    "year": 2022,
-    "venue": "현장과학교육, 16(1), 1–12",
-    "doi": "10.15737/ssj.16.1.202202.1",
-    "citations": 1,
-    "citationDatabase": "KCI",
-    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002820025",
-    "citationCheckedAt": "2026-12-17"
-  },
-  {
-    "title": "‘탄소 순환’ 개념 학습을 위한 MBL 탐구 활동 개발",
-    "authors": "나용식, 정용빈, 박형용, 김재근",
-    "year": 2022,
-    "venue": "현장과학교육, 16(1), 95–108",
-    "doi": "10.15737/ssj.16.1.202202.95",
-    "citations": 1,
-    "citationDatabase": "KCI",
-    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002820035",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2022-06"
   },
   {
     "title": "생태교육의 실천적 지식 형성에 영향을 주는 초등교사의 경험 탐색",
@@ -162,6 +152,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002830612",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2022-03"
   }
 ];

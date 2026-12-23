@@ -163,6 +163,13 @@
    "title": "Ecological Dynamics of Volatile Organic Compound–Mediated Interactions in Aristolochia Contorta With Parasitoids and Herbivores",
    "checkedAt": "2026-12-23"
   },
+  "10.1002/jrs.6843": {
+   "date": "2025-10",
+   "online": false,
+   "source": "Crossref",
+   "title": "Conformational Equilibrium of Cysteamine on Silver Metal Surface Studied by Surface‐Enhanced Raman Scattering",
+   "checkedAt": "2026-12-23"
+  },
   "10.1002/marc.202100279": {
    "date": "2021-08",
    "online": false,
@@ -398,6 +405,13 @@
    "title": "A multifunctional organic-inorganic hybrid flame-retardant separator for high-safety lithium-ion batteries",
    "checkedAt": "2026-12-23"
   },
+  "10.1016/j.apsusc.2021.149787": {
+   "date": "2021-08",
+   "online": false,
+   "source": "Crossref",
+   "title": "High-throughput multiplex analysis method based on Fluorescence–SERS quantum Dot-Embedded silver bumpy nanoprobes",
+   "checkedAt": "2026-12-23"
+  },
   "10.1016/j.asr.2023.06.055": {
    "date": "2023-09",
    "online": false,
@@ -424,6 +438,20 @@
    "online": false,
    "source": "Crossref",
    "title": "Robust preprocessing and peak extraction method for machine learning-based classification of surface-enhanced Raman spectroscopy",
+   "checkedAt": "2026-12-23"
+  },
+  "10.1016/j.dyepig.2023.111296": {
+   "date": "2023-07",
+   "online": false,
+   "source": "Crossref",
+   "title": "SERS detection of shikonin dye by metal-coordinated tethering on gold nanofilm",
+   "checkedAt": "2026-12-23"
+  },
+  "10.1016/j.dyepig.2026.113786": {
+   "date": "2026-09",
+   "online": false,
+   "source": "Crossref",
+   "title": "Molecular affinity–driven SERS detection of natural dyes using metal coordination",
    "checkedAt": "2026-12-23"
   },
   "10.1016/j.ecoleng.2022.106610": {
@@ -524,6 +552,13 @@
    "title": "Neural graph simulator for complex systems",
    "checkedAt": "2026-12-23"
   },
+  "10.1016/j.jiec.2022.01.033": {
+   "date": "2022-04",
+   "online": false,
+   "source": "Crossref",
+   "title": "Iridium-cobalt mixed oxide electrode for efficient chlorine evolution in dilute chloride solutions",
+   "checkedAt": "2026-12-23"
+  },
   "10.1016/j.jnc.2026.127227": {
    "date": "2026-06",
    "online": false,
@@ -601,11 +636,25 @@
    "title": "Analysis of Cation Composition in Dolomites on the Intact Particles Sampled from Asteroid Ryugu",
    "checkedAt": "2026-12-23"
   },
+  "10.1021/acs.analchem.4c00772": {
+   "date": "2024-06-18",
+   "online": false,
+   "source": "Crossref",
+   "title": "Chiral-Induced Surface-Enhanced Raman Optical Activity on a Single-Particle Substrate",
+   "checkedAt": "2026-12-23"
+  },
   "10.1021/acs.chemmater.0c04874": {
    "date": "2021-05-11",
    "online": false,
    "source": "Crossref",
    "title": "Strong, Ductile MOF–Poly(urethane urea) Composites",
+   "checkedAt": "2026-12-23"
+  },
+  "10.1021/acs.chemmater.6c00779": {
+   "date": "2026-08-11",
+   "online": false,
+   "source": "Crossref",
+   "title": "Identifying Lithium Percolation Network Connectivity Induced by Fluorination in Mn-Based Disordered Rocksalt Cathodes",
    "checkedAt": "2026-12-23"
   },
   "10.1021/acs.est.2c05376": {
@@ -641,6 +690,13 @@
    "online": false,
    "source": "Crossref",
    "title": "Acetate Assistance in Regioselective Hydroamination of Allenamides: A Combined Experimental and Density Functional Theory Study",
+   "checkedAt": "2026-12-23"
+  },
+  "10.1021/acs.jpcc.5c04222": {
+   "date": "2025-09-18",
+   "online": false,
+   "source": "Crossref",
+   "title": "Unraveling Two Distinct Spectral Features in the SERS Spectrum of Dopamine",
    "checkedAt": "2026-12-23"
   },
   "10.1021/acs.nanolett.5c02741": {
@@ -746,6 +802,34 @@
    "online": false,
    "source": "Crossref",
    "title": "Regulating Na Electrodeposition by Sodiophilic Grafting onto Porosity-Gradient Gel Polymer Electrolytes for Dendrite-Free Sodium Metal Batteries",
+   "checkedAt": "2026-12-23"
+  },
+  "10.1021/acsami.6c16379": {
+   "date": "2026-09-30",
+   "online": false,
+   "source": "Crossref",
+   "title": "Composition Engineering of Mn-Based Disordered Rocksalt for Understanding Electrode Degradation Behavior",
+   "checkedAt": "2026-12-23"
+  },
+  "10.1021/acsanm.3c04843": {
+   "date": "2023-12-22",
+   "online": false,
+   "source": "Crossref",
+   "title": "Mercury Ion-Responsive Coalescence of Silver Nanoparticles on a Silica Nanoparticle Core for Surface-Enhanced Raman Scattering Sensing",
+   "checkedAt": "2026-12-23"
+  },
+  "10.1021/acsanm.4c06900": {
+   "date": "2025-02-07",
+   "online": false,
+   "source": "Crossref",
+   "title": "Synthesis of Porous Au-Shell-Coated Silica Nanoparticles (SiO 2 @Au@AuPS) under Mild Conditions for Photothermal Therapy and Chemotherapy of Cancer Cells",
+   "checkedAt": "2026-12-23"
+  },
+  "10.1021/acsanm.5c02071": {
+   "date": "2025-08-08",
+   "online": false,
+   "source": "Crossref",
+   "title": "One-Step Synthesis of Roughened Ag Nanoshells with Internal Standards for Label-Free SERS Detection of Environmental Contaminants",
    "checkedAt": "2026-12-23"
   },
   "10.1021/acscatal.2c01404": {
@@ -951,11 +1035,25 @@
    "title": "Carbonate record of temporal change in oxygen fugacity and gaseous species in asteroid Ryugu",
    "checkedAt": "2026-12-23"
   },
+  "10.1038/s41565-022-01274-2": {
+   "date": "2023-02",
+   "online": false,
+   "source": "Crossref",
+   "title": "In vivo surface-enhanced Raman scattering nanosensor for the real-time monitoring of multiple stress signalling molecules in plants",
+   "checkedAt": "2026-12-23"
+  },
   "10.1038/s41586-025-09483-0": {
    "date": "2025-10-02",
    "online": false,
    "source": "Crossref",
    "title": "Late fluid flow in a primitive asteroid revealed by Lu–Hf isotopes in Ryugu",
+   "checkedAt": "2026-12-23"
+  },
+  "10.1038/s41598-021-95375-y": {
+   "date": "2021-08-06",
+   "online": false,
+   "source": "Crossref",
+   "title": "Design and validation of fiber optic localized surface plasmon resonance sensor for thyroglobulin immunoassay with high sensitivity and rapid detection",
    "checkedAt": "2026-12-23"
   },
   "10.1038/s41598-022-10628-8": {
@@ -1049,6 +1147,13 @@
    "title": "Differentiating the origins of local charge transfer in oxides and hybrid halides by accumulating charge",
    "checkedAt": "2026-12-23"
   },
+  "10.1039/d4ra00476k": {
+   "date": "2024-04-25",
+   "online": false,
+   "source": "Crossref",
+   "title": "SERS detection of dopamine using metal-chelated Ag nanoshell",
+   "checkedAt": "2026-12-23"
+  },
   "10.1039/d4ta07347a": {
    "date": "2025-01-28",
    "online": false,
@@ -1070,11 +1175,25 @@
    "title": "Biodegradable polyurethane non-tackifier pressure-sensitive adhesive derived from cashew nut shells",
    "checkedAt": "2026-12-23"
   },
+  "10.1039/d5ta02962g": {
+   "date": "2025-08-05",
+   "online": false,
+   "source": "Crossref",
+   "title": "Optimized amounts of excess Li in cation-disordered rocksalt cathodes assisted by carbon nanotubes",
+   "checkedAt": "2026-12-23"
+  },
   "10.1039/d5ta05133a": {
    "date": "2026-01-20",
    "online": false,
    "source": "Crossref",
    "title": "A multifunctional polymer brush network binder for high-nickel cathodes: architecture-driven elastic recovery, adhesion, and Li + transport",
+   "checkedAt": "2026-12-23"
+  },
+  "10.1039/d6ra01437b": {
+   "date": "2026-09-30",
+   "online": false,
+   "source": "Crossref",
+   "title": "Structural and electrochemical properties of Mn-based DRX cathodes via metal composition control",
    "checkedAt": "2026-12-23"
   },
   "10.1039/d6ta01734g": {
@@ -1540,6 +1659,13 @@
    "title": "Exploring Indonesian Biology Teachers’ Perceptions and Attitudes Towards Socio-Scientific Issues-Based Instruction",
    "checkedAt": "2026-12-23"
   },
+  "10.1163/23641177-bja10043": {
+   "date": "2022-05-24",
+   "online": false,
+   "source": "Crossref",
+   "title": "The Suitability and Characteristics Analysis of Key Science Inquiry Activities in the 2015 National Science Curriculum in Korea",
+   "checkedAt": "2026-12-23"
+  },
   "10.1163/23641177-bja10045": {
    "date": "2022-05-30",
    "online": false,
@@ -1659,6 +1785,20 @@
    "title": "Increased oviposition but reduced host suitability of Aristolochia contorta for a specialist herbivore under elevated CO2",
    "checkedAt": "2026-12-23"
   },
+  "10.1186/s12951-021-00817-4": {
+   "date": "2021-12",
+   "online": false,
+   "source": "Crossref",
+   "title": "Au–Ag assembled on silica nanoprobes for visual semiquantitative detection of prostate-specific antigen",
+   "checkedAt": "2026-12-23"
+  },
+  "10.1186/s12951-022-01327-7": {
+   "date": "2022-12",
+   "online": false,
+   "source": "Crossref",
+   "title": "Highly sensitive near-infrared SERS nanoprobes for in vivo imaging using gold-assembled silica nanoparticles with controllable nanogaps",
+   "checkedAt": "2026-12-23"
+  },
   "10.1186/s40623-026-02461-4": {
    "date": "2026-05-19",
    "online": false,
@@ -1671,6 +1811,13 @@
    "online": false,
    "source": "Crossref",
    "title": "Quantum fisher information of an optomechanical force sensor driven by a squeezed vacuum field",
+   "checkedAt": "2026-12-23"
+  },
+  "10.1364/oe.485021": {
+   "date": "2023-04-10",
+   "online": false,
+   "source": "Crossref",
+   "title": "Enhancement of the signal-to-noise ratio in fiber-optics based SERS detection by rough-cutting the end surface",
    "checkedAt": "2026-12-23"
   },
   "10.1371/journal.pcbi.1014613": {
@@ -2638,6 +2785,27 @@
    "title": "Distinct Motifs in ATAD5 C-Terminal Domain Modulate PCNA Unloading Process",
    "checkedAt": "2026-12-23"
   },
+  "10.3390/ijms22041752": {
+   "date": "2021-02-10",
+   "online": false,
+   "source": "Crossref",
+   "title": "Template-Assisted Plasmonic Nanogap Shells for Highly Enhanced Detection of Cancer Biomarkers",
+   "checkedAt": "2026-12-23"
+  },
+  "10.3390/nano11051215": {
+   "date": "2021-05-04",
+   "online": false,
+   "source": "Crossref",
+   "title": "Recent Advances in Surface-Enhanced Raman Scattering Magnetic Plasmonic Particles for Bioapplications",
+   "checkedAt": "2026-12-23"
+  },
+  "10.3390/nano12010033": {
+   "date": "2021-12-23",
+   "online": false,
+   "source": "Crossref",
+   "title": "Lateral Flow Immunoassay with Quantum-Dot-Embedded Silica Nanoparticles for Prostate-Specific Antigen Detection",
+   "checkedAt": "2026-12-23"
+  },
   "10.3390/plants13111456": {
    "date": "2024-05-24",
    "online": false,
@@ -2657,6 +2825,13 @@
    "online": false,
    "source": "Crossref",
    "title": "Multi-Year Global Oscillations in GNSS Deformation and Surface Loading Contributions",
+   "checkedAt": "2026-12-23"
+  },
+  "10.3390/s21124099": {
+   "date": "2021-06-15",
+   "online": false,
+   "source": "Crossref",
+   "title": "Silver-Assembled Silica Nanoparticles in Lateral Flow Immunoassay for Visual Inspection of Prostate-Specific Antigen",
    "checkedAt": "2026-12-23"
   },
   "10.35638/jcm..23.202611.004": {

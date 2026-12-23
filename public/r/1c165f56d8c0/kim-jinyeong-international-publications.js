@@ -9,7 +9,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d6ta04651g",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W7171715264"
+    "citationUrl": "https://openalex.org/W7171715264",
+    "published": "2026-09-01"
   },
   {
     "title": "Colorimetric identification of colorless acid vapors using a metal-organic framework-based sensor",
@@ -21,7 +22,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41467-024-55774-x",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4406053336"
+    "citationUrl": "https://openalex.org/W4406053336",
+    "published": "2025-01-04"
   },
   {
     "title": "Ligand-responsive MOF-based colourimetric sensor for visual identification of colourless corrosive acid and base vapours",
@@ -33,7 +35,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d5ce00640f",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4412993101"
+    "citationUrl": "https://openalex.org/W4412993101",
+    "published": "2025-09-15"
   },
   {
     "title": "TEMPO-immobilized metal–organic frameworks for efficient oxidative coupling of 2-aminophenols and aldehydes to benzoxazoles",
@@ -45,7 +48,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d3ce01146a",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4389253034"
+    "citationUrl": "https://openalex.org/W4389253034",
+    "published": "2024-01-02"
   },
   {
     "title": "A hydrogen-bonded organic framework of rigidly branched fluorophore: guest-adaptive cavity and phase-dependent light emission",
@@ -57,7 +61,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d3tc01826a",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4386303979"
+    "citationUrl": "https://openalex.org/W4386303979",
+    "published": "2023-10-05"
   },
   {
     "title": "Covalent connections between metal–organic frameworks and polymers including covalent organic frameworks",
@@ -69,7 +74,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d3cs00302g",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4386438860"
+    "citationUrl": "https://openalex.org/W4386438860",
+    "published": "2023-09-18"
   },
   {
     "title": "Macroscopic alignment of metal–organic framework crystals in specific crystallographic orientations",
@@ -81,7 +87,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d3qm00678f",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4386059236"
+    "citationUrl": "https://openalex.org/W4386059236",
+    "published": "2023-11-06"
   },
   {
     "title": "Synthesis of Triazole and Tetrazole-Functionalized Zr-Based Metal-Organic Frameworks Through Post-Synthetic Ligand Exchange",
@@ -93,7 +100,9 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3791/65619",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4381734620"
+    "citationUrl": "https://openalex.org/W4381734620",
+    "published": "2023-06-23",
+    "publishedOnline": true
   },
   {
     "title": "Post-synthetic ligand cyclization in metal–organic frameworks through functional group connection with regioisomerism",
@@ -105,6 +114,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d2cc01031c",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4223589730"
+    "citationUrl": "https://openalex.org/W4223589730",
+    "published": "2022-05-17"
   }
 ];

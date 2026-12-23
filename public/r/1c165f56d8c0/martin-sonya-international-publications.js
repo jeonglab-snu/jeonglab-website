@@ -9,7 +9,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja10112",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7166872583"
+    "citationUrl": "https://openalex.org/W7166872583",
+    "published": "2026-06-15"
   },
   {
     "title": "Reframing Teacher Professionalism in AI-Supported Science Education: Digital Integration and Automation Design as Core Competencies",
@@ -21,7 +22,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/1046560x.2026.2670980",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7164322830"
+    "citationUrl": "https://openalex.org/W7164322830",
+    "published": "2026-10-03"
   },
   {
     "title": "A Comparative Analysis of Sustainability Integration in Swedish and Korean Lower Secondary Science Curricula",
@@ -33,7 +35,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja10099",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7117101703"
+    "citationUrl": "https://openalex.org/W7117101703",
+    "published": "2025-11-25"
   },
   {
     "title": "Asia-Pacific Science Education (APSE): Advancing Science Education Across Contexts",
@@ -45,7 +48,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja10105",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4417400509"
+    "citationUrl": "https://openalex.org/W4417400509",
+    "published": "2025-12-05"
   },
   {
     "title": "Asia-Pacific Science Education (APSE): Building Visibility and Supporting Scholarship in Our 10th Year",
@@ -57,7 +61,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja10097",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4411704951"
+    "citationUrl": "https://openalex.org/W4411704951",
+    "published": "2025-06-24"
   },
   {
     "title": "Challenges and Strategies in Teaching Socioscientific Issues: A Study of Indonesian Pre-Service Biology Teachers",
@@ -69,7 +74,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja10098",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4414770964"
+    "citationUrl": "https://openalex.org/W4414770964",
+    "published": "2025-10-02"
   },
   {
     "title": "A Comprehensive Review of Cogenerative Dialogue in Science Education: Research Trends from 2001 to 2022 and Implications for the Korean Science Education Context",
@@ -81,7 +87,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja10074",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4399361279"
+    "citationUrl": "https://openalex.org/W4399361279",
+    "published": "2024-06-04"
   },
   {
     "title": "Asia-Pacific Science Education (APSE): Advancing Innovation, Equity, and Collaboration in Science Education Research",
@@ -93,7 +100,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-20241163",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4405760950"
+    "citationUrl": "https://openalex.org/W4405760950",
+    "published": "2024-12-23"
   },
   {
     "title": "Exploring the Role of ChatGPT in Science Education for Asia-Pacific and Beyond: a Systematic Review",
@@ -105,7 +113,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja10079",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4405531109"
+    "citationUrl": "https://openalex.org/W4405531109",
+    "published": "2024-12-17"
   },
   {
     "title": "A Double-Edged Sword: Examining the Structures That Afford and Limit Practices of Environmental Learning and Community Building in an Urban Community Garden in South Korea",
@@ -117,7 +126,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja10067",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4389738075"
+    "citationUrl": "https://openalex.org/W4389738075",
+    "published": "2023-12-12"
   },
   {
     "title": "Asia-Pacific Science Education (APSE): Can Publishing Become More Equitable in the Age of Artificial Intelligence?",
@@ -129,7 +139,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja10065",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4380536560"
+    "citationUrl": "https://openalex.org/W4380536560",
+    "published": "2023-06-09"
   },
   {
     "title": "Asia-Pacific Science Education (APSE): Inviting Reflections on Innovations and Development in Science Education Research in the Asia-Pacific Region",
@@ -141,7 +152,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja10073",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4389738491"
+    "citationUrl": "https://openalex.org/W4389738491",
+    "published": "2023-12-12"
   },
   {
     "title": "Developing an Evaluation Rubric for Planning and Assessing SSI-Based STEAM Programs in Science Classrooms",
@@ -153,7 +165,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s11165-023-10123-8",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4386167141"
+    "citationUrl": "https://openalex.org/W4386167141",
+    "published": "2023-12"
   },
   {
     "title": "Improving Science Conceptual Understanding and Attitudes in Elementary Science Classes through the Development and Application of a Rule-Based AI Chatbot",
@@ -165,7 +178,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja10070",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4389738288"
+    "citationUrl": "https://openalex.org/W4389738288",
+    "published": "2023-12-12"
   },
   {
     "title": "Navigating into the future of science museum education: focus on educators’ adaptation during COVID-19",
@@ -177,7 +191,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s11422-022-10142-3",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4321437912"
+    "citationUrl": "https://openalex.org/W4321437912",
+    "published": "2023-09"
   },
   {
     "title": "The emergence of remote laboratory courses in an emergency situation: University instructors’ agency during the COVID-19 pandemic",
@@ -189,7 +204,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s11422-023-10169-0",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4367314750"
+    "citationUrl": "https://openalex.org/W4367314750",
+    "published": "2023-09"
   },
   {
     "title": "University students’ perceptions of remote laboratory courses necessitated by COVID-19: differences in emergent teaching strategies at a Korean university",
@@ -201,7 +217,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s12564-023-09837-1",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4360953776"
+    "citationUrl": "https://openalex.org/W4360953776",
+    "published": "2025-12"
   },
   {
     "title": "Asia-Pacific Science Education (APSE): An Influential Source for Science Education Research Dissemination from the Asia-Pacific",
@@ -213,7 +230,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja10056",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4312218984"
+    "citationUrl": "https://openalex.org/W4312218984",
+    "published": "2022-12-13"
   },
   {
     "title": "Asia-Pacific Science Education (APSE): Making Connections with Science Education Research in the Asia-Pacific Region",
@@ -225,7 +243,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja10048",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4284993571"
+    "citationUrl": "https://openalex.org/W4284993571",
+    "published": "2022-06-27"
   },
   {
     "title": "COVID-19 상황에서 초등교사들의 수업 운영 경험과 위드코로나 수업 방향에 대한 초등교사들의 인식 : 수업 전문성 기준틀을 중심으로",
@@ -238,7 +257,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "url": "https://doi.org/10.24211/tjkte.2022.39.2.169",
     "citationCheckedAt": "2026-12-17",
     "citationUrl": "https://openalex.org/W7247697915",
-    "isDomestic": true
+    "isDomestic": true,
+    "published": "2022-06"
   },
   {
     "title": "Exploring Indonesian Biology Teachers’ Perceptions and Attitudes Towards Socio-Scientific Issues-Based Instruction",
@@ -250,7 +270,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja10042",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4280568507"
+    "citationUrl": "https://openalex.org/W4280568507",
+    "published": "2022-05-19"
   },
   {
     "title": "Exploring informal science education responses to COVID-19 global pandemic: learning from the case of the Gwacheon National Science Museum in Korea",
@@ -262,7 +283,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s11422-021-10073-5",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4220907645"
+    "citationUrl": "https://openalex.org/W4220907645",
+    "published": "2022-06"
   },
   {
     "title": "National Science Museum Administrators’ Integrated Responses to COVID-19 and Their Future Strategies for Korean Science Museums",
@@ -275,6 +297,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "url": "https://doi.org/10.17548/ksaf.2022.03.30.1",
     "citationCheckedAt": "2026-12-17",
     "citationUrl": "https://openalex.org/W4223467869",
-    "isDomestic": true
+    "isDomestic": true,
+    "published": "2022-03"
   }
 ];

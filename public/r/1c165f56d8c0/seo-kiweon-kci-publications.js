@@ -8,7 +8,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003180308",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2025-03"
   },
   {
     "title": "Estimations of River Discharge of the Congo and Orinoco Basins using Gravity-based Remote Sensing Technique",
@@ -19,6 +20,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003135620",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2024-10"
   }
 ];

@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { portfolioDir, subsetDirs, loadData, saveData, readBlocks, listFiles, dupKeys } from './lib.mjs';
+import { loadDates, scopeOf, stamp } from './pub-dates.mjs';
 
 const doiOf = (s) => (s ?? '').toString().toLowerCase().replace(/^https?:\/\/(dx\.)?doi\.org\//, '').trim();
 // publications.js 와 같은 조건
@@ -43,6 +44,8 @@ const toJson = (p, kind) => {
   const o = { title: p.title, authors: p.authors, year: p.year, venue: p.venue, doi: p.doi ?? '', kind,
     citationCount: p.citations ?? null, citationDatabase: p.citationDatabase, citationUrl: p.citationUrl || p.url };
   if (p.citationCheckedAt) o.citationCheckedAt = p.citationCheckedAt;
+  if (p.published) o.published = p.published;
+  if (p.publishedOnline) o.publishedOnline = true;
   if (kind === '국내 학술논문') o.recordUrl = p.url;
   return o;
 };
@@ -56,24 +59,37 @@ export function plan(sub, main = portfolioDir()) {
   const y0 = data.yearFrom;
   const files = {};
   const problems = [];
+  // 기준일(dateFrom)이 있으면 게재년월로 거르고 게재년월을 붙입니다(정대홍 교수 결정, 2026-12-23).
+  // 온라인 선공개가 전해인 논문을 놓치지 않으려고 한 해 앞 것부터 봅니다.
+  const saved = loadDates();
+  const from = data.dateFrom;
+  const yMin = from ? y0 - 1 : y0;
+  const inScope = (p) => {
+    if (!from) return p.year >= y0;
+    const s = scopeOf(p, from, saved);
+    if (s.keep && s.unsure) problems.push(`${p.title.slice(0, 40)}: 게재년월이 없어 ${from} 이후인지 모릅니다(scripts/review/portfolio/pub-dates.json).`);
+    return s.keep;
+  };
+  const dated = (p) => (from ? stamp(p, scopeOf(p, from, saved).d) : p);
   for (const r of data.researchers.filter((x) => x.shared)) {
     const m = mainData.researchers.find((x) => x.slug === r.slug);
     if (!m) { problems.push(`${r.slug}: 본 목록에 없는 공유 연구자입니다.`); continue; }
     const lf = listFiles(main, r.slug);
     const blocks = (f) => (f && fs.existsSync(path.join(main, f)) ? readBlocks(path.join(main, f)).blocks : {});
-    const kci = (blocks(lf.kci).KCI_PUBLICATIONS ?? []).filter((p) => p.year >= y0);
-    const intl = Object.entries(blocks(lf.intl)).filter(([k]) => k.includes('INTERNATIONAL')).flatMap(([, v]) => v).filter((p) => p.year >= y0);
+    const kci = (blocks(lf.kci).KCI_PUBLICATIONS ?? []).filter((p) => p.year >= yMin && inScope(p)).map(dated);
+    const intl = Object.entries(blocks(lf.intl)).filter(([k]) => k.includes('INTERNATIONAL')).flatMap(([, v]) => v).filter((p) => p.year >= yMin && inScope(p)).map(dated);
     // OpenAlex 스냅샷으로 목록을 보여 주는 연구자(정대홍): 화면과 같은 조건의 논문을 해외 목록 형식으로 옮김.
     // KCI 목록과 같은 논문(DOI·제목·권호 시작 쪽)은 KCI 쪽만 두고, KCI에 없는 국내 학술지 기록은 싣지 않음(별도 목록은 국내 논문을 KCI 기준으로 셈).
     const known = new Set([...kci, ...intl].flatMap(dupKeys));
     let droppedDomestic = 0;
     for (const w of snapshotWorks(main, lf.openalexAuthor)) {
-      if (!keep(w) || w.publication_year < y0 || SAME_WORK_DUPLICATES.has(String(w.id).replace('https://openalex.org/', ''))) continue;
+      if (!keep(w) || w.publication_year < yMin || SAME_WORK_DUPLICATES.has(String(w.id).replace('https://openalex.org/', ''))) continue;
       const p = fromWork(w);
       if (dupKeys(p).some((k) => known.has(k))) continue;
       if (isDomesticWork(w)) { droppedDomestic++; continue; }
+      if (!inScope(p)) continue;
       dupKeys(p).forEach((k) => known.add(k));
-      intl.push(p);
+      intl.push(dated(p));
     }
     intl.sort((a, b) => b.year - a.year || a.title.localeCompare(b.title));
     files[`${r.slug}-kci-publications.js`] = jsFile('KCI_PUBLICATIONS', kci);

@@ -8,7 +8,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003397045",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2026-10"
   },
   {
     "title": "실제 데이터 탐구 지도를 위한 전문적 학습 기회 -교사들의 협력적 문제 해결 과정을 중심으로-",
@@ -19,7 +20,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308809",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2026-02"
   },
   {
     "title": "교사학습공동체에서 나타난 생산적 담화의 질적 분석 -활동 종류에 따른 자원과 결과물의 조합을 중심으로-",
@@ -30,7 +32,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003236542",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2025-08"
   },
   {
     "title": "불확실성의 제기 및 유지 과정에서 나타나는 소집단 과학 논변 양상과 학습 기회 탐색",
@@ -41,7 +44,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003288166",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2025-12"
   },
   {
     "title": "소집단 모형구성 수업 진행에서 나타난 초임 과학 교사의 인식론적 메시지 변화와 이에 대한 소집단 학생들의 반응",
@@ -52,7 +56,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003288200",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2025-12"
   },
   {
     "title": "초등학생들의 소집단 논변 수준 향상을 위한 교수적 지원",
@@ -63,7 +68,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003199342",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2025-04"
   },
   {
     "title": "고등학생의 그린 급식 관련 사회 속 과학 쟁점(SSI) 수업에서 나타난 담화 내 특징 및 의사결정 변화 양상 탐색",
@@ -74,7 +80,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003165883",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2024-12"
   },
   {
     "title": "과학적 실행에서 학생들이 경험하는 불확실성에 대한 이론적 고찰",
@@ -85,7 +92,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003151206",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2024-12"
   },
   {
     "title": "소집단 논변 활동에서 학생들이 제기하는 불확실성의 유형과 불확실성을 다루는 과정 탐색",
@@ -96,7 +104,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003133383",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2024-10"
   },
   {
     "title": "소집단 모형구성 수업 진행에서 나타난 초임 과학 교사의 인식론적 프레이밍 변화 탐색 -‘빈칸 채우기’에서 ‘사회적 추론 구성’으로-",
@@ -107,7 +116,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003078651",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2024-04"
   },
   {
     "title": "전문적학습공동체에서 수행 평가를 개발할 때 교사들이 긴장을 다루는 양상 탐색",
@@ -118,7 +128,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003151215",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2024-12"
   },
   {
     "title": "생산적 교사학습공동체에서 나타난 반복적 탐구의 유형과 전문적 학습 기회의 특징",
@@ -129,6 +140,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003012715",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2023-10"
   }
 ];

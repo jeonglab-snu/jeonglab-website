@@ -83,3 +83,5 @@ main>.analysis-link:first-child{margin-left:0}
 /* 게재년월 (2026-12-23) */
 .date-badge{padding:4px 8px;background:#f3f1ea;border-radius:99px;color:#5b5440;font-size:11px}
 .date-badge.online{background:#fdf0e1;color:#8a5419}
+.writing-badges span.date{background:#f3f1ea;color:#5b5440}
+.writing-badges span.date.online{background:#fdf0e1;color:#8a5419}

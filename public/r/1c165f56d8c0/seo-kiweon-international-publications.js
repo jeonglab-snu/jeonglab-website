@@ -9,7 +9,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2026wr044758",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7213628719"
+    "citationUrl": "https://openalex.org/W7213628719",
+    "published": "2026-09"
   },
   {
     "title": "Preliminary tide gauge evidence for equilibrium and non-equilibrium pole tide variability after the 2015 Chandler Wobble amplitude reduction",
@@ -21,7 +22,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1186/s40623-026-02461-4",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7161639295"
+    "citationUrl": "https://openalex.org/W7161639295",
+    "published": "2026-05-19"
   },
   {
     "title": "Secular polar motion from non-surface-loading processes estimated using satellite gravimetry",
@@ -33,7 +35,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1093/gji/ggag386",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7220862887"
+    "citationUrl": "https://openalex.org/W7220862887",
+    "published": "2026-10-08"
   },
   {
     "title": "Sustained Ice Loss and Ice‐Shelf Flow Reorganization in the Carney‐Duncan Sector, Marie Byrd Land, West Antarctica (2010–2026)",
@@ -45,7 +48,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2026gl126004",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7203600799"
+    "citationUrl": "https://openalex.org/W7203600799",
+    "published": "2026-11-28"
   },
   {
     "title": "Abrupt sea level rise and Earth’s gradual pole shift reveal permanent hydrological regime changes in the 21st century",
@@ -57,7 +61,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1126/science.adq6529",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4408892094"
+    "citationUrl": "https://openalex.org/W4408892094",
+    "published": "2025-03-28"
   },
   {
     "title": "Annual polar motion and its variability",
@@ -69,7 +74,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s00190-025-01982-2",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4411748753"
+    "citationUrl": "https://openalex.org/W4411748753",
+    "published": "2025-07"
   },
   {
     "title": "Diminished Chandler Wobble After 2015: Link to Mass Anomalies in 2011",
@@ -81,7 +87,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2025gl116191",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4414421764"
+    "citationUrl": "https://openalex.org/W4414421764",
+    "published": "2025-09-28"
   },
   {
     "title": "Groundwater Storage Changes Using GRACE and ESA CCI Soil Moisture Products in Southern Victoria, Australia",
@@ -93,7 +100,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2024wr039346",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4415219258"
+    "citationUrl": "https://openalex.org/W4415219258",
+    "published": "2025-10"
   },
   {
     "title": "Multi-Year Global Oscillations in GNSS Deformation and Surface Loading Contributions",
@@ -105,7 +113,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3390/rs17091509",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4409768753"
+    "citationUrl": "https://openalex.org/W4409768753",
+    "published": "2025-04-24"
   },
   {
     "title": "Multi‐Temporal Scale Global Gravity Field Determination From GRACE Follow‐On: Pentad Polar Regions and Monthly Low‐to‐Mid Latitudes",
@@ -117,7 +126,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2025jb031186",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4414570182"
+    "citationUrl": "https://openalex.org/W4414570182",
+    "published": "2025-10"
   },
   {
     "title": "New Catalog of Thwaites Glacier Subglacial Lakes and Their Activity Revealed by CryoSat‐2 Altimetry",
@@ -129,7 +139,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2023jf007602",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4411310296"
+    "citationUrl": "https://openalex.org/W4411310296",
+    "published": "2025-06"
   },
   {
     "title": "Sediment accumulation at the Amazon coast observed by satellite gravimetry",
@@ -141,7 +152,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.rse.2025.114688",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4408253402"
+    "citationUrl": "https://openalex.org/W4408253402",
+    "published": "2025-05"
   },
   {
     "title": "Variability of annual polar motion and its relationship to the Chandler wobble",
@@ -153,7 +165,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1073/pnas.2520272122",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4416590000"
+    "citationUrl": "https://openalex.org/W4416590000",
+    "published": "2025-12-02"
   },
   {
     "title": "GRACE and GRACE Follow‐On Gravity Observations of Intermediate‐Depth Earthquakes Contrasted With Those of Shallow Events",
@@ -165,7 +178,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2023jb028362",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4391945692"
+    "citationUrl": "https://openalex.org/W4391945692",
+    "published": "2024-02"
   },
   {
     "title": "High‐Resolution Terrestrial Water Storage Estimates From GRACE and Land Surface Models",
@@ -177,7 +191,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2023wr035483",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4391608086"
+    "citationUrl": "https://openalex.org/W4391608086",
+    "published": "2024-02"
   },
   {
     "title": "Partitioning the drivers of Antarctic glacier mass balance (2003–2020) using satellite observations and a regional climate model",
@@ -189,7 +204,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1073/pnas.2322622121",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4402977000"
+    "citationUrl": "https://openalex.org/W4402977000",
+    "published": "2024-10-08"
   },
   {
     "title": "Validation of GRACE/GRACE-FO Solutions Using Caspian Sea Level Change",
@@ -201,7 +217,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1109/jstars.2024.3448488",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4401806861"
+    "citationUrl": "https://openalex.org/W4401806861",
+    "published": "2024"
   },
   {
     "title": "Drift of Earth's Pole Confirms Groundwater Depletion as a Significant Contributor to Global Sea Level Rise 1993–2010",
@@ -213,7 +230,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2023gl103509",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4380995475"
+    "citationUrl": "https://openalex.org/W4380995475",
+    "published": "2023-06-28"
   },
   {
     "title": "Empirical projection of global sea level in 2050 driven by Antarctic and Greenland ice mass variations",
@@ -225,7 +243,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/1748-9326/ad13b8",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4389472902"
+    "citationUrl": "https://openalex.org/W4389472902",
+    "published": "2024-01-01"
   },
   {
     "title": "Impact of the solid Earth mass adjustment by the 2011 Tohoku–Oki earthquake on the regional sea level and hydrological mass change recovery from GRACE",
@@ -237,7 +256,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1093/gji/ggad307",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4385501522"
+    "citationUrl": "https://openalex.org/W4385501522",
+    "published": "2023-07-27"
   },
   {
     "title": "Mass balance of the Greenland and Antarctic ice sheets from 1992 to 2020",
@@ -249,7 +269,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.5194/essd-15-1597-2023",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4366598884"
+    "citationUrl": "https://openalex.org/W4366598884",
+    "published": "2023-04-20"
   },
   {
     "title": "Antarctic Ice Mass Change (2003–2016) Jointly Estimated by Satellite Gravimetry and Altimetry",
@@ -261,7 +282,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2021jb023297",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4294335234"
+    "citationUrl": "https://openalex.org/W4294335234",
+    "published": "2022-09"
   },
   {
     "title": "High-resolution surface mass loads in the Amazon Basin combining GRACE and river routing model",
@@ -273,7 +295,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1093/gji/ggac439",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4308886707"
+    "citationUrl": "https://openalex.org/W4308886707",
+    "published": "2022-11-22"
   },
   {
     "title": "Uncertainty in GRACE/GRACE-follow on global ocean mass change estimates due to mis-modeled glacial isostatic adjustment and geocenter motion",
@@ -285,6 +308,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41598-022-10628-8",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4224227936"
+    "citationUrl": "https://openalex.org/W4224227936",
+    "published": "2022-04-22"
   }
 ];

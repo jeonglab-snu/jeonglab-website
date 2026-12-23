@@ -10,6 +10,8 @@
 //   7. 목록 카드 '논문 키워드': data/research-categories.json 이 분류 규칙(research-categories.yaml)으로 다시 셌을 때와 같고,
 //      카드 표시(키워드·국제학술지 논문 수)가 그 파일과 같으며, KCI·해외 목록 논문이 모두 분류에 들어 있어야 함(빠지면 gen-categories.cjs 를 다시 돌림).
 //   8. 별도 목록(researchers.json 에 yearFrom 이 있는 폴더): 목록의 모든 논문이 yearFrom 이후.
+//      dateFrom 이 있으면(2026-12-23) 논문마다 게재년월(published)이 기준일 이후, 공유하지 않는 연구자 목록이 pub-dates.json 과 같음(apply-pub-dates.mjs --check).
+//      게재년월이 없는 논문은 경고.
 //   9. 별도 목록의 공유 연구자(shared: true)는 본 목록 기록과 같아야 함(sync-subset.mjs --check).
 //  11. 별도 목록 첫 화면의 분야별 요약표(2026-12-21)가 data/research-categories.json 과 같음.
 //  12. 별도 목록의 저술·교재 절이 data/books.json·본 목록 기록과 같음(gen-books.mjs --check).
@@ -24,6 +26,7 @@ import { portfolioDirs, loadData, readBlocks, listFiles, norm, dupKeys } from '.
 const { loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, SUMMARY_START, SUMMARY_END } = createRequire(import.meta.url)('./categories.cjs');
 
 import { run as syncCheck } from './sync-subset.mjs';
+import { run as datesCheck } from './apply-pub-dates.mjs';
 import { run as booksCheck } from './gen-books.mjs';
 import { plan as rolePlan } from './gen-roles.mjs';
 const errors = [];
@@ -165,7 +168,12 @@ if (data.yearFrom != null) {
     const lf = listFiles(dir, r.slug);
     for (const f of [lf.kci, lf.intl].filter(Boolean)) {
       if (!fs.existsSync(path.join(dir, f))) continue;
-      for (const [, arr] of Object.entries(readBlocks(path.join(dir, f)).blocks)) for (const p of arr) if (!(p.year >= data.yearFrom)) errors.push(`${f}: "${p.title.slice(0, 40)}"(${p.year})는 이 목록의 기간(${data.yearFrom}년 이후) 밖입니다.`);
+      for (const [, arr] of Object.entries(readBlocks(path.join(dir, f)).blocks)) for (const p of arr) {
+        if (data.dateFrom) {
+          if (!p.published) { warnings.push(`${label}${f}: "${p.title.slice(0, 40)}" 게재년월이 없습니다(pub-dates.mjs → apply-pub-dates.mjs).`); if (!(p.year > Number(data.dateFrom.slice(0, 4)))) errors.push(`${f}: "${p.title.slice(0, 40)}"(${p.year}) 게재년월이 없어 ${data.dateFrom} 이후인지 알 수 없습니다.`); }
+          else if (String(p.published).slice(0, 7) < data.dateFrom.slice(0, 7)) errors.push(`${f}: "${p.title.slice(0, 40)}"(게재 ${p.published})는 이 목록의 기간(${data.dateFrom} 이후) 밖입니다.`);
+        } else if (!(p.year >= data.yearFrom)) errors.push(`${f}: "${p.title.slice(0, 40)}"(${p.year})는 이 목록의 기간(${data.yearFrom}년 이후) 밖입니다.`);
+      }
     }
   }
 }
@@ -178,6 +186,8 @@ totalPeople += recs.length;
   else if (new Set(texts).size > 1) errors.push('publication-fields.js 가 폴더마다 다릅니다. 같은 내용으로 맞추세요.'); }
 // 9. 별도 목록의 공유 연구자가 본 목록과 같은지
 errors.push(...syncCheck(true));
+// 8. 별도 목록(dateFrom)의 게재년월이 pub-dates.json 과 같은지
+errors.push(...datesCheck(true).filter((n) => n.startsWith('오류')).map((n) => n.replace(/^오류: /, '')));
 // 12. 별도 목록 저술·교재 절이 data/books.json·본 목록과 같은지
 errors.push(...booksCheck(true));
 // 13. 주저자 근거 파일이 저장된 확인 결과(author-roles.yaml·kci-roles.json·openalex-roles.json)와 같은지

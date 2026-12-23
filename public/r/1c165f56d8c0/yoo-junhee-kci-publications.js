@@ -8,7 +8,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003319197",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2026-03"
   },
   {
     "title": "인공지능 문장 분류 모델 Sentence-BERT 기반 학교 맞춤형 고등학교 통합과학 질문-답변 챗봇 -개발 및 1년간 사용 분석-",
@@ -19,7 +20,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003092078",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2024-06"
   },
   {
     "title": "인지 진단 이론을 활용한 중학교 2학년 옴의 법칙 형성 평가 결과 분석",
@@ -30,7 +32,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014465",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2023-10"
   },
   {
     "title": "Doc2Vec을 이용한 중학교 과학 질문-답변 챗봇 개발 및 학생 질의 분석",
@@ -41,6 +44,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002880561",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2026-12-17",
+    "published": "2022-09"
   }
 ];

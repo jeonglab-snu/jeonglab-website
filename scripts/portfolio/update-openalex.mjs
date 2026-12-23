@@ -13,6 +13,7 @@ import path from 'node:path';
 import yaml from 'js-yaml';
 import { openalex } from '../lib/openalex.mjs';
 import { portfolioDir, subsetDirs, reviewDir, loadData, saveData, readBlocks, writeBlocks, listFiles, dupKeys, norm, today } from './lib.mjs';
+import { dateOf } from './pub-dates.mjs';
 
 const dir = portfolioDir();
 const DATE = today();
@@ -133,6 +134,8 @@ for (const { dir: ldir, data: ldata } of lists) for (const r of ldata.researcher
     const works = (await openalex(`https://api.openalex.org/works?filter=authorships.author.id:${r.openalexAuthorId}&per-page=200&sort=publication_year:desc`)).results.filter(keep);
     for (const w of works) {
       if (sub && !(w.publication_year >= ldata.yearFrom)) continue;
+      // 게재년월 기준일(dateFrom) 전으로 확인된 논문은 다시 후보로 내지 않습니다(apply-pub-dates.mjs 가 뺀 논문).
+      if (sub && ldata.dateFrom) { const d = dateOf({ doi: doiOf(w.doi), title: w.title, year: w.publication_year }); if (d && d.date.length >= 7 && d.date.slice(0, 7) < ldata.dateFrom.slice(0, 7)) continue; }
       const b = w.biblio ?? {};
       const venue = [w.primary_location?.source?.display_name, b.volume && (b.issue ? `${b.volume}(${b.issue})` : b.volume), b.first_page && (b.last_page && b.last_page !== b.first_page ? `${b.first_page}–${b.last_page}` : b.first_page)].filter(Boolean).join(', ');
       const cand = { title: w.title, year: w.publication_year, venue, doi: doiOf(w.doi) };

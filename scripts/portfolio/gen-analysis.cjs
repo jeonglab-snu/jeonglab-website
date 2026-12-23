@@ -121,6 +121,9 @@ function tally(arr) {
 
 // 별도 목록(yearFrom)이면 모든 숫자가 그 기간 논문만 센 것임을 글자로 밝힙니다(정대홍 교수 요청, 2026-12-23).
 const SCOPE_FROM = BUILD ? JSON.parse(fs.readFileSync(path.join(BUILD, 'data', 'researchers.json'), 'utf8')).yearFrom ?? null : null;
+const DATE_FROM = BUILD ? JSON.parse(fs.readFileSync(path.join(BUILD, 'data', 'researchers.json'), 'utf8')).dateFrom ?? null : null;
+// 기간 문구: dateFrom(예 2022-03-01)이 있으면 '2022년 3월 1일 이후 발표', 없으면 '2022년 이후'
+const SINCE = DATE_FROM ? (([y, m, d]) => `${y}년 ${m}월 ${d}일 이후 발표`)(DATE_FROM.split('-').map(Number)) : `${SCOPE_FROM}년 이후`;
 const SCOPE = SCOPE_FROM ? `최근 ${Number(DATE.slice(0, 4)) - SCOPE_FROM + 1}년` : '';
 function render(slug, d, all, names, al) {
   const P = d.papers, N = P.length;
@@ -183,7 +186,7 @@ ${d.meta}
 <div class="an-note"><strong>집계 기준</strong> · 이 수치는 <strong>${DATE}에 저장된 화면 스냅샷</strong>을 집계한 것입니다. 연구자 기록 페이지는 열 때마다 OpenAlex를 실시간 조회하므로, 조회 시점에 따라 건수와 피인용이 달라질 수 있습니다. 국내 논문과 큐레이션된 항목은 <code>data/researchers.json</code>의 고정 기록을 따릅니다.</div><div class="an-note"><strong>분석 근거</strong> · 이 페이지의 모든 수치는 같은 연구자의
 <a class="text-link" href="index.html">연구자 기록</a>에 실린 항목만 집계한 것입니다.
 데이터베이스를 다시 검색하지 않으므로 두 페이지의 숫자가 어긋나지 않습니다.</div>
-${SCOPE ? `<div class="an-note"><strong>집계 기간</strong> · 이 목록은 <strong>${SCOPE}(${SCOPE_FROM}년 이후)</strong> 논문만 싣습니다. 아래 논문 수·피인용 합계·주저자 논문 수·h-index는 모두 이 기간 논문만으로 센 값이며 통산 업적이 아닙니다.</div>` : ''}
+${SCOPE ? `<div class="an-note"><strong>집계 기간</strong> · 이 목록은 <strong>${SCOPE}(${SINCE})</strong> 논문만 싣습니다. 아래 논문 수·피인용 합계·주저자 논문 수·h-index는 모두 이 기간 논문만으로 센 값이며 통산 업적이 아닙니다.</div>` : ''}
 <div class="an-note"><strong>h-index 기준</strong> · 기록에 실린 학술연구논문 중 피인용 수가 확인된 ${hBase}건으로 계산했습니다(h편 이상이 각각 h회 이상 인용된 최대 h). 피인용은 항목마다 표시된 출처(KCI·OpenAlex 등)의 값을 그대로 썼고, 출처별 값은 그 출처로 확인된 논문만으로 따로 계산했습니다. 피인용이 확인된 논문이 하나도 없으면 0이 아니라 N.A.로 표시합니다. 색인이 섞인 값이므로 Web of Science·Scopus·Google Scholar의 h-index와는 다를 수 있습니다.</div>
 <div class="an-cards">
  <div class="an-card"><div class="k">${SCOPE ? `${SCOPE} 학술연구논문` : '학술연구논문'}</div><div class="v">${fmt(N)}</div><div class="n">${y0}–${y1}</div></div>
@@ -192,7 +195,7 @@ ${SCOPE ? `<div class="an-note"><strong>집계 기간</strong> · 이 목록은 
  <div class="an-card"><div class="k">${SCOPE ? `h-index (${SCOPE} 논문)` : 'h-index (기록 기준)'}</div><div class="v">${hAll}</div><div class="n">KCI ${hKci} · OpenAlex ${hOa}</div></div>
 ${SCOPE ? '' : ` <div class="an-card"><div class="k">최근 5년</div><div class="v">${recent}</div><div class="n">${recentFrom}–${recentFrom + 4}</div></div>`}
 </div>
-<p>${SCOPE ? `${SCOPE}(${SCOPE_FROM}년 이후) ` : ''}기록에 실린 학술연구논문은 ${N}건(${y0}–${y1})이고 피인용 합계는 ${fmt(sum)}회입니다.
+<p>${SCOPE ? `${SCOPE}(${SINCE}) ` : ''}기록에 실린 학술연구논문은 ${N}건(${y0}–${y1})이고 피인용 합계는 ${fmt(sum)}회입니다.
 ${fieldStat.map(x => `${x.label} ${x.n}건(국제학술지 ${x.intl} · 국내학술지 ${x.dom})`).join(', ')}으로
 ${Math.abs(sci.n - edu.n) <= Math.max(sci.n, edu.n) * 0.2 ? '두 분야가 비슷한 비중입니다.' : (sci.n > edu.n ? '과학' : '교육') + ' 분야 중심입니다.'}
 편당 피인용 중앙값은 ${median}회, 기록 기준 h-index는 ${hAll}이고, 아직 피인용이 집계되지 않은 논문이 ${zero}건입니다.

@@ -9,7 +9,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/sce.21900",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4401792720"
+    "citationUrl": "https://openalex.org/W4401792720",
+    "published": "2025-01"
   },
   {
     "title": "“Protected Teaching Spaces”: Opportunities and Constraints When Teaching for the edTPA",
@@ -21,7 +22,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3102/01623737231162112",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4362737286"
+    "citationUrl": "https://openalex.org/W4362737286",
+    "published": "2024-03"
   },
   {
     "title": "Which ideas, when, and why? An experienced teacher's in‐the‐moment pedagogical reasoning about facilitating student sense‐making discussions",
@@ -33,7 +35,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/tea.21908",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4387574968"
+    "citationUrl": "https://openalex.org/W4387574968",
+    "published": "2024-02"
   },
   {
     "title": "Teacher Noticing for Supporting Students’ Epistemic Agency in Science Sensemaking Discussions",
@@ -45,7 +48,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/1046560x.2022.2155355",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4321018002"
+    "citationUrl": "https://openalex.org/W4321018002",
+    "published": "2023-11-17"
   },
   {
     "title": "Expanding the interpretive functions of framing for understanding marginalized students’ participation in collaboration and learning",
@@ -57,7 +61,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s11422-022-10122-7",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4293120519"
+    "citationUrl": "https://openalex.org/W4293120519",
+    "published": "2022-09"
   },
   {
     "title": "Four years of collaboration in a professional learning community: Shifting toward supporting students' epistemic practices",
@@ -69,6 +74,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/sce.21704",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4210786684"
+    "citationUrl": "https://openalex.org/W4210786684",
+    "published": "2022-05"
   }
 ];

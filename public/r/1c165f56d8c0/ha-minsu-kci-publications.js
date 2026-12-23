@@ -8,7 +8,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003360687",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2026-06"
   },
   {
     "title": "고등학생 탐구활동 발표 평가에서 평가자 위치성에 따른 자기·동료·교사·참관자 평가 비교",
@@ -19,7 +20,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003356480",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2026-06"
   },
   {
     "title": "동료 피드백 코딩 프레임워크 기반 자동 분류 최적 모델과 교실 환경 조건에 따른 활용 가능성 탐색",
@@ -30,7 +32,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003386950",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2026-09"
   },
   {
     "title": "본질주의적 편향 완화를 위한 인간 종내변이 활용 고등학교 생명과학 수업의 개발 및 적용",
@@ -41,7 +44,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003393793",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2026-09"
   },
   {
     "title": "생명 영역에서 의인화의 강도에 따른 예비 초등교사의 설명 적합성 판단과 판단 근거 유형",
@@ -52,7 +56,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003393795",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2026-09"
   },
   {
     "title": "예비 교사의 인식과 경험에 기반한 교원양성기관의 통합과학 교육과정 개선 방향",
@@ -63,7 +68,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308817",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2026-02"
   },
   {
     "title": "이중언어 학습자를 위한 과학과 수학 기초학력 진단평가 도구의 개발 및 적용",
@@ -74,7 +80,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003361715",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2026-06"
   },
   {
     "title": "자기⋅동료평정을 활용한 고등학생 과학협력탐구의 규칙⋅역할⋅가치 인식 측정 도구 타당화와 문항 수준 분석",
@@ -85,7 +92,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375288",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2026-08"
   },
   {
     "title": "통합과학 교육과정의 통합적 지향과 실행의 간극 -실행 맥락에서 본 운영 제약 요인 분석-",
@@ -96,7 +104,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308783",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2026-02"
   },
   {
     "title": "현장과학교육 연구사례에 기반한 평가의 타당도 실천 지침 개발 및 적용",
@@ -107,7 +116,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003374711",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2026-08"
   },
   {
     "title": "교양교육을 위한 인공지능 활용 서⋅논술형 평가 및 피드백 적용 사례－‘지속가능발전의 이해’ 기초교양 강좌를 중심으로",
@@ -118,7 +128,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003073250",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2024-04"
   },
   {
     "title": "수학 구성형 답안의 자동 채점 연구에 관한 체계적 문헌 고찰",
@@ -129,7 +140,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003138825",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2024-11"
   },
   {
     "title": "Development of an Unsupervised LearningBased Automated Evaluation System of Descriptive Assessment",
@@ -140,7 +152,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003036385",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2023-12"
   },
   {
     "title": "Unveiling Argumentation Skill Profiles: Using Toulmin’s Argumentation Model on Senior High School Students' Responses to General Biology Open-Ended Questions",
@@ -151,7 +164,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003036396",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2023-12"
   },
   {
     "title": "과학교사가 서술형 평가에서 겪는딜레마 경험 탐색",
@@ -162,7 +176,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014459",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2023-10"
   },
   {
     "title": "국어과 읽기 영역 서술형 평가를 위한 비지도 기반 인공지능 채점 보조 프로그램(SAAI)의 성능과 활용도 탐색",
@@ -173,7 +188,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 21,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002950041",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2023-03"
   },
   {
     "title": "논증 구조 기반 논증 평가 및 피드백에 관한 연구",
@@ -184,7 +200,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002995682",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2023-08"
   },
   {
     "title": "Comparison of Biological Concept Assessment Scores by Handwriting and Computer Writing",
@@ -195,7 +212,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002923674",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2022-12"
   },
   {
     "title": "Development and Application of Web-based Machine Learning Program for Automated Assessment Model Generation",
@@ -206,7 +224,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002923657",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2022-12"
   },
   {
     "title": "고등학교 학생의 자기조절 학습전략 유형 탐색",
@@ -217,7 +236,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002885620",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2022-09"
   },
   {
     "title": "과학 영재원 재학생의 과학적 추론 능력에 대한 연구",
@@ -228,7 +248,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002855858",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2022-06"
   },
   {
     "title": "과학연구자의 인지편향 조절을 위한 개별화 웹기반 교육 프로그램 개발",
@@ -239,7 +260,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002885608",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2022-09"
   },
   {
     "title": "대학 연구 공동체의 사회적⋅재정적 구조에 대한 이공계 학문후속세대의 인식 및 과학교육에 대한 제언",
@@ -250,7 +272,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002835079",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2022-04"
   },
   {
     "title": "이공계연구실 대학원생의 연구실 문화와 동료상호작용 탐색 - 중등학교에서의 개방형 탐구활동을 위한 함의 -",
@@ -261,7 +284,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002860393",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2022-06"
   },
   {
     "title": "중등 과학교육에서 학생의 인식적 행위주체성 측정 문항 개발",
@@ -272,18 +296,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002830614",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
-  },
-  {
-    "title": "지진 재해에 대한 시민들의 준비도 분석",
-    "authors": "이기영, 하민수, 한주, 이창욱",
-    "year": 2022,
-    "venue": "한국지구과학회지, 43(1), pp.199~209",
-    "doi": "",
-    "citations": 2,
-    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002818527",
-    "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2022-03"
   },
   {
     "title": "초‧중등 과학교사들의 인공지능 기반 서술형 자동채점 시스템 수용의도에 대한 연구",
@@ -294,6 +308,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 10,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002846678",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2026-12-02",
+    "published": "2022-05"
   }
 ];

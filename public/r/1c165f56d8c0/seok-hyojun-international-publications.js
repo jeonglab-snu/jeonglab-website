@@ -9,7 +9,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/1361-6404/ae3924",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7124552474"
+    "citationUrl": "https://openalex.org/W7124552474",
+    "published": "2026-04-01"
   },
   {
     "title": "Dissipative control of mechanical steady states in quadratic optomechanics",
@@ -21,7 +22,9 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1103/7d5w-1mpm",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7252544222"
+    "citationUrl": "https://openalex.org/W7252544222",
+    "published": "2026-12-16",
+    "publishedOnline": true
   },
   {
     "title": "Simultaneous generation and transfer of mechanical noise squeezing",
@@ -33,7 +36,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s42005-026-02633-4",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4414756271"
+    "citationUrl": "https://openalex.org/W4414756271",
+    "published": "2026-04-24"
   },
   {
     "title": "Quantum fisher information of an optomechanical force sensor driven by a squeezed vacuum field",
@@ -45,6 +49,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1364/oe.456731",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4283363348"
+    "citationUrl": "https://openalex.org/W4283363348",
+    "published": "2022-07-04"
   }
 ];

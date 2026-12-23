@@ -9,7 +9,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1103/63lf-k7zs",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7163672853"
+    "citationUrl": "https://openalex.org/W7163672853",
+    "published": "2026-08"
   },
   {
     "title": "Tailored Polarization with an Invariant Coercive Field in Al0.7Sc0.3N Thin Films via Deposition Pressure Engineering",
@@ -21,7 +22,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acsomega.6c02833",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7169862058"
+    "citationUrl": "https://openalex.org/W7169862058",
+    "published": "2026-08-04"
   },
   {
     "title": "Thermally robust HZO/poly-Si ferroelectric stacks enabled by an ultrathin Ga2O3 interlayer",
@@ -33,7 +35,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.jallcom.2026.191305",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7214585181"
+    "citationUrl": "https://openalex.org/W7214585181",
+    "published": "2026-10"
   },
   {
     "title": "Wake-up behavior and early-cycle polarization degradation in ferroelectric Al0.72Sc0.28N thin films",
@@ -45,7 +48,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1063/5.0345710",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7225890068"
+    "citationUrl": "https://openalex.org/W7225890068",
+    "published": "2026-11-14"
   },
   {
     "title": "Boosting Inversion Symmetry Breaking in Epitaxial Tetragonal ZrO2 Via Atomic Layer Deposition",
@@ -57,7 +61,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.nanolett.5c02741",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4412493984"
+    "citationUrl": "https://openalex.org/W4412493984",
+    "published": "2025-07-30"
   },
   {
     "title": "Differentiating the origins of local charge transfer in oxides and hybrid halides by accumulating charge",
@@ -69,7 +74,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d4mh01601g",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4407324874"
+    "citationUrl": "https://openalex.org/W4407324874",
+    "published": "2025-05-19"
   },
   {
     "title": "Interface-driven polarization field screening in Hf0.5Zr0.5O2/poly-Si stacks for 3D ferroelectric NAND flash memory",
@@ -81,7 +87,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.jallcom.2025.185864",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7117761267"
+    "citationUrl": "https://openalex.org/W7117761267",
+    "published": "2026-01"
   },
   {
     "title": "Polarity-dependent fatigue behavior of domain switching kinetics in textured ferroelectric Al0.72Sc0.28N thin films",
@@ -93,7 +100,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.jallcom.2025.181305",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4410964508"
+    "citationUrl": "https://openalex.org/W4410964508",
+    "published": "2025-06"
   },
   {
     "title": "Symmetry Engineering in Antiferroelectric ZrO2 Thin Films via Split-Up Behavior",
@@ -105,7 +113,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acsaelm.5c00109",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4408016844"
+    "citationUrl": "https://openalex.org/W4408016844",
+    "published": "2025-03-11"
   },
   {
     "title": "Artificial nociceptor based on interface engineered ferroelectric volatile memristor",
@@ -117,7 +126,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.apmt.2024.102346",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4400852434"
+    "citationUrl": "https://openalex.org/W4400852434",
+    "published": "2024-08"
   },
   {
     "title": "Atomic Layer Deposition of Epitaxial Ferroelectric Hf0.5Zr0.5O2 Thin Films",
@@ -129,7 +139,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/adfm.202314396",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4391653119"
+    "citationUrl": "https://openalex.org/W4391653119",
+    "published": "2024-06"
   },
   {
     "title": "Atomic-Scale Scanning of Domain Network in the Ferroelectric HfO2 Thin Film",
@@ -141,7 +152,9 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acsnano.4c08721",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4402470608"
+    "citationUrl": "https://openalex.org/W4402470608",
+    "published": "2024-09-12",
+    "publishedOnline": true
   },
   {
     "title": "Deterministic Orientation Control of Ferroelectric HfO2 Thin Film Growth by a Topotactic Phase Transition of an Oxide Electrode",
@@ -153,7 +166,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acsnano.3c07410",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4396834690"
+    "citationUrl": "https://openalex.org/W4396834690",
+    "published": "2024-05-21"
   },
   {
     "title": "Electronic Transport and Resistive Switching Properties in Topotactic SrFe1–xCoxO2.5 Devices",
@@ -165,7 +179,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acsaelm.4c00107",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4395012958"
+    "citationUrl": "https://openalex.org/W4395012958",
+    "published": "2024-05-28"
   },
   {
     "title": "Geometrical Anatomy for Oxygen Vacancies in Epitaxial Hf0.5Zr0.5O2 Films Grown via Atomic Layer Deposition",
@@ -177,7 +192,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/admi.202400742",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4405005918"
+    "citationUrl": "https://openalex.org/W4405005918",
+    "published": "2025-04"
   },
   {
     "title": "Reliable Accessibility of Intermediate Polarization States in Textured Ferroelectric Al0.66Sc0.34N Thin Film",
@@ -189,7 +205,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/aelm.202300591",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4389095710"
+    "citationUrl": "https://openalex.org/W4389095710",
+    "published": "2024-02"
   },
   {
     "title": "Selective Crystallization of Ferroelectric HfxZr1–xO2 via Excimer Laser Annealing",
@@ -201,7 +218,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acsaelm.2c01555",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4313839542"
+    "citationUrl": "https://openalex.org/W4313839542",
+    "published": "2023-01-24"
   },
   {
     "title": "Conditional radiation tolerance of ferroelectric Hf0.5Zr0.5O2 thin film under 60Co gamma-ray irradiation",
@@ -213,7 +231,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1063/5.0087315",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4224296092"
+    "citationUrl": "https://openalex.org/W4224296092",
+    "published": "2022-04-18"
   },
   {
     "title": "Modulating the Ferroelectricity of Hafnium Zirconium Oxide Ultrathin Films via Interface Engineering to Control the Oxygen Vacancy Distribution",
@@ -225,6 +244,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/admi.202101647",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4210520368"
+    "citationUrl": "https://openalex.org/W4210520368",
+    "published": "2022-03"
   }
 ];

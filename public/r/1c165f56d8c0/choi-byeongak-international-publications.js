@@ -9,7 +9,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1126/science.adw4498",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7212172199"
+    "citationUrl": "https://openalex.org/W7212172199",
+    "published": "2026-09-10"
   },
   {
     "title": "Late fluid flow in a primitive asteroid revealed by Lu–Hf isotopes in Ryugu",
@@ -21,7 +22,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41586-025-09483-0",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4414090391"
+    "citationUrl": "https://openalex.org/W4414090391",
+    "published": "2025-10-02"
   },
   {
     "title": "Disequilibrium oxygen isotope distribution among aqueously altered minerals in Ryugu asteroid returned samples",
@@ -33,7 +35,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1111/maps.14163",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4393388178"
+    "citationUrl": "https://openalex.org/W4393388178",
+    "published": "2024-08"
   },
   {
     "title": "Hydrogen in magnetite from asteroid Ryugu",
@@ -45,7 +48,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1111/maps.14139",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4391280824"
+    "citationUrl": "https://openalex.org/W4391280824",
+    "published": "2024-08"
   },
   {
     "title": "Pyrrhotites in asteroid 162173 Ryugu: Records of the initial changes on their surfaces with aqueous alteration",
@@ -57,7 +61,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.gca.2024.06.016",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4399929222"
+    "citationUrl": "https://openalex.org/W4399929222",
+    "published": "2024-08"
   },
   {
     "title": "The Ni isotopic composition of Ryugu reveals a common accretion region for carbonaceous chondrites",
@@ -69,7 +74,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1126/sciadv.adp2426",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4402903895"
+    "citationUrl": "https://openalex.org/W4402903895",
+    "published": "2024-09-27"
   },
   {
     "title": "Zirconium isotope composition indicates s‐process depletion in samples returned from asteroid Ryugu",
@@ -81,7 +87,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1111/maps.14279",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4404700999"
+    "citationUrl": "https://openalex.org/W4404700999",
+    "published": "2025-01"
   },
   {
     "title": "Abundant presolar grains and primordial organics preserved in carbon-rich exogenous clasts in asteroid Ryugu",
@@ -93,7 +100,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1126/sciadv.adh1003",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4384296855"
+    "citationUrl": "https://openalex.org/W4384296855",
+    "published": "2023-07-14"
   },
   {
     "title": "Analysis of Cation Composition in Dolomites on the Intact Particles Sampled from Asteroid Ryugu",
@@ -105,7 +113,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.analchem.3c03463",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4390411123"
+    "citationUrl": "https://openalex.org/W4390411123",
+    "published": "2024-01-09"
   },
   {
     "title": "Carbonate record of temporal change in oxygen fugacity and gaseous species in asteroid Ryugu",
@@ -117,7 +126,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41561-023-01226-y",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4383814733"
+    "citationUrl": "https://openalex.org/W4383814733",
+    "published": "2023-08"
   },
   {
     "title": "Hydrogen Isotopic Composition of Hydrous Minerals in Asteroid Ryugu",
@@ -129,7 +139,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/acc393",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4362667516"
+    "citationUrl": "https://openalex.org/W4362667516",
+    "published": "2023-04-01"
   },
   {
     "title": "Neodymium‐142 deficits and samarium neutron stratigraphy of C‐type asteroid (162173) Ryugu",
@@ -141,7 +152,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1111/maps.14109",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4389463645"
+    "citationUrl": "https://openalex.org/W4389463645",
+    "published": "2024-08"
   },
   {
     "title": "Nucleosynthetic s-Process Depletion in Mo from Ryugu samples returned by Hayabusa2",
@@ -153,7 +165,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.7185/geochemlet.2341",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4389992702"
+    "citationUrl": "https://openalex.org/W4389992702",
+    "published": "2023-12"
   },
   {
     "title": "Pervasive aqueous alteration in the early Solar System revealed by potassium isotopic variations in Ryugu samples and carbonaceous chondrites",
@@ -165,7 +178,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.icarus.2023.115884",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4388835424"
+    "citationUrl": "https://openalex.org/W4388835424",
+    "published": "2024-02"
   },
   {
     "title": "The Magnesium Isotope Composition of Samples Returned from Asteroid Ryugu",
@@ -177,7 +191,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/ad09d9",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4388966107"
+    "citationUrl": "https://openalex.org/W4388966107",
+    "published": "2023-12-01"
   },
   {
     "title": "The Oxygen Isotopic Composition of Samples Returned from Asteroid Ryugu with Implications for the Nature of the Parent Planetesimal",
@@ -189,7 +204,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/psj/acea62",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4386034534"
+    "citationUrl": "https://openalex.org/W4386034534",
+    "published": "2023-08-01"
   },
   {
     "title": "Water circulation in Ryugu asteroid affected the distribution of nucleosynthetic isotope anomalies in returned sample",
@@ -201,7 +217,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1126/sciadv.adi7048",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4388507728"
+    "citationUrl": "https://openalex.org/W4388507728",
+    "published": "2023-11-10"
   },
   {
     "title": "Contribution of Ryugu-like material to Earth’s volatile inventory by Cu and Zn isotopic analysis",
@@ -213,7 +230,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41550-022-01846-1",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4311787645"
+    "citationUrl": "https://openalex.org/W4311787645",
+    "published": "2022-12-12"
   },
   {
     "title": "Oxygen isotopes of anhydrous primary minerals show kinship between asteroid Ryugu and comet 81P/Wild2",
@@ -225,7 +243,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1126/sciadv.ade2067",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4313279817"
+    "citationUrl": "https://openalex.org/W4313279817",
+    "published": "2022-12-16"
   },
   {
     "title": "Presolar Stardust in Asteroid Ryugu",
@@ -237,7 +256,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/ac83bd",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4290829968"
+    "citationUrl": "https://openalex.org/W4290829968",
+    "published": "2022-08-01"
   },
   {
     "title": "Ryugu’s nucleosynthetic heritage from the outskirts of the Solar System",
@@ -249,7 +269,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1126/sciadv.add8141",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4309136461"
+    "citationUrl": "https://openalex.org/W4309136461",
+    "published": "2022-11-16"
   },
   {
     "title": "Samples returned from the asteroid Ryugu are similar to Ivuna-type carbonaceous meteorites",
@@ -261,7 +282,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1126/science.abn7850",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4281709976"
+    "citationUrl": "https://openalex.org/W4281709976",
+    "published": "2023-02-24"
   },
   {
     "title": "The Solar System calcium isotopic composition inferred from Ryugu samples",
@@ -273,6 +295,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.7185/geochemlet.2238",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4306803592"
+    "citationUrl": "https://openalex.org/W4306803592",
+    "published": "2022-10"
   }
 ];

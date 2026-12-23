@@ -9,7 +9,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.apsadv.2026.101026",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W7167901696"
+    "citationUrl": "https://openalex.org/W7167901696",
+    "published": "2026-09"
   },
   {
     "title": "A multifunctional polymer brush network binder for high-nickel cathodes: architecture-driven elastic recovery, adhesion, and Li + transport",
@@ -21,7 +22,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d5ta05133a",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4415599179"
+    "citationUrl": "https://openalex.org/W4415599179",
+    "published": "2026-01-20"
   },
   {
     "title": "Bio‐Derived Phytic Acid‐Based Organic‐Inorganic Hybrid Coating for Flame‐Retardant and Thermally Stable Separators for Lithium‐Ion Batteries",
@@ -33,7 +35,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/cssc.70960",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W7202257070"
+    "citationUrl": "https://openalex.org/W7202257070",
+    "published": "2026-08-27"
   },
   {
     "title": "Biodegradable polyurethane non-tackifier pressure-sensitive adhesive derived from cashew nut shells",
@@ -45,7 +48,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d5gc05627f",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W7115940590"
+    "citationUrl": "https://openalex.org/W7115940590",
+    "published": "2026-04-13"
   },
   {
     "title": "Breath-figure-derived porous hybrid layers for safety-enhanced separators in lithium-ion batteries",
@@ -57,7 +61,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d6ta02169g",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W7160312715"
+    "citationUrl": "https://openalex.org/W7160312715",
+    "published": "2026-06-18"
   },
   {
     "title": "Covalently integrated organic-inorganic hybrid separators for enhanced safety and durability in lithium-ion batteries",
@@ -69,7 +74,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.jpowsour.2026.241131",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W7172403874"
+    "citationUrl": "https://openalex.org/W7172403874",
+    "published": "2026-11"
   },
   {
     "title": "Highly adhesive, fluorine-free binders enabled by chemical anchoring for durable high-nickel cathodes in lithium-ion batteries",
@@ -81,7 +87,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d6ta01734g",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W7162294271"
+    "citationUrl": "https://openalex.org/W7162294271",
+    "published": "2026-07-07"
   },
   {
     "title": "A Tough, Adhesive, and Protective Binder Shield for Stabilizing High‐Nickel Cathodes in Lithium‐Ion Batteries",
@@ -93,7 +100,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/aenm.202502765",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4413226247"
+    "citationUrl": "https://openalex.org/W4413226247",
+    "published": "2025-10"
   },
   {
     "title": "Architecture-Tunable Bottlebrush Polymers as Artificial Solid Electrolyte Interphases for Lithium Metal Batteries",
@@ -105,7 +113,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.nanolett.5c02913",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4412489155"
+    "citationUrl": "https://openalex.org/W4412489155",
+    "published": "2025-08-13"
   },
   {
     "title": "Discovery of Optimal Interplay between Grafting Ratio and Side-Chain Interval in Adhesive Polymer Binders for Lithium-Ion Batteries",
@@ -117,7 +126,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acsaem.5c01510",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4411426527"
+    "citationUrl": "https://openalex.org/W4411426527",
+    "published": "2025-07-14"
   },
   {
     "title": "Fluorine‐Free Binder Strategies for High‐Nickel Cathodes: Toward PFAS‐Free Lithium‐Ion Batteries",
@@ -129,7 +139,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/cssc.202501943",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4416887844"
+    "citationUrl": "https://openalex.org/W4416887844",
+    "published": "2026-01"
   },
   {
     "title": "Moisture‐Tolerant, Lithiophilic Artificial Solid Electrolyte Interphase Enables Ambient‐Processable Lithium Metal Anodes",
@@ -141,7 +152,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/aenm.202505981",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4416732768"
+    "citationUrl": "https://openalex.org/W4416732768",
+    "published": "2026-02"
   },
   {
     "title": "Molecularly Engineered Artificial Solid Electrolyte Interphase with Tailored Lithiophilicity and Solvent‐Phobicity for Stable Lithium Metal Batteries",
@@ -153,7 +165,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/smll.202411861",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4407610718"
+    "citationUrl": "https://openalex.org/W4407610718",
+    "published": "2025-06"
   },
   {
     "title": "Untangling the potential of non-entangled bottlebrush block copolymers as separator coating materials for high-rate and long-life sodium metal batteries",
@@ -165,7 +178,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d4ta07347a",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4405322129"
+    "citationUrl": "https://openalex.org/W4405322129",
+    "published": "2025-01-28"
   },
   {
     "title": "A Multiweek Experimental Project Bringing Real-World Lithium Batteries into a Third-Year Undergraduate Analytical Chemistry Laboratory",
@@ -177,7 +191,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.jchemed.4c00854",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4402032595"
+    "citationUrl": "https://openalex.org/W4402032595",
+    "published": "2024-10-08"
   },
   {
     "title": "Bilayer Interphase for Air‐Stable and Dendrite‐Free Lithium Metal Anode Cycling in Carbonate Electrolytes",
@@ -189,7 +204,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/smll.202402213",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4399752625"
+    "citationUrl": "https://openalex.org/W4399752625",
+    "published": "2024-10"
   },
   {
     "title": "Tailoring composite gel polymer electrolytes with regularly arranged pores and silica particles for sodium metal batteries via breath-figure self-assembly",
@@ -201,7 +217,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d3ta06300c",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4389635527"
+    "citationUrl": "https://openalex.org/W4389635527",
+    "published": "2024-01-16"
   },
   {
     "title": "Toward Sustainable Polymer Materials for Rechargeable Batteries: Utilizing Natural Feedstocks and Recycling/Upcycling of Polymer Waste",
@@ -213,7 +230,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/cssc.202401010",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4399390487"
+    "citationUrl": "https://openalex.org/W4399390487",
+    "published": "2024-11-25"
   },
   {
     "title": "Interweaving Elastic and Hydrogen Bond‐Forming Polymers into Highly Tough and Stress‐Relaxable Binders for High‐Performance Silicon Anode in Lithium‐Ion Batteries",
@@ -225,7 +243,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/advs.202302027",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4387033732"
+    "citationUrl": "https://openalex.org/W4387033732",
+    "published": "2023-11"
   },
   {
     "title": "Striking a Balance: Exploring Optimal Functionalities and Composition of Highly Adhesive and Dispersing Binders for High‐Nickel Cathodes in Lithium‐Ion Batteries",
@@ -237,7 +256,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/aenm.202302845",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4387741154"
+    "citationUrl": "https://openalex.org/W4387741154",
+    "published": "2023-12"
   },
   {
     "title": "Regulating Na Electrodeposition by Sodiophilic Grafting onto Porosity-Gradient Gel Polymer Electrolytes for Dendrite-Free Sodium Metal Batteries",
@@ -249,6 +269,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acsami.2c12287",
     "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4306693890"
+    "citationUrl": "https://openalex.org/W4306693890",
+    "published": "2022-10-26"
   }
 ];

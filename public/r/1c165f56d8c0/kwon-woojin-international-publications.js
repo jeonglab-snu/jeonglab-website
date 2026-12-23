@@ -9,7 +9,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1051/0004-6361/202660609",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7203886792"
+    "citationUrl": "https://openalex.org/W7203886792",
+    "published": "2026-10"
   },
   {
     "title": "B-fields and Dust in InterstelLar FiLAments Using Dust POLarization (BALLAD-POL). V. Magnetic Fields and Grain Alignment Mechanisms in Serpens Main Using JCMT/POL−2 Polarization",
@@ -21,7 +22,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/aeb6db",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7226001229"
+    "citationUrl": "https://openalex.org/W7226001229",
+    "published": "2026-11-20"
   },
   {
     "title": "BISTRO Survey: Gravity-dominated and Magnetically Regulated Star Formation in M17 SW",
@@ -33,7 +35,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ae6ce5",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7166062510"
+    "citationUrl": "https://openalex.org/W7166062510",
+    "published": "2026-07-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). XIX. Structures of Molecular Outflows",
@@ -45,7 +48,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-3881/ae3135",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7130513607"
+    "citationUrl": "https://openalex.org/W7130513607",
+    "published": "2026-03-02"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). XXIV. Systematic Investigation of Disk Structures based on Visibility Analysis",
@@ -57,7 +61,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-3881/ae9bb0",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7203931907"
+    "citationUrl": "https://openalex.org/W7203931907",
+    "published": "2026-10-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). XXV. Inclination-induced Minor-axis Brightness Asymmetries Reveal Limited Dust Settling in Embedded Protostellar Disks",
@@ -69,7 +74,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/aeaf4b",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7215074830"
+    "citationUrl": "https://openalex.org/W7215074830",
+    "published": "2026-11-20"
   },
   {
     "title": "HOPS-288: A Laboratory for Complex Organics in Proto-binary/Proto-multiple Systems",
@@ -81,7 +87,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ae38e1",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7131231791"
+    "citationUrl": "https://openalex.org/W7131231791",
+    "published": "2026-03-01"
   },
   {
     "title": "Magnetic Fields and Asymmetric Accretion in the Class 0 Protostellar System L1527 IRS",
@@ -93,7 +100,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/aea568",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7212647924"
+    "citationUrl": "https://openalex.org/W7212647924",
+    "published": "2026-10-10"
   },
   {
     "title": "Multiband ALMA Polarization Observations of BHB 07-11 Reveal Aligned Dust Grains in Complex Spiral Arm Structures",
@@ -105,7 +113,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ae2865",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7130644365"
+    "citationUrl": "https://openalex.org/W7130644365",
+    "published": "2026-03-01"
   },
   {
     "title": "PRODIGE – Envelope to disk with NOEMA: VII. (Complex) organic molecules in the NGC1333 IRAS 4B1 outflow: A new laboratory for shock chemistry",
@@ -117,7 +126,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1051/0004-6361/202658979",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7138887048"
+    "citationUrl": "https://openalex.org/W7138887048",
+    "published": "2026-04"
   },
   {
     "title": "TRAO Survey of the Nearby Filamentary Molecular Clouds, the Universal Nursery of Stars (TRAO-FUNS). IV. Filaments and Dense Cores in the W40 and Serpens South Regions of Aquila",
@@ -129,7 +139,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ae23ca",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7124756407"
+    "citationUrl": "https://openalex.org/W7124756407",
+    "published": "2026-01-20"
   },
   {
     "title": "The relation between DCN/DNC ratios and gas temperature in late-stage massive star-forming regions using Yebes observations",
@@ -141,7 +152,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1051/0004-6361/202661934",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7225388944"
+    "citationUrl": "https://openalex.org/W7225388944",
+    "published": "2026-11"
   },
   {
     "title": "A Bridge between Young Stars Formed by Gravitational Interaction",
@@ -153,7 +165,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/ae279e",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4417501935"
+    "citationUrl": "https://openalex.org/W4417501935",
+    "published": "2025-12-20"
   },
   {
     "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): Nested Morphological and Kinematic Structures of Outflows Revealed in SiO and CO Emission",
@@ -165,7 +178,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad9275",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4406377081"
+    "citationUrl": "https://openalex.org/W4406377081",
+    "published": "2025-01-01"
   },
   {
     "title": "ALMASOP. A Rotating Feature Rich in Complex Organic Molecules in a Protostellar Core",
@@ -177,7 +191,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ade7fc",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4412997328"
+    "citationUrl": "https://openalex.org/W4412997328",
+    "published": "2025-08-10"
   },
   {
     "title": "Characterizing Magnetic Properties of Young Protostars in Orion",
@@ -189,7 +204,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/adc30b",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4409687499"
+    "citationUrl": "https://openalex.org/W4409687499",
+    "published": "2025-05-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). XVII. A Compact but Structured Keplerian Disk and Large-scale Streamers Revealed in the Class I Protostellar System IRAS 04169+2702",
@@ -201,7 +217,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ade684",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4415655307"
+    "citationUrl": "https://openalex.org/W4415655307",
+    "published": "2025-11-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). XXI. Limited Role of Streamers in Mass Supply to the Disk in the Class 0 Protostar IRAS 16544-1604",
@@ -213,7 +230,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/adc72a",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4410567193"
+    "citationUrl": "https://openalex.org/W4410567193",
+    "published": "2025-06-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). XXII. Keplerian Disk, Disk Structures, and Jets/Outflows in the Class 0 Protostar IRAS 04166+2706",
@@ -225,7 +243,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/adfa92",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4414736457"
+    "citationUrl": "https://openalex.org/W4414736457",
+    "published": "2025-10-10"
   },
   {
     "title": "First Results from ALPPS: A Sub-Alfvénic Streamer in SVS 13A",
@@ -237,7 +256,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/ae0c04",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4415357374"
+    "citationUrl": "https://openalex.org/W4415357374",
+    "published": "2025-10-20"
   },
   {
     "title": "L1448 IRS3B: Dust Polarization Aligned with Spiral Features, Tracing Gas Flows",
@@ -249,7 +269,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/adcb9f",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4410568191"
+    "citationUrl": "https://openalex.org/W4410568191",
+    "published": "2025-06-01"
   },
   {
     "title": "The Hourglass-shaped Magnetic Fields and Dust Filaments in the HH 211 Protostellar Envelope",
@@ -261,7 +282,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ae0710",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4415902341"
+    "citationUrl": "https://openalex.org/W4415902341",
+    "published": "2025-11-10"
   },
   {
     "title": "The JCMT BISTRO Survey: Magnetic Fields Align with Orbital Structure in the Galactic Center",
@@ -273,7 +295,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/adbc67",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4408777420"
+    "citationUrl": "https://openalex.org/W4408777420",
+    "published": "2025-03-20"
   },
   {
     "title": "The JCMT BISTRO Survey: Unveiling the Magnetic Fields around Galactic Center",
@@ -285,7 +308,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/adbe34",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4409587109"
+    "citationUrl": "https://openalex.org/W4409587109",
+    "published": "2025-04-20"
   },
   {
     "title": "The JCMT BISTRO-3 Survey: Variation of Magnetic Field Orientations on Parsec and Subparsec Scales in the Massive Star-forming Region G28.34+0.06",
@@ -297,7 +321,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/adce80",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4410791141"
+    "citationUrl": "https://openalex.org/W4410791141",
+    "published": "2025-06-01"
   },
   {
     "title": "The Protostars in Orion: Characterizing the Properties of Their Magnetized Envelopes",
@@ -309,7 +334,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad9ea4",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4407944021"
+    "citationUrl": "https://openalex.org/W4407944021",
+    "published": "2025-03-01"
   },
   {
     "title": "A Tale of Three: Magnetic Fields along the Orion Integral-shaped Filament as Revealed by the JCMT BISTRO Survey",
@@ -321,7 +347,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/ad93d2",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4405658068"
+    "citationUrl": "https://openalex.org/W4405658068",
+    "published": "2024-12-20"
   },
   {
     "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): Discovery of an Extremely Dense and Compact Object Embedded in the Prestellar Core G208.68-19.92-N2",
@@ -333,7 +360,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad09e2",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4390988219"
+    "citationUrl": "https://openalex.org/W4390988219",
+    "published": "2024-01-01"
   },
   {
     "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): Molecular Jets and Episodic Accretion in Protostars",
@@ -345,7 +373,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-3881/ad152b",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4391137550"
+    "citationUrl": "https://openalex.org/W4391137550",
+    "published": "2024-02-01"
   },
   {
     "title": "ALMASOP. The Localized and Chemically Rich Features near the Bases of the Protostellar Jet in HOPS 87",
@@ -357,7 +386,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad7e25",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4404298775"
+    "citationUrl": "https://openalex.org/W4404298775",
+    "published": "2024-11-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). XIII. Aligned Disks with Nonsettled Dust around the Newly Resolved Class 0 Protobinary R CrA IRAS 32",
@@ -369,7 +399,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad3442",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4395478498"
+    "citationUrl": "https://openalex.org/W4395478498",
+    "published": "2024-05-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). XIV. Flared Dust Distribution and Viscous Accretion Heating of the Disk around R CrA IRS 7B-a",
@@ -381,7 +412,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad1f57",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4392715807"
+    "citationUrl": "https://openalex.org/W4392715807",
+    "published": "2024-03-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). XV. Influence of Magnetic Field Morphology in Dense Cores on Sizes of Protostellar Disks",
@@ -393,7 +425,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad4c6b",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4400415481"
+    "citationUrl": "https://openalex.org/W4400415481",
+    "published": "2024-07-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk): XVI. Asymmetric dust disk driving a multicomponent molecular outflow in the young Class 0 protostar GSS30 IRS3",
@@ -405,7 +438,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1051/0004-6361/202449981",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4401203248"
+    "citationUrl": "https://openalex.org/W4401203248",
+    "published": "2024-10"
   },
   {
     "title": "Early Planet Formation in Embedded Disks. XI. A High-resolution View Toward the BHR 71 Class 0 Protostellar Wide Binary",
@@ -417,7 +451,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad655e",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4403045342"
+    "citationUrl": "https://openalex.org/W4403045342",
+    "published": "2024-10-01"
   },
   {
     "title": "Filamentary Network and Magnetic Field Structures Revealed with BISTRO in the High-mass Star-forming Region NGC 2264: Global Properties and Local Magnetogravitational Configurations",
@@ -429,7 +464,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad165b",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4391825225"
+    "citationUrl": "https://openalex.org/W4391825225",
+    "published": "2024-02-01"
   },
   {
     "title": "JCMT 850 μm Continuum Observations of Density Structures in the G35 Molecular Complex",
@@ -441,7 +477,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad6a5f",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4403433053"
+    "citationUrl": "https://openalex.org/W4403433053",
+    "published": "2024-10-01"
   },
   {
     "title": "On the Magnetic Field Properties of Protostellar Envelopes in Orion",
@@ -453,7 +490,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/ad27d4",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4391800904"
+    "citationUrl": "https://openalex.org/W4391800904",
+    "published": "2024-03-01"
   },
   {
     "title": "On the Scarcity of Dense Cores (n > 105 cm−3) in High-latitude Planck Galactic Cold Clumps",
@@ -465,7 +503,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/ad21e6",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4391335142"
+    "citationUrl": "https://openalex.org/W4391335142",
+    "published": "2024-03-01"
   },
   {
     "title": "Panchromatic (Sub)millimeter polarization observations of HL Tau unveil aligned scattering grains",
@@ -477,7 +516,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1093/mnras/stae040",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4390654743"
+    "citationUrl": "https://openalex.org/W4390654743",
+    "published": "2024-01-13"
   },
   {
     "title": "Relative alignments between magnetic fields, velocity gradients, and dust emission gradients in NGC 1333",
@@ -489,7 +529,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1093/mnras/stae1829",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4401229062"
+    "citationUrl": "https://openalex.org/W4401229062",
+    "published": "2024-08-21"
   },
   {
     "title": "The Formation of Filaments and Dense Cores in the Cocoon Nebula (IC 5146)",
@@ -501,7 +542,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad4f85",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4399116095"
+    "citationUrl": "https://openalex.org/W4399116095",
+    "published": "2024-08-01"
   },
   {
     "title": "The JCMT BISTRO Survey: The Magnetic Fields of the IC 348 Star-forming Region",
@@ -513,7 +555,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad88ed",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4404856258"
+    "citationUrl": "https://openalex.org/W4404856258",
+    "published": "2024-12-01"
   },
   {
     "title": "The JCMT BISTRO Survey: the magnetized evolution of star-forming cores in the Ophiuchus molecular cloud interpreted using histograms of relative orientation",
@@ -525,7 +568,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1093/mnras/stae2659",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4404876093"
+    "citationUrl": "https://openalex.org/W4404876093",
+    "published": "2024-12-12"
   },
   {
     "title": "The Magnetic Field in Quiescent Star-forming Filament G16.96+0.27",
@@ -537,7 +581,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad8912",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4404778813"
+    "citationUrl": "https://openalex.org/W4404778813",
+    "published": "2024-12-01"
   },
   {
     "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): A Forming Quadruple System with Continuum “Ribbons” and Intricate Outflows",
@@ -549,7 +594,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/acdddf",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4384699418"
+    "citationUrl": "https://openalex.org/W4384699418",
+    "published": "2023-07-01"
   },
   {
     "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): Density Structure of Centrally Concentrated Prestellar Cores from Multiscale Observations",
@@ -561,7 +607,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acbc26",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4327626985"
+    "citationUrl": "https://openalex.org/W4327626985",
+    "published": "2023-03-01"
   },
   {
     "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): The Warm-envelope Origin of Hot Corinos",
@@ -573,7 +620,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acefcf",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4387783899"
+    "citationUrl": "https://openalex.org/W4387783899",
+    "published": "2023-10-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). I. Overview of the Program and First Results",
@@ -585,7 +633,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acd384",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4382197383"
+    "citationUrl": "https://openalex.org/W4382197383",
+    "published": "2023-07-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). II. Limited Dust Settling and Prominent Snow Surfaces in the Edge-on Class I Disk IRAS 04302+2247",
@@ -597,7 +646,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acd5c9",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4382318873"
+    "citationUrl": "https://openalex.org/W4382318873",
+    "published": "2023-07-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). III. A First High-resolution View of Submillimeter Continuum and Molecular Line Emission toward the Class 0 Protostar L1527 IRS",
@@ -609,7 +659,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/accf87",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4382197364"
+    "citationUrl": "https://openalex.org/W4382197364",
+    "published": "2023-07-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). IV. The Ringed and Warped Structure of the Disk around the Class I Protostar L1489 IRS",
@@ -621,7 +672,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/accd71",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4382318926"
+    "citationUrl": "https://openalex.org/W4382318926",
+    "published": "2023-07-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). IX. High-resolution ALMA Observations of the Class 0 Protostar R CrA IRS5N and Its Surroundings",
@@ -633,7 +685,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ace35c",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4386113398"
+    "citationUrl": "https://openalex.org/W4386113398",
+    "published": "2023-09-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). V. Possible Annular Substructure in a Circumstellar Disk in the Ced110 IRS4 System",
@@ -645,7 +698,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ace52d",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4386149805"
+    "citationUrl": "https://openalex.org/W4386149805",
+    "published": "2023-09-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). VI. Kinematic Structures around the Very-low-mass Protostar IRAS 16253-2429",
@@ -657,7 +711,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ace624",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4386158092"
+    "citationUrl": "https://openalex.org/W4386158092",
+    "published": "2023-09-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). VII. Keplerian Disk, Disk Substructure, and Accretion Streamers in the Class 0 Protostar IRAS 16544–1604 in CB 68",
@@ -669,7 +724,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acdd7a",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4385924962"
+    "citationUrl": "https://openalex.org/W4385924962",
+    "published": "2023-08-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). VIII. A Small Protostellar Disk around the Extremely Low Mass and Young Class 0 Protostar IRAS 15398–3359",
@@ -681,7 +737,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad003a",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4388639841"
+    "citationUrl": "https://openalex.org/W4388639841",
+    "published": "2023-11-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). X. Compact Disks, Extended Infall, and a Fossil Outburst in the Class I Oph IRS43 Binary",
@@ -693,7 +750,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acfd24",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4388498423"
+    "citationUrl": "https://openalex.org/W4388498423",
+    "published": "2023-11-01"
   },
   {
     "title": "Early Planet Formation in Embedded Disks (eDisk). XII. Accretion Streamers, Protoplanetary Disk, and Outflow in the Class I Source Oph IRS 63",
@@ -705,7 +763,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acf7c1",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4388697286"
+    "citationUrl": "https://openalex.org/W4388697286",
+    "published": "2023-11-01"
   },
   {
     "title": "First BISTRO Observations of the Dark Cloud Taurus L1495A-B10: The Role of the Magnetic Field in the Earliest Stages of Low-mass Star Formation",
@@ -717,7 +776,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acbea4",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4361272725"
+    "citationUrl": "https://openalex.org/W4361272725",
+    "published": "2023-04-01"
   },
   {
     "title": "Grain Growth and Dust Segregation Revealed by Multiwavelength Analysis of the Class I Protostellar Disk WL 17",
@@ -729,7 +789,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acf853",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4387305699"
+    "citationUrl": "https://openalex.org/W4387305699",
+    "published": "2023-10-01"
   },
   {
     "title": "JCMT BISTRO Observations: Magnetic Field Morphology of Bubbles Associated with NGC 6334",
@@ -741,7 +802,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acac81",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4321503464"
+    "citationUrl": "https://openalex.org/W4321503464",
+    "published": "2023-02-01"
   },
   {
     "title": "Magnetic Fields and Fragmentation of Filaments in the Hub of California-X",
@@ -753,7 +815,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acd540",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4383371702"
+    "citationUrl": "https://openalex.org/W4383371702",
+    "published": "2023-07-01"
   },
   {
     "title": "TRAO Survey of Nearby Filamentary Molecular Clouds, the Universal Nursery of Stars (TRAO-FUNS). III. Filaments and Dense Cores in the NGC 2068 and NGC 2071 Regions of Orion B",
@@ -765,7 +828,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acf8c2",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4388285969"
+    "citationUrl": "https://openalex.org/W4388285969",
+    "published": "2023-11-01"
   },
   {
     "title": "The JCMT BISTRO Survey: Studying the Complex Magnetic Field of L43",
@@ -777,7 +841,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acd6f2",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4384297188"
+    "citationUrl": "https://openalex.org/W4384297188",
+    "published": "2023-07-01"
   },
   {
     "title": "A VLA View of the Flared, Asymmetric Disk around the Class 0 Protostar L1527 IRS",
@@ -789,7 +854,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ac7a3b",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4283735989"
+    "citationUrl": "https://openalex.org/W4283735989",
+    "published": "2022-08-01"
   },
   {
     "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): Deriving Inclination Angle and Velocity of the Protostellar Jets from Their SiO Knots",
@@ -801,19 +867,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/ac6a53",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4225081535"
-  },
-  {
-    "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): Detection of a Dense SiO Jet in the Evolved Protostellar Phase",
-    "authors": "Somnath Dutta, Chin-Fei Lee, Doug Johnstone, Tie Liu, Naomi Hirano, Sheng-Yuan Liu, Jeong-Eun Lee, Hsien Shang, Ken’ichi Tatematsu, Kee-Tae Kim, Dipen Sahu, Patricio Sanhueza, James Di Francesco, Kai-Syun Jhan, Chang Won Lee, Woojin Kwon, Shanghuo Li, Leonardo Bronfman, Hong-li Liu, Alessio Traficante, Yi-Jehng Kuan, Shih-Ying Hsu, Anthony Moraghan, Chun-Fan Liu, David Eden, Archana Soam, Qiuyi Luo, (ALMASOP Team)",
-    "year": 2022,
-    "venue": "The Astrophysical Journal, 925(1), 11",
-    "doi": "10.3847/1538-4357/ac3424",
-    "citations": 12,
-    "citationDatabase": "OpenAlex",
-    "url": "https://doi.org/10.3847/1538-4357/ac3424",
-    "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4205865801"
+    "citationUrl": "https://openalex.org/W4225081535",
+    "published": "2022-05-01"
   },
   {
     "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): Evidence for a Molecular Jet Launched at an Unprecedented Early Phase of Protostellar Evolution",
@@ -825,7 +880,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ac67a1",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4223973071"
+    "citationUrl": "https://openalex.org/W4223973071",
+    "published": "2022-06-01"
   },
   {
     "title": "ALMA Survey of Orion Planck Galactic Cold Clumps (ALMASOP): How Do Dense Core Properties Affect the Multiplicity of Protostars?",
@@ -837,19 +893,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ac66d9",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4224036210"
-  },
-  {
-    "title": "B-fields in Star-forming Region Observations (BISTRO): Magnetic Fields in the Filamentary Structures of Serpens Main",
-    "authors": "Woojin Kwon, Kate Pattle, Sarah Sadavoy, Charles L. H. Hull, Doug Johnstone, Derek Ward-Thompson, James Di Francesco, Patrick M. Koch, Ray Furuya, Yasuo Doi 외 90명 (대형 공동연구, 저자 100명)",
-    "year": 2022,
-    "venue": "The Astrophysical Journal, 926(2), 163",
-    "doi": "10.3847/1538-4357/ac4bbe",
-    "citations": 48,
-    "citationDatabase": "OpenAlex",
-    "url": "https://doi.org/10.3847/1538-4357/ac4bbe",
-    "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4214744376"
+    "citationUrl": "https://openalex.org/W4224036210",
+    "published": "2022-06-01"
   },
   {
     "title": "Effects of Magnetic Field Orientations in Dense Cores on Gas Kinematics in Protostellar Envelopes",
@@ -861,7 +906,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ac63bc",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4224911349"
+    "citationUrl": "https://openalex.org/W4224911349",
+    "published": "2022-05-01"
   },
   {
     "title": "Evolution of the Hub-filament Structures in IC 5146 in the Context of the Energy Balance of Gravity, Turbulence, and Magnetic Field",
@@ -873,7 +919,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-3881/ac8a43",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4301585443"
+    "citationUrl": "https://openalex.org/W4301585443",
+    "published": "2022-11-01"
   },
   {
     "title": "Magnetic fields and outflows in the large Bok globule CB 54",
@@ -885,7 +932,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1093/mnras/stac1356",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4280648035"
+    "citationUrl": "https://openalex.org/W4280648035",
+    "published": "2022-07-20"
   },
   {
     "title": "The JCMT BISTRO Survey: A Spiral Magnetic Field in a Hub-filament Structure, Monoceros R2",
@@ -897,7 +945,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ac99e0",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4312074043"
+    "citationUrl": "https://openalex.org/W4312074043",
+    "published": "2022-12-01"
   },
   {
     "title": "The JCMT BISTRO Survey: multiwavelength polarimetry of bright regions in NGC 2071 in the far-infrared/submillimetre range, with POL-2 and HAWC+",
@@ -909,7 +958,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1093/mnras/stac528",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4214907077"
+    "citationUrl": "https://openalex.org/W4214907077",
+    "published": "2022-03-24"
   },
   {
     "title": "The JCMT BISTRO-2 Survey: Magnetic Fields of the Massive DR21 Filament",
@@ -921,6 +971,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ac9dfb",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4312070186"
+    "citationUrl": "https://openalex.org/W4312070186",
+    "published": "2022-12-01"
   }
 ];

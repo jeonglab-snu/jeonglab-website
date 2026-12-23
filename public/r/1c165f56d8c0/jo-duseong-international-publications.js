@@ -9,7 +9,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.5194/acp-26-6427-2026",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4410333942"
+    "citationUrl": "https://openalex.org/W4410333942",
+    "published": "2026-05-12"
   },
   {
     "title": "Contrasting air pollution responses to hourly varying anthropogenic NO x emissions in the contiguous United States",
@@ -21,7 +22,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.5194/acp-26-6683-2026",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7161561115"
+    "citationUrl": "https://openalex.org/W7161561115",
+    "published": "2026-05-18"
   },
   {
     "title": "Radical chemistry and ozone responses under different chemical mechanisms in WRF-Chem: Implications for emission control strategies",
@@ -33,7 +35,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.atmosenv.2026.122198",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7165783429"
+    "citationUrl": "https://openalex.org/W7165783429",
+    "published": "2026-10"
   },
   {
     "title": "The effect of organic nucleation on the indirect radiative forcing with a semi-explicit chemical mechanism for highly oxygenated organic molecules (HOMs)",
@@ -45,7 +48,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.5194/acp-26-4439-2026",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7147567781"
+    "citationUrl": "https://openalex.org/W7147567781",
+    "published": "2026-04-01"
   },
   {
     "title": "The role of reduced aerosol masking from air pollutant emission reductions in recent global warming acceleration (2013–2023)",
@@ -57,7 +61,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1073/pnas.2534130123",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7161556461"
+    "citationUrl": "https://openalex.org/W7161556461",
+    "published": "2026-05-26"
   },
   {
     "title": "Disproportionately large impacts of wildland-urban interface fire emissions on global air quality and human health",
@@ -69,7 +74,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1126/sciadv.adr2616",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4408423656"
+    "citationUrl": "https://openalex.org/W4408423656",
+    "published": "2025-03-14"
   },
   {
     "title": "Evaluation of ozone and its precursors using the Multi-Scale Infrastructure for Chemistry and Aerosols Version 0 (MUSICAv0) during the Michigan–Ontario Ozone Source Experiment (MOOSE)",
@@ -81,7 +87,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.5194/gmd-18-6737-2025",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4414747670"
+    "citationUrl": "https://openalex.org/W4414747670",
+    "published": "2025-10-02"
   },
   {
     "title": "Impact of CrIS-Derived NH 3 Emission Updates on Simulated Nitrate and Ammonium Aerosols over East Asia",
@@ -93,7 +100,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.est.5c08113",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7117255597"
+    "citationUrl": "https://openalex.org/W7117255597",
+    "published": "2026-01-13"
   },
   {
     "title": "Global modeling of aerosol nucleation with a semi-explicit chemical mechanism for highly oxygenated organic molecules (HOMs)",
@@ -105,7 +113,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.5194/acp-24-11365-2024",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4403339643"
+    "citationUrl": "https://openalex.org/W4403339643",
+    "published": "2024-10-11"
   },
   {
     "title": "Multiscale CO Budget Estimates Across South America: Quantifying Local Sources and Long Range Transport",
@@ -117,7 +126,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2023jd040434",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4394781475"
+    "citationUrl": "https://openalex.org/W4394781475",
+    "published": "2024-04-28"
   },
   {
     "title": "Quantifying the diurnal variation in atmospheric NO 2 from Geostationary Environment Monitoring Spectrometer (GEMS) observations",
@@ -129,7 +139,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.5194/acp-24-8943-2024",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4401596522"
+    "citationUrl": "https://openalex.org/W4401596522",
+    "published": "2024-08-15"
   },
   {
     "title": "A Scheme for Representing Aromatic Secondary Organic Aerosols in Chemical Transport Models: Application to Source Attribution of Organic Aerosols Over South Korea During the KORUS‐AQ Campaign",
@@ -141,7 +152,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2022jd037257",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4361293162"
+    "citationUrl": "https://openalex.org/W4361293162",
+    "published": "2023-04-27"
   },
   {
     "title": "A new simplified parameterization of secondary organic aerosol in the Community Earth System Model Version 2 (CESM2; CAM6.3)",
@@ -153,7 +165,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.5194/gmd-16-3893-2023",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4384030260"
+    "citationUrl": "https://openalex.org/W4384030260",
+    "published": "2023-07-12"
   },
   {
     "title": "Comparison of Urban Air Quality Simulations During the KORUS‐AQ Campaign With Regionally Refined Versus Global Uniform Grids in the Multi‐Scale Infrastructure for Chemistry and Aerosols (MUSICA) Version 0",
@@ -165,7 +178,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2022ms003458",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4383262790"
+    "citationUrl": "https://openalex.org/W4383262790",
+    "published": "2023-07"
   },
   {
     "title": "Exploring the Factors Controlling the Long‐Term Trend (1988–2019) of Surface Organic Aerosols in the Continental United States by Simulations",
@@ -177,7 +191,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2022jd037935",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4366410434"
+    "citationUrl": "https://openalex.org/W4366410434",
+    "published": "2023-05-16"
   },
   {
     "title": "Global Health and Climate Effects of Organic Aerosols from Different Sources",
@@ -189,7 +204,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.est.3c02823",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4386467403"
+    "citationUrl": "https://openalex.org/W4386467403",
+    "published": "2023-09-19"
   },
   {
     "title": "Impact of changes in refractive indices of secondary organic aerosols on precipitation over China during 1980–2019",
@@ -201,7 +217,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.atmosenv.2023.119644",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4319765820"
+    "citationUrl": "https://openalex.org/W4319765820",
+    "published": "2023-04"
   },
   {
     "title": "Midlatitude Ozone Depletion and Air Quality Impacts from Industrial Halogen Emissions in the Great Salt Lake Basin",
@@ -213,7 +230,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.est.2c05376",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4317951999"
+    "citationUrl": "https://openalex.org/W4317951999",
+    "published": "2023-02-07"
   },
   {
     "title": "Evaluating the Impact of Chemical Complexity and Horizontal Resolution on Tropospheric Ozone Over the Conterminous US With a Global Variable Resolution Chemistry Model",
@@ -225,30 +243,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2021ms002889",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4281250027"
-  },
-  {
-    "title": "Evaluation of Secondary Organic Aerosol (SOA) Simulations for Seoul, Korea",
-    "authors": "Yujin J. Oak, Rokjin J. Park, Duseong S. Jo, Alma Hodzic, Jose L. Jimenez, Pedro Campuzano‐Jost, Benjamin A. Nault, Hwajin Kim, Hyeonmin Kim, Eunjo S. Ha, Chang‐Keun Song, Seung‐Muk Yi, Glenn S. Diskin, Andrew J. Weinheimer, Donald R. Blake, Armin Wisthaler, Mihee Shim, Yoonmi Shin",
-    "year": 2022,
-    "venue": "Journal of Advances in Modeling Earth Systems, 14(2), e2021MS002760",
-    "doi": "10.1029/2021ms002760",
-    "citations": 33,
-    "citationDatabase": "OpenAlex",
-    "url": "https://doi.org/10.1029/2021ms002760",
-    "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4210589683"
-  },
-  {
-    "title": "Exploring dimethyl sulfide (DMS) oxidation and implications for global aerosol radiative forcing",
-    "authors": "Ka Ming Fung, Colette L. Heald, Jesse H. Kroll, Siyuan Wang, Duseong S. Jo, Andrew Gettelman, Zheng Lu, Xiaohong Liu, Rahul A. Zaveri, Eric C. Apel, Donald R. Blake, Jose-Luis Jimenez, Pedro Campuzano-Jost, Patrick R. Veres, Timothy S. Bates, John E. Shilling, Maria Zawadowicz",
-    "year": 2022,
-    "venue": "Atmospheric chemistry and physics, 22(2), 1549–1573",
-    "doi": "10.5194/acp-22-1549-2022",
-    "citations": 177,
-    "citationDatabase": "OpenAlex",
-    "url": "https://doi.org/10.5194/acp-22-1549-2022",
-    "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4210278176"
+    "citationUrl": "https://openalex.org/W4281250027",
+    "published": "2022-06"
   }
 ];

@@ -9,7 +9,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/2211-5463.13917",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4403802033"
+    "citationUrl": "https://openalex.org/W4403802033",
+    "published": "2025-01"
   },
   {
     "title": "Deubiquitinase USP2 stabilizes the MRE11–RAD50–NBS1 complex at DNA double-strand break sites by counteracting the ubiquitination of NBS1",
@@ -21,6 +22,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.jbc.2022.102752",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4309938638"
+    "citationUrl": "https://openalex.org/W4309938638",
+    "published": "2023-01"
   }
 ];

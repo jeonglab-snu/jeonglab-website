@@ -9,7 +9,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1109/jstars.2026.3678822",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W7143400339"
+    "citationUrl": "https://openalex.org/W7143400339",
+    "published": "2026"
   },
   {
     "title": "Diurnal Variability of Submesoscale Chlorophyll‐a Fronts Revealed by Hourly Geostationary Satellite Observations",
@@ -21,7 +22,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2025gl117201",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4414782601"
+    "citationUrl": "https://openalex.org/W4414782601",
+    "published": "2025-10-16"
   },
   {
     "title": "Hyperspectral remote sensing and clustering techniques for monitoring marine hazardous and noxious substance spills",
@@ -33,7 +35,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/2150704x.2025.2513559",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4410992355"
+    "citationUrl": "https://openalex.org/W4410992355",
+    "published": "2025-08-03"
   },
   {
     "title": "Long-term water types and satellite chlorophyll a variability in a river discharge environment around Ieodo Ocean Research Station",
@@ -45,7 +48,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41598-025-13428-y",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4412854888"
+    "citationUrl": "https://openalex.org/W4412854888",
+    "published": "2025-08-02"
   },
   {
     "title": "Validation of Sea Surface Temperature From GK-2A Geostationary Satellite and Error Reduction Considering Impact of Satellite Zenith Angle",
@@ -57,7 +61,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1109/jstars.2025.3557003",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4409129575"
+    "citationUrl": "https://openalex.org/W4409129575",
+    "published": "2025"
   },
   {
     "title": "Aerial hyperspectral remote sensing detection for maritime search and surveillance of floating small objects",
@@ -69,7 +74,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.asr.2023.06.055",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4382930324"
+    "citationUrl": "https://openalex.org/W4382930324",
+    "published": "2023-09"
   },
   {
     "title": "Estimation of hazardous and noxious substance (toluene) thickness using hyperspectral remote sensing",
@@ -81,7 +87,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3389/fenvs.2023.1130585",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4323666614"
+    "citationUrl": "https://openalex.org/W4323666614",
+    "published": "2023-03-09"
   },
   {
     "title": "Incidence of harmful algal blooms in pristine subtropical ocean: a satellite remote sensing approach (Jeju Island)",
@@ -93,7 +100,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3389/fmars.2023.1149657",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4380052616"
+    "citationUrl": "https://openalex.org/W4380052616",
+    "published": "2023-06-08"
   },
   {
     "title": "Oceanic response to typhoons in the Northwest Pacific using Aquarius and SMAP data (2011–2020)",
@@ -105,19 +113,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3389/fmars.2022.1037029",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4316669355"
-  },
-  {
-    "title": "Application of Non-stationary Extreme Value Analysis to Satellite-Observed Sea Surface Temperature Data for Past Decades",
-    "authors": "Eun-Young Lee, Kyung-Ae Park",
-    "year": 2022,
-    "venue": "Frontiers in Marine Science, 8, 798408",
-    "doi": "10.3389/fmars.2021.798408",
-    "citations": 6,
-    "citationDatabase": "OpenAlex",
-    "url": "https://doi.org/10.3389/fmars.2021.798408",
-    "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4206076527"
+    "citationUrl": "https://openalex.org/W4316669355",
+    "published": "2023-01-17"
   },
   {
     "title": "Satellite-Observed Chlorophyll-a Concentration Variability in the East Sea (Japan Sea): Seasonal Cycle, Long-Term Trend, and Response to Climate Index",
@@ -129,18 +126,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3389/fmars.2022.807570",
     "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4220777029"
-  },
-  {
-    "title": "Validation of significant wave height from Jason-3 and Sentinel-3A/B and relation to tidal currents in coastal regions of the Korean Peninsula",
-    "authors": "Hye-Jin Woo, Kyung-Ae Park",
-    "year": 2022,
-    "venue": "International Journal of Remote Sensing, 43(3), 961–996",
-    "doi": "10.1080/01431161.2022.2026520",
-    "citations": 12,
-    "citationDatabase": "OpenAlex",
-    "url": "https://doi.org/10.1080/01431161.2022.2026520",
-    "citationCheckedAt": "2026-12-17",
-    "citationUrl": "https://openalex.org/W4211036201"
+    "citationUrl": "https://openalex.org/W4220777029",
+    "published": "2022-03-22"
   }
 ];

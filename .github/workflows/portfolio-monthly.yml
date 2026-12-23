@@ -36,6 +36,13 @@ jobs:
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: node scripts/portfolio/update-openalex.mjs
+      - name: 별도 목록 논문의 게재년월 확인(KCI 발행 연월·Crossref)
+        continue-on-error: true
+        env:
+          KCI_API_KEY: ${{ secrets.KCI_API_KEY }}
+        run: node scripts/portfolio/pub-dates.mjs --kci --crossref
+      - name: 별도 목록에 게재년월 반영(기준일 전 논문 빼기)
+        run: node scripts/portfolio/apply-pub-dates.mjs
       - name: 별도 목록의 공유 연구자를 본 목록에 맞추기
         run: node scripts/portfolio/sync-subset.mjs
       - name: 새 논문의 제1·교신저자 구분 확인

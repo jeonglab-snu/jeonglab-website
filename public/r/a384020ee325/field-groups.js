@@ -47,9 +47,31 @@
   const containers = () => [...section.querySelectorAll('[role="tabpanel"] .paper-list, [role="tabpanel"] .paper-grid')]
     .filter(el => !el.closest('.field-group'));
   const allCards = () => {
-    const allTab = [...section.querySelectorAll('.publication-tabs [role="tab"]')].find(tab => /전체/.test(tab.textContent));
+    const allTab = [...section.querySelectorAll('.publication-tabs [role="tab"]')].find(tab => !tab.hidden && /전체/.test(tab.textContent));
     const allPanel = allTab && document.getElementById(allTab.getAttribute('aria-controls'));
     return allPanel ? [...allPanel.querySelectorAll('article.paper')] : [];
+  };
+
+  // 보기 탭(전체·주저자)의 건수와 요약 줄은 지금 고른 분야 논문만 셉니다(정대홍 교수 요청, 2026-12-23: 예전에는 두 분야 합계였음).
+  const viewTabsAll = () => [...section.querySelectorAll('.publication-tabs [role="tab"]')];
+  const relabel = () => {
+    if (!current || current === 'books') return;
+    for (const tab of viewTabsAll().filter(t => !t.hidden)) {
+      const panel = document.getElementById(tab.getAttribute('aria-controls'));
+      if (!panel) continue;
+      const n = [...panel.querySelectorAll('article.paper')].filter(c => c.dataset.field === current).length;
+      const base = (tab.dataset.baseLabel ||= tab.textContent.replace(/\s*\(\d+건\)\s*$/, '').trim());
+      tab.textContent = `${F.LABELS[current]} ${/주저자/.test(base) ? '주저자 논문' : '전체 논문'} (${n}건)`;
+    }
+    const summary = document.getElementById('publication-summary');
+    const all = allCards();
+    if (summary && all.length) {
+      const mine = all.filter(c => c.dataset.field === current);
+      const leadTab = viewTabsAll().find(t => !t.hidden && /주저자/.test(t.textContent));
+      const leadPanel = leadTab && document.getElementById(leadTab.getAttribute('aria-controls'));
+      const lead = leadPanel ? [...leadPanel.querySelectorAll('article.paper')].filter(c => c.dataset.field === current).length : 0;
+      summary.textContent = `${F.LABELS[current]} ${mine.length}편 (국제학술지 ${mine.filter(isIntl).length}편) · 주저자 ${lead}편 · 두 분야 합계 ${all.length}편`;
+    }
   };
 
   // '최근 3년' 보기는 쓰지 않습니다(정대홍 교수 요청, 2026-12-21). 탭과 칸은 목록 스크립트가 쓰므로 지우지 않고 숨기고, '전체' 보기를 엽니다.
@@ -97,6 +119,7 @@
     if (writing) writing.hidden = key !== 'books';
     if (key !== 'books') section.dataset.activeField = key;
     if (remember && location.hash.slice(1) !== key) history.replaceState(null, '', `#${key}`);
+    relabel();
   };
   buttons.forEach((b, i) => {
     b.addEventListener('click', () => select(b.dataset.category));
@@ -110,6 +133,7 @@
   });
 
   const apply = event => {
+    viewTabsAll().forEach(t => { if (!/^(과학|교육) 분야 /.test(t.textContent)) delete t.dataset.baseLabel; });
     containers().forEach(group);
     const all = allCards();
     const counts = Object.fromEntries(F.ORDER.map(f => [f, all.filter(c => c.dataset.field === f)]));
@@ -127,6 +151,7 @@
       // 처음에는 주소의 #science·#education·#books, 없으면 논문이 더 많은 분야
       select(KEYS.includes(fromHash) ? fromHash : F.ORDER.reduce((a, b) => (counts[b].length > counts[a].length ? b : a)), false, false);
     }
+    relabel();
   };
   document.addEventListener('publications:rendered', apply);
   apply();

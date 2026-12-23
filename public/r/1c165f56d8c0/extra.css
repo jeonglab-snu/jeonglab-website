@@ -89,3 +89,10 @@ main>.analysis-link:first-child{margin-left:0}
 .person-card.clickable{cursor:pointer}
 .person-link{color:inherit;text-decoration:none}
 .person-link:hover,.person-link:focus-visible{color:#23634f;text-decoration:underline;text-underline-offset:3px}
+/* 최근 실적 ↔ 통산 실적 전환 (2026-12-23) */
+.field-summary-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px}
+.scope-switch{display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:#fff;font-size:13px}
+.scope-switch a{padding:7px 14px;color:#40634f;text-decoration:none;white-space:nowrap}
+.scope-switch a[aria-current="page"]{background:#23634f;color:#fff;font-weight:700}
+.scope-switch a:not([aria-current]):hover{background:#e8f6f0}
+.profile-contact a.scope-link{font-weight:700}

@@ -56,7 +56,14 @@ const fieldsHtml = f => `<span class="paper-count fields">과학 분야 ${f.scie
 // 별도 목록(인포스피어) 첫 화면의 분야별 요약표(정대홍 교수 요청, 2026-12-21). rows: [{dept, slug, name, cat}] (카드 순서)
 // books(연구자 페이지의 저술·교재 카드 수), cat.fields(분야별 편수)와 cat.fieldIntl(분야별 국제학술지 편수, 해외 목록 미조사면 'N.A.')로 만듭니다.
 const SUMMARY_START = '<!-- field-summary:start -->', SUMMARY_END = '<!-- field-summary:end -->';
-const summaryHtml = rows => { // rows: [{dept, slug, name, cat, books}]
+// data: 그 폴더의 researchers.json. dateFrom 이 있으면 기간판, career 면 통산판. pair 가 있으면 두 판을 오가는 전환 단추(2026-12-23).
+const SINCE_LABEL = d => (([y, m, dd]) => `${y}년 ${m}월 ${dd}일 이후`)(d.split('-').map(Number));
+const summaryHtml = (rows, data = {}) => { // rows: [{dept, slug, name, cat, books}]
+  const career = data.career === true;
+  const scope = career ? '통산' : data.dateFrom ? SINCE_LABEL(data.dateFrom) : `${data.yearFrom}년 이후`;
+  const sw = data.pair ? `<nav class="scope-switch" aria-label="실적 범위">` +
+    (career ? `<a href="${data.pair}index.html">최근 실적 (${data.pairLabel || '최근'})</a><a aria-current="page">통산 실적</a>`
+      : `<a aria-current="page">최근 실적 (${scope})</a><a href="${data.pair}index.html">통산 실적</a>`) + `</nav>` : '';
   const cell = (n, intl) => `<td class="num">${n}</td><td class="num sub">${intl === 'N.A.' ? 'N.A.' : intl}</td>`;
   const sum = (k, f) => rows.reduce((a, r) => a + (k === 'n' ? r.cat.fields[f] : (r.cat.fieldIntl[f] === 'N.A.' ? 0 : r.cat.fieldIntl[f])), 0);
   let dept = '';
@@ -65,8 +72,8 @@ const summaryHtml = rows => { // rows: [{dept, slug, name, cat, books}]
     return `${d}<tr><th scope="row"><a href="researchers/${r.slug}/index.html">${esc(r.name)}</a></th>${cell(r.cat.fields.science, r.cat.fieldIntl.science)}${cell(r.cat.fields.education, r.cat.fieldIntl.education)}<td class="num total">${r.cat.total}</td><td class="num books">${r.books}</td></tr>`;
   }).join('');
   const foot = `<tr><th scope="row">합계 ${rows.length}명</th>${cell(sum('n', 'science'), sum('i', 'science'))}${cell(sum('n', 'education'), sum('i', 'education'))}<td class="num total">${rows.reduce((a, r) => a + r.cat.total, 0)}</td><td class="num books">${rows.reduce((a, r) => a + r.books, 0)}</td></tr>`;
-  return `${SUMMARY_START}<section class="field-summary" aria-labelledby="field-summary-title"><h2 class="section-title" id="field-summary-title">분야별 논문·저술 한눈에 보기 (2022년 3월 1일 이후)</h2>` +
-    `<p class="section-caption">2022년 3월 1일 이후 발표된 학술연구논문을 과학 분야·교육 분야로 나눈 편수입니다(연구자 기록 페이지와 같은 기준). '국제'는 그중 국제학술지 논문 수, N.A.는 국제학술지를 조사하지 않은 경우입니다. 국제학술지 합계에서 N.A.는 뺐습니다. 저술·교재는 분야를 나누지 않은 건수입니다.</p>` +
+  return `${SUMMARY_START}<section class="field-summary" aria-labelledby="field-summary-title"><div class="field-summary-head"><h2 class="section-title" id="field-summary-title">분야별 논문·저술 한눈에 보기 (${scope})</h2>${sw}</div>` +
+    `<p class="section-caption">${career ? '연구자 기록에 실린 통산' : `${scope} 발표된`} 학술연구논문을 과학 분야·교육 분야로 나눈 편수입니다(연구자 기록 페이지와 같은 기준). '국제'는 그중 국제학술지 논문 수, N.A.는 국제학술지를 조사하지 않은 경우입니다. 국제학술지 합계에서 N.A.는 뺐습니다. 저술·교재는 분야를 나누지 않은 건수입니다.</p>` +
     `<div class="field-summary-wrap"><table class="field-summary-table"><thead><tr><th scope="col" rowspan="2">연구자</th><th scope="colgroup" colspan="2">과학 분야</th><th scope="colgroup" colspan="2">교육 분야</th><th scope="col" rowspan="2">논문 합계</th><th scope="col" rowspan="2">저술·교재</th></tr><tr><th scope="col">편수</th><th scope="col">국제</th><th scope="col">편수</th><th scope="col">국제</th></tr></thead>` +
     `<tbody>${body}</tbody><tfoot>${foot}</tfoot></table></div></section>${SUMMARY_END}`;
 };

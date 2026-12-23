@@ -13,7 +13,8 @@ export function portfolioDirs() {
     ? fs.readdirSync(base).filter((d) => fs.existsSync(path.join(base, d, 'data/researchers.json'))).sort().map((d) => path.join(base, d))
     : [];
 }
-export const isSubset = (dir) => loadData(dir).yearFrom != null;
+// 별도 목록: 기간을 자른 목록(yearFrom)이나 같은 명단의 통산 목록(career: true, 2026-12-23).
+export const isSubset = (dir) => { const d = loadData(dir); return d.yearFrom != null || d.career === true; };
 // 본 목록 폴더(yearFrom 이 없는 폴더). 월간 반영 스크립트는 이 폴더를 고치고, 별도 목록은 sync-subset.mjs 가 맞춥니다.
 export function portfolioDir() {
   const dirs = portfolioDirs().filter((d) => !isSubset(d));

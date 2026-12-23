@@ -37,7 +37,7 @@ function mainCards(mainDir, slug, yearFrom, dates = null, from = null) {
     const html = m[0];
     const year = Number((html.match(/writing-year">(\d{4})/) ?? [])[1]);
     const type = (html.match(/writing-badges">[\s\S]*?<\/span><span>([^<]*)<\/span>/) ?? [])[1];
-    if (!(year >= (from ? yearFrom - 1 : yearFrom)) || !TYPES.includes(type)) continue;
+    if (!(year >= (yearFrom == null ? 0 : from ? yearFrom - 1 : yearFrom)) || !TYPES.includes(type)) continue;
     if (!from) { out.push({ year, type, html }); continue; }
     // 기준일이 있으면 books.json 의 sharedPublished 에 적은 발행년월로 거르고 배지를 붙입니다.
     const title = unesc((html.match(/<h4>([\s\S]*?)<\/h4>/) ?? [])[1]);
@@ -70,12 +70,12 @@ export function render(dir) {
     const groups = TYPES.map((t) => [t, list.filter((b) => b.type === t).sort((a, b) => b.year - a.year || String(b.published ?? '').localeCompare(String(a.published ?? '')))]).filter(([, l]) => l.length);
     const summary = n ? groups.map(([t, l]) => `${t} ${l.length}건`).join(' · ') : '확인된 저술 없음';
     const scope = r.shared
-      ? `본 목록(정대홍 교수 조사 연구자)의 저술·교재 기록 중 ${data.dateFrom ? `${since(data.dateFrom)} 이후 발행된` : `${data.yearFrom}년 이후`} 항목입니다.`
+      ? (data.yearFrom == null ? '본 목록(정대홍 교수 조사 연구자)의 저술·교재 기록(통산)입니다.' : `본 목록(정대홍 교수 조사 연구자)의 저술·교재 기록 중 ${data.dateFrom ? `${since(data.dateFrom)} 이후 발행된` : `${data.yearFrom}년 이후`} 항목입니다.`)
       : `${books.method.split('본 목록')[0].trim()} 확인일 ${books.checkedAt}.`;
     const note = entry.note ? `<p class="writing-caveat">${esc(entry.note)}</p>` : '';
     const pending = books.pending?.[r.slug] ? `<p class="writing-caveat">${esc(books.pending[r.slug])}</p>` : '';
     const none = n ? '' : '<p class="writing-caveat">검색 범위에서 본인 저술로 확인된 항목이 없습니다. 저술이 없다는 뜻은 아닙니다.</p>';
-    pages[r.slug] = `${START}<section class="detail-section writing-section"><div class="section-head"><h2>저술·교재 (${data.dateFrom ? since(data.dateFrom, true) : data.yearFrom}~)</h2><p>${summary}</p></div>` +
+    pages[r.slug] = `${START}<section class="detail-section writing-section"><div class="section-head"><h2>저술·교재${data.yearFrom == null ? ' (통산)' : ` (${data.dateFrom ? since(data.dateFrom, true) : data.yearFrom}~)`}</h2><p>${summary}</p></div>` +
       groups.map(([t, l]) => `<h3 class="subsection-title">${t} <small>${l.length}건</small></h3><div class="writing-list">\n${l.map((b) => b.html).join('\n')}</div>`).join('') +
       `${none}${note}${pending}<p class="writing-caveat">${esc(scope)}</p></section>${END}`;
   }

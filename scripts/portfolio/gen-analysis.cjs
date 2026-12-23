@@ -258,7 +258,7 @@ function updateCategories(slugs, data, dir = OUT) {
     for (const p of r.papers.filter(p => !p.categories.length)) console.log(`  기타(${s}): ${p.title}`);
   }
   // 별도 목록(researchers.json 에 yearFrom)은 첫 화면에 분야별 요약표를 둡니다(카드 순서·학과 묶음 그대로).
-  if (JSON.parse(fs.readFileSync(path.join(dir, 'data', 'researchers.json'), 'utf8')).yearFrom != null) html = withSummary(html, out, data);
+  { const d = JSON.parse(fs.readFileSync(path.join(dir, 'data', 'researchers.json'), 'utf8')); if (d.yearFrom != null || d.career === true) html = withSummary(html, out, data, d); }
   fs.writeFileSync(path.join(dir, 'index.html'), html);
   fs.writeFileSync(path.join(dir, 'data', 'research-categories.json'), JSON.stringify(out, null, 1) + '\n');
   for (const [s, r] of Object.entries(out)) console.log(s, r.total, r.categories.map(c => `${c.label} ${c.count}`).join(' · '), r.other ? `· 기타 ${r.other}` : '');
@@ -266,7 +266,7 @@ function updateCategories(slugs, data, dir = OUT) {
 
 // 연구자 페이지 저술·교재 절의 카드 수(gen-books.mjs 가 만든 절)
 const booksOf = (slug, dir = OUT) => (fs.readFileSync(path.join(dir, 'researchers', slug, 'index.html'), 'utf8').match(/<section class="detail-section writing-section">[\s\S]*?<\/section>/)?.[0].match(/<article class="writing-card">/g) ?? []).length;
-function withSummary(html, out, data) {
+function withSummary(html, out, data, meta = {}) {
   const {summaryHtml, SUMMARY_START, SUMMARY_END} = require('./categories.cjs');
   const rows = [];
   let dept = '';
@@ -274,7 +274,7 @@ function withSummary(html, out, data) {
     if (m[1]) dept = m[1];
     else if (out[m[2]] && !rows.some(r => r.slug === m[2])) rows.push({dept, slug: m[2], name: data[m[2]].name, cat: out[m[2]], books: booksOf(m[2])});
   }
-  const block = summaryHtml(rows);
+  const block = summaryHtml(rows, meta);
   const i = html.indexOf(SUMMARY_START), j = html.indexOf(SUMMARY_END);
   if (i >= 0 && j > i) return html.slice(0, i) + block + html.slice(j + SUMMARY_END.length);
   return html.replace('<section class="toolbar">', block + '\n<section class="toolbar">');

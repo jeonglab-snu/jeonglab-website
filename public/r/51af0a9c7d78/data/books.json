@@ -1,0 +1,311 @@
+{
+ "checkedAt": "2026-12-23",
+ "method": "YES24 저자명 검색과 각 도서의 저자 소개·목차, OpenAlex 저자 기록의 책·북 챕터를 대조했습니다. 저자 소개나 소속, 본인 연구 주제·공동연구자로 본인임을 확인한 것만 싣습니다. 감수만 한 책은 넣지 않습니다. 본 목록에도 있는 연구자(shared)는 본 목록 기록 페이지의 저술·교재를 그대로 옮깁니다.",
+ "researchers": {
+  "jo-junghyo": {
+   "items": [
+    {
+     "year": 2022,
+     "published": "2022-08-30",
+     "title": "인공지능 시대, 교사가 만드는 미래학교",
+     "type": "저서",
+     "region": "국내",
+     "meta": "교육과학사 · 공저(강은희 외 20명)",
+     "note": "ISBN 9788925417097 · YES24 저자 소개에 서울대학교 물리교육과 조교수로 표기",
+     "url": "https://www.yes24.com/product/goods/112251080",
+     "link": "YES24 서지"
+    }
+   ]
+  },
+  "martin-sonya": {
+   "items": [
+    {
+     "year": 2025,
+     "published": "2025-02-28",
+     "title": "다문화사회 교수방법론",
+     "type": "저서",
+     "region": "국내",
+     "meta": "동문사 · 공저(모경환 외 13명)",
+     "note": "ISBN 9791163286660 · YES24 저자 소개에 서울대학교 생물교육과 교수로 표기",
+     "url": "https://www.yes24.com/product/goods/143786401",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2022,
+     "published": "2022-10-21",
+     "publishedOnline": true,
+     "title": "Arts-Integrated STEM in Korean Schools",
+     "type": "북 챕터",
+     "region": "해외",
+     "meta": "Springer · Book chapter",
+     "note": "ORCID에 연결된 OpenAlex 저자 기록에서 확인",
+     "url": "https://doi.org/10.1007/978-981-19-2596-2_12",
+     "link": "출판사 서지"
+    }
+   ]
+  },
+  "choi-byeongak": {
+   "items": [
+    {
+     "year": 2025,
+     "published": "2025-10-15",
+     "title": "우리는 왜 달에 가는가",
+     "type": "저서",
+     "region": "국내",
+     "meta": "서울대학교출판문화원 · 단독 저술",
+     "note": "ISBN 9788952139276",
+     "url": "https://www.yes24.com/product/goods/160415571",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2008,
+     "published": "2008-05-15",
+     "title": "하늘에서 떨어진 돌, 운석",
+     "type": "저서",
+     "region": "국내",
+     "meta": "서울대학교출판부",
+     "note": "ISBN 9788952108067 · 운석 연구(본인 논문 주제)와 일치",
+     "url": "https://www.yes24.com/product/goods/2950294",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2001,
+     "published": "2001-08-31",
+     "title": "지구탐험",
+     "type": "역서",
+     "region": "국내",
+     "meta": "다섯수레 · 마틴 레드펀 저",
+     "note": "ISBN 9788974781668 · YES24 역자 소개에 서울대학교 지구과학교육과 교수로 표기",
+     "url": "https://www.yes24.com/product/goods/219454",
+     "link": "YES24 서지"
+    }
+   ]
+  },
+  "kwon-woojin": {
+   "items": [
+    {
+     "year": 2022,
+     "published": "2022-04-10",
+     "title": "스페이스 오페라",
+     "type": "저서",
+     "region": "국내",
+     "meta": "반니 · 공저(임명신 외 10명)",
+     "note": "ISBN 9791167961013 · YES24 저자 소개에 서울대학교 지구과학교육과 교수·천문학자로 표기 · 2024년 큰글자도서 판은 같은 책으로 합침",
+     "url": "https://www.yes24.com/product/goods/108618792",
+     "link": "YES24 서지"
+    }
+   ]
+  },
+  "park-jinkyoon": {
+   "note": "YES24 저자 검색(2026-12-21)에서 2022년 이후 본인 저술로 확인된 항목이 없었습니다."
+  },
+  "shim-jimin": {
+   "note": "YES24 저자 검색(2026-12-21)에서 2022년 이후 본인 저술로 확인된 항목이 없었습니다."
+  },
+  "kim-jinyeong": {
+   "note": "YES24 저자 검색(2026-12-21)에서 2022년 이후 본인 저술로 확인된 항목이 없었습니다(같은 이름 저자가 많아 화학·과학교육 분야 도서만 살폈습니다)."
+  },
+  "shim-sooyean": {
+   "note": "YES24 저자 검색(2026-12-21)에서 2022년 이후 국내 저술은 본인으로 확인된 항목이 없었습니다."
+  },
+  "ha-minsu": {
+   "note": "국내 저서 5건은 YES24 저자 소개(서울대학교 생물교육과 교수)·목차로 확인했습니다(2026-12-21)."
+  },
+  "kim-jaegeun": {
+   "items": [
+    {
+     "year": 2026,
+     "published": "2026-03-01",
+     "title": "생태학",
+     "type": "역서",
+     "region": "국내",
+     "meta": "라이프사이언스 · 번역",
+     "note": "ISBN 9788961544849 · 정대홍 교수 확인(2026-12-21)",
+     "url": "https://www.yes24.com/product/goods/174767654",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2026,
+     "published": "2026-02-01",
+     "title": "분류학개론",
+     "type": "저서",
+     "region": "국내",
+     "meta": "라이프사이언스 · 저술",
+     "note": "ISBN 9788961544795 · 정대홍 교수 확인(2026-12-21)",
+     "url": "https://www.yes24.com/product/goods/161529475",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2022,
+     "published": "2022-03-01",
+     "title": "식물 분류학 개론",
+     "type": "저서",
+     "region": "국내",
+     "meta": "라이프사이언스 · 저술",
+     "note": "ISBN 9788961543897 · 정대홍 교수 확인(2026-12-21)",
+     "url": "https://www.yes24.com/product/goods/105002671",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2020,
+     "published": "2020-09-01",
+     "title": "생태학",
+     "type": "역서",
+     "region": "국내",
+     "meta": "라이프사이언스 · Manuel C. Molles Jr. 저 · 공역(김재근, 김홍태)",
+     "note": "ISBN 9788961543200 · 같은 출판사의 본인 확인 저서(분류학개론·식물 분류학 개론)와 같은 계열",
+     "url": "https://www.yes24.com/product/goods/89394182",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2016,
+     "published": "2016-08-02",
+     "title": "생활속의 생명과학",
+     "type": "역서",
+     "region": "국내",
+     "meta": "바이오사이언스 · Colleen Belk 외 저 · 공역(김재근, 안정선, 안태인 외)",
+     "note": "ISBN 9788968240539",
+     "url": "https://www.yes24.com/product/goods/30231860",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2016,
+     "published": "2016-02-05",
+     "title": "습지학",
+     "type": "역서",
+     "region": "국내",
+     "meta": "라이프사이언스 · 공역(안경수, 김형수, 김재근)",
+     "note": "ISBN 9788961542272 · 습지 연구(본인 논문 주제)·공동연구자 김형수와 일치",
+     "url": "https://www.yes24.com/product/goods/25769183",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2014,
+     "published": "2014-09-01",
+     "title": "생태학",
+     "type": "역서",
+     "region": "국내",
+     "meta": "라이프사이언스 · Manuel C. Molles Jr. 저 · 공역(김재근, 김홍태)",
+     "note": "ISBN 9788961541756",
+     "url": "https://www.yes24.com/product/goods/13860403",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2012,
+     "published": "2012-03-01",
+     "title": "분류학개론",
+     "type": "저서",
+     "region": "국내",
+     "meta": "라이프사이언스",
+     "note": "ISBN 9788961541329 · 2026년판(정대홍 교수 확인)의 앞선 판",
+     "url": "https://www.yes24.com/product/goods/7198925",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2011,
+     "published": "2011-03-08",
+     "title": "생활속의 생명과학",
+     "type": "역서",
+     "region": "국내",
+     "meta": "바이오사이언스 · Colleen Belk 외 저",
+     "note": "ISBN 9788992709354",
+     "url": "https://www.yes24.com/product/goods/4504215",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2008,
+     "published": "2008-09",
+     "title": "생태학",
+     "type": "역서",
+     "region": "국내",
+     "meta": "라이프사이언스 · Manuel C. Molles 저",
+     "note": "YES24 상품 정보",
+     "url": "https://www.yes24.com/product/goods/3061962",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2005,
+     "published": "2005-02-05",
+     "title": "생활 속의 생명과학",
+     "type": "역서",
+     "region": "국내",
+     "meta": "라이프사이언스 · 공역(김재근, 안정선, 안태인)",
+     "note": "ISBN 9788989314455",
+     "url": "https://www.yes24.com/product/goods/1476500",
+     "link": "YES24 서지"
+    }
+   ]
+  },
+  "lee-joonkyu": {
+   "items": [
+    {
+     "year": 2025,
+     "published": "2025-03-01",
+     "title": "필수세포생물학",
+     "type": "역서",
+     "region": "국내",
+     "meta": "라이프사이언스 · 번역(원저 Bruce Alberts 외)",
+     "note": "ISBN 9788961544627 · 정대홍 교수 확인(2026-12-21)",
+     "url": "https://www.yes24.com/product/goods/141851123",
+     "link": "YES24 서지"
+    }
+   ]
+  },
+  "yoo-junhee": {
+   "items": [
+    {
+     "year": 2018,
+     "published": "2018-06-29",
+     "title": "언어 중심의 교과 융합 교육",
+     "type": "저서",
+     "region": "국내",
+     "meta": "사회평론아카데미 · 공저(구본관, 윤여탁 외)",
+     "note": "ISBN 9791188108657 · YES24 저자 소개에 서울대학교 물리교육과 교수로 표기",
+     "url": "https://www.yes24.com/product/goods/62660762",
+     "link": "YES24 서지"
+    }
+   ]
+  },
+  "noh-taehee": {
+   "items": [
+    {
+     "year": 2014,
+     "published": "2014-03-05",
+     "title": "과학의 본성",
+     "type": "저서",
+     "region": "국내",
+     "meta": "북스힐 · 공저(강석진, 노태희)",
+     "note": "ISBN 9788955268980 · 공저자 강석진과의 과학의 본성 연구(KCI 논문)와 주제 일치",
+     "url": "https://www.yes24.com/product/goods/12654601",
+     "link": "YES24 서지"
+    }
+   ]
+  }
+ },
+ "pending": {},
+ "sharedPublished": {
+  "jeong-dae-hong": {
+   "디지털 교육": "2025-03-03",
+   "하이테크 교실 수업: 챗GPT 시대 인공지능 디지털 소양을 키우는": "2023-03-01",
+   "예비화학교사를 위한 화학실험": "2022-08-30",
+   "인공지능 시대, 교사가 만드는 미래학교": "2022-08-30",
+   "중학 과학1 평가문제집(정대홍)(2025)": "2025-02-01",
+   "고등학교 화학 (2022 개정)": "2025",
+   "고등학교 화학반응의 세계 (2022 개정)": "2025-03-02",
+   "중학 과학2 평가문제집(정대홍)(2026)": "2025-12",
+   "중학 과학2 자습서(정대홍)(2026)": "2025-12",
+   "나노세계로 보는 과학의 빅 아이디어": "2023-04-28"
+  },
+  "ha-minsu": {
+   "서울대학교 AI융합교육학과 인공지능 수업 가이드": "2025-07-10",
+   "통합과학교육을 위한 최신과학교육": "2025-09-25",
+   "다문화사회 교수방법론": "2025-02-28",
+   "디지털 교육의 이해": "2024-02-29",
+   "AI 융합교육개론": "2023-01-06"
+  },
+  "shim-sooyean": {
+   "Opportunity Openers for Preservice Science Teachers Experiencing the “Two-Worlds Pitfall”": "2022-07"
+  }
+ },
+ "publishedNote": "발행년월: YES24 상품 정보(datePublished)·출판사 서지·Crossref(2026-12-23 확인). 북 챕터 Arts-Integrated STEM은 인쇄본 발행월이 없어 온라인 선공개일. 고등학교 화학(2022 개정)은 발행월 정보가 없어 연도만."
+}

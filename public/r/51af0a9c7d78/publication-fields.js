@@ -1,0 +1,30 @@
+// 학술연구논문의 분야 구분: 과학 분야 / 교육 분야 (정대홍 교수 결정, 2026-12-21).
+// 기준(README '분야 구분' 절): 1) 예외 목록(OVERRIDES, 제목 앞부분) 2) 교육 학술지면 교육
+// 3) 과학 학술지라도 제목이 교육 연구(학생·교사·수업·교육과정 등)면 교육 4) 나머지는 과학.
+// 이 파일은 포트폴리오 폴더마다 같은 내용이어야 합니다(검사가 확인). 화면(field-groups.js)과 스크립트가 함께 씁니다.
+(function (root) {
+  const EDU_VENUE = /교육|교과|교사|영재|교원|수업|학습|교양|어문|리터러시|Educat|Teach|Learning|Pedagog|Curricul|Instruction|Pendidikan|Keguruan|Tarbiyah|Serambi Ilmu|Outreach|Brain, Digital|Mixed Methods|SAGE Open|KnE Social|Science & Education|Vocational|AERA|Science and Children|Developmental Psychology|Creative Leader/i;
+  const EDU_TITLE = /교육|학생|학습|교사|수업|교과|영재|대학수학능력시험|수능|학업성취|개념\s?변화|인지갈등|소집단|학교|사범대|student|teacher|classroom|curricul|educat|pedagog|school|undergraduate|learner|literacy|리터러시/i;
+  // 자동 기준이 틀리는 논문: 제목 앞부분 → 'science' | 'education'
+  const OVERRIDES = {
+    '기체 부피변화를 이용한 화학반응속도 측정 실험의 이해 및 개선 연구': 'education',
+    '화학Ⅰ 금속의 반응성 실험의 문제점 분석 및 개선방안': 'education',
+    '지진 재해에 대한 시민들의 준비도 분석': 'education',
+    '계획과 검토 단계를 강조한 문제 해결 전략의 효과': 'education',
+    '거꾸로 교실을 적용한 일반화학실험 강좌': 'education',
+    'National Science Museum Administrators': 'education',
+  };
+  const norm = s => String(s || '').normalize('NFC').toLowerCase().replace(/\s+/g, ' ').trim();
+  const ov = Object.entries(OVERRIDES).map(([k, v]) => [norm(k), v]);
+  const classify = (title, venue) => {
+    const t = norm(title);
+    const o = ov.find(([k]) => t.startsWith(k));
+    if (o) return o[1];
+    if (EDU_VENUE.test(String(venue || ''))) return 'education';
+    if (EDU_TITLE.test(String(title || ''))) return 'education';
+    return 'science';
+  };
+  const api = {classify, LABELS: {science: '과학 분야', education: '교육 분야'}, ORDER: ['science', 'education']};
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  else root.PUBLICATION_FIELDS = api;
+})(typeof window !== 'undefined' ? window : globalThis);

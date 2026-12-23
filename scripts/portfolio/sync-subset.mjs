@@ -63,9 +63,10 @@ export function plan(sub, main = portfolioDir()) {
   // 온라인 선공개가 전해인 논문을 놓치지 않으려고 한 해 앞 것부터 봅니다.
   const saved = loadDates();
   const from = data.dateFrom;
-  const yMin = from ? y0 - 1 : y0;
+  // 통산 목록(career, yearFrom 없음)은 본 목록 기록을 모두 옮깁니다.
+  const yMin = y0 == null ? -Infinity : from ? y0 - 1 : y0;
   const inScope = (p) => {
-    if (!from) return p.year >= y0;
+    if (!from) return y0 == null || p.year >= y0;
     const s = scopeOf(p, from, saved);
     if (s.keep && s.unsure) problems.push(`${p.title.slice(0, 40)}: 게재년월이 없어 ${from} 이후인지 모릅니다(scripts/review/portfolio/pub-dates.json).`);
     return s.keep;

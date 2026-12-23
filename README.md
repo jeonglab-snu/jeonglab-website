@@ -165,6 +165,8 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
 - 결정(정대홍 교수, 2026-12-17): 조정효 교수는 서울대 OpenAlex 기록 우선. 저자 30명이 넘는 대형 공동연구 논문(최변각·권우진 등)은 싣되 저자를 앞 10명으로 줄이고 "대형 공동연구"로 표시합니다.
 - 검사·분석·월간 스크립트는 폴더마다 따로 돕니다. `gen-analysis.cjs`·`gen-categories.cjs`는 폴더를 주지 않으면 폴더마다 실행하고, 하나만 할 때는 `PORTFOLIO_DIR=<폴더>`를 줍니다. `update-openalex.mjs`는 별도 목록에만 있는 연구자의 OpenAlex 피인용·새 논문 후보(2022년 이후)도 다룹니다. `apply_monthly.py`는 본 목록만 고칩니다.
 
+- **통산 실적판**(정대홍 교수 요청 2026-12-23): 같은 20명·같은 양식으로 통산 논문·저술을 싣는 세 번째 숨김 폴더가 있습니다. `researchers.json`에 `career: true`(기간 필드 없음)와 짝 폴더 상대 주소 `pair`·`pairLabel`이 있고, 최근판 `researchers.json`에도 `pair`가 있습니다. 첫 화면 요약표 제목 옆 단추(`categories.cjs`의 `scope-switch`)와 연구자 페이지 머리의 링크로 두 판을 오갑니다. 공유 6명은 `sync-subset.mjs`가 본 목록 기록을 기간 제한 없이 옮기고, 나머지 14명은 이전 소속(OpenAlex·KCI)까지 넣어 직접 관리합니다. 동명이인이 의심되던 13편은 정대홍 교수 확인 후 실었습니다. 저술은 이 폴더 `data/books.json`(2022년 이전 포함). 최근판에 새 논문을 넣으면 통산판에도 같이 넣습니다.
+
 ### 포트폴리오 자동 검사 (`scripts/portfolio/check.mjs`)
 
 `npm run check`, Pull Request 검사, 배포 때 함께 돌고, 어기면 배포가 멈춥니다.

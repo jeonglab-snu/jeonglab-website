@@ -147,8 +147,8 @@ for (const r of recs) {
 }
 
 
-// 8. 별도 목록: yearFrom 이전 논문이 없어야 함
-if (data.yearFrom != null) {
+// 8. 별도 목록: yearFrom 이전 논문이 없어야 함 (통산 목록 career 는 11번 요약표만)
+if (data.yearFrom != null || data.career === true) {
   // 11. 별도 목록 첫 화면의 분야별 요약표: 연구자마다 한 줄, 숫자가 data/research-categories.json 과 같아야 함
   const i = index.indexOf(SUMMARY_START), j = index.indexOf(SUMMARY_END);
   if (i < 0 || j < i) errors.push('index.html: 분야별 요약표가 없습니다. gen-categories.cjs 를 실행하세요.');
@@ -164,7 +164,7 @@ if (data.yearFrom != null) {
       if (!nums || !want || nums.join('|') !== want.join('|')) errors.push(`index.html: 분야별 요약표의 ${r.name} 줄이 data/research-categories.json 과 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
     }
   }
-  for (const r of recs) {
+  if (data.yearFrom != null) for (const r of recs) {
     const lf = listFiles(dir, r.slug);
     for (const f of [lf.kci, lf.intl].filter(Boolean)) {
       if (!fs.existsSync(path.join(dir, f))) continue;

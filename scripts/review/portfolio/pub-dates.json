@@ -101,14 +101,16 @@
   "10.1002/bkcs.70066": {
    "date": "2025-10",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003256030",
    "title": "Recent advances on MOF-based colorimetric sensors",
    "checkedAt": "2026-12-23"
   },
   "10.1002/bkcs.70095": {
    "date": "2026-01",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003298980",
    "title": "Lewis acid‐activated ambiphilic reactivity on N‐furan‐2‐ethynylanilines toward the synthesis of cyclopenta[ b ]indoles",
    "checkedAt": "2026-12-23"
   },
@@ -187,6 +189,13 @@
    "online": false,
    "source": "Crossref",
    "title": "Contextual resources supporting the co‐evolution of teachers' collective inquiry and classroom practice after the grant ended",
+   "checkedAt": "2026-12-23"
+  },
+  "10.1002/sce.70099": {
+   "date": "2027-01",
+   "online": false,
+   "source": "Crossref",
+   "title": "A Systematic Review of Participatory Science Approaches in K–12 Ecological Monitoring",
    "checkedAt": "2026-12-23"
   },
   "10.1002/sce.70101": {
@@ -318,7 +327,8 @@
   "10.1007/s12374-022-09349-2": {
    "date": "2022-06",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002857159",
    "title": "Populations of Asarum mandshuricum are Strongly Differentiated Despite a High Outcrossing Rate",
    "checkedAt": "2026-12-23"
   },
@@ -332,21 +342,24 @@
   "10.1007/s12601-024-00183-w": {
    "date": "2024-12",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003145507",
    "title": "Sea Water Turbidity Variability and Relation to Tides and Environmental Factors in the Korean Coastal Region of the Yellow Sea",
    "checkedAt": "2026-12-23"
   },
   "10.1007/s12601-024-00199-2": {
    "date": "2024-12",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003145563",
    "title": "Recent Multifaceted Studies on the Physical, Chemical, Geological, and Biological Processes in the Yellow and East China Seas and Implications to Global Environmental Changes",
    "checkedAt": "2026-12-23"
   },
   "10.1007/s13143-026-00438-7": {
    "date": "2026-08",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003372686",
    "title": "Impact of Brown Carbon on the Simulation of Optical Properties over East Asia in a Chemistry–climate Model",
    "checkedAt": "2026-12-23"
   },
@@ -1233,9 +1246,10 @@
    "checkedAt": "2026-12-23"
   },
   "10.1080/2005615x.2025.2592802": {
-   "date": "2025-10-02",
+   "date": "2025-12",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003285563",
    "title": "Exploring multicultural and environmental education in South Korean elementary science textbooks: development and application of the MCEE framework",
    "checkedAt": "2026-12-23"
   },
@@ -1666,38 +1680,619 @@
    "title": "The genetic code at the balance point of error and demand",
    "checkedAt": "2026-12-23"
   },
-  "10.14770/jgsk.2024.039": {
-   "date": "2025-03-01",
+  "10.14697/jkase.2022.42.2.289": {
+   "date": "2022-04",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002840439",
+   "title": "최근 천문학 연구 키워드와 천체 분야 교육과정 내용 요소 비교 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2024.44.2.141": {
+   "date": "2024-04",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003078642",
+   "title": "과학중점학교 학생의 블록코딩 플랫폼 KNIME을 활용한 과학-AI 융합 수업 경험 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2024.44.2.167": {
+   "date": "2024-04",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003078646",
+   "title": "과학 관련 직업과 진로 교육에 대한 중학교 과학 교사의 인식",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2024.44.2.179": {
+   "date": "2024-04",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003078651",
+   "title": "소집단 모형구성 수업 진행에서 나타난 초임 과학 교사의 인식론적 프레이밍 변화 탐색 -‘빈칸 채우기’에서 ‘사회적 추론 구성’으로-",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2024.44.3.231": {
+   "date": "2024-06",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003092078",
+   "title": "인공지능 문장 분류 모델 Sentence-BERT 기반 학교 맞춤형 고등학교 통합과학 질문-답변 챗봇 -개발 및 1년간 사용 분석-",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2024.44.5.379": {
+   "date": "2024-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003133374",
+   "title": "고등학생의 화학 문제해결 산출물에 대한 화학 교사의 노티싱(Noticing) 탐색",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2024.44.5.405": {
+   "date": "2024-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003133383",
+   "title": "소집단 논변 활동에서 학생들이 제기하는 불확실성의 유형과 불확실성을 다루는 과정 탐색",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2024.44.5.473": {
+   "date": "2024-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003133393",
+   "title": "담화맥락을 고려한 과학교사의 발문 활용에서 나타나는 특징과 발문 활용에 영향을 미치는 요인 탐색",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2024.44.6.559": {
+   "date": "2024-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003150565",
+   "title": "입자 거동에 대한 미시적 관점과 과정적 관점에서의 교과서 설명 분석 -샤를 법칙을 중심으로-",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2024.44.6.603": {
+   "date": "2024-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003151206",
+   "title": "과학적 실행에서 학생들이 경험하는 불확실성에 대한 이론적 고찰",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2024.44.6.617": {
+   "date": "2024-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003151215",
+   "title": "전문적학습공동체에서 수행 평가를 개발할 때 교사들이 긴장을 다루는 양상 탐색",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2025.45.1.1": {
+   "date": "2025-02",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003176924",
+   "title": "과학교육을 위한 과학 불확실성의 분류틀 탐색 및 제안 -고등학교 과학탐구실험 교과 내용을 중심으로-",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2025.45.2.179": {
+   "date": "2025-04",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003199342",
+   "title": "초등학생들의 소집단 논변 수준 향상을 위한 교수적 지원",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2025.45.3.311": {
+   "date": "2025-06",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003218168",
+   "title": "중학교 과학교사의 과학 수업 발문에 대한 반성 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2025.45.3.323": {
+   "date": "2025-06",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003218190",
+   "title": "예비화학교사의 맥락적 NOS 수업 시연에서 나타난 교수전략 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2025.45.4.385": {
+   "date": "2025-08",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003236542",
+   "title": "교사학습공동체에서 나타난 생산적 담화의 질적 분석 -활동 종류에 따른 자원과 결과물의 조합을 중심으로-",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2025.45.4.447": {
+   "date": "2025-08",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003236566",
+   "title": "가상세계형 메타버스를 활용한 입자 개념 역할놀이 비유 수업에서 나타난 중학생의 학습 촉진 요인 탐색",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2025.45.6.639": {
+   "date": "2025-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003288166",
+   "title": "불확실성의 제기 및 유지 과정에서 나타나는 소집단 과학 논변 양상과 학습 기회 탐색",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2025.45.6.697": {
+   "date": "2025-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003288173",
+   "title": "2015 개정 교육과정과 2022 개정 교육과정에 따른 중학교 1학년 과학 교과서의 물질 영역에 나타난 자기 평가 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2025.45.6.709": {
+   "date": "2025-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003288175",
+   "title": "과학교사가 발문 대조 비디오 사례를 분석하는 활동에서 나타나는 특징",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2025.45.6.791": {
+   "date": "2025-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003288184",
+   "title": "학생의 서술형 검사 결과에 대한 화학 교사의 노티싱: 4단계 문제해결 전략 제시 전후 비교 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14697/jkase.2025.45.6.881": {
+   "date": "2025-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003288200",
+   "title": "소집단 모형구성 수업 진행에서 나타난 초임 과학 교사의 인식론적 메시지 변화와 이에 대한 소집단 학생들의 반응",
+   "checkedAt": "2026-12-23"
+  },
+  "10.14770/jgsk.2024.039": {
+   "date": "2025-03",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003180308",
    "title": "1차원 지체구조와 유한 단층 모델을 이용한 난카이 지진 단층 모델에 의한 한반도 변위장 예측",
    "checkedAt": "2026-12-23"
   },
   "10.14770/jgsk.2025.036": {
-   "date": "2025-11-25",
+   "date": "2025-12",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003271095",
    "title": "화성의 지형, 지질, 지구화학적 특징 개관",
    "checkedAt": "2026-12-23"
   },
-  "10.16968/jkga.32.2.19": {
-   "date": "2025-06-30",
+  "10.15267/keses.2023.42.1.47": {
+   "date": "2023-02",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002938695",
+   "title": "2015 개정 교육과정에 따른 초등학교 과학과 검정 교사용 지도서에 나타난 교과교육학 지식(PCK) 요소 분석 - 3∼4학년 물질 영역을 중심으로 -",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15267/keses.2024.43.4.461": {
+   "date": "2024-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003133845",
+   "title": "2015 개정 교육과정에 따른 초등학교 3학년 과학과 교과서의 물질 영역에 나타난 자기 평가 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15267/keses.2024.43.4.504": {
+   "date": "2024-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003133871",
+   "title": "과학과 교사용 지도서를 활용한 초등 예비교사의 교수 설계에서 나타나는 특징",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15267/keses.2025.44.4.581": {
+   "date": "2025-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003260749",
+   "title": "디지털 시대의 과학 읽기 문해력 - 디지털 과학 텍스트 읽기 문해력(DSTRL)의 개념 및 핵심 역량 정립과 프로그램 개발 -",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15717/bioedu.2021.49.1.15": {
+   "date": "2021-03",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002705720",
+   "title": "생명과학 수업 중 재미 경험에 대한 현상학적 해석- 고등학교 수업을 중심으로 -",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15717/bioedu.2021.49.2.240": {
+   "date": "2021-06",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002738420",
+   "title": "AAAS 생태개념 검사도구를 이용한 중·고등학생들의 생태 개념수준 및 오개념 탐색",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15717/bioedu.2022.50.1.58": {
+   "date": "2022-03",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002830612",
+   "title": "생태교육의 실천적 지식 형성에 영향을 주는 초등교사의 경험 탐색",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15717/bioedu.2022.50.1.81": {
+   "date": "2022-03",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002830614",
+   "title": "중등 과학교육에서 학생의 인식적 행위주체성 측정 문항 개발",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15717/bioedu.2022.50.2.141": {
+   "date": "2022-06",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002860393",
+   "title": "이공계연구실 대학원생의 연구실 문화와 동료상호작용 탐색 - 중등학교에서의 개방형 탐구활동을 위한 함의 -",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15717/bioedu.2023.51.3.369": {
+   "date": "2023-09",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003006422",
+   "title": "참과학 탐구를 위한 영재수업에서 Giere의 과학 모델 계층 구조와 NetLogo 시뮬레이션의 유용성 탐색",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15717/bioedu.2024.52.1.13": {
+   "date": "2024-03",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003069806",
+   "title": "생태학 NetLogo 실습 프로그램 개발을 위해 예비 생물교사들이 겪은 어려움 및 개선점 탐색",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15717/bioedu.2024.52.1.61": {
+   "date": "2024-03",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003069809",
+   "title": "예비 생물 교사들의 생태학 참탐구 수행 및 논문 작성에 관한 사례연구",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15717/bioedu.2024.52.4.652": {
+   "date": "2024-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003165883",
+   "title": "고등학생의 그린 급식 관련 사회 속 과학 쟁점(SSI) 수업에서 나타난 담화 내 특징 및 의사결정 변화 양상 탐색",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15717/bioedu.2026.54.3.269": {
+   "date": "2026-09",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003393793",
+   "title": "본질주의적 편향 완화를 위한 인간 종내변이 활용 고등학교 생명과학 수업의 개발 및 적용",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15717/bioedu.2026.54.3.297": {
+   "date": "2026-09",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003393795",
+   "title": "생명 영역에서 의인화의 강도에 따른 예비 초등교사의 설명 적합성 판단과 판단 근거 유형",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.16.1.202202.1": {
+   "date": "2022-02",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002820025",
+   "title": "RAPD를 활용한 유전적 다양성 탐구 프로그램 개발",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.16.1.202202.95": {
+   "date": "2022-02",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002820035",
+   "title": "‘탄소 순환’ 개념 학습을 위한 MBL 탐구 활동 개발",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.16.2.202205.165": {
+   "date": "2022-05",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002846680",
+   "title": "데이터 기반 과학 탐구 사례 연구",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.16.2.202205.195": {
+   "date": "2022-05",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002846678",
+   "title": "초‧중등 과학교사들의 인공지능 기반 서술형 자동채점 시스템 수용의도에 대한 연구",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.16.2.202205.206": {
+   "date": "2022-05",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002846686",
+   "title": "중등학교 교과서 해양 수온의 계절변화 이해를 위한 위성 해수면온도 데이터 시각화 프로그램",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.16.3.202208.425": {
+   "date": "2022-08",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002875675",
+   "title": "무선 온도 센서를 활용한 샤를 법칙 실험 개선",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.16.4.202210.518": {
+   "date": "2022-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002894763",
+   "title": "공공 플랫폼 기반 중학교 과학 교과서 해양 조석 데이터 시각화 탐구 활동 개발",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.16.4.202210.536": {
+   "date": "2022-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002894765",
+   "title": "파이썬 기반 해양 데이터 시각화 수업 자료 개발 -지구과학 Ⅱ 교과서 조석 위상 지연을 중심으로-",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.17.1.202302.25": {
+   "date": "2023-02",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002938598",
+   "title": "끓는점 오름에 대한 실증적 고찰",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.17.1.202302.34": {
+   "date": "2023-02",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002938599",
+   "title": "그래픽 워크플로우를 활용한 텍스트 코딩이 필요 없는 AI 융합교육 교육자료 개발:데이터 분석 플랫폼 KNIME을 통하여",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.17.1.202302.48": {
+   "date": "2023-02",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002938605",
+   "title": "위성 영상 및 모형 실험 기반 유체 소용돌이STEAM 교수-학습 자료 개발",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.17.2.202305.174": {
+   "date": "2023-05",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002965417",
+   "title": "인공신경망 코딩을 활용한 수학·과학·정보 융합 교육자료 개발",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.17.3.202308.296": {
+   "date": "2023-08",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002995682",
+   "title": "논증 구조 기반 논증 평가 및 피드백에 관한 연구",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.17.4.202310.361": {
+   "date": "2023-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003014459",
+   "title": "과학교사가 서술형 평가에서 겪는딜레마 경험 탐색",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.17.4.202310.395": {
+   "date": "2023-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003014462",
+   "title": "해양 수치모델 데이터를 활용한 데이터 시각화 수업 자료 개발",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.17.4.202310.416": {
+   "date": "2023-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003014463",
+   "title": "중등학교 교과서 기후변화 관련 온실 기체 데이터 시각화 수업 활동 자료 개발",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.17.4.202310.453": {
+   "date": "2023-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003014465",
+   "title": "인지 진단 이론을 활용한 중학교 2학년 옴의 법칙 형성 평가 결과 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.17.5.202312.523": {
+   "date": "2023-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003041194",
+   "title": "끓음에 대한 교과서 설명과 실험 관찰 간 불일치 상황의 실증적 고찰",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.18.3.202408.208": {
+   "date": "2024-08",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003115982",
+   "title": "기체압력 센서를 이용한 화학 반응 속도 측정의 개선 방안 연구",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.18.3.202408.217": {
+   "date": "2024-08",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003115986",
+   "title": "등압 조건 아래 Graham 확산을 위한 실험 방법 개발 연구",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.18.3.202408.227": {
+   "date": "2024-08",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003115987",
+   "title": "강산과 강염기의 중화 반응에서 BTB 지시약 색 변화 관찰의 한계점 분석 및 개선 방안 제안",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.18.3.202408.302": {
+   "date": "2024-08",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003115999",
+   "title": "Earth Nullschool과 온라인 협업 도구를 활용한 태풍 탐구 활동 자료 개발",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.18.4.202410.322": {
+   "date": "2024-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003135922",
+   "title": "일반화학 아스피린 합성 실험에서 라만 분광학을 이용한 정량 방법 연구",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.18.5.202412.468": {
+   "date": "2024-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003163700",
+   "title": "일반계 고등학교 화학 실험 교과 운영경험에서 나타난 교사의 인식 분석 및 수업 개선 방안 탐색",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.18.5.202412.552": {
+   "date": "2024-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003163734",
+   "title": "어는점 내림 실험의 온도 측정 장치 연구 -여러 개의 센서와 이중시험관 활용-",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.19.1.202502.1": {
+   "date": "2025-02",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003179704",
+   "title": "전기력 이용한 이온 이동 실험의주요 변인에 대한 실험적 탐색 연구",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.19.1.202502.47": {
+   "date": "2025-02",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003179717",
+   "title": "물의 냉각에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.19.3.202506.219": {
+   "date": "2025-06",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003223303",
+   "title": "시뮬레이션 기반 지구과학 천문 영역 디지털 콘텐츠 개발 및 적용 가능성 탐색",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.19.5.202510.373": {
+   "date": "2025-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003262564",
+   "title": "2022 개정 교육과정의 ‘통합과학 1, 2’에 대한 과학 교사 인식",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.19.5.202510.438": {
+   "date": "2025-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003262563",
+   "title": "해수 탁도 기반 STEAM 탐구 활동 자료 개발-인공위성 자료와 현장 센서 활용을 중심으로-",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.19.5.202510.506": {
+   "date": "2025-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003262566",
+   "title": "인공위성 데이터 기반 RGB 합성 영상 제작 다학제간 탐구 활동 개발",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.19.6.202512.563": {
+   "date": "2025-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003292798",
+   "title": "금속의 산화 환원 반응에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.19.6.202512.643": {
+   "date": "2025-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003292846",
+   "title": "교체실험 시리즈를 이용한식물의 상호작용에 대한 실험 프로그램 개발",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.20.3.202606.381": {
+   "date": "2026-06",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003356480",
+   "title": "고등학생 탐구활동 발표 평가에서 평가자 위치성에 따른 자기·동료·교사·참관자 평가 비교",
+   "checkedAt": "2026-12-23"
+  },
+  "10.15737/ssj.20.4.202608.471": {
+   "date": "2026-08",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003374711",
+   "title": "현장과학교육 연구사례에 기반한 평가의 타당도 실천 지침 개발 및 적용",
+   "checkedAt": "2026-12-23"
+  },
+  "10.16968/jkga.32.2.19": {
+   "date": "2025-06",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003223552",
    "title": "해수와 복합적 생태계 엔지니어링에 의한 염습지 토양 성질의 공간적 변이",
    "checkedAt": "2026-12-23"
   },
   "10.17548/ksaf.2022.03.30.1": {
-   "date": "2022-03-31",
+   "date": "2022-03",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002823119",
    "title": "National Science Museum Administrators’ Integrated Responses to COVID-19 and Their Future Strategies for Korean Science Museums",
    "checkedAt": "2026-12-23"
   },
   "10.17965/kjee.2024.37.1.32": {
-   "date": "2024-03-31",
+   "date": "2024-03",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003070952",
    "title": "환경교육 교재에서 나타난 식물과 동물 예시 불균형",
    "checkedAt": "2026-12-23"
   },
@@ -1723,23 +2318,26 @@
    "checkedAt": "2026-12-23"
   },
   "10.22251/jlcci.2021.21.1.1407": {
-   "date": "2021-01-01",
+   "date": "2021-01",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002677740",
    "title": "생명과학 분야 학문후속세대의 조언으로부터 본 과학자에게 필요한 핵심역량",
    "checkedAt": "2026-12-23"
   },
   "10.22251/jlcci.2021.21.5.733": {
-   "date": "2021-03-15",
+   "date": "2021-03",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002694679",
    "title": "인간 및 비인간 주체의 교육적 피드백에 대한 고등학생의 인식 분석: 교사, 또래, 인공지능의 피드백을 중심으로",
    "checkedAt": "2026-12-23"
   },
   "10.22251/jlcci.2022.22.8.1": {
-   "date": "2022-04-30",
+   "date": "2022-04",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002835079",
    "title": "대학 연구 공동체의 사회적⋅재정적 구조에 대한 이공계 학문후속세대의 인식 및 과학교육에 대한 제언",
    "checkedAt": "2026-12-23"
   },
@@ -1757,6 +2355,14 @@
    "title": "Assessing Overconfidence in Science Learning Through Local Metacognitive Judgments: A Comparison Across Gender, Country, and Grade Level",
    "checkedAt": "2026-12-23"
   },
+  "10.24211/tjkte.2022.39.2.169": {
+   "date": "2022-06",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002851411",
+   "title": "COVID-19 상황에서 초등교사들의 수업 운영 경험과 위드코로나 수업 방향에 대한 초등교사들의 인식 : 수업 전문성 기준틀을 중심으로",
+   "checkedAt": "2026-12-23"
+  },
   "10.24815/jpsi.v12i4.39979": {
    "date": "2024-10-31",
    "online": false,
@@ -1764,17 +2370,27 @@
    "title": "Integrating Problem-Based Learning Through Worksheet Development To Enhance Students' Critical Thinking Skills",
    "checkedAt": "2026-12-23"
   },
+  "10.26589/jockle..92.202303.7": {
+   "date": "2023-03",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002950041",
+   "title": "국어과 읽기 영역 서술형 평가를 위한 비지도 기반 인공지능 채점 보조 프로그램(SAAI)의 성능과 활용도 탐색",
+   "checkedAt": "2026-12-23"
+  },
   "10.29221/jce.2021.24.1.231": {
    "date": "2021-02",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002688597",
    "title": "과학교사의 수행평가에 대한 평가 전문성 탐색",
    "checkedAt": "2026-12-23"
   },
   "10.29221/jce.2024.27.4.293": {
    "date": "2024-11",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003138825",
    "title": "수학 구성형 답안의 자동 채점 연구에 관한 체계적 문헌 고찰",
    "checkedAt": "2026-12-23"
   },
@@ -1786,9 +2402,10 @@
    "checkedAt": "2026-12-23"
   },
   "10.29306/jseg.2025.17.3.525": {
-   "date": "2025-12-30",
+   "date": "2025-12",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003293229",
    "title": "대학부설 및 교육청 영재교육원의 중학생 연구지도 현황 비교 분석",
    "checkedAt": "2026-12-23"
   },
@@ -1807,86 +2424,98 @@
    "checkedAt": "2026-12-23"
   },
   "10.31216/bdl.20210020": {
-   "date": "2021",
+   "date": "2021-06",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002731509",
    "title": "생물개념평가의 자기모니터링에서 과신편향과 어려움-쉬움 효과 탐색",
    "checkedAt": "2026-12-23"
   },
   "10.31216/bdl.20210025": {
-   "date": "2021",
+   "date": "2021-06",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002731514",
    "title": "과학연구자의 연구환경에서 인지편향적 요소를 진단하는 설문도구 개발",
    "checkedAt": "2026-12-23"
   },
   "10.31216/bdl.20210027": {
-   "date": "2021",
+   "date": "2021-09",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002757209",
    "title": "Addressing Challenges to a Systematic Thinking Pattern of Scientists: A Literature Review of Cognitive Bias in Scientific Work",
    "checkedAt": "2026-12-23"
   },
   "10.31216/bdl.20210031": {
-   "date": "2021",
+   "date": "2021-09",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002757213",
    "title": "자기주도적 탐구 활동에 대한 과학 교사의 인식과 교수 학습 전략",
    "checkedAt": "2026-12-23"
   },
   "10.31216/bdl.20210036": {
-   "date": "2021",
+   "date": "2021-12",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002799616",
    "title": "Bibliometric and Clustering Keywords Network Analysis of Scientist Creativity Research",
    "checkedAt": "2026-12-23"
   },
   "10.31216/bdl.20220016": {
-   "date": "2022",
+   "date": "2022-06",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002855858",
    "title": "과학 영재원 재학생의 과학적 추론 능력에 대한 연구",
    "checkedAt": "2026-12-23"
   },
   "10.31216/bdl.20220024": {
-   "date": "2022",
+   "date": "2022-09",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002885608",
    "title": "과학연구자의 인지편향 조절을 위한 개별화 웹기반 교육 프로그램 개발",
    "checkedAt": "2026-12-23"
   },
   "10.31216/bdl.20220028": {
-   "date": "2022",
+   "date": "2022-09",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002885620",
    "title": "고등학교 학생의 자기조절 학습전략 유형 탐색",
    "checkedAt": "2026-12-23"
   },
   "10.31216/bdl.20220034": {
-   "date": "2022",
+   "date": "2022-12",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002923657",
    "title": "Development and Application of Web-based Machine Learning Program for Automated Assessment Model Generation",
    "checkedAt": "2026-12-23"
   },
   "10.31216/bdl.20220041": {
-   "date": "2022",
+   "date": "2022-12",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002923674",
    "title": "Comparison of Biological Concept Assessment Scores by Handwriting and Computer Writing",
    "checkedAt": "2026-12-23"
   },
   "10.31216/bdl.20240033": {
-   "date": "2024-12-31",
+   "date": "2024-12",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003163975",
    "title": "Exploring the Lived Experience of Graduate Students in an Introductory AI Course",
    "checkedAt": "2026-12-23"
   },
   "10.31613/ceramist.2023.26.1.09": {
-   "date": "2023-03-31",
+   "date": "2023-03",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003044947",
    "title": "차세대 메모리 장치를 위한 강유전성 HfO2의 잠재력: 강유전성 특성 및 응용",
    "checkedAt": "2026-12-23"
   },
@@ -2028,6 +2657,14 @@
    "online": false,
    "source": "Crossref",
    "title": "Multi-Year Global Oscillations in GNSS Deformation and Surface Loading Contributions",
+   "checkedAt": "2026-12-23"
+  },
+  "10.35638/jcm..23.202611.004": {
+   "date": "2026-11",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003415386",
+   "title": "주제범위 문헌고찰을 통한 국내 박물관‧미술관 어린이 교육 연구 동향 분석",
    "checkedAt": "2026-12-23"
   },
   "10.3791/65619": {
@@ -2542,65 +3179,114 @@
    "checkedAt": "2026-12-23"
   },
   "10.3938/npsm.72.409": {
-   "date": "2022-05-31",
+   "date": "2022-05",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002843713",
    "title": "2015 개정 교육과정 물리학 II 교과서의 트랜지스터에 관한 내용 분석",
    "checkedAt": "2026-12-23"
   },
   "10.3938/npsm.72.419": {
-   "date": "2022-05-31",
+   "date": "2022-05",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002843722",
    "title": "전기 회로에 대한 물 회로 비유 모형의 비교 분석",
    "checkedAt": "2026-12-23"
   },
   "10.3938/npsm.74.678": {
-   "date": "2024-07-31",
+   "date": "2024-07",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003104568",
    "title": "Physics Education and Symbolic Regression",
    "checkedAt": "2026-12-23"
   },
   "10.3938/npsm.75.433": {
-   "date": "2025-05-30",
+   "date": "2025-05",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003205452",
    "title": "기호 회귀를 활용한 수학적 모델링 기반 물리 수업이 메타 모델링 지식에 미치는 영향 탐색",
    "checkedAt": "2026-12-23"
   },
   "10.3938/npsm.76.531": {
-   "date": "2026-06-30",
+   "date": "2026-06",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003347519",
    "title": "레이저에 의한 유사 무리(Halo) 현상에 대한 초등예비교사의 이해",
    "checkedAt": "2026-12-23"
   },
-  "10.5141/jee.22.050": {
-   "date": "2022-09-02",
+  "10.5012/jkcs.2023.67.4.296": {
+   "date": "2023-08",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002993850",
+   "title": "과학기술관련 사회쟁점(SSI) 토론 수업에서 예비과학교사들의 정보 탐색에 대한 연구",
+   "checkedAt": "2026-12-23"
+  },
+  "10.5012/jkcs.2024.68.2.93": {
+   "date": "2024-04",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003071480",
+   "title": "증강현실을 활용한 소집단 학습에서 도구 공유 정도에 따른 현존감, 몰입, 상황흥미의 차이",
+   "checkedAt": "2026-12-23"
+  },
+  "10.5012/jkcs.2024.68.5.287": {
+   "date": "2024-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003128683",
+   "title": "중학교 과학교사의 발문 유형에 따른 발문 계획 및 활용 실태 조사",
+   "checkedAt": "2026-12-23"
+  },
+  "10.5012/jkcs.2025.69.3.99": {
+   "date": "2025-06",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003210249",
+   "title": "2015 개정 교육과정에 따른 화학 I 교과서에 제시된 자기 평가 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "10.5012/jkcs.2026.70.2.92": {
+   "date": "2026-04",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003327814",
+   "title": "발성사고법을 활용한 고등학생의 화학 문제해결 과정에 대한 교사의 노티싱(Noticing) 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "10.5141/jee.22.050": {
+   "date": "2022-09",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002873141",
    "title": "Effects of light and nutrient on flower formation and vegetative growth of Viola collina",
    "checkedAt": "2026-12-23"
   },
   "10.5141/jee.24.062": {
-   "date": "2024-09-06",
+   "date": "2024-09",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003122569",
    "title": "Compensatory growth under leaf damage of herbal vine Aristolochia contorta depends on the light availability",
    "checkedAt": "2026-12-23"
   },
   "10.5141/jee.25.096": {
-   "date": "2026-02-25",
+   "date": "2026-03",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003322864",
    "title": "Design and validation of a low-cost open-top chamber for plant climate change experiments",
    "checkedAt": "2026-12-23"
   },
   "10.5141/jee.26.017": {
-   "date": "2026-08-06",
+   "date": "2026-09",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003387598",
    "title": "Niche partitioning of Sericinus montela and Atrophaneura alcinous in small scale riverside habitats",
    "checkedAt": "2026-12-23"
   },
@@ -2675,93 +3361,114 @@
    "checkedAt": "2026-12-23"
   },
   "10.52618/aied.2023.4.2.2": {
-   "date": "2023-08-31",
+   "date": "2023-08",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003059155",
    "title": "AI 융합교육이 학습자의 인공지능 가치 인식에 미치는 영향 – 방송미디어 분야 특성화고 학생 사례 중심으로",
    "checkedAt": "2026-12-23"
   },
-  "10.54346/sjer.2022.31.3.115": {
-   "date": "2022-09-30",
+  "10.5392/jkca.2026.26.03.864": {
+   "date": "2026-03",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003321589",
+   "title": "게이미피케이션 기반 ARCS 동기이론을 적용한 박물관 전시연계 교육프로그램 개발 연구: 국립인천해양박물관 사례를 중심으로",
+   "checkedAt": "2026-12-23"
+  },
+  "10.54346/sjer.2022.31.3.115": {
+   "date": "2022-09",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002880561",
    "title": "Doc2Vec을 이용한 중학교 과학 질문-답변 챗봇 개발 및 학생 질의 분석",
    "checkedAt": "2026-12-23"
   },
   "10.54346/sjer.2025.34.1.145": {
-   "date": "2025-03-31",
+   "date": "2025-03",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003189436",
    "title": "과학-기술-사회와 관련된 고등학생의 견해에 대한 예비화학교사의 지식과 교육적 요구",
    "checkedAt": "2026-12-23"
   },
   "10.54346/sjer.2025.34.3.87": {
-   "date": "2025-09-30",
+   "date": "2025-09",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003248844",
    "title": "담화맥락 기반 발문 반성 활동을 통한 예비과학교사의 발문 목적과 수업 담화 양상 변화 탐색",
    "checkedAt": "2026-12-23"
   },
   "10.54346/sjer.2026.35.1.115": {
-   "date": "2026-03-30",
+   "date": "2026-03",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003319197",
    "title": "중등 과학교육용 챗봇 대화 로그 기반의 학생 연속 질의응답 분석",
    "checkedAt": "2026-12-23"
   },
   "10.5467/jkess.2024.45.1.48": {
-   "date": "2024-02-28",
+   "date": "2024-02",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003059049",
    "title": "천리안 위성 2A호 영상을 활용한 태풍 경로 시각화탐구활동 수업자료 개발",
    "checkedAt": "2026-12-23"
   },
   "10.5467/jkess.2024.45.3.173": {
-   "date": "2024-06-30",
+   "date": "2024-06",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003099481",
    "title": "인공위성 RGB 영상 기반 중등학교 교과서태풍 풍속 산출 및 데이터 시각화 프로그램 개발",
    "checkedAt": "2026-12-23"
   },
   "10.5467/jkess.2024.45.3.214": {
-   "date": "2024-06-30",
+   "date": "2024-06",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003099484",
    "title": "항공 초분광 원격탐사 실험 기반 선박 스펙트럼 분석 및 탐지",
    "checkedAt": "2026-12-23"
   },
   "10.5467/jkess.2024.45.5.432": {
-   "date": "2024-10-30",
+   "date": "2024-10",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003135618",
    "title": "한반도 연안 해역에서의 Sentinel-3A/B SLSTR 피층 해수면온도 검증",
    "checkedAt": "2026-12-23"
   },
   "10.5467/jkess.2024.45.5.456": {
-   "date": "2024-10-30",
+   "date": "2024-10",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003135620",
    "title": "Estimations of River Discharge of the Congo and Orinoco Basins using Gravity-based Remote Sensing Technique",
    "checkedAt": "2026-12-23"
   },
   "10.5467/jkess.2025.46.2.97": {
-   "date": "2025-04-30",
+   "date": "2025-04",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003201106",
    "title": "해양 실측 및 위성자료를 활용한 한반도 서해 연안탁도 변화와 수직 수중시야 연구",
    "checkedAt": "2026-12-23"
   },
   "10.5467/jkess.2025.46.5.482": {
-   "date": "2025-10-30",
+   "date": "2025-10",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003263324",
    "title": "이어도 해양과학기지 부근 위성 관측 기반 엽록소-a 농도의 장기변동 추세와 해양 온난화와의 관련성",
    "checkedAt": "2026-12-23"
   },
   "10.5467/jkess.2025.46.5.499": {
-   "date": "2025-10-30",
+   "date": "2025-10",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART003263325",
    "title": "동해 및 이어도 해양과학기지 주변 해역에서 SWOT 위성 기반 아중규모 표층 해류와 OSCAR 자료의 비교",
    "checkedAt": "2026-12-23"
   },
@@ -2780,10 +3487,467 @@
    "checkedAt": "2026-12-23"
   },
   "10.7837/kosomes.2022.28.s.001": {
-   "date": "2022-12-31",
+   "date": "2022-12",
    "online": false,
-   "source": "Crossref",
+   "source": "KCI",
+   "kci": "ART002920351",
    "title": "분광정합 및 혼합 분석 방법을 활용한 위험·유해물질 스티렌 탐지",
+   "checkedAt": "2026-12-23"
+  },
+  "ART002798690": {
+   "date": "2021-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002798690",
+   "title": "메타정동(meta-affective)과 메타인지(meta-cognitive) 검사도구의 타당도 확인 및 우리나라 고등학교 학생의 집단유형분석",
+   "checkedAt": "2026-12-23"
+  },
+  "ART002818527": {
+   "date": "2022-02",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002818527",
+   "title": "지진 재해에 대한 시민들의 준비도 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "ART002820786": {
+   "date": "2022-02",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002820786",
+   "title": "예비과학교사의 교육실습 과학수업에서의 발문에 대한 반성 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "ART002829197": {
+   "date": "2022-04",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002829197",
+   "title": "예비과학교사의 NOS 수업 계획 및 시연에서 나타나는 NOS-PCK 분석 - 2015 개정 교육과정에 따른 ‘과학탐구실험’ 교과의 맥락에서 -",
+   "checkedAt": "2026-12-23"
+  },
+  "ART002845218": {
+   "date": "2022-05",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002845218",
+   "title": "2015 개정 교육과정에 따른 초등학교 과학과 디지털교과서의 물질 영역에 나타난 외적 표상의 양식과 제시 방법, 상호작용성 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "ART002884446": {
+   "date": "2022-08",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002884446",
+   "title": "예비화학교사의 교육실습에서 담화 맥락을 고려한 발문 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "ART002888572": {
+   "date": "2022-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002888572",
+   "title": "과학교사의 과학의 본성(NOS) 수업에서 나타나는 특징 분석 -2015 개정 교육과정에 따른 ‘과학탐구실험’의 맥락에서-",
+   "checkedAt": "2026-12-23"
+  },
+  "ART002894317": {
+   "date": "2022-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002894317",
+   "title": "인공위성 광학 스펙트럼 기반 이어도 해양과학기지주변 해수의 수형 분류",
+   "checkedAt": "2026-12-23"
+  },
+  "ART002894318": {
+   "date": "2022-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002894318",
+   "title": "한반도 주변해 GMI 마이크로파 해수면온도 검증과 환경적 요인",
+   "checkedAt": "2026-12-23"
+  },
+  "ART002896147": {
+   "date": "2022-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002896147",
+   "title": "소집단 크기에 따른 중학생의 증강현실을 활용한 소집단 학습에서 나타나는 언어적⋅물리적 상호작용",
+   "checkedAt": "2026-12-23"
+  },
+  "ART002923107": {
+   "date": "2022-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002923107",
+   "title": "과학탐구실험의 ‘역사 속의 과학 탐구’에서 과학교사의 평가 실태와 평가 지향 조사",
+   "checkedAt": "2026-12-23"
+  },
+  "ART002924714": {
+   "date": "2022-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002924714",
+   "title": "담화 맥락을 고려한 예비과학교사의 발문 반성 과정에서 나타나는 특징",
+   "checkedAt": "2026-12-23"
+  },
+  "ART002938069": {
+   "date": "2023-02",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002938069",
+   "title": "황해와 동중국해에서의 유의파고와 파향의 시공간 변동성",
+   "checkedAt": "2026-12-23"
+  },
+  "ART002938070": {
+   "date": "2023-02",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002938070",
+   "title": "중등학교 교과서 황해난류 오개념 분석 및해류 데이터 시각화 수업자료 개발",
+   "checkedAt": "2026-12-23"
+  },
+  "ART002957087": {
+   "date": "2023-04",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002957087",
+   "title": "북태평양과 북대서양에서의 위성 고도계 관측유의파고 검증 (1992-2016)",
+   "checkedAt": "2026-12-23"
+  },
+  "ART002959350": {
+   "date": "2023-04",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002959350",
+   "title": "증강현실을 활용한 소집단 학습에서 나타나는 중학생의 지식 형성 담화 유형과 지식 형성 과정 탐색",
+   "checkedAt": "2026-12-23"
+  },
+  "ART002959390": {
+   "date": "2023-04",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002959390",
+   "title": "증강현실을 활용한 소집단 학습에서 도구 사용 환경에 따른 담화 비교",
+   "checkedAt": "2026-12-23"
+  },
+  "ART002971859": {
+   "date": "2023-06",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART002971859",
+   "title": "과학탐구실험의 ‘역사 속의 과학 탐구’에서 과학교사의 NOS 평가 실행에 대한 사례 연구",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003006763": {
+   "date": "2023-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003006763",
+   "title": "중학교 과학 교과서 물질 단원에 제시된 시각적 입자 표상의 활용 방식 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003012715": {
+   "date": "2023-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003012715",
+   "title": "생산적 교사학습공동체에서 나타난 반복적 탐구의 유형과 전문적 학습 기회의 특징",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003014914": {
+   "date": "2023-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003014914",
+   "title": "한반도 주변해역에서의 NOAA-20/VIIRS 해수면온도 검증과 오차 특성",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003014915": {
+   "date": "2023-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003014915",
+   "title": "인공위성 Sentinel-2 자료를 이용한 경기만 수중 탁도 산출",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003036385": {
+   "date": "2023-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003036385",
+   "title": "Development of an Unsupervised LearningBased Automated Evaluation System of Descriptive Assessment",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003036396": {
+   "date": "2023-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003036396",
+   "title": "Unveiling Argumentation Skill Profiles: Using Toulmin’s Argumentation Model on Senior High School Students' Responses to General Biology Open-Ended Questions",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003037591": {
+   "date": "2023-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003037591",
+   "title": "PCK 관점에서 예비과학교사의 맥락적 NOS 수업 계획 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003039238": {
+   "date": "2023-12",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003039238",
+   "title": "한국 과학과 교육과정 내 천문학 내용 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003073250": {
+   "date": "2024-04",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003073250",
+   "title": "교양교육을 위한 인공지능 활용 서⋅논술형 평가 및 피드백 적용 사례－‘지속가능발전의 이해’ 기초교양 강좌를 중심으로",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003308783": {
+   "date": "2026-02",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003308783",
+   "title": "통합과학 교육과정의 통합적 지향과 실행의 간극 -실행 맥락에서 본 운영 제약 요인 분석-",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003308797": {
+   "date": "2026-02",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003308797",
+   "title": "교육실습에 참여한 예비화학교사의 NOS를 가르치는 수업 실행에서 나타난 PCK에 대한 사례 연구",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003308809": {
+   "date": "2026-02",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003308809",
+   "title": "실제 데이터 탐구 지도를 위한 전문적 학습 기회 -교사들의 협력적 문제 해결 과정을 중심으로-",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003308817": {
+   "date": "2026-02",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003308817",
+   "title": "예비 교사의 인식과 경험에 기반한 교원양성기관의 통합과학 교육과정 개선 방향",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003308840": {
+   "date": "2026-02",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003308840",
+   "title": "담화맥락을 고려한 과학교사의 피드백 활용 양상 및 역할 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003329140": {
+   "date": "2026-04",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003329140",
+   "title": "초⋅중등 연합 과학탐구에서 나타난 학생들의 상호 인식과 위치 짓기 양상 탐색",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003329141": {
+   "date": "2026-04",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003329141",
+   "title": "2022 개정 교육과정 초등 과학 교사용 지도서의 발문-응답-피드백 제시 양상 분석 - 물의 상태 변화 단원을 중심으로 -",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003333150": {
+   "date": "2026-04",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003333150",
+   "title": "과학교사의 학생 자기 평가 활용 실태 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003333155": {
+   "date": "2026-04",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003333155",
+   "title": "2015 및 2022 개정 교육과정에 따른 중학교 1학년 과학과 교사용 지도서에 나타난 노티싱 지원 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003333162": {
+   "date": "2026-04",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003333162",
+   "title": "과학교사의 발문 계획에서 나타나는 발문-응답-피드백 특징 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003354546": {
+   "date": "2026-06",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003354546",
+   "title": "2022 개정 교육과정에 따른 중학교 1학년 과학과 물질 영역의 외적 표상 분석 -서책형교과서와 QR 코드 기반 보조 자료를 중심으로-",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003354572": {
+   "date": "2026-06",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003354572",
+   "title": "4단계 문제해결 전략에 기반한 해결자⋅청취자 활동 수업에서 나타나는 고등학생의 문제해결에 관한 교사의 노티싱 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003358723": {
+   "date": "2026-06",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003358723",
+   "title": "광학 위성영상을 활용한 클러스터링 기반 선박탐지 및 크기 추정",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003360687": {
+   "date": "2026-06",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003360687",
+   "title": "Metacognitive Experiences in a Web-Based Cognitive Bias Learning Program: A Study of Collaborative Researchers in Science and Engineering",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003361715": {
+   "date": "2026-06",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003361715",
+   "title": "이중언어 학습자를 위한 과학과 수학 기초학력 진단평가 도구의 개발 및 적용",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003375274": {
+   "date": "2026-08",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003375274",
+   "title": "헤스 법칙 관련 실험 상황 해석 과정에서 나타나는 예비 화학 교사의 개념 자원 활성화 분석 -자원기반관점을 중심으로-",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003375288": {
+   "date": "2026-08",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003375288",
+   "title": "자기⋅동료평정을 활용한 고등학생 과학협력탐구의 규칙⋅역할⋅가치 인식 측정 도구 타당화와 문항 수준 분석",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003375299": {
+   "date": "2026-08",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003375299",
+   "title": "담화맥락을 고려한 초등과학 탐구 수업에서 교사의 발문 활용 양상",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003375362": {
+   "date": "2026-08",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003375362",
+   "title": "담화맥락을 고려한 발문 능력 향상 프로그램이 과학교사의 발문 반성에 미치는 영향",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003386950": {
+   "date": "2026-09",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003386950",
+   "title": "동료 피드백 코딩 프레임워크 기반 자동 분류 최적 모델과 교실 환경 조건에 따른 활용 가능성 탐색",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003397045": {
+   "date": "2026-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003397045",
+   "title": "과학 논변 활동 도입에서 나타난 두 교사의 행위주체성 발현 양상 -생태학적 관점을 중심으로-",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003397049": {
+   "date": "2026-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003397049",
+   "title": "2022 개정 과학과 교육과정의 통합과학과 과학탐구실험 이수에 따른 학생들의 과학에 대한 흥미와 과학적 태도, STS에 대한 견해, 과학의 본성에 대한 이해 변화",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003397050": {
+   "date": "2026-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003397050",
+   "title": "초등교사의 과학 탐구 수업 발문에 대한 반성 과정에서 나타나는 특징",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003401894": {
+   "date": "2026-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003401894",
+   "title": "스마트폰 이미지 센서를 활용한 화학 평형의 온도 의존성 정량 측정 실험 장치 개발: 코발트(Ⅱ) 착물 평형 반응에 적용",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003401895": {
+   "date": "2026-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003401895",
+   "title": "아이오딘 표준용액 제조 시 실험 안전을 고려한 산성 조건 완화 탐색 연구",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003401920": {
+   "date": "2026-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003401920",
+   "title": "UV-Visible 분광 분석에서 시료의 산란이 Beer-Lambert 법칙에 미치는 영향 가시화 연구",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003402003": {
+   "date": "2026-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003402003",
+   "title": "해양 AI-STEAM 교수·학습 자료 개발: 이어도 해양과학기지 주변 해역의 부유물질 탐구를 중심으로",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003402004": {
+   "date": "2026-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003402004",
+   "title": "Aqua/MODIS 클로로필-a 스펙클 탐지를 위한 머신러닝 및 딥러닝 모델 비교",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003402009": {
+   "date": "2026-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003402009",
+   "title": "북극항로 기반 해양 STEAM 교육프로그램 개발 및 적용: 데이터 기반 탐구와 생성형 인공지능 활용을 중심으로",
+   "checkedAt": "2026-12-23"
+  },
+  "ART003403467": {
+   "date": "2026-10",
+   "online": false,
+   "source": "KCI",
+   "kci": "ART003403467",
+   "title": "2022 개정 교육과정에 따른 초등학교 과학과 교사용 지도서에 나타난 노티싱 지원 분석 - ‘용해와 용액’ 단원을 중심으로 -",
    "checkedAt": "2026-12-23"
   }
  },

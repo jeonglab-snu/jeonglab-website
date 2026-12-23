@@ -98,11 +98,8 @@ const summaryHtml = (rows, data = {}) => { // rows: [{dept, slug, name, cat, boo
       : `<a aria-current="page">최근 실적 (${scope})</a><a href="${data.pair}index.html">통산 실적</a>`) + `</nav>` : '';
   const cell = (n, intl) => `<td class="num">${n}</td><td class="num sub">${intl === 'N.A.' ? 'N.A.' : intl}</td>`;
   const sum = (k, f) => rows.reduce((a, r) => a + (k === 'n' ? r.cat.fields[f] : (r.cat.fieldIntl[f] === 'N.A.' ? 0 : r.cat.fieldIntl[f])), 0);
-  let dept = '';
-  const body = rows.map(r => {
-    const d = r.dept !== dept ? (dept = r.dept, `<tr class="dept-row"><th colspan="7" scope="rowgroup">${esc(r.dept)}</th></tr>`) : '';
-    return `${d}<tr><th scope="row"><a href="researchers/${r.slug}/index.html">${esc(r.name)}</a></th>${cell(r.cat.fields.science, r.cat.fieldIntl.science)}${cell(r.cat.fields.education, r.cat.fieldIntl.education)}<td class="num total">${r.cat.total}</td><td class="num books">${r.books}</td></tr>`;
-  }).join('');
+  const body = rows.map(r =>
+    `<tr><th scope="row"><a href="researchers/${r.slug}/index.html">${esc(r.name)}</a> <small>${esc(r.dept)}</small></th>${cell(r.cat.fields.science, r.cat.fieldIntl.science)}${cell(r.cat.fields.education, r.cat.fieldIntl.education)}<td class="num total">${r.cat.total}</td><td class="num books">${r.books}</td></tr>`).join('');
   const foot = `<tr><th scope="row">합계 ${rows.length}명</th>${cell(sum('n', 'science'), sum('i', 'science'))}${cell(sum('n', 'education'), sum('i', 'education'))}<td class="num total">${rows.reduce((a, r) => a + r.cat.total, 0)}</td><td class="num books">${rows.reduce((a, r) => a + r.books, 0)}</td></tr>`;
   return `${SUMMARY_START}<section class="field-summary" aria-labelledby="field-summary-title"><div class="field-summary-head"><h2 class="section-title" id="field-summary-title">분야별 논문·저술 한눈에 보기 (${scope})</h2>${sw}</div>` +
     `<p class="section-caption">${career ? '연구자 기록에 실린 통산' : `${scope} 발표된`} 학술연구논문을 과학 분야·교육 분야로 나눈 편수입니다(연구자 기록 페이지와 같은 기준). '국제'는 그중 국제학술지 논문 수, N.A.는 국제학술지를 조사하지 않은 경우입니다. 국제학술지 합계에서 N.A.는 뺐습니다. 저술·교재는 분야를 나누지 않은 건수입니다.</p>` +

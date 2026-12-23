@@ -262,7 +262,7 @@ function updateCategories(slugs, data, dir = OUT) {
     html = html.replace(m[0], () => withTrend);
     for (const p of r.papers.filter(p => !p.categories.length)) console.log(`  기타(${s}): ${p.title}`);
   }
-  // 별도 목록(researchers.json 에 yearFrom)은 첫 화면에 분야별 요약표를 둡니다(카드 순서·학과 묶음 그대로).
+  // 별도 목록(researchers.json 에 yearFrom)은 첫 화면에 분야별 요약표를 둡니다(카드 순서 그대로, 이름 옆에 학과).
   { const d = JSON.parse(fs.readFileSync(path.join(dir, 'data', 'researchers.json'), 'utf8')); if (d.yearFrom != null || d.career === true) html = withSummary(html, out, data, d); }
   fs.writeFileSync(path.join(dir, 'index.html'), html);
   fs.writeFileSync(path.join(dir, 'data', 'research-categories.json'), JSON.stringify(out, null, 1) + '\n');
@@ -274,10 +274,9 @@ const booksOf = (slug, dir = OUT) => (fs.readFileSync(path.join(dir, 'researcher
 function withSummary(html, out, data, meta = {}) {
   const {summaryHtml, SUMMARY_START, SUMMARY_END} = require('./categories.cjs');
   const rows = [];
-  let dept = '';
-  for (const m of html.matchAll(/<h3 class="dept-heading">([^<]*)<\/h3>|<article class="person-card"[\s\S]*?researchers\/([a-z-]+)\//g)) {
-    if (m[1]) dept = m[1];
-    else if (out[m[2]] && !rows.some(r => r.slug === m[2])) rows.push({dept, slug: m[2], name: data[m[2]].name, cat: out[m[2]], books: booksOf(m[2])});
+  for (const m of html.matchAll(/<article class="person-card"[\s\S]*?researchers\/([a-z-]+)\//g)) {
+    const slug = m[1], dept = meta.researchers.find(r => r.slug === slug)?.department ?? '';
+    if (out[slug] && !rows.some(r => r.slug === slug)) rows.push({dept, slug, name: data[slug].name, cat: out[slug], books: booksOf(slug)});
   }
   const block = summaryHtml(rows, meta);
   const i = html.indexOf(SUMMARY_START), j = html.indexOf(SUMMARY_END);

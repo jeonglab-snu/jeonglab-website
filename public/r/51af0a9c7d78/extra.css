@@ -28,9 +28,6 @@
 .profile-contact a.analysis-cta:hover{background:#fff;color:#0f1b2d}
 main>.analysis-link:first-child{margin-left:0}
 
-/* 별도 목록: 학과별 묶음 제목 */
-.directory .dept-heading{grid-column:1/-1;margin:18px 0 0;font-size:1.05rem;font-weight:700;color:#101c2d;border-bottom:1px solid #e3e9ef;padding-bottom:6px}
-.directory .dept-heading:first-child{margin-top:0}
 .scope-note{margin:0 0 18px;padding:12px 16px;border-radius:10px;background:#f3f6f9;color:#334155;font-size:.95rem}
 
 /* 학술연구논문: 과학 분야·교육 분야 묶음 (2026-12-21) */
@@ -54,14 +51,13 @@ main>.analysis-link:first-child{margin-left:0}
 .field-summary{margin:8px 0 34px}
 .field-summary .section-caption{margin-bottom:14px}
 .field-summary-wrap{overflow-x:auto;border:1px solid #e3e9ef;border-radius:14px;background:#fff}
-.field-summary-table{width:100%;border-collapse:collapse;font-size:14px;min-width:520px}
+.field-summary-table{width:100%;border-collapse:collapse;font-size:14px;min-width:620px}
 .field-summary-table th,.field-summary-table td{padding:8px 12px;border-bottom:1px solid #eef2f6;text-align:left;white-space:nowrap}
 .field-summary-table thead th{background:#f6f8fa;font-size:12.5px;color:#526176;font-weight:600;text-align:center}
 .field-summary-table thead tr:first-child th:first-child{text-align:left}
 .field-summary-table td.num{text-align:center;font-variant-numeric:tabular-nums}
 .field-summary-table td.sub{color:#657287;font-size:12.5px}
 .field-summary-table td.total{font-weight:700}
-.field-summary-table .dept-row th{background:#fbfcfd;color:#101c2d;font-size:12.5px;font-weight:700;padding-top:10px}
 .field-summary-table tbody th a{color:#101c2d;text-decoration:none;font-weight:600}
 .field-summary-table tbody th a:hover{text-decoration:underline}
 .field-summary-table tfoot th,.field-summary-table tfoot td{background:#f6f8fa;font-weight:700;border-bottom:0}
@@ -97,8 +93,9 @@ main>.analysis-link:first-child{margin-left:0}
 .scope-switch a:not([aria-current]):hover{background:#e8f6f0}
 .profile-contact a.scope-link{font-weight:700}
 .field-summary-table{table-layout:fixed}
-.field-summary-table col.c-name{width:22%}
-.field-summary-table col:not(.c-name){width:13%}
+.field-summary-table col.c-name{width:28%}
+.field-summary-table col:not(.c-name){width:12%}
+.field-summary-table tbody th small{margin-left:5px;font-weight:400;font-size:12px;color:#657287}
 /* 연구자 카드의 5년 단위 과학·교육 논문 수 작은 그림 (2026-12-24, categories.cjs trendHtml) */
 .affiliations:has(.card-trend){grid-template-columns:minmax(0,1fr) 210px;column-gap:14px}
 .affiliations:has(.card-trend)>*{grid-column:1}

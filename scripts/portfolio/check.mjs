@@ -17,6 +17,7 @@
 //  12. 별도 목록의 저술·교재 절이 data/books.json·본 목록 기록과 같음(gen-books.mjs --check).
 //  13. 주저자 근거 파일이 저장된 확인 결과와 같음(gen-roles.mjs --check).
 //  14. 통산 목록(career) 카드의 5년 단위 과학·교육 논문 수 그림(2026-12-24)이 목록의 연도·분야별 편수와 같음.
+//  15. 별도 목록(최근판·통산판)의 연구자 순서가 이름 가나다순(2026-12-24).
 //  10. 분야 구분(2026-12-21): 폴더마다 같은 publication-fields.js, 연구자 기록 페이지가 publication-fields.js·field-groups.js 를 불러옴,
 //      카드의 '과학 분야 N편 · 교육 분야 N편'이 data/research-categories.json 의 fields 와 같고 합이 총 연구논문 수.
 //   1~7번은 폴더마다 따로 검사합니다.
@@ -166,13 +167,21 @@ if (data.yearFrom != null || data.career === true) {
     const tbl = index.slice(i, j);
     for (const r of recs) {
       const c = catData[r.slug];
-      const row = tbl.match(new RegExp(`<a href="researchers/${r.slug}/index.html">[^<]*</a></th>((?:<td[^>]*>[^<]*</td>){6})`));
+      const row = tbl.match(new RegExp(`<a href="researchers/${r.slug}/index.html">[^<]*</a>(?: <small>[^<]*</small>)?</th>((?:<td[^>]*>[^<]*</td>){6})`));
       const page = fs.readFileSync(path.join(dir, 'researchers', r.slug, 'index.html'), 'utf8');
       const books = (page.match(/<section class="detail-section writing-section">[\s\S]*?<\/section>/)?.[0].match(/<article class="writing-card">/g) ?? []).length;
       const nums = row ? [...row[1].matchAll(/<td[^>]*>([^<]*)<\/td>/g)].map((m) => m[1]) : null;
       const want = c?.fields && c.fieldIntl ? [c.fields.science, c.fieldIntl.science, c.fields.education, c.fieldIntl.education, c.total, books].map(String) : null;
       if (!nums || !want || nums.join('|') !== want.join('|')) errors.push(`index.html: 분야별 요약표의 ${r.name} 줄이 data/research-categories.json 과 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
     }
+  }
+  // 15. 별도 목록은 연구자 이름 가나다순(정대홍 교수 결정, 2026-12-24): 카드·요약표·researchers.json 이 같은 순서. 한글 이름 다음에 영문 이름.
+  {
+    const want = recs.map((r) => r.slug).sort((a, b) => new Intl.Collator('ko').compare(recs.find((r) => r.slug === a).name, recs.find((r) => r.slug === b).name)).join();
+    const inOrder = (list) => list.join() === want;
+    const cardSlugs = cards.map((c) => c.match(/researchers\/([a-z-]+)\//)?.[1]);
+    const rowSlugs = i >= 0 ? [...index.slice(i, j).matchAll(/<a href="researchers\/([a-z-]+)\/index\.html">/g)].map((m) => m[1]) : [];
+    if (!inOrder(recs.map((r) => r.slug)) || !inOrder(cardSlugs) || !inOrder(rowSlugs)) errors.push('연구자 순서가 이름 가나다순이 아닙니다(researchers.json, index.html 카드·요약표).');
   }
   if (data.yearFrom != null) for (const r of recs) {
     const lf = listFiles(dir, r.slug);

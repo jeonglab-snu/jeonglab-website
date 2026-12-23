@@ -85,3 +85,7 @@ main>.analysis-link:first-child{margin-left:0}
 .date-badge.online{background:#fdf0e1;color:#8a5419}
 .writing-badges span.date{background:#f3f1ea;color:#5b5440}
 .writing-badges span.date.online{background:#fdf0e1;color:#8a5419}
+/* 연구자 카드 전체 클릭 (2026-12-23) */
+.person-card.clickable{cursor:pointer}
+.person-link{color:inherit;text-decoration:none}
+.person-link:hover,.person-link:focus-visible{color:#23634f;text-decoration:underline;text-underline-offset:3px}

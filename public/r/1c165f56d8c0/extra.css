@@ -80,3 +80,6 @@ main>.analysis-link:first-child{margin-left:0}
 .field-empty{margin:0;padding:18px;border:1px dashed var(--line,#e3e9ef);border-radius:12px;color:#657287;font-size:13px}
 @media(max-width:520px){.category-tabs [role="tab"]{flex-basis:100%;justify-content:space-between}}
 .detail-section[hidden]{display:none!important}
+/* 게재년월 (2026-12-23) */
+.date-badge{padding:4px 8px;background:#f3f1ea;border-radius:99px;color:#5b5440;font-size:11px}
+.date-badge.online{background:#fdf0e1;color:#8a5419}

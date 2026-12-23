@@ -1,6 +1,7 @@
 {
  "asOf": "2026-12-17",
  "yearFrom": 2022,
+ "dateFrom": "2022-03-01",
  "collection": "인포스피어 사업단",
  "updateStatus": "2026-12-17 처음 작성: 최근 5년(2022~2026) 학술연구논문만 조사. 새 연구자 14명은 학과 홈페이지·KCI OpenAPI·ORCID 연결 OpenAlex로 조사, 기존 포트폴리오에 있는 6명은 그 기록에서 2022년 이후만 옮김.",
  "researchers": [

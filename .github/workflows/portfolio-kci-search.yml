@@ -13,6 +13,10 @@ on:
         description: '목록에 실린 KCI 논문의 제1·교신저자 구분 확인'
         type: boolean
         default: false
+      dates:
+        description: '별도 연구자 목록 논문의 게재년월 확인(KCI 발행 연월 + Crossref)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -40,6 +44,11 @@ jobs:
         env:
           KCI_API_KEY: ${{ secrets.KCI_API_KEY }}
         run: node scripts/portfolio/kci-roles.mjs
+      - name: 게재년월 확인
+        if: ${{ inputs.dates }}
+        env:
+          KCI_API_KEY: ${{ secrets.KCI_API_KEY }}
+        run: node scripts/portfolio/pub-dates.mjs --kci --crossref
       - name: 결과 저장
         run: |
           git config user.name "github-actions[bot]"

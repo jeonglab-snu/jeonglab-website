@@ -37,6 +37,15 @@
     kind.className = isDomestic(work) ? 'kind-badge' : 'kind-badge intl';
     kind.textContent = isDomestic(work) ? '국내학술지' : '국제학술지';
     footer.append(kind);
+    // 게재년월(정대홍 교수 요청, 2026-12-23): 권·호 게재년월, 아직 권·호가 없으면 온라인 선공개일에 '온라인' 표시
+    if (work.published) {
+      const [y, m] = String(work.published).split('-');
+      const date = document.createElement('span');
+      date.className = work.publishedOnline ? 'date-badge online' : 'date-badge';
+      date.textContent = `${work.publishedOnline ? '온라인 선공개' : '게재'} ${y}년${m ? ` ${Number(m)}월` : ''}`;
+      date.title = work.publishedOnline ? '권·호 게재 전 온라인으로 먼저 공개된 날짜' : '학술지 권·호 게재년월';
+      footer.append(date);
+    }
     const citation = document.createElement('a');
     citation.className = 'citation-link';
     citation.href = work.citationUrl || work.id || '#';
@@ -66,6 +75,7 @@
     }
     main.append(title, meta, authors, footer);
     article.append(year, main);
+    if (work.published) article.dataset.published = work.published;
     return article;
   };
   const toKciWork = record => ({
@@ -74,7 +84,7 @@
     doi: record.doi ? `https://doi.org/${record.doi}` : '',
     cited_by_count: record.citations, citationDatabase: 'KCI',
     isDomestic: true, biblioText: record.venue,
-    authorsText: record.authors,
+    authorsText: record.authors, published: record.published, publishedOnline: record.publishedOnline === true,
     primary_location: {source:{display_name:record.venue, type:'journal', listed_in:['KCI']}, landing_page_url:record.url}
   });
   // 유혜선 2013 『교원교육』 30(3): 국문 제목 기록(W3189331562, 서지 없음)은 영문 기록(W2604605224, DOI 있음)과 같은 논문.
@@ -170,7 +180,8 @@
         biblioText: record.venue, doi: record.doi ? `https://doi.org/${record.doi}` : '', paperUrl: record.url,
         citationUrl: record.citationUrl || record.url, isDomestic: record.isDomestic === true,
         cited_by_count: record.citations ?? null,
-        citationDatabase: record.citationDatabase || 'OpenAlex'
+        citationDatabase: record.citationDatabase || 'OpenAlex',
+        published: record.published, publishedOnline: record.publishedOnline === true
       }));
       const additional = [...internationalWorks, ...kciWorks].filter(work => !existingTitles.has(work.title.toLocaleLowerCase()));
       for (const work of additional) {
@@ -178,7 +189,8 @@
         target.append(makeCard(work));
       }
       for (const list of [recentList, olderList]) {
-        [...list.children].sort((a,b) => Number(b.querySelector('.paper-year')?.textContent || 0) - Number(a.querySelector('.paper-year')?.textContent || 0))
+        [...list.children].sort((a,b) => Number(b.querySelector('.paper-year')?.textContent || 0) - Number(a.querySelector('.paper-year')?.textContent || 0)
+          || (b.dataset.published || '').localeCompare(a.dataset.published || ''))
           .forEach(card => list.append(card));
       }
       const allCards = [...document.querySelectorAll('.paper-list .paper')];

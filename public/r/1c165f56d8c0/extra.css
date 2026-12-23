@@ -58,7 +58,7 @@ main>.analysis-link:first-child{margin-left:0}
 .field-summary-table th,.field-summary-table td{padding:8px 12px;border-bottom:1px solid #eef2f6;text-align:left;white-space:nowrap}
 .field-summary-table thead th{background:#f6f8fa;font-size:12.5px;color:#526176;font-weight:600;text-align:center}
 .field-summary-table thead tr:first-child th:first-child{text-align:left}
-.field-summary-table td.num{text-align:right;font-variant-numeric:tabular-nums}
+.field-summary-table td.num{text-align:center;font-variant-numeric:tabular-nums}
 .field-summary-table td.sub{color:#657287;font-size:12.5px}
 .field-summary-table td.total{font-weight:700}
 .field-summary-table .dept-row th{background:#fbfcfd;color:#101c2d;font-size:12.5px;font-weight:700;padding-top:10px}
@@ -96,3 +96,6 @@ main>.analysis-link:first-child{margin-left:0}
 .scope-switch a[aria-current="page"]{background:#23634f;color:#fff;font-weight:700}
 .scope-switch a:not([aria-current]):hover{background:#e8f6f0}
 .profile-contact a.scope-link{font-weight:700}
+.field-summary-table{table-layout:fixed}
+.field-summary-table col.c-name{width:22%}
+.field-summary-table col:not(.c-name){width:13%}

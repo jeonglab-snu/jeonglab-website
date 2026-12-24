@@ -288,6 +288,7 @@ window.PUBLICATION_ROLE_EVIDENCE = {
     "10.5012/bkcs.2006.27.5.672": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W773344949"}],
     "10.5012/bkcs.2006.27.6.817": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W597215184"}],
     "10.5012/bkcs.2013.34.6.1755": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2145613027"}],
+    "ART001012974": [{"role":"제1저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001012974"}],
     "ART001092315": [{"role":"제1저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001092315"}],
     "ART001815802": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001815802"}],
     "ART001928861": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001928861"}],

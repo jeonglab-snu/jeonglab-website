@@ -1208,14 +1208,6 @@
    "yu-jaehoon"
   ]
  },
- "10.5012/jkcs.2006.50.3.256": {
-  "title": "Small-Scale Chemistry(SSC)를 적용한 고등학교 과학 수업의 효과",
-  "year": 2006,
-  "url": "https://doi.org/10.5012/jkcs.2006.50.3.256",
-  "researchers": [
-   "hong-hungi"
-  ]
- },
  "10.5070/t581020235": {
   "title": "Using Lexical Analysis Software to Assess Student Writing in Statistics",
   "year": 2014,
@@ -1537,6 +1529,14 @@
    "kim-heuibaik"
   ]
  },
+ "ART000954406": {
+  "title": "중등 과학 교과서의 화학 단원에 포함된 STS 내용 중 윤리· 가치 영역에 대한 분석",
+  "year": 2005,
+  "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000954406",
+  "researchers": [
+   "noh-taehee"
+  ]
+ },
  "ART000963867": {
   "title": "Recent Vegetation History and Environmental Changes in Wangdeungjae Moor of Mt. Jiri",
   "year": 2005,
@@ -1696,6 +1696,14 @@
   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001012190",
   "researchers": [
    "kim-chanjong"
+  ]
+ },
+ "ART001012974": {
+  "title": "Small-Scale Chemistry(SSC)를 적용한 고등학교 과학 수업의 효과",
+  "year": 2006,
+  "url": "https://doi.org/10.5012/jkcs.2006.50.3.256",
+  "researchers": [
+   "hong-hungi"
   ]
  },
  "ART001014748": {
@@ -5637,14 +5645,6 @@
   "url": "https://openalex.org/W943164693",
   "researchers": [
    "martin-sonya"
-  ]
- },
- "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000954406": {
-  "title": "중등 과학 교과서의 화학 단원에 포함된 STS 내용 중 윤리· 가치 영역에 대한 분석",
-  "year": 2005,
-  "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000954406",
-  "researchers": [
-   "noh-taehee"
   ]
  }
 }

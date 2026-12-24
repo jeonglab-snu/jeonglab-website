@@ -241,8 +241,9 @@ async function collectAll(withBase = false) {
 
 // 목록 카드의 '논문 키워드'와 data/research-categories.json 갱신
 function updateCategories(slugs, data, dir = OUT) {
-  const {loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, trendOf, trendHtml} = require('./categories.cjs');
+  const {loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, trendOf, trendHtml, loadOrientation} = require('./categories.cjs');
   const rules = loadRules();
+  const orientation = loadOrientation();
   const out = {};
   let html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
   const meta = JSON.parse(fs.readFileSync(path.join(dir, 'data', 'researchers.json'), 'utf8'));
@@ -257,7 +258,7 @@ function updateCategories(slugs, data, dir = OUT) {
     r.international = intlSource ? data[s].papers.filter(p => /국제|해외/.test(p.kind || '')).length : 'N.A.';
     r.fields = {science: data[s].papers.filter(p => p.field === 'science').length, education: data[s].papers.filter(p => p.field === 'education').length};
     r.fieldIntl = Object.fromEntries(['science', 'education'].map(f => [f, intlSource ? data[s].papers.filter(p => p.field === f && /국제|해외/.test(p.kind || '')).length : 'N.A.']));
-    if (meta.career === true) r.trend = trendOf(data[s].papers, trendEnd);
+    if (meta.career === true) r.trend = trendOf(data[s].papers, trendEnd, orientation(s));
     out[s] = r;
     const re = new RegExp(`<article class="person-card"(?:(?!</article>)[\\s\\S])*?researchers/${s}/(?:(?!</article>)[\\s\\S])*?</article>`);
     const m = html.match(re);
@@ -279,7 +280,7 @@ function updateCategories(slugs, data, dir = OUT) {
 // 연구자 페이지 저술·교재 절의 카드 수(gen-books.mjs 가 만든 절)
 const booksOf = (slug, dir = OUT) => (fs.readFileSync(path.join(dir, 'researchers', slug, 'index.html'), 'utf8').match(/<section class="detail-section writing-section">[\s\S]*?<\/section>/)?.[0].match(/<article class="writing-card">/g) ?? []).length;
 function withSummary(html, out, data, meta = {}) {
-  const {summaryHtml, loadBase, SUMMARY_START, SUMMARY_END, BASE_START, BASE_END} = require('./categories.cjs');
+  const {summaryHtml, loadBase, legendHtml, LEGEND_START, LEGEND_END, SUMMARY_START, SUMMARY_END, BASE_START, BASE_END} = require('./categories.cjs');
   const rows = [];
   for (const m of html.matchAll(/<article class="person-card"[\s\S]*?researchers\/([a-z-]+)\//g)) {
     const slug = m[1], dept = meta.researchers.find(r => r.slug === slug)?.department ?? '';
@@ -287,6 +288,11 @@ function withSummary(html, out, data, meta = {}) {
   }
   const base = loadBase(OUT, meta);
   if (base) { const a = html.indexOf(BASE_START), b = html.indexOf(BASE_END); if (a < 0 || b < a) throw new Error('index.html: 기준 명단 자리(base-cards)가 없습니다.'); html = html.slice(0, a) + base.html + html.slice(b + BASE_END.length); }
+  if (meta.career === true) {
+    const a = html.indexOf(LEGEND_START), b = html.indexOf(LEGEND_END);
+    if (a < 0 || b < a) throw new Error('index.html: 5년 단위 그림의 색 안내 자리(trend-legend)가 없습니다.');
+    html = html.slice(0, a) + legendHtml([...rows, ...(base?.rows ?? [])].map(r => r.cat)) + html.slice(b + LEGEND_END.length);
+  }
   const block = summaryHtml(rows, meta, base);
   const i = html.indexOf(SUMMARY_START), j = html.indexOf(SUMMARY_END);
   if (i >= 0 && j > i) return html.slice(0, i) + block + html.slice(j + SUMMARY_END.length);

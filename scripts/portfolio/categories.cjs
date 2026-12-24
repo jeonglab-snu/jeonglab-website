@@ -53,36 +53,57 @@ const totalHtml = (n, y0) => y0 ? `<span class="paper-count total">${scopeLabel(
 // 카드의 분야별 논문 수(정대홍 교수 결정, 2026-12-21): 화면 목록을 publication-fields.js 기준으로 나눈 과학·교육 분야 편수.
 const fieldsHtml = f => `<span class="paper-count fields">과학 분야 ${f.science}편 · 교육 분야 ${f.education}편</span>`;
 
-// 통산 목록(career) 카드의 '5년 단위 과학·교육 논문 수 변화' 작은 그림(정대홍 교수 요청, 2026-12-24): 좌우 대칭 막대.
-// papers: [{year, field}], end: 마지막 구간의 끝 연도 → [[시작, 끝, 과학, 교육], …] (최근 구간이 먼저, 논문이 없는 중간 구간도 둠)
-const TREND_SPAN = 5;
-const trendOf = (papers, end) => {
+// 통산 목록(career) 카드의 '5년 단위 과학·교육 논문 수 변화' 작은 그림(정대홍 교수 요청, 2026-12-24): 왼쪽 정렬 누적 막대.
+// 과학 다음에 교육을 세부 분류(education-orientation.json)로 나누어 잇습니다. 아직 나누지 않은 새 교육 논문은 'U'(분류 전).
+const ORIENTATION = path.resolve(__dirname, '../review/portfolio/education-orientation.json');
+const TREND_KINDS = [['P', '내용 쪽'], ['PQ', '내용·사이'], ['Q', '사이'], ['PR', '내용·교육'], ['QR', '사이·교육'], ['R', '교육 쪽'], ['U', '분류 전']];
+// 연구자의 {제목 → 분류} 를 찾는 함수
+const loadOrientation = () => {
+  const {papers} = JSON.parse(fs.readFileSync(ORIENTATION, 'utf8'));
+  const known = TREND_KINDS.map(k => k[0]).filter(k => k !== 'U');
+  return slug => {
+    const m = new Map(Object.entries(papers[slug] ?? {}).map(([t, k]) => {
+      if (!known.includes(k)) throw new Error(`education-orientation.json: ${slug} "${t.slice(0, 30)}" 분류 '${k}'는 쓸 수 없습니다(${known.join('·')}).`);
+      return [normTitle(t), k];
+    }));
+    return title => m.get(normTitle(title)) ?? 'U';
+  };
+};
+// papers: [{year, field, title}], end: 마지막 구간의 끝 연도, kindOf: 제목 → 분류
+// → [[시작, 끝, 과학, 교육, [교육 세부 7칸]], …] (최근 구간이 먼저, 적어도 TREND_ROWS 구간. 더 옛 구간도 자료에는 둡니다)
+const TREND_SPAN = 5, TREND_ROWS = 5;
+const trendOf = (papers, end, kindOf) => {
   const rows = [];
+  const add = () => { const to = end - rows.length * TREND_SPAN; rows.push([to - TREND_SPAN + 1, to, 0, 0, TREND_KINDS.map(() => 0)]); };
+  while (rows.length < TREND_ROWS) add();
   for (const p of papers) {
     const i = Math.floor((end - p.year) / TREND_SPAN);
     if (!(i >= 0)) throw new Error(`5년 단위 그림: 연도를 셀 수 없는 논문이 있습니다(${p.year}, 끝 연도 ${end}).`);
-    while (rows.length <= i) { const to = end - rows.length * TREND_SPAN; rows.push([to - TREND_SPAN + 1, to, 0, 0]); }
-    rows[i][p.field === 'education' ? 3 : 2] += 1;
+    while (rows.length <= i) add();
+    if (p.field !== 'education') { rows[i][2] += 1; continue; }
+    rows[i][3] += 1;
+    rows[i][4][TREND_KINDS.findIndex(k => k[0] === kindOf(p.title))] += 1;
   }
   return rows;
 };
-// 막대 길이는 연구자마다 자기 최댓값 기준이고, 그 최댓값 막대에만 편수를 적습니다. 구간별 편수는 title(마우스)·aria-label(화면 읽기)에 모두 있습니다.
+// 카드에는 최근 TREND_ROWS 구간만 보입니다. 막대 길이는 연구자마다 가장 많았던 구간(과학+교육) 기준이고, 왼쪽 숫자가 과학, 오른쪽 숫자가 교육입니다.
+// 세부 편수는 title(마우스)·aria-label(화면 읽기)에 있습니다.
 const trendHtml = r => {
   if (!r.trend?.length) return '';
-  const max = Math.max(...r.trend.flatMap(t => [t[2], t[3]]));
-  const domestic = r.international === 'N.A.' ? ' (국내 논문만)' : '';
-  const text = ([a, b, s, e]) => `${a}~${b}년 과학 ${s}편 · 교육 ${e}편${domestic}`;
-  let labeled = false;
-  const side = (n, cls) => {
-    const peak = n === max && !labeled;
-    if (peak) labeled = true;
-    return `<span class="${cls}">${n ? `<i style="--v:${+(n / max).toFixed(4)}"></i>` : ''}${peak ? `<b>${n}</b>` : ''}</span>`;
-  };
-  const range = t => `${t[0]}~${t[1]}`;
-  return `<div class="card-trend" role="img" aria-label="5년 단위 논문 수: ${r.trend.map(text).join(', ')}">` +
-    `<span class="ct-head"><span>과학</span><span>${range(r.trend[0])}</span><span>교육</span></span>` +
-    r.trend.map(t => `<span class="ct-row" title="${text(t)}">${side(t[2], 'sci')}${side(t[3], 'edu')}</span>`).join('') +
-    (r.trend.length > 1 ? `<span class="ct-end">${range(r.trend.at(-1))}</span>` : '') + `</div>`;
+  const rows = r.trend.slice(0, TREND_ROWS);
+  const max = Math.max(1, ...rows.map(t => t[2] + t[3]));
+  const domestic = r.international === 'N.A.';
+  const text = ([a, b, s, e, k]) => `${a}~${b}년 과학 ${s}편 · 교육 ${e}편` + (e ? `(${TREND_KINDS.map(([, name], i) => k[i] ? `${name} ${k[i]}` : '').filter(Boolean).join(', ')})` : '');
+  const bar = (n, cls) => n ? `<i class="${cls}" style="--v:${+(n / max).toFixed(4)}"></i>` : '';
+  return `<div class="card-trend" role="img" aria-label="5년 단위 논문 수${domestic ? '(국내 논문만)' : ''}: ${rows.map(text).join(', ')}">` +
+    `<span class="ct-head"><span>과학</span><span>교육${domestic ? ' · 국내 논문만' : ''}</span></span>` +
+    rows.map(t => `<span class="ct-row" title="${text(t)}"><span>${t[0]}~${String(t[1]).slice(2)}</span><b>${t[2]}</b><span class="ct-bar">${bar(t[2], 'k-S')}${TREND_KINDS.map(([key], i) => bar(t[4][i], `k-${key}`)).join('')}<b>${t[3]}</b></span></span>`).join('') + `</div>`;
+};
+// 목록 위의 색 안내. cats: 화면에 있는 연구자들의 자료('분류 전'은 그런 논문이 보일 때만)
+const LEGEND_START = '<!-- trend-legend:start -->', LEGEND_END = '<!-- trend-legend:end -->';
+const legendHtml = cats => {
+  const pending = cats.some(c => (c.trend ?? []).slice(0, TREND_ROWS).some(t => t[4].at(-1)));
+  return `${LEGEND_START}<p class="trend-legend">` + [['S', '과학'], ...TREND_KINDS.filter(([k]) => k !== 'U' || pending)].map(([k, name]) => `<span><i class="k-${k}"></i>${name}</span>`).join('') + `</p>${LEGEND_END}`;
 };
 
 // 별도 목록(인포스피어) 첫 화면의 분야별 요약표(정대홍 교수 요청, 2026-12-21). rows: [{dept, slug, name, cat}] (카드 순서)
@@ -130,4 +151,4 @@ const summaryHtml = (rows, data = {}, base = null) => { // rows: [{dept, slug, n
     `<tbody>${body}</tbody><tfoot>${foot}</tfoot></table></div></section>${SUMMARY_END}`;
 };
 
-module.exports = {trendOf, trendHtml, scopeLabel, loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, summaryHtml, SUMMARY_START, SUMMARY_END, loadBase, BASE_START, BASE_END, normTitle};
+module.exports = {trendOf, trendHtml, loadOrientation, legendHtml, LEGEND_START, LEGEND_END, TREND_ROWS, scopeLabel, loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, summaryHtml, SUMMARY_START, SUMMARY_END, loadBase, BASE_START, BASE_END, normTitle};

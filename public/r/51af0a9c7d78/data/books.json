@@ -280,6 +280,32 @@
      "link": "YES24 서지"
     }
    ]
+  },
+  "lee-gyoungho": {
+   "items": [
+    {
+     "year": 2021,
+     "published": "2021-08-13",
+     "title": "Towards understanding Einsteinian physics education",
+     "type": "북 챕터",
+     "region": "해외",
+     "meta": "Routledge · Teaching Einsteinian Physics in Schools · 공저(Hongbin Kim, Gyoungho Lee)",
+     "note": "OpenAlex 저자 기록(학과 연구실 논문 목록과 같은 공저자)에서 확인",
+     "url": "https://doi.org/10.4324/9781003161721-30",
+     "link": "출판사 서지"
+    },
+    {
+     "year": 2011,
+     "published": "2011",
+     "title": "Resolving Dilemmas in Acquiring Knowledge of Newton’s First Law: Is the History of Science Helpful?",
+     "type": "북 챕터",
+     "region": "해외",
+     "meta": "SensePublishers · Book chapter · 공저(Gyoung-Ho Lee, Arie Leegwater)",
+     "note": "OpenAlex 저자 기록(서울대학교 소속)에서 확인",
+     "url": "https://doi.org/10.1007/978-94-6091-349-5_18",
+     "link": "출판사 서지"
+    }
+   ]
   }
  },
  "pending": {},

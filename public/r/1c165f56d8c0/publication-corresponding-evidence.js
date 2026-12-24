@@ -227,11 +227,19 @@ window.PUBLICATION_ROLE_EVIDENCE = {
     "10.1039/d6ta01734g": [{"role":"교신저자","label":"연구실 논문 목록","url":"https://www.pseml.com/publications"}],
     "10.1039/d6ta02169g": [{"role":"교신저자","label":"연구실 논문 목록","url":"https://www.pseml.com/publications"}]
   },
+  "yu-junhua": {
+    "10.1002/admi.202201121": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4295011543"}],
+    "10.1021/acssensors.3c01042": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4385064694"}],
+    "10.1039/d2cc02678c": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4283330717"}],
+    "10.1080/00219266.2020.1757483": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W3020244622"}]
+  },
   "yoo-junhee": {
     "ART002880561": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002880561"}],
     "ART003014465": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014465"}],
     "ART003092078": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003092078"}],
     "ART003319197": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003319197"}]
+  },
+  "lee-gyoungho": {
   },
   "lee-joonkyu": {
     "10.1002/2211-5463.13917": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4403802033"}],

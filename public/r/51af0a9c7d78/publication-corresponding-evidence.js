@@ -535,6 +535,32 @@ window.PUBLICATION_ROLE_EVIDENCE = {
     "10.1039/d6ta01734g": [{"role":"교신저자","label":"연구실 논문 목록","url":"https://www.pseml.com/publications"}],
     "10.1039/d6ta02169g": [{"role":"교신저자","label":"연구실 논문 목록","url":"https://www.pseml.com/publications"}]
   },
+  "yu-junhua": {
+    "10.1002/admi.202201121": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4295011543"}],
+    "10.1002/chem.201602489": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2469002557"}],
+    "10.1002/ejic.201700722": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2761243961"}],
+    "10.1002/ejoc.200500432": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W1983703384"}],
+    "10.1016/j.catcom.2016.06.008": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2408805315"}],
+    "10.1016/j.jphotochem.2017.05.045": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2620727568"}],
+    "10.1016/j.jphotochem.2019.01.018": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2912072005"}],
+    "10.1021/acs.jchemed.0c01403": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W3125869575"}],
+    "10.1021/acs.jpclett.0c01950": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W3048303899"}],
+    "10.1021/acssensors.3c01042": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4385064694"}],
+    "10.1021/ed400416b": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W1964367543"}],
+    "10.1038/s41598-017-18502-8": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2782098908"}],
+    "10.1038/srep17805": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2415079468"}],
+    "10.1039/c1cs15226b": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2101550675"}],
+    "10.1039/c1pp05276d": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2056725910"}],
+    "10.1039/c3cc40799c": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2107073440"}],
+    "10.1039/c3cc45601c": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2064928272"}],
+    "10.1039/c4cc07729f": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2115642440"}],
+    "10.1039/c6ra15294e": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2496033844"}],
+    "10.1039/c8na00302e": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2917792660"}],
+    "10.1039/d2cc02678c": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4283330717"}],
+    "10.1063/1.4974515": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2582157604"}],
+    "10.1080/00219266.2020.1757483": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W3020244622"}],
+    "10.1186/1556-276x-9-129": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2117350343"}]
+  },
   "yoo-junhee": {
     "ART001006808": [{"role":"제1저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001006808"}],
     "ART001849194": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001849194"}],
@@ -554,6 +580,12 @@ window.PUBLICATION_ROLE_EVIDENCE = {
     "ART003014465": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014465"}],
     "ART003092078": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003092078"}],
     "ART003319197": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003319197"}]
+  },
+  "lee-gyoungho": {
+    "10.1002/tea.10099": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2059220892"}],
+    "10.1007/s10763-012-9356-x": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2096190014"}],
+    "10.1007/s11191-012-9465-5": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2034570706"}],
+    "10.3938/jkps.73.422": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2887627466"}]
   },
   "lee-joonkyu": {
     "10.1002/2211-5463.13917": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4403802033"}],

@@ -216,6 +216,28 @@ jo-junghyo:
       keywords: [교육, education, 수업, 불확실성, symbolic regression, 기호 회귀]
     - label: 복잡계·생명 현상
       keywords: [genetic code, restaurants, complex systems, pedestrian, classification]
+lee-gyoungho:
+  categories:
+    - label: 물리 학습의 어려움·문제 해결
+      keywords: [어려움, difficult, 문제 해결, problem solving, 마찰력, friction, 역학, mechanics, curl, 라그랑지, 패러데이, 다중극, 전자기학]
+    - label: 개념변화·정신모형
+      keywords: [개념변화, conceptual change, 인지갈등, cognitive conflict, 정신모형, mental model, 오개념, 4m]
+    - label: 물리 교재·교육과정·물리학사
+      keywords: [교재, 교과서, textbook, 교육과정, evolution of physics, 원자, atomic, 상대성, relativity, 역사, histor, 광전효과, 양자역학, 뉴턴]
+    - label: 과학교사 교육·좋은 수업
+      keywords: [교사, teacher, 수업, 반성적, reflective, 물리교육학, 과학교육학, 본질, 이해, 질문, 실천]
+yu-junhua:
+  categories:
+    - label: 발광 은·금 나노닷
+      keywords: [nanodot, nanocluster, silver, gold, luminescen, ag nanocluster, 나노]
+    - label: 생체 영상·형광 표지
+      keywords: [cell, imaging, staining, label, fluoro, biolog, autofluorescence]
+    - label: 감지·센서
+      keywords: [detection, sens, chemosensor, ratiometric, colorimetric]
+    - label: 금속 착물·광화학
+      keywords: [europium, terbium, ruthenium, porphyrin, complex, tio2, photo]
+    - label: 나노과학 교육
+      keywords: [education, educa, 교육, categorization, coinage]
 seok-hyojun:
   categories:
     - label: 양자광학·광역학

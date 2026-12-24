@@ -2242,6 +2242,91 @@
    "education": 0
   }
  },
+ "lee-gyoungho": {
+  "total": 8,
+  "categories": [
+   {
+    "label": "물리 학습의 어려움·문제 해결",
+    "count": 2
+   },
+   {
+    "label": "개념변화·정신모형",
+    "count": 0
+   },
+   {
+    "label": "물리 교재·교육과정·물리학사",
+    "count": 5
+   },
+   {
+    "label": "과학교사 교육·좋은 수업",
+    "count": 5
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "『The Evolution of Physics (1938)』 에 제시된 ‘전기와 자기’ 영역의 내용 체계 분석",
+    "categories": [
+     "물리 교재·교육과정·물리학사"
+    ]
+   },
+   {
+    "title": "고등학교 물리학 I 전자기파 수업 관련 어려움을 극복하기 위한 교사들의 협력적 실천 -‘좋은’ 과학 수업에 관한 인식과 실천의 변화를 중심으로-",
+    "categories": [
+     "물리 학습의 어려움·문제 해결",
+     "과학교사 교육·좋은 수업"
+    ]
+   },
+   {
+    "title": "과학교사교육에서 추구해야 할 ‘교사를 위한 과학 연구’에 대한 비판적 고찰 -RET에 담긴 ‘연구’의 의미를 중심으로-",
+    "categories": [
+     "과학교사 교육·좋은 수업"
+    ]
+   },
+   {
+    "title": "과학교육에서 추구해야 할 ‘진정한 이해’에 대한 비판적 고찰: 이해중심 교육과정에 담긴 ‘이해’의 의미를 중심으로",
+    "categories": [
+     "물리 교재·교육과정·물리학사",
+     "과학교사 교육·좋은 수업"
+    ]
+   },
+   {
+    "title": "과학수업에서 추구해야 할 ‘본질적 질문’에 대한 비판적 고찰 -이해중심 교육과정에 담긴 ‘질문’의 의미를 중심으로-",
+    "categories": [
+     "물리 교재·교육과정·물리학사",
+     "과학교사 교육·좋은 수업"
+    ]
+   },
+   {
+    "title": "고등학교 양자역학 내용 체계 정립을 위한 기초 연구 1: 『The Evolution of Physics』를 중심으로",
+    "categories": [
+     "물리 학습의 어려움·문제 해결",
+     "물리 교재·교육과정·물리학사"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정 물리학Ⅰ 교과서에 제시된 `전기와 자기' 영역의 내용 체계 분석: 『The Evolution of Physics』의 내용 체계와 비교를 중심으로",
+    "categories": [
+     "물리 교재·교육과정·물리학사"
+    ]
+   },
+   {
+    "title": "과학교과내용학과 과학교육학의 본질 탐구 -‘본질적-총체적’ 관점과 실천전통을 중심으로-",
+    "categories": [
+     "과학교사 교육·좋은 수업"
+    ]
+   }
+  ],
+  "international": 0,
+  "fields": {
+   "science": 1,
+   "education": 7
+  },
+  "fieldIntl": {
+   "science": 0,
+   "education": 0
+  }
+ },
  "lee-joonkyu": {
   "total": 2,
   "categories": [
@@ -4026,6 +4111,75 @@
   "fieldIntl": {
    "science": "N.A.",
    "education": "N.A."
+  }
+ },
+ "yu-junhua": {
+  "total": 5,
+  "categories": [
+   {
+    "label": "발광 은·금 나노닷",
+    "count": 3
+   },
+   {
+    "label": "생체 영상·형광 표지",
+    "count": 2
+   },
+   {
+    "label": "감지·센서",
+    "count": 1
+   },
+   {
+    "label": "금속 착물·광화학",
+    "count": 0
+   },
+   {
+    "label": "나노과학 교육",
+    "count": 1
+   }
+  ],
+  "other": 0,
+  "papers": [
+   {
+    "title": "Open Linear Polymer Host–Guest Interactions Sensed by Luminescent Silver Nanodots",
+    "categories": [
+     "발광 은·금 나노닷",
+     "감지·센서"
+    ]
+   },
+   {
+    "title": "Panchromatic Fluorogenic Generation of Luminescent Silver Nanodots by Cluster Transfer",
+    "categories": [
+     "발광 은·금 나노닷",
+     "생체 영상·형광 표지"
+    ]
+   },
+   {
+    "title": "Tuning the fast generation of luminescent silver nanodots on a surface",
+    "categories": [
+     "발광 은·금 나노닷"
+    ]
+   },
+   {
+    "title": "지능형 과학실 기반 AI 융합 교육 프로그램의 개발",
+    "categories": [
+     "나노과학 교육"
+    ]
+   },
+   {
+    "title": "Excitation spectrum, nanoparticles, and their applications in cellular optical imaging",
+    "categories": [
+     "생체 영상·형광 표지"
+    ]
+   }
+  ],
+  "international": 4,
+  "fields": {
+   "science": 3,
+   "education": 2
+  },
+  "fieldIntl": {
+   "science": 3,
+   "education": 1
   }
  }
 }

@@ -4623,6 +4623,94 @@
    "lastUpdatedAt": "2026-12-16"
   },
   {
+   "slug": "yu-junhua",
+   "department": "화학교육과",
+   "name": "유준화",
+   "englishName": "Junhua Yu",
+   "affiliations": [
+    "서울대학교 사범대학 화학교육과",
+    "Georgia Tech · Durham University 박사후 연구원 (이전)"
+   ],
+   "email": "junhua@snu.ac.kr",
+   "fields": [
+    "발광 귀금속 나노닷",
+    "나노과학·생체 영상",
+    "나노과학 교육"
+   ],
+   "profileUrl": "https://serc.snu.ac.kr/snu__professor/%ec%9c%a0%ec%a4%80%ed%99%94/",
+   "labUrl": null,
+   "orcid": "0000-0002-9353-9843",
+   "openalexAuthorId": "A5047598352",
+   "kciPublications": [
+    {
+     "title": "지능형 과학실 기반 AI 융합 교육 프로그램의 개발",
+     "authors": "김희선, Yu Junhua",
+     "year": 2026,
+     "venue": "교원교육, 42(3), 211–234",
+     "doi": "10.14333/kjte.2026.42.3.09",
+     "kind": "국내 학술논문",
+     "citationCount": 0,
+     "citationDatabase": "KCI",
+     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003340751",
+     "citationCheckedAt": "2026-12-23",
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003340751",
+     "published": "2026-05-30"
+    }
+   ],
+   "publications": [
+    {
+     "title": "Open Linear Polymer Host–Guest Interactions Sensed by Luminescent Silver Nanodots",
+     "authors": "Eunhye Lee, Sungmoon Choi, Yanlu Zhao, Junhua Yu",
+     "year": 2023,
+     "venue": "ACS Sensors, 8(8), 3240–3247",
+     "doi": "10.1021/acssensors.3c01042",
+     "kind": "해외 학술논문",
+     "citationCount": 1,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W4385064694",
+     "citationCheckedAt": "2026-12-23",
+     "published": "2023-08-25"
+    },
+    {
+     "title": "Panchromatic Fluorogenic Generation of Luminescent Silver Nanodots by Cluster Transfer",
+     "authors": "Yanlu Zhao, Sungmoon Choi, Sungjay Hong, Eunhye Lee, Junhua Yu",
+     "year": 2022,
+     "venue": "Advanced Materials Interfaces, 9(29), 2201121",
+     "doi": "10.1002/admi.202201121",
+     "kind": "해외 학술논문",
+     "citationCount": 3,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W4295011543",
+     "citationCheckedAt": "2026-12-23",
+     "published": "2022-10"
+    },
+    {
+     "title": "Tuning the fast generation of luminescent silver nanodots on a surface",
+     "authors": "Sungjay Hong, Yanlu Zhao, Sungmoon Choi, Eunhye Lee, Junhua Yu",
+     "year": 2022,
+     "venue": "Chemical Communications, 58(57), 7916–7919",
+     "doi": "10.1039/d2cc02678c",
+     "kind": "해외 학술논문",
+     "citationCount": 3,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W4283330717",
+     "citationCheckedAt": "2026-12-23",
+     "published": "2022-07-14"
+    }
+   ],
+   "lastUpdatedAt": "2026-12-24",
+   "searchLinks": {
+    "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=유준화",
+    "orcid": "https://orcid.org/0000-0002-9353-9843"
+   },
+   "publicationCoverage": {
+    "source": "기관 프로필·KCI OpenAPI·OpenAlex",
+    "url": "https://serc.snu.ac.kr/snu__professor/%ec%9c%a0%ec%a4%80%ed%99%94/",
+    "asOf": "2026-12-24",
+    "note": "ORCID 0000-0002-9353-9843이 연결된 OpenAlex 저자 기록 A5047598352의 2022년 3월 1일 이후 학술지 논문을 실었습니다. 이 기록에 섞인 이름이 같은 다른 연구자의 논문 2편(기상·원격탐사, 의학)은 소속으로 걸러 뺐습니다. KCI는 OpenAPI 저자명 검색(Junhua·유준화·위준화) 중 서울대학교 소속 논문만 반영했습니다(1건)."
+   }
+  },
+  {
    "slug": "yoo-junhee",
    "department": "물리교육과",
    "name": "유준희",
@@ -4708,6 +4796,146 @@
     "url": "https://serc.snu.ac.kr/snu__professor/%ec%9c%a0%ec%a4%80%ed%9d%ac/",
     "asOf": "2026-12-17",
     "note": "OpenAlex에서 ORCID가 연결된 본인 저자 기록을 찾지 못해 해외 논문은 확인하지 못했습니다(N.A.). KCI는 OpenAPI 저자명 검색(유준희 61건) 중 2022년 이후 서울대학교 소속 4건만 반영했고, 같은 기간 다른 소속(번역학·커뮤니케이션·초등학교) 4건은 동명이인으로 보고 뺐습니다. 과학교육연구소 교수 소개 페이지에는 다른 교수의 연구 소개가 섞여 있어 연구 분야는 KCI 논문 주제로 정리했습니다."
+   }
+  },
+  {
+   "slug": "lee-gyoungho",
+   "department": "물리교육과",
+   "name": "이경호",
+   "englishName": "Gyoungho Lee",
+   "affiliations": [
+    "서울대학교 사범대학 물리교육과"
+   ],
+   "email": "ghlee@snu.ac.kr",
+   "fields": [
+    "물리교수학습·개념변화",
+    "물리학의 본성과 물리교육학",
+    "교사를 위한 물리학"
+   ],
+   "profileUrl": "https://physed.snu.ac.kr/%ea%b5%90%ec%88%98%ec%a7%84-%eb%aa%a9%eb%a1%9d/",
+   "labUrl": "https://physed.snu.ac.kr/%eb%ac%bc%eb%a6%ac%ea%b5%90%ec%9c%a1%ec%a7%80%ec%8b%9d/",
+   "orcid": null,
+   "openalexAuthorId": "A5050105737",
+   "kciPublications": [
+    {
+     "title": "고등학교 물리학 I 전자기파 수업 관련 어려움을 극복하기 위한 교사들의 협력적 실천 -‘좋은’ 과학 수업에 관한 인식과 실천의 변화를 중심으로-",
+     "authors": "감민주, 이경호",
+     "year": 2026,
+     "venue": "한국과학교육학회지, 46(2), 257–275",
+     "doi": "",
+     "kind": "국내 학술논문",
+     "citationCount": 0,
+     "citationDatabase": "KCI",
+     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333148",
+     "citationCheckedAt": "2026-12-23",
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333148"
+    },
+    {
+     "title": "과학교사교육에서 추구해야 할 ‘교사를 위한 과학 연구’에 대한 비판적 고찰 -RET에 담긴 ‘연구’의 의미를 중심으로-",
+     "authors": "이경호, 이주명, 조민철",
+     "year": 2025,
+     "venue": "한국과학교육학회지, 45(3), 287–298",
+     "doi": "10.14697/jkase.2025.45.3.287",
+     "kind": "국내 학술논문",
+     "citationCount": 2,
+     "citationDatabase": "KCI",
+     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003218015",
+     "citationCheckedAt": "2026-12-23",
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003218015"
+    },
+    {
+     "title": "과학교육에서 추구해야 할 ‘진정한 이해’에 대한 비판적 고찰: 이해중심 교육과정에 담긴 ‘이해’의 의미를 중심으로",
+     "authors": "이경호, 심규철, 이광표",
+     "year": 2025,
+     "venue": "한국과학교육학회지, 45(3), 269–286",
+     "doi": "10.14697/jkase.2025.45.3.269",
+     "kind": "국내 학술논문",
+     "citationCount": 4,
+     "citationDatabase": "KCI",
+     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003217993",
+     "citationCheckedAt": "2026-12-23",
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003217993"
+    },
+    {
+     "title": "과학수업에서 추구해야 할 ‘본질적 질문’에 대한 비판적 고찰 -이해중심 교육과정에 담긴 ‘질문’의 의미를 중심으로-",
+     "authors": "심규철, 이경호",
+     "year": 2025,
+     "venue": "한국과학교육학회지, 45(4), 421–435",
+     "doi": "10.14697/jkase.2025.45.4.421",
+     "kind": "국내 학술논문",
+     "citationCount": 3,
+     "citationDatabase": "KCI",
+     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003236550",
+     "citationCheckedAt": "2026-12-23",
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003236550"
+    },
+    {
+     "title": "2015 개정 교육과정 물리학Ⅰ 교과서에 제시된 `전기와 자기' 영역의 내용 체계 분석: 『The Evolution of Physics』의 내용 체계와 비교를 중심으로",
+     "authors": "심규철, 김홍빈, 이경호",
+     "year": 2024,
+     "venue": "새물리, 74(6), 561–577",
+     "doi": "10.3938/npsm.74.561",
+     "kind": "국내 학술논문",
+     "citationCount": 2,
+     "citationDatabase": "KCI",
+     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003091319",
+     "citationCheckedAt": "2026-12-23",
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003091319",
+     "published": "2024-06-28"
+    },
+    {
+     "title": "고등학교 양자역학 내용 체계 정립을 위한 기초 연구 1: 『The Evolution of Physics』를 중심으로",
+     "authors": "이광표, 김홍빈, 이경호",
+     "year": 2024,
+     "venue": "새물리, 74(9), 895–911",
+     "doi": "10.3938/npsm.74.895",
+     "kind": "국내 학술논문",
+     "citationCount": 2,
+     "citationDatabase": "KCI",
+     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003121261",
+     "citationCheckedAt": "2026-12-23",
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003121261",
+     "published": "2024-09-30"
+    },
+    {
+     "title": "『The Evolution of Physics (1938)』 에 제시된 ‘전기와 자기’ 영역의 내용 체계 분석",
+     "authors": "심규철, 김홍빈, 이경호",
+     "year": 2023,
+     "venue": "새물리, 73(7), 577–591",
+     "doi": "10.3938/npsm.73.577",
+     "kind": "국내 학술논문",
+     "citationCount": 5,
+     "citationDatabase": "KCI",
+     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002983292",
+     "citationCheckedAt": "2026-12-23",
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002983292",
+     "published": "2023-07-31"
+    },
+    {
+     "title": "과학교과내용학과 과학교육학의 본질 탐구 -‘본질적-총체적’ 관점과 실천전통을 중심으로-",
+     "authors": "이경호",
+     "year": 2022,
+     "venue": "한국과학교육학회지, 42(4), 449–474",
+     "doi": "",
+     "kind": "국내 학술논문",
+     "citationCount": 9,
+     "citationDatabase": "KCI",
+     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002884458",
+     "citationCheckedAt": "2026-12-23",
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002884458",
+     "published": "2022-08"
+    }
+   ],
+   "publications": [],
+   "lastUpdatedAt": "2026-12-24",
+   "searchLinks": {
+    "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=이경호"
+   },
+   "publicationCoverage": {
+    "source": "기관 프로필·KCI OpenAPI·OpenAlex",
+    "url": "https://physed.snu.ac.kr/%ea%b5%90%ec%88%98%ec%a7%84-%eb%aa%a9%eb%a1%9d/",
+    "asOf": "2026-12-24",
+    "note": "ORCID가 연결된 OpenAlex 기록은 없어, 이름·소속·주제와 연구실(물리교육지식 연구실) 논문 목록으로 확인한 OpenAlex 저자 기록 A5050105737·A5075319920·A5070157770을 합쳐 2022년 3월 1일 이후 학술지 논문을 실었습니다(다른 연구자의 정보과학 논문 1편은 뺌). KCI는 OpenAPI 저자명 검색(이경호 781건) 중 서울대학교 소속이면서 과학교육·물리 학술지(또는 교육 학술지의 과학교육 논문)인 것만 반영했습니다. 서울대학교에는 이름이 같은 교수가 여러 명 있어(영상의학·법교육 등) 그 논문은 뺐습니다. 과학교육연구소 교수 소개 페이지에는 다른 교수의 학력·연구 소개가 들어가 있어 학과 교수진 목록과 연구실 페이지를 기준으로 했습니다."
    }
   },
   {

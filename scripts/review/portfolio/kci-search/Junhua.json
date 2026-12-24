@@ -1,0 +1,4700 @@
+{
+ "name": "Junhua",
+ "checkedAt": "2026-12-24",
+ "total": 102,
+ "records": [
+  {
+   "id": "ART003416431",
+   "title": "Optimal Siting of Electric Vehicle Charging Stations in Urban Transportation Networks Considering Uncertainty and Temporal Dynamics Using a Genetic Algorithm",
+   "title_en": "Optimal Siting of Electric Vehicle Charging Stations in Urban Transportation Networks Considering Uncertainty and Temporal Dynamics Using a Genetic Algorithm",
+   "journal": "IEIE Transactions on Smart Processing & Computing",
+   "year": 2026,
+   "volume": "15",
+   "issue": "6",
+   "fpage": "870",
+   "lpage": "889",
+   "biblio": "15(6), 870–889",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Junhua Mei",
+     "affiliation": "Public Course Department, Wuhan Technology and Business University, Wuhan Hubei, 430065, China",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003416431"
+  },
+  {
+   "id": "ART003340751",
+   "title": "지능형 과학실 기반 AI 융합 교육 프로그램의 개발",
+   "title_en": "Development of an AI-Convergence Education Program in an Intelligent Science Lab",
+   "journal": "교원교육",
+   "year": 2026,
+   "volume": "42",
+   "issue": "3",
+   "fpage": "211",
+   "lpage": "234",
+   "biblio": "42(3), 211–234",
+   "doi": "10.14333/kjte.2026.42.3.09",
+   "authors": [
+    {
+     "name": "김희선",
+     "affiliation": "송정중학교",
+     "english": "Kim, Hee-Sun"
+    },
+    {
+     "name": "Yu Junhua",
+     "affiliation": "서울대학교",
+     "english": "Yu, Junhua"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003340751"
+  },
+  {
+   "id": "ART003089029",
+   "title": "Downregulated CDH3 is correlated with a better prognosis for LUAD and decreases proliferation and migration of lung cancer cells",
+   "title_en": "Downregulated CDH3 is correlated with a better prognosis for LUAD and decreases proliferation and migration of lung cancer cells",
+   "journal": "Genes & Genomics",
+   "year": 2024,
+   "volume": "46",
+   "issue": "6",
+   "fpage": "713",
+   "lpage": "731",
+   "biblio": "46(6), 713–731",
+   "doi": "10.1007/s13258-023-01476-5",
+   "authors": [
+    {
+     "name": "Ma Wanru",
+     "affiliation": "Chinese Academy of Medical Sciences, People’s Republic of China",
+     "english": ""
+    },
+    {
+     "name": "Hu Junhua",
+     "affiliation": "Chinese Academy of Medical Sciences, People’s Republic of China",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 9,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003089029"
+  },
+  {
+   "id": "ART003346913",
+   "title": "Synergistic Adsorption-Photocatalytic Degradation of Tetracycline on Bi(OH)3",
+   "title_en": "Synergistic Adsorption-Photocatalytic Degradation of Tetracycline on Bi(OH)3",
+   "journal": "Korean Journal of Chemical Engineering",
+   "year": 2026,
+   "volume": "43",
+   "issue": "8",
+   "fpage": "2291",
+   "lpage": "2304",
+   "biblio": "43(8), 2291–2304",
+   "doi": "10.1007/s11814-026-00684-5",
+   "authors": [
+    {
+     "name": "Wen Junhua",
+     "affiliation": "Department of Chemical Engineering, Shenyang University  of Chemical Technology",
+     "english": ""
+    },
+    {
+     "name": "Liu Dongbin",
+     "affiliation": "Department of Chemical Engineering, Shenyang University  of Chemical Technology",
+     "english": ""
+    },
+    {
+     "name": "Fan Lihui",
+     "affiliation": "Department of Chemical Engineering, Shenyang University  of Chemical Technology",
+     "english": ""
+    },
+    {
+     "name": "Shen Yanming",
+     "affiliation": "Department of Chemical Engineering, Shenyang University  of Chemical Technology",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003346913"
+  },
+  {
+   "id": "ART002863061",
+   "title": "Influence of spent ginger yeast cultures on the production performance, egg quality, serum composition, and intestinal microbiota of laying hens",
+   "title_en": "Influence of spent ginger yeast cultures on the production performance, egg quality, serum composition, and intestinal microbiota of laying hens",
+   "journal": "Animal Bioscience",
+   "year": 2022,
+   "volume": "35",
+   "issue": "8",
+   "fpage": "1205",
+   "lpage": "1214",
+   "biblio": "35(8), 1205–1214",
+   "doi": "10.5713/ab.21.0514",
+   "authors": [
+    {
+     "name": "Liu Junhan",
+     "affiliation": "College of Food Science and Engineering, Shandong Agricultural University, China",
+     "english": ""
+    },
+    {
+     "name": "Jin Yuhong",
+     "affiliation": "College of Food Science and Engineering, Shandong Agricultural University, China",
+     "english": ""
+    },
+    {
+     "name": "Yang Junhua",
+     "affiliation": "Institute for Agri-Food Standards and Testing Technology, Shanghai Academy of Agricultural Sciences, China",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 9,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002863061"
+  },
+  {
+   "id": "ART003232141",
+   "title": "Combination of CuO with Bi3NbO7 for Boosting Photocatalytic Performance Under Visible Light",
+   "title_en": "Combination of CuO with Bi3NbO7 for Boosting Photocatalytic Performance Under Visible Light",
+   "journal": "Korean Journal of Chemical Engineering",
+   "year": 2025,
+   "volume": "42",
+   "issue": "10",
+   "fpage": "2309",
+   "lpage": "2319",
+   "biblio": "42(10), 2309–2319",
+   "doi": "10.1007/s11814-025-00463-8",
+   "authors": [
+    {
+     "name": "Lei Yang",
+     "affiliation": "Shenyang University",
+     "english": ""
+    },
+    {
+     "name": "Yanming Shen",
+     "affiliation": "Shenyang University",
+     "english": ""
+    },
+    {
+     "name": "Yinyan Dou",
+     "affiliation": "Shenyang University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Wen",
+     "affiliation": "Shenyang University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 2,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003232141"
+  },
+  {
+   "id": "ART002926565",
+   "title": "Robust Resilient H∞ State Estimation for Time-varying Recurrent Neural Networks Subject to Probabilistic Quantization Under Variance Constraint",
+   "title_en": "Robust Resilient H∞ State Estimation for Time-varying Recurrent Neural Networks Subject to Probabilistic Quantization Under Variance Constraint",
+   "journal": "International Journal of Control, Automation, and Systems",
+   "year": 2023,
+   "volume": "21",
+   "issue": "2",
+   "fpage": "684",
+   "lpage": "695",
+   "biblio": "21(2), 684–695",
+   "doi": "10.1007/s12555-021-0676-x",
+   "authors": [
+    {
+     "name": "Yan Gao",
+     "affiliation": "Harbin University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Jun Hu",
+     "affiliation": "Harbin University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Hui Yu",
+     "affiliation": "Harbin University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Junhua Du",
+     "affiliation": "Harbin University of Science and Technology",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 9,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002926565"
+  },
+  {
+   "id": "ART003374455",
+   "title": "Core Herbal Networks of Traditional Chinese Medicine for Dysmenorrhea: A Triangulated Secondary Analysis Using the Apriori Algorithm and Threshold-Truncated Subgraphs Across Three Independent Datasets",
+   "title_en": "Core Herbal Networks of Traditional Chinese Medicine for Dysmenorrhea: A Triangulated Secondary Analysis Using the Apriori Algorithm and Threshold-Truncated Subgraphs Across Three Independent Datasets",
+   "journal": "The International Journal of Internet, Broadcasting and Communication",
+   "year": 2026,
+   "volume": "18",
+   "issue": "4",
+   "fpage": "421",
+   "lpage": "442",
+   "biblio": "18(4), 421–442",
+   "doi": "10.7236/ijibc.2026.18.4.421",
+   "authors": [
+    {
+     "name": "이군화",
+     "affiliation": "영산대학교",
+     "english": "Junhua Li"
+    },
+    {
+     "name": "소길자",
+     "affiliation": "영산대학교",
+     "english": "Gilja,So"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003374455"
+  },
+  {
+   "id": "ART003394919",
+   "title": "Design and reliability of high‑performance 1200 V/200A SiC MOSFET power modules based on double‑sided silver sintering enhancement",
+   "title_en": "Design and reliability of high‑performance 1200 V/200A SiC MOSFET power modules based on double‑sided silver sintering enhancement",
+   "journal": "Journal of Power Electronics",
+   "year": 2026,
+   "volume": "26",
+   "issue": "10",
+   "fpage": "2148",
+   "lpage": "2157",
+   "biblio": "26(10), 2148–2157",
+   "doi": "10.1007/s43236-025-01201-3",
+   "authors": [
+    {
+     "name": "Changzhou Yu",
+     "affiliation": "Hefei University",
+     "english": ""
+    },
+    {
+     "name": "Yifei Wang",
+     "affiliation": "Hefei University",
+     "english": ""
+    },
+    {
+     "name": "Shaolin Yu",
+     "affiliation": "Institute of Energy, Hefei Comprehensive National, Science Center",
+     "english": ""
+    },
+    {
+     "name": "Hao Wu",
+     "affiliation": "Institute of Energy, Hefei Comprehensive National, Science Center",
+     "english": ""
+    },
+    {
+     "name": "Haizhen Xu",
+     "affiliation": "Hefei University",
+     "english": ""
+    },
+    {
+     "name": "Qin Wang",
+     "affiliation": "Hefei University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Dong",
+     "affiliation": "Hefei University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003394919"
+  },
+  {
+   "id": "ART003385753",
+   "title": "Constructing and Auditing a Weakly Supervised Traditional Chinese Medicine Knowledge Graph: Structural Profile, Annotation Sensitivity, and a Controlled Analysis of Embedding-Model Selection",
+   "title_en": "Constructing and Auditing a Weakly Supervised Traditional Chinese Medicine Knowledge Graph: Structural Profile, Annotation Sensitivity, and a Controlled Analysis of Embedding-Model Selection",
+   "journal": "The International Journal of Advanced Smart Convergence",
+   "year": 2026,
+   "volume": "15",
+   "issue": "3",
+   "fpage": "286",
+   "lpage": "319",
+   "biblio": "15(3), 286–319",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이군화",
+     "affiliation": "영산대학교",
+     "english": "Junhua Li"
+    },
+    {
+     "name": "소길자",
+     "affiliation": "영산대학교",
+     "english": "Gilja,So"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003385753"
+  },
+  {
+   "id": "ART003200277",
+   "title": "Multi-UAV adaptive cooperative coverage search method based on area dynamic sensing",
+   "title_en": "Multi-UAV adaptive cooperative coverage search method based on area dynamic sensing",
+   "journal": "Journal of Computational Design and Engineering",
+   "year": 2025,
+   "volume": "12",
+   "issue": "4",
+   "fpage": "77",
+   "lpage": "93",
+   "biblio": "12(4), 77–93",
+   "doi": "10.1093/jcde/qwaf031",
+   "authors": [
+    {
+     "name": "Wang Yintao",
+     "affiliation": "School of Marine Science and Technology, Northwestern Polytechnical University",
+     "english": "Yintao Wang"
+    },
+    {
+     "name": "Li Ke",
+     "affiliation": "Department of Electronic Engineering, Shantou University",
+     "english": "Ke Li"
+    },
+    {
+     "name": "Zhu Yinglin",
+     "affiliation": "School of Marine Science and Technology, Northwestern Polytechnical University",
+     "english": "Yinglin Zhu"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 5,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003200277"
+  },
+  {
+   "id": "ART002998548",
+   "title": "Optimized Distributed Fusion Filtering for Uncertain Nonlinear Systems With Missing Measurements: Algorithm Design and Boundedness Analysis",
+   "title_en": "Optimized Distributed Fusion Filtering for Uncertain Nonlinear Systems With Missing Measurements: Algorithm Design and Boundedness Analysis",
+   "journal": "International Journal of Control, Automation, and Systems",
+   "year": 2023,
+   "volume": "21",
+   "issue": "10",
+   "fpage": "3187",
+   "lpage": "3198",
+   "biblio": "21(10), 3187–3198",
+   "doi": "10.1007/s12555-022-0238-x",
+   "authors": [
+    {
+     "name": "Zhibin Hu",
+     "affiliation": "Harbin University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Jun Hu",
+     "affiliation": "Harbin University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Junhua Du",
+     "affiliation": "Harbin University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Hongjian Liu",
+     "affiliation": "Anhui Polytechnic University",
+     "english": ""
+    },
+    {
+     "name": "Jun Qi",
+     "affiliation": "Chengdu University of Information Technology",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 1,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002998548"
+  },
+  {
+   "id": "ART002962637",
+   "title": "Impact of Defects in Steel-Concrete Interface on the Corrosion-Induced Cracking Propagation of the Reinforced Concrete",
+   "title_en": "Impact of Defects in Steel-Concrete Interface on the Corrosion-Induced Cracking Propagation of the Reinforced Concrete",
+   "journal": "KSCE Journal of Civil Engineering",
+   "year": 2023,
+   "volume": "27",
+   "issue": "6",
+   "fpage": "2621",
+   "lpage": "2628",
+   "biblio": "27(6), 2621–2628",
+   "doi": "10.1007/s12205-023-0458-5",
+   "authors": [
+    {
+     "name": "Wenjun Zhu",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Chengyue Yang",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Zhongxu Yu",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Xiao",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Yude Xu",
+     "affiliation": "Tongji University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 42,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002962637"
+  },
+  {
+   "id": "ART003314569",
+   "title": "A decrease in Atp8a2 expression in Purkinje cells mediated  acrylamide‑induced cerebellar pathology in rats",
+   "title_en": "A decrease in Atp8a2 expression in Purkinje cells mediated  acrylamide‑induced cerebellar pathology in rats",
+   "journal": "한국독성학회지",
+   "year": 2026,
+   "volume": "42",
+   "issue": "2",
+   "fpage": "171",
+   "lpage": "186",
+   "biblio": "42(2), 171–186",
+   "doi": "10.1007/s43188-025-00322-y",
+   "authors": [
+    {
+     "name": "Junhua Yang",
+     "affiliation": "Guangdong Pharmaceutical University",
+     "english": ""
+    },
+    {
+     "name": "Guoying Li",
+     "affiliation": "Guangdong Pharmaceutical University",
+     "english": ""
+    },
+    {
+     "name": "Kai Yan",
+     "affiliation": "Guangdong Pharmaceutical University",
+     "english": ""
+    },
+    {
+     "name": "Wenhui Liu",
+     "affiliation": "Guangdong Pharmaceutical University",
+     "english": ""
+    },
+    {
+     "name": "Siqi Xu",
+     "affiliation": "Guangdong Pharmaceutical University",
+     "english": ""
+    },
+    {
+     "name": "Lifang Li",
+     "affiliation": "Guangdong Pharmaceutical University",
+     "english": ""
+    },
+    {
+     "name": "Jiaqi Zhang",
+     "affiliation": "Guangdong Pharmaceutical University",
+     "english": ""
+    },
+    {
+     "name": "Zhoutong Luo",
+     "affiliation": "Guangdong Pharmaceutical  University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003314569"
+  },
+  {
+   "id": "ART003175495",
+   "title": "Improved thermoelectric properties of the β-Cu2+xSe/CuInSe2 multilayer films by layer interface scattering",
+   "title_en": "Improved thermoelectric properties of the β-Cu2+xSe/CuInSe2 multilayer films by layer interface scattering",
+   "journal": "Current Applied Physics",
+   "year": 2025,
+   "volume": "70",
+   "issue": "",
+   "fpage": "1",
+   "lpage": "10",
+   "biblio": "70, 1–10",
+   "doi": "10.1016/j.cap.2024.11.010",
+   "authors": [
+    {
+     "name": "Yu Chen",
+     "affiliation": "Shenyang University of Technology",
+     "english": ""
+    },
+    {
+     "name": "Guihong Song",
+     "affiliation": "Shenyang University of Technology",
+     "english": ""
+    },
+    {
+     "name": "Zhihao Ben",
+     "affiliation": "Shenyang University of Technology",
+     "english": ""
+    },
+    {
+     "name": "Yusheng Wu",
+     "affiliation": "Shenyang University of Technology",
+     "english": ""
+    },
+    {
+     "name": "Junhua You",
+     "affiliation": "Shenyang University of Technology",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 3,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003175495"
+  },
+  {
+   "id": "ART003338019",
+   "title": "Prediction of Mechanical Properties in Micro-hammer Forging Assisted Laser Additive Manufacturing Using WOA-SVR",
+   "title_en": "Prediction of Mechanical Properties in Micro-hammer Forging Assisted Laser Additive Manufacturing Using WOA-SVR",
+   "journal": "International Journal of Precision Engineering and Manufacturing",
+   "year": 2026,
+   "volume": "27",
+   "issue": "4",
+   "fpage": "1673",
+   "lpage": "1690",
+   "biblio": "27(4), 1673–1690",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Junhua Wang",
+     "affiliation": "Henan University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Mingxin Liu",
+     "affiliation": "Henan University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Yuanming Mao",
+     "affiliation": "Henan University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Luhaotian Feng",
+     "affiliation": "Henan University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Junhang Wang",
+     "affiliation": "Henan University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Dongbo Lu",
+     "affiliation": "Henan University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Junfei Xu",
+     "affiliation": "Chongqing University",
+     "english": ""
+    },
+    {
+     "name": "Kun Li",
+     "affiliation": "Chongqing University",
+     "english": ""
+    },
+    {
+     "name": "Tancheng Xie",
+     "affiliation": "Henan University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Ruijie Gu",
+     "affiliation": "Henan University of Science and Technology",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003338019"
+  },
+  {
+   "id": "ART003124290",
+   "title": "Biomechanical Study of Atlanto-occipital Instability in Type II Basilar Invagination: A Finite Element Analysis",
+   "title_en": "Biomechanical Study of Atlanto-occipital Instability in Type II Basilar Invagination: A Finite Element Analysis",
+   "journal": "Neurospine",
+   "year": 2024,
+   "volume": "21",
+   "issue": "3",
+   "fpage": "1014",
+   "lpage": "1028",
+   "biblio": "21(3), 1014–1028",
+   "doi": "10.14245/ns.2448622.311",
+   "authors": [
+    {
+     "name": "Junhua Ye",
+     "affiliation": "Department of Neurosurgery, Nanfang Hospital, Southern Medical University",
+     "english": ""
+    },
+    {
+     "name": "Qinguo Huang",
+     "affiliation": "Department of Neurosurgery, The Second Affiliated Hospital, Shantou University Medical College",
+     "english": ""
+    },
+    {
+     "name": "Qiang Zhou",
+     "affiliation": "Department of Neurosurgery, Nanfang Hospital, Southern Medical University",
+     "english": ""
+    },
+    {
+     "name": "Hong Li",
+     "affiliation": "Department of Neurosurgery, Nanfang Hospital, Southern Medical University",
+     "english": ""
+    },
+    {
+     "name": "Lin Peng",
+     "affiliation": "Department of Neurosurgery, Nanfang Hospital, Southern Medical University",
+     "english": ""
+    },
+    {
+     "name": "Songtao Qi",
+     "affiliation": "Department of Neurosurgery, Nanfang Hospital, Southern Medical University",
+     "english": ""
+    },
+    {
+     "name": "Yuntao Lu",
+     "affiliation": "Department of Neurosurgery, Nanfang Hospital, Southern Medical University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003124290"
+  },
+  {
+   "id": "ART003185001",
+   "title": "A cross-state incremental approach for the mechanical behavior of segmental tunnel with state-dependent joint stiffness",
+   "title_en": "A cross-state incremental approach for the mechanical behavior of segmental tunnel with state-dependent joint stiffness",
+   "journal": "KSCE Journal of Civil Engineering",
+   "year": 2025,
+   "volume": "29",
+   "issue": "3",
+   "fpage": "1",
+   "lpage": "15",
+   "biblio": "29(3), 1–15",
+   "doi": "10.1016/j.kscej.2024.100063",
+   "authors": [
+    {
+     "name": "Mengbo Liu",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Xiao",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Shaoming Liao",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Yingbin Liu",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Zhongyong Yang",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Hao Chen",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Yanqing Men",
+     "affiliation": "Jinan Rail Transit Group Co. Ltd",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003185001"
+  },
+  {
+   "id": "ART002926449",
+   "title": "Novel extraction technologies and potential applications of egg yolk proteins",
+   "title_en": "Novel extraction technologies and potential applications of egg yolk proteins",
+   "journal": "Food Science and Biotechnology",
+   "year": 2023,
+   "volume": "32",
+   "issue": "2",
+   "fpage": "121",
+   "lpage": "133",
+   "biblio": "32(2), 121–133",
+   "doi": "10.1007/s10068-022-01209-6",
+   "authors": [
+    {
+     "name": "Luping Gu",
+     "affiliation": "Jiangnan University",
+     "english": ""
+    },
+    {
+     "name": "Yufang Liu",
+     "affiliation": "Shanxi Normal University",
+     "english": ""
+    },
+    {
+     "name": "Wanqiu Zhang",
+     "affiliation": "Jiangnan University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Li",
+     "affiliation": "Jiangnan University",
+     "english": ""
+    },
+    {
+     "name": "Cuihua Chang",
+     "affiliation": "Jiangnan University",
+     "english": ""
+    },
+    {
+     "name": "Yujie Su",
+     "affiliation": "Jiangnan University",
+     "english": ""
+    },
+    {
+     "name": "Yanjun Yang",
+     "affiliation": "Jiangnan University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 11,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002926449"
+  },
+  {
+   "id": "ART002942137",
+   "title": "Comparative Genomic Analysis and Rapid Molecular Detection of Xanthomonas euvesicatoria Using Unique ATP-Dependent DNA Helicase recQ, hrpB1, and hrpB2 Genes Isolated from Physalis pubescens in China",
+   "title_en": "Comparative Genomic Analysis and Rapid Molecular Detection of Xanthomonas euvesicatoria Using Unique ATP-Dependent DNA Helicase recQ, hrpB1, and hrpB2 Genes Isolated from Physalis pubescens in China",
+   "journal": "The Plant Pathology Journal",
+   "year": 2023,
+   "volume": "39",
+   "issue": "2",
+   "fpage": "191",
+   "lpage": "206",
+   "biblio": "39(2), 191–206",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Faisal Siddique",
+     "affiliation": "College of Agriculture, Northeast Agricultural University, Harbin 150030, China",
+     "english": ""
+    },
+    {
+     "name": "Yang Mingxiu",
+     "affiliation": "College of Agriculture, Northeast Agricultural University, Harbin 150030, China",
+     "english": ""
+    },
+    {
+     "name": "Xu Xiaofeng",
+     "affiliation": "College of Agriculture, Northeast Agricultural University, Harbin 150030, China",
+     "english": ""
+    },
+    {
+     "name": "Ni Zhe",
+     "affiliation": "College of Agriculture, Northeast Agricultural University, Harbin 150030, China",
+     "english": ""
+    },
+    {
+     "name": "Haseeb Younis",
+     "affiliation": "College of Agriculture, Northeast Agricultural University, Harbin 150030, China",
+     "english": ""
+    },
+    {
+     "name": "Peng Lili",
+     "affiliation": "College of Agriculture, Northeast Agricultural University, Harbin 150030, China",
+     "english": ""
+    },
+    {
+     "name": "Zhang Junhua",
+     "affiliation": "College of Agriculture, Northeast Agricultural University, Harbin 150030, China",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 2,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002942137"
+  },
+  {
+   "id": "ART003063062",
+   "title": "Traditional Chinese medicine diagnostic prediction model for holistic syndrome differentiation based on deep learning",
+   "title_en": "Traditional Chinese medicine diagnostic prediction model for holistic syndrome differentiation based on deep learning",
+   "journal": "Integrative Medicine Research",
+   "year": 2024,
+   "volume": "13",
+   "issue": "1",
+   "fpage": "1",
+   "lpage": "7",
+   "biblio": "13(1), 1–7",
+   "doi": "10.1016/j.imr.2023.101019",
+   "authors": [
+    {
+     "name": "Zhe Chen",
+     "affiliation": "Tianjin University of Traditional Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Dong Zhang",
+     "affiliation": "Tianjin University of Traditional Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Chunxiang Liu",
+     "affiliation": "Tianjin University of Traditional Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Hui Wang",
+     "affiliation": "Tianjin University of Traditional Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Xinyao Jin",
+     "affiliation": "Tianjin University of Traditional Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Fengwen Yang",
+     "affiliation": "Tianjin University of Traditional Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Junhua Zhang",
+     "affiliation": "Tianjin University of Traditional Chinese Medicine",
+     "english": ""
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 32,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003063062"
+  },
+  {
+   "id": "ART003145193",
+   "title": "The role of p21 in cellular senescence and aging-related diseases",
+   "title_en": "The role of p21 in cellular senescence and aging-related diseases",
+   "journal": "Molecules and Cells",
+   "year": 2024,
+   "volume": "47",
+   "issue": "1",
+   "fpage": "1",
+   "lpage": "2",
+   "biblio": "47(1), 1–2",
+   "doi": "10.1016/j.mocell.2024.100113",
+   "authors": [],
+   "citations_kci": 3,
+   "citations_wos": 121,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003145193"
+  },
+  {
+   "id": "ART003077850",
+   "title": "Prediction of remaining useful life of metro traction motor bearings based on DCCNN-GRU and multi-information fusion",
+   "title_en": "Prediction of remaining useful life of metro traction motor bearings based on DCCNN-GRU and multi-information fusion",
+   "journal": "Journal of Mechanical Science and Technology",
+   "year": 2024,
+   "volume": "38",
+   "issue": "5",
+   "fpage": "2247",
+   "lpage": "2264",
+   "biblio": "38(5), 2247–2264",
+   "doi": "10.1007/s12206-024-0407-3",
+   "authors": [
+    {
+     "name": "Yongshuai Zhu",
+     "affiliation": "School of Mechatronics Engineering, Hennan University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Yanwei Xu",
+     "affiliation": "School of Mechatronics Engineering, Hennan University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Shengbo Cao",
+     "affiliation": "School of Mechatronics Engineering, Hennan University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Mengke Zhang",
+     "affiliation": "School of Mechatronics Engineering, Hennan University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Junhua Wang",
+     "affiliation": "School of Mechatronics Engineering, Hennan University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Tancheng Xie",
+     "affiliation": "School of Mechatronics Engineering, Hennan University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Haichao Cai",
+     "affiliation": "School of Mechatronics Engineering, Hennan University of Science and Technology",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 5,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003077850"
+  },
+  {
+   "id": "ART003200668",
+   "title": "Celiac Disease Increases the Risk of Multiple Sclerosis: Evidence from Mendelian Randomization and the Role of CCL19",
+   "title_en": "Celiac Disease Increases the Risk of Multiple Sclerosis: Evidence from Mendelian Randomization and the Role of CCL19",
+   "journal": "Experimental Neurobiology",
+   "year": 2025,
+   "volume": "34",
+   "issue": "2",
+   "fpage": "63",
+   "lpage": "76",
+   "biblio": "34(2), 63–76",
+   "doi": "10.5607/en25009",
+   "authors": [
+    {
+     "name": "임성진",
+     "affiliation": "경희대학교",
+     "english": "Seongjin Lim"
+    },
+    {
+     "name": "Junhua Wu",
+     "affiliation": "Southwest Hospital, Third Military Medical University (Army Medical University)",
+     "english": ""
+    },
+    {
+     "name": "김연우",
+     "affiliation": "경희대학교",
+     "english": "Yeon Woo Kim"
+    },
+    {
+     "name": "임선우",
+     "affiliation": "경희대학교",
+     "english": "Sun Woo Lim"
+    },
+    {
+     "name": "신주희",
+     "affiliation": "기초과학연구원(IBS)",
+     "english": "Juhee Shin"
+    },
+    {
+     "name": "신효정",
+     "affiliation": "을지대학교",
+     "english": "Hyo Jung Shin"
+    },
+    {
+     "name": "김상룡",
+     "affiliation": "경북대학교",
+     "english": "Sang Ryong Kim"
+    },
+    {
+     "name": "김동운",
+     "affiliation": "경희대학교",
+     "english": "Dong Woon Kim"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003200668"
+  },
+  {
+   "id": "ART003221074",
+   "title": "Surgical Strategy Analysis of Chiari Malformation With or Without Type II Basilar Invagination According to the Morphological Types of the Atlanto-Occipital Joint: A Retrospective Study of 212 Patients",
+   "title_en": "Surgical Strategy Analysis of Chiari Malformation With or Without Type II Basilar Invagination According to the Morphological Types of the Atlanto-Occipital Joint: A Retrospective Study of 212 Patients",
+   "journal": "Neurospine",
+   "year": 2025,
+   "volume": "22",
+   "issue": "2",
+   "fpage": "500",
+   "lpage": "513",
+   "biblio": "22(2), 500–513",
+   "doi": "10.14245/ns.2449314.657",
+   "authors": [],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003221074"
+  },
+  {
+   "id": "ART003213200",
+   "title": "Mitochondrial FIS1 As a Novel Drug Target for the Treatment of Erectile Dysfunction: A Multi-Omic and Epigenomic Association Study",
+   "title_en": "Mitochondrial FIS1 As a Novel Drug Target for the Treatment of Erectile Dysfunction: A Multi-Omic and Epigenomic Association Study",
+   "journal": "The World Journal of Men's Health",
+   "year": 2025,
+   "volume": "43",
+   "issue": "3",
+   "fpage": "669",
+   "lpage": "685",
+   "biblio": "43(3), 669–685",
+   "doi": "10.5534/wjmh.240131",
+   "authors": [],
+   "citations_kci": 0,
+   "citations_wos": 5,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003213200"
+  },
+  {
+   "id": "ART003062170",
+   "title": "Polysomnography and Neuropsychological Analysis of Patients With Post-Traumatic Stress Disorder Two Years After the COVID-19 Pandemic in Wuhan",
+   "title_en": "Polysomnography and Neuropsychological Analysis of Patients With Post-Traumatic Stress Disorder Two Years After the COVID-19 Pandemic in Wuhan",
+   "journal": "PSYCHIATRY INVESTIGATION",
+   "year": 2024,
+   "volume": "21",
+   "issue": "3",
+   "fpage": "219",
+   "lpage": "229",
+   "biblio": "21(3), 219–229",
+   "doi": "10.30773/pi.2023.0095",
+   "authors": [
+    {
+     "name": "Xue Gong",
+     "affiliation": "Department of Neurology, The First Hospital of Wuhan City, Wuhan University",
+     "english": ""
+    },
+    {
+     "name": "Jinmei Xu",
+     "affiliation": "Department of Neurology, The First Hospital of Wuhan City, Wuhan University",
+     "english": ""
+    },
+    {
+     "name": "Guohua Chen",
+     "affiliation": "Department of Neurology, The First Hospital of Wuhan City, Wuhan University",
+     "english": ""
+    },
+    {
+     "name": "Weiqi Chen",
+     "affiliation": "Department of Neurology, Beijing Tiantan Hospital, Capital Medical University",
+     "english": ""
+    },
+    {
+     "name": "Yicong Wang",
+     "affiliation": "Department of Neurology, Beijing Tiantan Hospital, Capital Medical University",
+     "english": ""
+    },
+    {
+     "name": "Zhaohong Kong",
+     "affiliation": "Department of Neurology, Renmin Hospital of Wuhan University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003062170"
+  },
+  {
+   "id": "ART003212291",
+   "title": "pH-triggered prodrug micelles loaded with curcumin-terminated mono, di-pyrimidine as visual antitumor agents: study of simulated sustained release in gastrointestinal tract, fluorescence imaging, and bioactivity evaluation",
+   "title_en": "pH‑triggered prodrug micelles loaded with curcumin‑terminated mono, di‑pyrimidine as visual antitumor agents: study of simulated sustained release in gastrointestinal tract, fluorescence imaging, and bioactivity evaluation",
+   "journal": "Macromolecular Research",
+   "year": 2025,
+   "volume": "33",
+   "issue": "6",
+   "fpage": "737",
+   "lpage": "758",
+   "biblio": "33(6), 737–758",
+   "doi": "10.1007/s13233-025-00367-w",
+   "authors": [
+    {
+     "name": "Jiankang Feng",
+     "affiliation": "Jiangsu University",
+     "english": ""
+    },
+    {
+     "name": "Shuo Wang",
+     "affiliation": "Jiangsu University",
+     "english": ""
+    },
+    {
+     "name": "Tiantian Chai",
+     "affiliation": "Jiangsu University",
+     "english": ""
+    },
+    {
+     "name": "Mengtong Zhang",
+     "affiliation": "Jiangsu University",
+     "english": ""
+    },
+    {
+     "name": "Jingnan Hu",
+     "affiliation": "Jiangsu University",
+     "english": ""
+    },
+    {
+     "name": "Xibing Feng",
+     "affiliation": "Jiangsu University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Shi",
+     "affiliation": "People’s Hospital of Yangzhong City",
+     "english": ""
+    },
+    {
+     "name": "Shihe Shao",
+     "affiliation": "Yixing People’s Hospital",
+     "english": ""
+    },
+    {
+     "name": "Chichong Lu",
+     "affiliation": "Beijing Technology and Business University",
+     "english": ""
+    },
+    {
+     "name": "Guofan Jin",
+     "affiliation": "Jiangsu University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 4,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003212291"
+  },
+  {
+   "id": "ART003230130",
+   "title": "The impacts of ESG on business performance and firm value in Chinese firms",
+   "title_en": "The impacts of ESG on business performance and firm value in Chinese firms",
+   "journal": "아태경상저널",
+   "year": 2025,
+   "volume": "17",
+   "issue": "2",
+   "fpage": "3",
+   "lpage": "37",
+   "biblio": "17(2), 3–37",
+   "doi": "10.35183/ajbc.2025.07.17.2.3",
+   "authors": [
+    {
+     "name": "황훈예",
+     "affiliation": "전북대학교 경영학과",
+     "english": "Huang, Xunrui"
+    },
+    {
+     "name": "황지아르",
+     "affiliation": "전북대학교 경영학과",
+     "english": "Huang, Jiale"
+    },
+    {
+     "name": "왕준화",
+     "affiliation": "전북대학교 경영학과",
+     "english": "Wang, Junhua"
+    },
+    {
+     "name": "이치송",
+     "affiliation": "전북대학교",
+     "english": "Lee, Chisong"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003230130"
+  },
+  {
+   "id": "ART002819979",
+   "title": "The standards of obstetrics and gynecology core outcome sets: A scoping review",
+   "title_en": "The standards of obstetrics and gynecology core outcome sets: A scoping review",
+   "journal": "Integrative Medicine Research",
+   "year": 2022,
+   "volume": "11",
+   "issue": "1",
+   "fpage": "1",
+   "lpage": "8",
+   "biblio": "11(1), 1–8",
+   "doi": "10.1016/j.imr.2021.100776",
+   "authors": [
+    {
+     "name": "Shi Jiyuan",
+     "affiliation": "hinese Academy of Medical Sciences and Peking Union Medical College",
+     "english": ""
+    },
+    {
+     "name": "Gao Ya",
+     "affiliation": "Lanzhou University",
+     "english": ""
+    },
+    {
+     "name": "Wu Shuang",
+     "affiliation": "Central South University",
+     "english": ""
+    },
+    {
+     "name": "Niu MingMing",
+     "affiliation": "Lanzhou University",
+     "english": ""
+    },
+    {
+     "name": "Chen Yamin",
+     "affiliation": "Lanzhou University",
+     "english": ""
+    },
+    {
+     "name": "Yan Meili",
+     "affiliation": "Lanzhou University",
+     "english": ""
+    },
+    {
+     "name": "Song Ziwei",
+     "affiliation": "Lanzhou University",
+     "english": ""
+    },
+    {
+     "name": "Feng Hui",
+     "affiliation": "Central South University",
+     "english": ""
+    },
+    {
+     "name": "Zhang Junhua",
+     "affiliation": "Tianjin University of Traditional Chinese Medicine",
+     "english": "Junhua Zhang"
+    },
+    {
+     "name": "Tian Jinhui",
+     "affiliation": "Lanzhou University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 3,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002819979"
+  },
+  {
+   "id": "ART003170381",
+   "title": "Genetic Diversity and Population Structure of Phyllosphere-Associated Xanthomonas euvesicatoria Bacteria in Physalis pubescens Based on BOX-PCR and ERIC-PCR in China",
+   "title_en": "Genetic Diversity and Population Structure of Phyllosphere-Associated Xanthomonas euvesicatoria Bacteria in Physalis pubescens Based on BOX-PCR and ERIC-PCR in China",
+   "journal": "The Plant Pathology Journal",
+   "year": 2025,
+   "volume": "41",
+   "issue": "1",
+   "fpage": "64",
+   "lpage": "77",
+   "biblio": "41(1), 64–77",
+   "doi": "10.5423/ppj.oa.09.2024.0138",
+   "authors": [
+    {
+     "name": "Faisal Siddique",
+     "affiliation": "College of Plant Protection, Northeast Agricultural University, Harbin 150030, China",
+     "english": ""
+    },
+    {
+     "name": "Xu Xiaofeng",
+     "affiliation": "College of Plant Protection, Northeast Agricultural University, Harbin 150030, China",
+     "english": ""
+    },
+    {
+     "name": "Ni Zhe",
+     "affiliation": "College of Plant Protection, Northeast Agricultural University, Harbin 150030, China",
+     "english": ""
+    },
+    {
+     "name": "Yang Mingxiu",
+     "affiliation": "College of Plant Protection, Northeast Agricultural University, Harbin 150030, China",
+     "english": ""
+    },
+    {
+     "name": "Liu Dawei",
+     "affiliation": "College of Plant Protection, Northeast Agricultural University, Harbin 150030, China",
+     "english": ""
+    },
+    {
+     "name": "Li Yuting",
+     "affiliation": "College of Plant Protection, Northeast Agricultural University, Harbin 150030, China",
+     "english": ""
+    },
+    {
+     "name": "Yang Naibo",
+     "affiliation": "College of Plant Protection, Northeast Agricultural University, Harbin 150030, China",
+     "english": ""
+    },
+    {
+     "name": "Haseeb Younis",
+     "affiliation": "College of Plant Protection, Northeast Agricultural University, Harbin 150030, China",
+     "english": ""
+    },
+    {
+     "name": "Nihal Niaz",
+     "affiliation": "College of Plant Protection, Northeast Agricultural University, Harbin 150030, China",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 2,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003170381"
+  },
+  {
+   "id": "ART003184653",
+   "title": "Patient-focused drug development and real-world study",
+   "title_en": "Patient-focused drug development and real-world study",
+   "journal": "Integrative Medicine Research",
+   "year": 2025,
+   "volume": "14",
+   "issue": "1",
+   "fpage": "1",
+   "lpage": "9",
+   "biblio": "14(1), 1–9",
+   "doi": "10.1016/j.imr.2024.101119",
+   "authors": [],
+   "citations_kci": 0,
+   "citations_wos": 3,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003184653"
+  },
+  {
+   "id": "ART002169260",
+   "title": "THE U.S TRADE DEFICIT WITH CHINA: CAUSES AND PROPOSED SOLUTIONS",
+   "title_en": "THE U.S TRADE DEFICIT WITH CHINA: CAUSES AND PROPOSED SOLUTIONS",
+   "journal": "Global Business and Finance Review",
+   "year": 2008,
+   "volume": "13",
+   "issue": "2",
+   "fpage": "101",
+   "lpage": "117",
+   "biblio": "13(2), 101–117",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Junhua Jia",
+     "affiliation": "University of Detroit Mercy",
+     "english": ""
+    },
+    {
+     "name": "Suk Kim",
+     "affiliation": "University of Detroit Mercy",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002169260"
+  },
+  {
+   "id": "ART002367371",
+   "title": "Acoustic Power Measurement for a Cylindrical Concave Transducer by using the Self-Reciprocity Method",
+   "title_en": "Acoustic Power Measurement for a Cylindrical Concave Transducer by using the Self-Reciprocity Method",
+   "journal": "Journal of the Korean Physical Society",
+   "year": 2018,
+   "volume": "73",
+   "issue": "1",
+   "fpage": "53",
+   "lpage": "59",
+   "biblio": "73(1), 53–59",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Junhua Li",
+     "affiliation": "Shanghai Maritime University",
+     "english": ""
+    },
+    {
+     "name": "Lili Yu",
+     "affiliation": "Shanghai Maritime University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002367371"
+  },
+  {
+   "id": "ART003244796",
+   "title": "Enhanced corrosion resistance of zinc-rich epoxy anti-corrosion coatings using graphene-Fe2O3 and HEDP",
+   "title_en": "Enhanced corrosion resistance of zinc-rich epoxy anti-corrosion coatings using graphene-Fe2O3 and HEDP",
+   "journal": "Journal of Industrial and Engineering Chemistry",
+   "year": 2025,
+   "volume": "149",
+   "issue": "",
+   "fpage": "469",
+   "lpage": "476",
+   "biblio": "149, 469–476",
+   "doi": "10.1016/j.jiec.2025.02.003",
+   "authors": [
+    {
+     "name": "Ziyu Ji",
+     "affiliation": "School of Chemistry and Chemical Engineering, Nanjing University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Junjie Shu",
+     "affiliation": "School of Chemistry and Chemical Engineering, Nanjing University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Haiyan Jing",
+     "affiliation": "School of Chemistry and Chemical Engineering, Nanjing University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Can Su",
+     "affiliation": "School of Chemistry and Chemical Engineering, Nanjing University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Xiaoxiao Peng",
+     "affiliation": "School of Chemistry and Chemical Engineering, Nanjing University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Tong Li",
+     "affiliation": "School of Chemistry and Chemical Engineering, Nanjing University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Chunying Xu",
+     "affiliation": "Qingdao Institute of Marine Chemical Research Institute Co Ltd",
+     "english": ""
+    },
+    {
+     "name": "Mingzhu Xia",
+     "affiliation": "School of Chemistry and Chemical Engineering, Nanjing University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Jie Wang",
+     "affiliation": "Qingdao Institute of Marine Chemical Research Institute Co Ltd",
+     "english": ""
+    },
+    {
+     "name": "Junhua Yang",
+     "affiliation": "China Electronics Technology Group Corporation 14th Research Institute",
+     "english": ""
+    },
+    {
+     "name": "Wu Lei",
+     "affiliation": "School of Chemistry and Chemical Engineering, Nanjing University of Science and Technology",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 12,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003244796"
+  },
+  {
+   "id": "ART003031733",
+   "title": "Mesenchymal Stem Cells Combined With Electroacupuncture Treatment Regulate the Subpopulation of Macrophages and Astrocytes to Facilitate Axonal Regeneration in Transected Spinal Cord",
+   "title_en": "Mesenchymal Stem Cells Combined With Electroacupuncture Treatment Regulate the Subpopulation of Macrophages and Astrocytes to Facilitate Axonal Regeneration in Transected Spinal Cord",
+   "journal": "Neurospine",
+   "year": 2023,
+   "volume": "20",
+   "issue": "4",
+   "fpage": "1358",
+   "lpage": "1379",
+   "biblio": "20(4), 1358–1379",
+   "doi": "10.14245/ns.2346824.412",
+   "authors": [],
+   "citations_kci": 0,
+   "citations_wos": 6,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003031733"
+  },
+  {
+   "id": "ART002977324",
+   "title": "piRNA-1742 promotes renal cell carcinoma malignancy by regulating USP8 stability through binding to hnRNPU and thereby inhibiting MUC12 ubiquitination",
+   "title_en": "piRNA-1742 promotes renal cell carcinoma malignancy by regulating USP8 stability through binding to hnRNPU and thereby inhibiting MUC12 ubiquitination",
+   "journal": "Experimental and Molecular Medicine",
+   "year": 2023,
+   "volume": "55",
+   "issue": "",
+   "fpage": "1258",
+   "lpage": "1271",
+   "biblio": "55, 1258–1271",
+   "doi": "10.1038/s12276-023-01010-3",
+   "authors": [
+    {
+     "name": "Zhang Wentao",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Zheng Zongtai",
+     "affiliation": "Guangdong Second Provincial General Hospital",
+     "english": ""
+    },
+    {
+     "name": "Wang Keyi",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Mao Weipu",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Li Xue",
+     "affiliation": "Beijing Chao-Yang Hospital",
+     "english": ""
+    },
+    {
+     "name": "Wang Guangchun",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Zhang Yuanyuan",
+     "affiliation": "Wake Forest University",
+     "english": ""
+    },
+    {
+     "name": "Huang Jianhua",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Zhang Ning",
+     "affiliation": "Harvard Medical School",
+     "english": ""
+    },
+    {
+     "name": "Wu Pengfei",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Liu Ji",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Zhang Haimin",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Che Jianping",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Peng Bo",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Zheng Junhua",
+     "affiliation": "Shanghai Jiao Tong University",
+     "english": ""
+    },
+    {
+     "name": "Li Wei",
+     "affiliation": "Harvard Medical School",
+     "english": ""
+    },
+    {
+     "name": "Yao Xudong",
+     "affiliation": "Tongji University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 39,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002977324"
+  },
+  {
+   "id": "ART002304243",
+   "title": "Statistical inference for the unbalanced two-way error component regression model with errors-in-variables",
+   "title_en": "Statistical inference for the unbalanced two-way error component regression model with errors-in-variables",
+   "journal": "Journal of the Korean Statistical Society",
+   "year": 2017,
+   "volume": "46",
+   "issue": "4",
+   "fpage": "593",
+   "lpage": "607",
+   "biblio": "46(4), 593–607",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Lili Yue",
+     "affiliation": "Beijing University of Technology",
+     "english": ""
+    },
+    {
+     "name": "Gaorong Li",
+     "affiliation": "Beijing University of Technology",
+     "english": ""
+    },
+    {
+     "name": "Junhua Zhang",
+     "affiliation": "Beijing Information Science & Technology University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 1,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002304243"
+  },
+  {
+   "id": "ART002391107",
+   "title": "The Effect of Oxygen Vacancies and Strain on the Curie Temperature of La0.7Sr0.3MnO3 Films",
+   "title_en": "The Effect of Oxygen Vacancies and Strain on the Curie Temperature of La0.7Sr0.3MnO3 Films",
+   "journal": "Journal of Magnetics",
+   "year": 2018,
+   "volume": "23",
+   "issue": "3",
+   "fpage": "333",
+   "lpage": "336",
+   "biblio": "23(3), 333–336",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Rongrong Ma",
+     "affiliation": "School of Physics and Information Engineering, Shanxi Normal University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Hou",
+     "affiliation": "School of Physics and Information Engineering, Shanxi Normal University",
+     "english": ""
+    },
+    {
+     "name": "Hu Yang",
+     "affiliation": "School of Physics and Information Engineering, Shanxi Normal University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 2,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002391107"
+  },
+  {
+   "id": "ART002165028",
+   "title": "A Novel Multi-Function PV Micro-Inverter with an Optimized Harmonic Compensation Strategy",
+   "title_en": "A Novel Multi-Function PV Micro-Inverter with an Optimized Harmonic Compensation Strategy",
+   "journal": "Journal of Power Electronics",
+   "year": 2016,
+   "volume": "16",
+   "issue": "6",
+   "fpage": "2284",
+   "lpage": "2293",
+   "biblio": "16(6), 2284–2293",
+   "doi": "10.6113/jpe.2016.16.6.2284",
+   "authors": [
+    {
+     "name": "Guofeng Zhu",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Longhua Mu",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Yan",
+     "affiliation": "Tongji University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 2,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002165028"
+  },
+  {
+   "id": "ART002057514",
+   "title": "Design of a See-Through Head-Mounted Display with a Freeform Surface",
+   "title_en": "Design of a See-Through Head-Mounted Display with a Freeform Surface",
+   "journal": "Current Optics and Photonics",
+   "year": 2015,
+   "volume": "19",
+   "issue": "6",
+   "fpage": "614",
+   "lpage": "618",
+   "biblio": "19(6), 614–618",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Junhua Wang",
+     "affiliation": "Fudan University",
+     "english": ""
+    },
+    {
+     "name": "Min Xu",
+     "affiliation": "Fudan University",
+     "english": ""
+    },
+    {
+     "name": "Yuechao Liang",
+     "affiliation": "Fudan University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 10,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002057514"
+  },
+  {
+   "id": "ART002276147",
+   "title": "Application of Computer-Aided Approaches to the PUMC Classification of Scoliosis",
+   "title_en": "Application of Computer-Aided Approaches to the PUMC Classification of Scoliosis",
+   "journal": "Biomedical Engineering Letters (BMEL)",
+   "year": 2017,
+   "volume": "7",
+   "issue": "3",
+   "fpage": "245",
+   "lpage": "251",
+   "biblio": "7(3), 245–251",
+   "doi": "10.1007/s13534-017-0022-7",
+   "authors": [
+    {
+     "name": "Junhua Zhang",
+     "affiliation": "Yunnan University",
+     "english": ""
+    },
+    {
+     "name": "Hongjian Li",
+     "affiliation": "the First People’s Hospital of Yunnan Province",
+     "english": ""
+    },
+    {
+     "name": "Yufeng Zhang",
+     "affiliation": "Yunnan University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002276147"
+  },
+  {
+   "id": "ART002100426",
+   "title": "Design of a Low Distortion Head-Mounted Display with Freeform Reflective Mirror Based on Two Ellipsoids Structure",
+   "title_en": "Design of a Low Distortion Head-Mounted Display with Freeform Reflective Mirror Based on Two Ellipsoids Structure",
+   "journal": "Current Optics and Photonics",
+   "year": 2016,
+   "volume": "20",
+   "issue": "2",
+   "fpage": "234",
+   "lpage": "238",
+   "biblio": "20(2), 234–238",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Junhua Wang",
+     "affiliation": "Fudan University",
+     "english": ""
+    },
+    {
+     "name": "Yuechao Liang",
+     "affiliation": "Fudan University",
+     "english": ""
+    },
+    {
+     "name": "Min Xu",
+     "affiliation": "Fudan University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 1,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002100426"
+  },
+  {
+   "id": "ART003246190",
+   "title": "The Rome consensus: Good clinical trials for traditional medicine",
+   "title_en": "The Rome consensus: Good clinical trials for traditional medicine",
+   "journal": "Integrative Medicine Research",
+   "year": 2025,
+   "volume": "14",
+   "issue": "3",
+   "fpage": "1",
+   "lpage": "2",
+   "biblio": "14(3), 1–2",
+   "doi": "10.1016/j.imr.2025.101211",
+   "authors": [
+    {
+     "name": "Junhua Zhang",
+     "affiliation": "Tianjin University of Traditional Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Boli Zhang",
+     "affiliation": "Tianjin University of Traditional Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Alice J. Fauci",
+     "affiliation": "Joint Sino-Italian Laboratory",
+     "english": ""
+    },
+    {
+     "name": "Myeong Soo Lee",
+     "affiliation": "KM Science Research Divisione",
+     "english": ""
+    },
+    {
+     "name": "L. Susan Wieland",
+     "affiliation": "Georgetown University School",
+     "english": ""
+    },
+    {
+     "name": "Iman Majd",
+     "affiliation": "University of Washington",
+     "english": ""
+    },
+    {
+     "name": "Terje Alræk",
+     "affiliation": "Kristiania University",
+     "english": ""
+    },
+    {
+     "name": "Linda Zhong",
+     "affiliation": "Nanyang Technological University",
+     "english": ""
+    },
+    {
+     "name": "Sergio Bangrazi",
+     "affiliation": "Paracelso Institute",
+     "english": ""
+    },
+    {
+     "name": "Aldo Liguori",
+     "affiliation": "Paracelso Institute",
+     "english": ""
+    },
+    {
+     "name": "Jingqing Hu",
+     "affiliation": "Tianjin University",
+     "english": ""
+    },
+    {
+     "name": "Yanming Xie",
+     "affiliation": "China Academy of Chinese Medical Sciences",
+     "english": ""
+    },
+    {
+     "name": "Jianyuan Tang",
+     "affiliation": "China Academy of Chinese Medical Sciences",
+     "english": ""
+    },
+    {
+     "name": "Zhongqi Yang",
+     "affiliation": "The First Affiliated Hospital of Guangzhou University of Traditional Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Paolo Landini",
+     "affiliation": "University of Milan",
+     "english": ""
+    },
+    {
+     "name": "Annalisa Bucchi",
+     "affiliation": "University of Milan",
+     "english": ""
+    },
+    {
+     "name": "Weian Yuan",
+     "affiliation": "Shuguang Hospital of Shanghai University of Traditional Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Kam Wa Chan",
+     "affiliation": "Hong Kong Baptist University",
+     "english": ""
+    },
+    {
+     "name": "Filomena Petti",
+     "affiliation": "Paracelso Institute",
+     "english": ""
+    },
+    {
+     "name": "Carlo Maria Giovanardi",
+     "affiliation": "Italian Federation of Acupuncture Societies",
+     "english": ""
+    },
+    {
+     "name": "Jialiang He",
+     "affiliation": "Italian Institute of Traditional Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Rui Gao",
+     "affiliation": "Xiyuan Hospital of China Academy of Chinese Medical Sciences",
+     "english": ""
+    },
+    {
+     "name": "Baohe Wang",
+     "affiliation": "The Fourth Affiliated Hospital of Tianjin University of Traditional Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Yuhong Huang",
+     "affiliation": "The Second Affiliated Hospital of Tianjin University of Traditional Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Jia Liu",
+     "affiliation": "China Academy of Chinese Medical Sciences",
+     "english": ""
+    },
+    {
+     "name": "Fang Lu",
+     "affiliation": "Xiyuan Hospital of China Academy of Chinese Medical Sciences",
+     "english": ""
+    },
+    {
+     "name": "Jianan Guo",
+     "affiliation": "Italian Institute of Traditional Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Pasquale Ricci",
+     "affiliation": "Link Campus University",
+     "english": ""
+    },
+    {
+     "name": "Bo Pang",
+     "affiliation": "Tianjin University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003246190"
+  },
+  {
+   "id": "ART003118909",
+   "title": "An evidence map on traditional medicine across health outcomes",
+   "title_en": "An evidence map on traditional medicine across health outcomes",
+   "journal": "Integrative Medicine Research",
+   "year": 2024,
+   "volume": "13",
+   "issue": "3",
+   "fpage": "1",
+   "lpage": "10",
+   "biblio": "13(3), 1–10",
+   "doi": "10.1016/j.imr.2024.101070",
+   "authors": [
+    {
+     "name": "Lin Ang",
+     "affiliation": "Korea Institute of Oriental Medicine",
+     "english": ""
+    },
+    {
+     "name": "Eunhye Song",
+     "affiliation": "Korea Institute of Oriental Medicine",
+     "english": ""
+    },
+    {
+     "name": "Miek C Jong",
+     "affiliation": "UiT The Arctic University of Norway",
+     "english": ""
+    },
+    {
+     "name": "Terje Alræk",
+     "affiliation": "UiT The Arctic University of Norway",
+     "english": ""
+    },
+    {
+     "name": "Barbara Wider",
+     "affiliation": "UiT The Arctic University of Norway",
+     "english": ""
+    },
+    {
+     "name": "Tae-Young Choi",
+     "affiliation": "Korea Institute of Oriental Medicine",
+     "english": ""
+    },
+    {
+     "name": "Ji Hee Jun",
+     "affiliation": "Korea Institute of Oriental Medicine",
+     "english": ""
+    },
+    {
+     "name": "Boram Lee",
+     "affiliation": "Korea Institute of Oriental Medicine",
+     "english": ""
+    },
+    {
+     "name": "Yujin Choi",
+     "affiliation": "Korea Institute of Oriental Medicine",
+     "english": ""
+    },
+    {
+     "name": "Hye Won Lee",
+     "affiliation": "Korea Institute of Oriental Medicine",
+     "english": ""
+    },
+    {
+     "name": "Changsop Yang",
+     "affiliation": "Korea Institute of Oriental Medicine",
+     "english": ""
+    },
+    {
+     "name": "Mi Hong Yim",
+     "affiliation": "Korea Institute of Oriental Medicine",
+     "english": ""
+    },
+    {
+     "name": "Hitoshi Yamashita",
+     "affiliation": "Morinomiya University of Medical Sciences",
+     "english": ""
+    },
+    {
+     "name": "Zhaochen Ji",
+     "affiliation": "Tianjin University of Traditional Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Haiyin Hu",
+     "affiliation": "Haihe Laboratory of Modern Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Junhua Zhang",
+     "affiliation": "Tianjin University of Traditional Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Jianping Liu",
+     "affiliation": "Beijing University of Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Yaolong Chen",
+     "affiliation": "Lanzhou University",
+     "english": ""
+    },
+    {
+     "name": "Yishan Qin",
+     "affiliation": "Children's Hospital of Chongqing Medical University",
+     "english": ""
+    },
+    {
+     "name": "Liming Lu",
+     "affiliation": "Guangzhou University of Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Fan Qu",
+     "affiliation": "Zhejiang University",
+     "english": ""
+    },
+    {
+     "name": "Odd-Magne Hansen",
+     "affiliation": "UiT The Arctic University of Norway",
+     "english": ""
+    },
+    {
+     "name": "권찬영",
+     "affiliation": "Dong-eui University",
+     "english": "Chan-Young Kwon"
+    },
+    {
+     "name": "임정태",
+     "affiliation": "Wonkwang University",
+     "english": "Jungtae Leem"
+    },
+    {
+     "name": "이향숙",
+     "affiliation": "Kyung Hee University",
+     "english": "Hyangsook Lee"
+    },
+    {
+     "name": "김태훈",
+     "affiliation": "Kyung Hee University",
+     "english": "Tae-Hun Kim"
+    },
+    {
+     "name": "Kun Hyung Kim",
+     "affiliation": "Pusan National University",
+     "english": ""
+    },
+    {
+     "name": "박선주",
+     "affiliation": "Daejeon University",
+     "english": "Sunju Park"
+    },
+    {
+     "name": "Ye-Seul Lee",
+     "affiliation": "Jaseng Medical Foundation",
+     "english": ""
+    },
+    {
+     "name": "Soobin Jang",
+     "affiliation": "Daegu Haany University",
+     "english": ""
+    },
+    {
+     "name": "Jiyoon Won",
+     "affiliation": "Dong-eui University",
+     "english": ""
+    },
+    {
+     "name": "Jiae Choi",
+     "affiliation": "Korea University",
+     "english": ""
+    },
+    {
+     "name": "Juah Lee",
+     "affiliation": "Hwa Pyeong Institute of Integrative Medicine",
+     "english": ""
+    },
+    {
+     "name": "Song-Yi Kim",
+     "affiliation": "Gachon University",
+     "english": ""
+    },
+    {
+     "name": "Myeong Soo Lee",
+     "affiliation": "Korea Institute of Oriental Medicine",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 6,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003118909"
+  },
+  {
+   "id": "ART002080353",
+   "title": "A New Full-Aperture Reflective Null Measuring Method for Conformal Dome",
+   "title_en": "A New Full-Aperture Reflective Null Measuring Method for Conformal Dome",
+   "journal": "Current Optics and Photonics",
+   "year": 2016,
+   "volume": "20",
+   "issue": "1",
+   "fpage": "174",
+   "lpage": "179",
+   "biblio": "20(1), 174–179",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Xu Dong Yang",
+     "affiliation": "Fudan University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Wang",
+     "affiliation": "Fudan University",
+     "english": ""
+    },
+    {
+     "name": "Min Xu",
+     "affiliation": "Fudan University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002080353"
+  },
+  {
+   "id": "ART002459944",
+   "title": "Elastostatic Stiffness Analysis of a 2PUR-PSR Overconstrained Parallel Mechanism",
+   "title_en": "Elastostatic Stiffness Analysis of a 2PUR-PSR Overconstrained Parallel Mechanism",
+   "journal": "International Journal of Precision Engineering and Manufacturing",
+   "year": 2019,
+   "volume": "20",
+   "issue": "4",
+   "fpage": "569",
+   "lpage": "581",
+   "biblio": "20(4), 569–581",
+   "doi": "10.1007/s12541-019-00077-1",
+   "authors": [
+    {
+     "name": "Chao Yang",
+     "affiliation": "Zhejiang Sci-Tech University",
+     "english": ""
+    },
+    {
+     "name": "Qiaohong Chen",
+     "affiliation": "Zhejiang Sci-Tech University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Tong",
+     "affiliation": "Zhejiang Sci-Tech University",
+     "english": ""
+    },
+    {
+     "name": "Qinchuan Li",
+     "affiliation": "Zhejiang Sci-Tech University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 10,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002459944"
+  },
+  {
+   "id": "ART002243083",
+   "title": "Multiplex PCR with the Blunt Hairpin Primers for Next Generation Sequencing",
+   "title_en": "Multiplex PCR with the Blunt Hairpin Primers for Next Generation Sequencing",
+   "journal": "Biotechnology and Bioprocess Engineering",
+   "year": 2017,
+   "volume": "22",
+   "issue": "3",
+   "fpage": "347",
+   "lpage": "351",
+   "biblio": "22(3), 347–351",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Ke Chen",
+     "affiliation": "Donghua University",
+     "english": ""
+    },
+    {
+     "name": "Yuxun Zhou",
+     "affiliation": "Donghua University",
+     "english": ""
+    },
+    {
+     "name": "Kai Li",
+     "affiliation": "Donghua University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Xiao",
+     "affiliation": "Donghua University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 4,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002243083"
+  },
+  {
+   "id": "ART001522137",
+   "title": "Analysis and design of an axial piston water-pump with piston valve",
+   "title_en": "Analysis and design of an axial piston water-pump with piston valve",
+   "journal": "Journal of Mechanical Science and Technology",
+   "year": 2011,
+   "volume": "25",
+   "issue": "2",
+   "fpage": "371",
+   "lpage": "378",
+   "biblio": "25(2), 371–378",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Luo Xiaohui",
+     "affiliation": "Huazhong University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Niu Zihua",
+     "affiliation": "Huazhong University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Shi Zhaocun",
+     "affiliation": "Huazhong University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Hu Junhua",
+     "affiliation": "Huazhong University of Science and Technology",
+     "english": ""
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 3,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001522137"
+  },
+  {
+   "id": "ART002015909",
+   "title": "Repair of flange damage steel-concrete composite girders using CFRP sheets",
+   "title_en": "Repair of flange damage steel-concrete composite girders using CFRP sheets",
+   "journal": "Structural Engineering and Mechanics, An Int＇l Journal",
+   "year": 2015,
+   "volume": "55",
+   "issue": "3",
+   "fpage": "511",
+   "lpage": "523",
+   "biblio": "55(3), 511–523",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Lianguang Wang",
+     "affiliation": "Northeastern University Shenyang",
+     "english": ""
+    },
+    {
+     "name": "Wenyu Hou",
+     "affiliation": "Northeastern University Shenyang",
+     "english": ""
+    },
+    {
+     "name": "Huafeng Han",
+     "affiliation": "Northeastern University Shenyang",
+     "english": ""
+    },
+    {
+     "name": "Junhua Huo",
+     "affiliation": "Liaoning Provincial College of Communications Shenyang",
+     "english": ""
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 2,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002015909"
+  },
+  {
+   "id": "ART002765086",
+   "title": "Strain-rate-dependent constitutive and damage models for a low-yieldingstrength steel under dynamic loadings",
+   "title_en": "Strain-rate-dependent constitutive and damage models for a low-yieldingstrength steel under dynamic loadings",
+   "journal": "Journal of Mechanical Science and Technology",
+   "year": 2021,
+   "volume": "35",
+   "issue": "10",
+   "fpage": "4405",
+   "lpage": "4417",
+   "biblio": "35(10), 4405–4417",
+   "doi": "10.1007/s12206-021-0911-7",
+   "authors": [
+    {
+     "name": "Peishi Yu",
+     "affiliation": "Jiangnan University",
+     "english": ""
+    },
+    {
+     "name": "Jin Zhang",
+     "affiliation": "Jiangnan University",
+     "english": ""
+    },
+    {
+     "name": "Chaofeng Zhang",
+     "affiliation": "Jiangnan University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Zhao",
+     "affiliation": "Jiangnan University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 3,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002765086"
+  },
+  {
+   "id": "ART002625994",
+   "title": "Enlightenment from clinical trials on Chinese medicine for coronavirus disease 2019 (COVID-19)",
+   "title_en": "Enlightenment from clinical trials on Chinese medicine for coronavirus disease 2019 (COVID-19)",
+   "journal": "Integrative Medicine Research",
+   "year": 2020,
+   "volume": "9",
+   "issue": "3",
+   "fpage": "1",
+   "lpage": "3",
+   "biblio": "9(3), 1–3",
+   "doi": "10.1016/j.imr.2020.100481",
+   "authors": [
+    {
+     "name": "Pang Bo",
+     "affiliation": "Evidence-Based Medicine Center, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": "Bo Pang"
+    },
+    {
+     "name": "Junhua Zhang",
+     "affiliation": "Evidence-Based Medicine Center, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": "Zhang Junhua"
+    },
+    {
+     "name": "이명수",
+     "affiliation": "한국한의학연구원 임상의학부",
+     "english": "Myeong Soo Lee"
+    },
+    {
+     "name": "Wenke Zheng",
+     "affiliation": "Evidence-Based Medicine Center, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": "Zheng Wenke"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 4,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002625994"
+  },
+  {
+   "id": "ART002564348",
+   "title": "Mechanical Behaviors on T-shaped Hook-connected Structure Made of 2.5D Woven Composites and TC4 Alloy",
+   "title_en": "Mechanical Behaviors on T-shaped Hook-connected Structure Made of 2.5D Woven Composites and TC4 Alloy",
+   "journal": "Fibers and Polymers",
+   "year": 2020,
+   "volume": "21",
+   "issue": "2",
+   "fpage": "407",
+   "lpage": "415",
+   "biblio": "21(2), 407–415",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Hongjian Zhang",
+     "affiliation": "Nanjing University of Aeronautics and Astronautics",
+     "english": ""
+    },
+    {
+     "name": "Junhua Guo",
+     "affiliation": "Nanjing University of Aeronautics and Astronautics",
+     "english": ""
+    },
+    {
+     "name": "Weidong Wen",
+     "affiliation": "Nanjing University of Aeronautics and Astronautics",
+     "english": ""
+    },
+    {
+     "name": "Haitao Cui",
+     "affiliation": "Nanjing University of Aeronautics and Astronautics",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 4,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002564348"
+  },
+  {
+   "id": "ART002337678",
+   "title": "Background-noise Reduction for Fourier Ptychographic Microscopy Based on an Improved Thresholding Method",
+   "title_en": "Background-noise Reduction for Fourier Ptychographic Microscopy Based on an Improved Thresholding Method",
+   "journal": "Current Optics and Photonics",
+   "year": 2018,
+   "volume": "2",
+   "issue": "2",
+   "fpage": "165",
+   "lpage": "171",
+   "biblio": "2(2), 165–171",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Lexin Hou",
+     "affiliation": "Fudan University",
+     "english": ""
+    },
+    {
+     "name": "Hexin Wang",
+     "affiliation": "Carl Zeiss (Shanghai) Co., Ltd., Zeiss Group",
+     "english": ""
+    },
+    {
+     "name": "Junhua Wang",
+     "affiliation": "Fudan University",
+     "english": ""
+    },
+    {
+     "name": "Min Xu",
+     "affiliation": "Fudan University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 9,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002337678"
+  },
+  {
+   "id": "ART002313665",
+   "title": "Tex3: An 2R1T Parallel Manipulator with Minimum DOF of Joints and Fixed Linear Actuators",
+   "title_en": "Tex3: An 2R1T Parallel Manipulator with Minimum DOF of Joints and Fixed Linear Actuators",
+   "journal": "International Journal of Precision Engineering and Manufacturing",
+   "year": 2018,
+   "volume": "19",
+   "issue": "2",
+   "fpage": "227",
+   "lpage": "238",
+   "biblio": "19(2), 227–238",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Lingmin Xu",
+     "affiliation": "Zhejiang Sci-Tech University",
+     "english": ""
+    },
+    {
+     "name": "Qinchuan Li",
+     "affiliation": "Zhejiang Sci-Tech University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Tong",
+     "affiliation": "Zhejiang Sci-Tech University",
+     "english": ""
+    },
+    {
+     "name": "Qiaohong Chen",
+     "affiliation": "Zhejiang Sci-Tech University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 7,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002313665"
+  },
+  {
+   "id": "ART002434493",
+   "title": "Research on Mechanics of Longitudinal Joint in Shield Tunnel by the Nonlinear Spring Equivalent Method",
+   "title_en": "Research on Mechanics of Longitudinal Joint in Shield Tunnel by the Nonlinear Spring Equivalent Method",
+   "journal": "KSCE Journal of Civil Engineering",
+   "year": 2019,
+   "volume": "23",
+   "issue": "2",
+   "fpage": "902",
+   "lpage": "913",
+   "biblio": "23(2), 902–913",
+   "doi": "10.1007/s12205-018-0667-5",
+   "authors": [
+    {
+     "name": "Hao Jin",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Shuo Yu",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Shunhua Zhou",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Xiao",
+     "affiliation": "Tongji University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 21,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002434493"
+  },
+  {
+   "id": "ART002523438",
+   "title": "Resilient Set-membership State Estimation for Uncertain Complex Networks with Sensor Saturation under Round-Robin Protocol",
+   "title_en": "Resilient Set-membership State Estimation for Uncertain Complex Networks with Sensor Saturation under Round-Robin Protocol",
+   "journal": "International Journal of Control, Automation, and Systems",
+   "year": 2019,
+   "volume": "17",
+   "issue": "12",
+   "fpage": "3035",
+   "lpage": "3046",
+   "biblio": "17(12), 3035–3046",
+   "doi": "10.1007/s12555-018-0780-8",
+   "authors": [
+    {
+     "name": "Dongyan Chen",
+     "affiliation": "Harbin University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Ning Yang",
+     "affiliation": "Harbin University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Jun Hu",
+     "affiliation": "Harbin University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Junhua Du",
+     "affiliation": "Qiqihar University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 11,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002523438"
+  },
+  {
+   "id": "ART001307102",
+   "title": "Effect of Aluminum and Silicon on Atmospheric Corrosion of Low-alloying Steel under Containing NaHSO₃ Wet/dry Environment",
+   "title_en": "Effect of Aluminum and Silicon on Atmospheric Corrosion of Low-alloying Steel under Containing NaHSO₃ Wet/dry Environment",
+   "journal": "CORROSION SCIENCE AND TECHNOLOGY",
+   "year": 2008,
+   "volume": "7",
+   "issue": "6",
+   "fpage": "315",
+   "lpage": "318",
+   "biblio": "7(6), 315–318",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Dong Junhua",
+     "affiliation": "Chinese Academy of Sciences",
+     "english": ""
+    },
+    {
+     "name": "Chen Xinhua",
+     "affiliation": "Chinese Academy of Sciences",
+     "english": ""
+    },
+    {
+     "name": "Han Enhou",
+     "affiliation": "Chinese Academy of Sciences",
+     "english": ""
+    },
+    {
+     "name": "Ke Wei",
+     "affiliation": "Chinese Academy of Sciences",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001307102"
+  },
+  {
+   "id": "ART002197545",
+   "title": "Back-fill Grout Experimental Test for Discharged Soils Reuse of the Large-diameter Size Slurry Shield Tunnel",
+   "title_en": "Back-fill Grout Experimental Test for Discharged Soils Reuse of the Large-diameter Size Slurry Shield Tunnel",
+   "journal": "KSCE Journal of Civil Engineering",
+   "year": 2017,
+   "volume": "21",
+   "issue": "3",
+   "fpage": "725",
+   "lpage": "733",
+   "biblio": "21(3), 725–733",
+   "doi": "10.1007/s12205-016-0856-z",
+   "authors": [
+    {
+     "name": "Shunhua Zhou",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Xue-Li Zhou",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Chang Ji",
+     "affiliation": "Tongji University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Xiao",
+     "affiliation": "Tongji University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 30,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002197545"
+  },
+  {
+   "id": "ART002342394",
+   "title": "Influence of Cu Content on the Microstructure, Mechanical, and Tribological Properties of ZrN–Cu Films",
+   "title_en": "Influence of Cu Content on the Microstructure, Mechanical, and Tribological Properties of ZrN–Cu Films",
+   "journal": "NANO",
+   "year": 2018,
+   "volume": "13",
+   "issue": "4",
+   "fpage": "13",
+   "lpage": "21",
+   "biblio": "13(4), 13–21",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Tong Chen",
+     "affiliation": "Jiangsu University",
+     "english": ""
+    },
+    {
+     "name": "Lihua Yu",
+     "affiliation": "Jiangsu University",
+     "english": ""
+    },
+    {
+     "name": "Hongbo Ju",
+     "affiliation": "Jiangsu University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Xu",
+     "affiliation": "Jiangsu University",
+     "english": ""
+    },
+    {
+     "name": "Shinji Koyama",
+     "affiliation": "Gunma University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 9,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002342394"
+  },
+  {
+   "id": "ART002593304",
+   "title": "Non-fragile Suboptimal Set-membership Estimation for Delayed Memristive Neural Networks with Quantization via Maximum-error-first Protocol",
+   "title_en": "Non-fragile Suboptimal Set-membership Estimation for Delayed Memristive Neural Networks with Quantization via Maximum-error-first Protocol",
+   "journal": "International Journal of Control, Automation, and Systems",
+   "year": 2020,
+   "volume": "18",
+   "issue": "7",
+   "fpage": "1904",
+   "lpage": "1914",
+   "biblio": "18(7), 1904–1914",
+   "doi": "10.1007/s12555-019-0422-9",
+   "authors": [
+    {
+     "name": "Yu Yang",
+     "affiliation": "Harbin University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Jun Hu",
+     "affiliation": "Harbin University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Dongyan Chen",
+     "affiliation": "Harbin University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Yunliang Wei",
+     "affiliation": "Qufu Normal University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Du",
+     "affiliation": "Qiqihar University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 12,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002593304"
+  },
+  {
+   "id": "ART002605929",
+   "title": "Preparation and electrochemical capacitive properties of C–MnO2 composite with foam-like structure based on modified rubber",
+   "title_en": "Preparation and electrochemical capacitive properties of C–MnO2 composite with foam-like structure based on modified rubber",
+   "journal": "Carbon Letters",
+   "year": 2019,
+   "volume": "29",
+   "issue": "6",
+   "fpage": "547",
+   "lpage": "552",
+   "biblio": "29(6), 547–552",
+   "doi": "10.1007/s42823-019-00012-4",
+   "authors": [
+    {
+     "name": "Li Peng",
+     "affiliation": "Taiyuan Institute of Technology",
+     "english": ""
+    },
+    {
+     "name": "Ma Xiaoxiao",
+     "affiliation": "Taiyuan Institute of Technology",
+     "english": ""
+    },
+    {
+     "name": "Liang Yurong",
+     "affiliation": "Taiyuan Institute of Technology",
+     "english": ""
+    },
+    {
+     "name": "Tan Junhua",
+     "affiliation": "Taiyuan Institute of Technology",
+     "english": ""
+    },
+    {
+     "name": "Wang Liyong",
+     "affiliation": "Hebei Normal University for Nationalities",
+     "english": ""
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 3,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002605929"
+  },
+  {
+   "id": "ART002739501",
+   "title": "Mechanical Properties Prediction of 2.5D Woven Composites via Voxel-mesh Full-cell Model",
+   "title_en": "Mechanical Properties Prediction of 2.5D Woven Composites via Voxel-mesh Full-cell Model",
+   "journal": "Fibers and Polymers",
+   "year": 2021,
+   "volume": "22",
+   "issue": "7",
+   "fpage": "1899",
+   "lpage": "1914",
+   "biblio": "22(7), 1899–1914",
+   "doi": "10.1007/s12221-021-0153-4",
+   "authors": [
+    {
+     "name": "Junhua Guo",
+     "affiliation": "Nanjing University of Aeronautics and Astronautics",
+     "english": ""
+    },
+    {
+     "name": "Weidong Wen",
+     "affiliation": "Nanjing University of Aeronautics and Astronautics",
+     "english": ""
+    },
+    {
+     "name": "Hongjian Zhang",
+     "affiliation": "Nanjing University of Aeronautics and Astronautics",
+     "english": ""
+    },
+    {
+     "name": "Haitao Cui",
+     "affiliation": "Nanjing University of Aeronautics and Astronautics",
+     "english": ""
+    },
+    {
+     "name": "Jian Song",
+     "affiliation": "Nanjing University of Aeronautics and Astronautics",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 13,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002739501"
+  },
+  {
+   "id": "ART002354397",
+   "title": "Design of a See-through Off-Axis Head-Mounted-Display Optical System with an Ellipsoidal Surface",
+   "title_en": "Design of a See-through Off-Axis Head-Mounted-Display Optical System with an Ellipsoidal Surface",
+   "journal": "Current Optics and Photonics",
+   "year": 2018,
+   "volume": "2",
+   "issue": "3",
+   "fpage": "280",
+   "lpage": "285",
+   "biblio": "2(3), 280–285",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Junhua Wang",
+     "affiliation": "Fudan University",
+     "english": ""
+    },
+    {
+     "name": "Qing Zhou",
+     "affiliation": "Fudan University",
+     "english": ""
+    },
+    {
+     "name": "Jie Chen",
+     "affiliation": "Fudan University",
+     "english": ""
+    },
+    {
+     "name": "Lexin Hou",
+     "affiliation": "Fudan University",
+     "english": ""
+    },
+    {
+     "name": "Min Xu",
+     "affiliation": "Fudan University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 2,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002354397"
+  },
+  {
+   "id": "ART002488470",
+   "title": "Distributed Event-triggered Consensus Control for Heterogeneous Multiagent Systems under Fixed and Switching Topologies",
+   "title_en": "Distributed Event-triggered Consensus Control for Heterogeneous Multiagent Systems under Fixed and Switching Topologies",
+   "journal": "International Journal of Control, Automation, and Systems",
+   "year": 2019,
+   "volume": "17",
+   "issue": "8",
+   "fpage": "1945",
+   "lpage": "1956",
+   "biblio": "17(8), 1945–1956",
+   "doi": "10.1007/s12555-018-0601-0",
+   "authors": [
+    {
+     "name": "Junhua Huang",
+     "affiliation": "South China University of Technology",
+     "english": ""
+    },
+    {
+     "name": "Liding Chen",
+     "affiliation": "South China University of Technology",
+     "english": ""
+    },
+    {
+     "name": "Xuhuan Xie",
+     "affiliation": "South China University of Technology",
+     "english": ""
+    },
+    {
+     "name": "Mufeng Wang",
+     "affiliation": "South China University of Technology",
+     "english": ""
+    },
+    {
+     "name": "Bugong Xu",
+     "affiliation": "South China University of Technology",
+     "english": ""
+    }
+   ],
+   "citations_kci": 12,
+   "citations_wos": 13,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002488470"
+  },
+  {
+   "id": "ART002653689",
+   "title": "Structural performance of novel SCARC column under axial and eccentric loads",
+   "title_en": "Structural performance of novel SCARC column under axial and eccentric loads",
+   "journal": "Steel and Composite Structures, An International Journal",
+   "year": 2020,
+   "volume": "37",
+   "issue": "5",
+   "fpage": "503",
+   "lpage": "516",
+   "biblio": "37(5), 503–516",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Chunheng Zhou",
+     "affiliation": "Ningbo University",
+     "english": ""
+    },
+    {
+     "name": "Zongping Chen",
+     "affiliation": "Guangxi University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Li",
+     "affiliation": "Ningbo University",
+     "english": ""
+    },
+    {
+     "name": "Liping Cai",
+     "affiliation": "University of North Texas",
+     "english": ""
+    },
+    {
+     "name": "Zhenhua Huang",
+     "affiliation": "University of North Texas",
+     "english": ""
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002653689"
+  },
+  {
+   "id": "ART002165115",
+   "title": "An amplify-and-forward relaying scheme based on network coding for Deep space communication",
+   "title_en": "An amplify-and-forward relaying scheme based on network coding for Deep space communication",
+   "journal": "KSII Transactions on Internet and Information Systems",
+   "year": 2016,
+   "volume": "10",
+   "issue": "2",
+   "fpage": "670",
+   "lpage": "683",
+   "biblio": "10(2), 670–683",
+   "doi": "10.3837/tiis.2016.02.013",
+   "authors": [
+    {
+     "name": "Wangmei Guo",
+     "affiliation": "Xidian University, China",
+     "english": ""
+    },
+    {
+     "name": "Junhua Zhang",
+     "affiliation": "Xi’an Satellite Control Center, China",
+     "english": ""
+    },
+    {
+     "name": "Guiguo Feng",
+     "affiliation": "Xidian University, China",
+     "english": ""
+    },
+    {
+     "name": "Kaijian Zhu",
+     "affiliation": "Xi’an Satellite Control Center, China",
+     "english": ""
+    },
+    {
+     "name": "Jixiang Zhang",
+     "affiliation": "Xidian University, China",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002165115"
+  },
+  {
+   "id": "ART001395535",
+   "title": "Design and Expression of Recombinant Antihypertensive Peptide Multimer Gene in Escherichia coli BL21",
+   "title_en": "Design and Expression of Recombinant Antihypertensive Peptide Multimer Gene in Escherichia coli BL21",
+   "journal": "Journal of Microbiology and Biotechnology",
+   "year": 2009,
+   "volume": "19",
+   "issue": "12",
+   "fpage": "1620",
+   "lpage": "1627",
+   "biblio": "19(12), 1620–1627",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Rao Shengqi",
+     "affiliation": "Jiangnan University",
+     "english": ""
+    },
+    {
+     "name": "Yujie Su",
+     "affiliation": "Jiangnan University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Li",
+     "affiliation": "Jiangnan University",
+     "english": ""
+    },
+    {
+     "name": "Zhenzhen Xu",
+     "affiliation": "Jiangnan University",
+     "english": ""
+    },
+    {
+     "name": "Yanjun Yang",
+     "affiliation": "Jiangnan University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 17,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001395535"
+  },
+  {
+   "id": "ART002571078",
+   "title": "基于汉语语料库的中韩词典词汇释义的准确性研究 ―以D3H1区的词汇为中心",
+   "title_en": "A Study on the Acuuracy of Chinese-Korean dictionary Headwords’ Interpretation Based on the Chinese Corpus -Focusing on D3H1-",
+   "journal": "중국학논총",
+   "year": 2020,
+   "volume": "",
+   "issue": "65",
+   "fpage": "23",
+   "lpage": "38",
+   "biblio": "23–38",
+   "doi": "10.23004/kchcu.2020..65.002",
+   "authors": [
+    {
+     "name": "곽준화",
+     "affiliation": "배재대학교",
+     "english": "GUO JUNHUA"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002571078"
+  },
+  {
+   "id": "ART002727596",
+   "title": "韩国中文系大学生的汉语写作实态调查研究 ―以P大学为对象",
+   "title_en": "A study on the Actual State of Korea College Students' Chinese Writing",
+   "journal": "중국학논총",
+   "year": 2021,
+   "volume": "",
+   "issue": "70",
+   "fpage": "1",
+   "lpage": "18",
+   "biblio": "1–18",
+   "doi": "10.23004/kchcu.2021..70.001",
+   "authors": [
+    {
+     "name": "곽준화",
+     "affiliation": "배재대학교",
+     "english": "GUO JUNHUA"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002727596"
+  },
+  {
+   "id": "ART002387333",
+   "title": "한국어 학습자들의 학술적 글쓰기에 대한 인식 및 태도 연구",
+   "title_en": "A Study on Korean learners’ Awareness and Attitude about Academic Writing",
+   "journal": "사회언어학",
+   "year": 2018,
+   "volume": "26",
+   "issue": "3",
+   "fpage": "1",
+   "lpage": "30",
+   "biblio": "26(3), 1–30",
+   "doi": "",
+   "authors": [
+    {
+     "name": "곽준화",
+     "affiliation": "배재대학교",
+     "english": "Guo， JunHua"
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002387333"
+  },
+  {
+   "id": "ART001912532",
+   "title": "MicroRNA-217 Functions as a Tumour Suppressor Gene and Correlates with Cell Resistance to Cisplatin in Lung Cancer",
+   "title_en": "MicroRNA-217 Functions as a Tumour Suppressor Gene and Correlates with Cell Resistance to Cisplatin in Lung Cancer",
+   "journal": "Molecules and Cells",
+   "year": 2014,
+   "volume": "37",
+   "issue": "9",
+   "fpage": "664",
+   "lpage": "671",
+   "biblio": "37(9), 664–671",
+   "doi": "10.14348/molcells.2014.0121",
+   "authors": [
+    {
+     "name": "Junhua Guo",
+     "affiliation": "First Hospital Affiliated to Henan Uni.",
+     "english": ""
+    },
+    {
+     "name": "Zhijun Feng",
+     "affiliation": "First Hospital Affiliated to Henan Uni.",
+     "english": ""
+    },
+    {
+     "name": "Zhi’ang Huang",
+     "affiliation": "First Hospital Affiliated to Henan Uni.",
+     "english": ""
+    },
+    {
+     "name": "Hongyan Wang",
+     "affiliation": "First Hospital Affiliated to Henan Uni.",
+     "english": ""
+    },
+    {
+     "name": "Wujie Lu",
+     "affiliation": "First Hospital Affiliated to Henan Uni.",
+     "english": ""
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 59,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001912532"
+  },
+  {
+   "id": "ART002325798",
+   "title": "Characterization of the dynamic change of microRNA expression in mice hypothalamus during the time of female puberty",
+   "title_en": "Characterization of the dynamic change of microRNA expression in mice hypothalamus during the time of female puberty",
+   "journal": "Genes & Genomics",
+   "year": 2018,
+   "volume": "40",
+   "issue": "3",
+   "fpage": "295",
+   "lpage": "304",
+   "biblio": "40(3), 295–304",
+   "doi": "10.1007/s13258-017-0633-5",
+   "authors": [
+    {
+     "name": "Gideon Omariba",
+     "affiliation": "Donghua University",
+     "english": ""
+    },
+    {
+     "name": "Li Tong",
+     "affiliation": "Donghua University",
+     "english": ""
+    },
+    {
+     "name": "Maochun Wang",
+     "affiliation": "Donghua University",
+     "english": ""
+    },
+    {
+     "name": "Kai Li",
+     "affiliation": "Donghua University",
+     "english": ""
+    },
+    {
+     "name": "Yuxun Zhou",
+     "affiliation": "Donghua University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Xiao",
+     "affiliation": "Donghua University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 3,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002325798"
+  },
+  {
+   "id": "ART001630557",
+   "title": "Translationally controlled tumor protein (TCTP) downregulates Oct4 expression in mouse pluripotent cells",
+   "title_en": "Translationally controlled tumor protein (TCTP) downregulates Oct4 expression in mouse pluripotent cells",
+   "journal": "BMB Reports",
+   "year": 2012,
+   "volume": "45",
+   "issue": "1",
+   "fpage": "20",
+   "lpage": "25",
+   "biblio": "45(1), 20–25",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Xiang Cheng",
+     "affiliation": "Northwest A&F University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Li",
+     "affiliation": "Northwest A&F University",
+     "english": ""
+    },
+    {
+     "name": "Jie Deng",
+     "affiliation": "Northwest A&F University",
+     "english": ""
+    },
+    {
+     "name": "Zhenzhen Li",
+     "affiliation": "Northwest A&F University",
+     "english": ""
+    },
+    {
+     "name": "Shuyan Meng",
+     "affiliation": "Northwest A&F University",
+     "english": ""
+    },
+    {
+     "name": "Huayan Wang",
+     "affiliation": "Northwest A&F University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 6,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001630557"
+  },
+  {
+   "id": "ART001577969",
+   "title": "Conserved Sequences of Replicase Gene-Mediated Resistance to Potyvirus through RNA Silencing",
+   "title_en": "Conserved Sequences of Replicase Gene-Mediated Resistance to Potyvirus through RNA Silencing",
+   "journal": "Journal of Plant Biology(한국식물학회지)",
+   "year": 2009,
+   "volume": "52",
+   "issue": "6",
+   "fpage": "550",
+   "lpage": "559",
+   "biblio": "52(6), 550–559",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Li Xu",
+     "affiliation": "Shandong Agricultural University",
+     "english": ""
+    },
+    {
+     "name": "YunZhi Song",
+     "affiliation": "Shandong Agricultural University",
+     "english": ""
+    },
+    {
+     "name": "JunHua Zhu",
+     "affiliation": "Beijing City University",
+     "english": ""
+    },
+    {
+     "name": "XingQi Guo",
+     "affiliation": "Shandong Agricultural University",
+     "english": ""
+    },
+    {
+     "name": "ChangXiang Zhu",
+     "affiliation": "Shandong Agricultural University",
+     "english": ""
+    },
+    {
+     "name": "FuJiang Wen",
+     "affiliation": "Shandong Agricultural University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 9,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001577969"
+  },
+  {
+   "id": "ART002615343",
+   "title": "Strain-Rate Effect on the Stress and Strain Concentration in a Visco-Plastic Plate With An Elliptic Hole",
+   "title_en": "Strain-Rate Effect on the Stress and Strain Concentration in a Visco-Plastic Plate With An Elliptic Hole",
+   "journal": "International Journal of STEEL STRUCTURES",
+   "year": 2020,
+   "volume": "20",
+   "issue": "4",
+   "fpage": "1256",
+   "lpage": "1267",
+   "biblio": "20(4), 1256–1267",
+   "doi": "10.1007/s13296-020-00356-y",
+   "authors": [
+    {
+     "name": "Yanqiu Chen",
+     "affiliation": "Jiangnan University",
+     "english": ""
+    },
+    {
+     "name": "Jin Zhang",
+     "affiliation": "Jiangnan University",
+     "english": ""
+    },
+    {
+     "name": "Peishi Yu",
+     "affiliation": "Jiangnan University",
+     "english": ""
+    },
+    {
+     "name": "Jian Wu",
+     "affiliation": "China Ship Scientifi c Research Center",
+     "english": ""
+    },
+    {
+     "name": "Weibo Wang",
+     "affiliation": "China Ship Scientifi c Research Center",
+     "english": ""
+    },
+    {
+     "name": "Junhua Zhao",
+     "affiliation": "Jiangnan University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 3,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002615343"
+  },
+  {
+   "id": "ART002743349",
+   "title": "Mechanical Properties of High Mg-Content Al-Mg-Sc-Zr Alloy Fabricated by Selective Laser Melting",
+   "title_en": "Mechanical Properties of High Mg-Content Al-Mg-Sc-Zr Alloy Fabricated by Selective Laser Melting",
+   "journal": "Metals and Materials International",
+   "year": 2021,
+   "volume": "27",
+   "issue": "8",
+   "fpage": "2592",
+   "lpage": "2599",
+   "biblio": "27(8), 2592–2599",
+   "doi": "10.1007/s12540-020-00907-2",
+   "authors": [
+    {
+     "name": "Hao Tang",
+     "affiliation": "Jiangsu University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Yaoxiang Geng",
+     "affiliation": "Jiangsu University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Jinjie Luo",
+     "affiliation": "Jiangsu University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Junhua Xu",
+     "affiliation": "Jiangsu University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Hongbo Ju",
+     "affiliation": "Jiangsu University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Lihua Yu",
+     "affiliation": "Jiangsu University of Science and Technology",
+     "english": ""
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 41,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002743349"
+  },
+  {
+   "id": "ART002205442",
+   "title": "A Multiplex Sensitive Quantification of MicroRNAs Based on Competitive PCR",
+   "title_en": "A Multiplex Sensitive Quantification of MicroRNAs Based on Competitive PCR",
+   "journal": "Biotechnology and Bioprocess Engineering",
+   "year": 2017,
+   "volume": "22",
+   "issue": "1",
+   "fpage": "95",
+   "lpage": "99",
+   "biblio": "22(1), 95–99",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Maochun Wang",
+     "affiliation": "Donghua University",
+     "english": ""
+    },
+    {
+     "name": "Li Tong",
+     "affiliation": "Donghua University",
+     "english": ""
+    },
+    {
+     "name": "Sijia Wang",
+     "affiliation": "Donghua University",
+     "english": ""
+    },
+    {
+     "name": "Kai Li",
+     "affiliation": "Donghua University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Xiao",
+     "affiliation": "Donghua University",
+     "english": ""
+    },
+    {
+     "name": "Yuxun Zhou",
+     "affiliation": "Donghua University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 4,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002205442"
+  },
+  {
+   "id": "ART001685677",
+   "title": "A Novel Electrochemical Method for Sensitive Detection of Melamine in Infant Formula and Milk using Ascorbic Acid as Recognition Element",
+   "title_en": "A Novel Electrochemical Method for Sensitive Detection of Melamine in Infant Formula and Milk using Ascorbic Acid as Recognition Element",
+   "journal": "Bulletin of the Korean Chemical Society",
+   "year": 2012,
+   "volume": "33",
+   "issue": "8",
+   "fpage": "2499",
+   "lpage": "2507",
+   "biblio": "33(8), 2499–2507",
+   "doi": "10.5012/bkcs.2012.33.8.2499",
+   "authors": [
+    {
+     "name": "Junhua Li",
+     "affiliation": "Hengyang Normal University",
+     "english": ""
+    },
+    {
+     "name": "Daizhi Kuang",
+     "affiliation": "Hengyang Normal University",
+     "english": ""
+    },
+    {
+     "name": "Yonglan Feng",
+     "affiliation": "Hengyang Normal University",
+     "english": ""
+    },
+    {
+     "name": "Fuxing Zhang",
+     "affiliation": "Hengyang Normal University",
+     "english": ""
+    },
+    {
+     "name": "Zhifeng Xu",
+     "affiliation": "Hengyang Normal University",
+     "english": ""
+    },
+    {
+     "name": "Mengqin Liu",
+     "affiliation": "Hengyang Normal University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001685677"
+  },
+  {
+   "id": "ART001366268",
+   "title": "DIESEL HYBRID ELECTRIC VEHICLE HARDWARE SYSTEM",
+   "title_en": "DIESEL HYBRID ELECTRIC VEHICLE HARDWARE SYSTEM",
+   "journal": "International Journal of Automotive Technology",
+   "year": 2009,
+   "volume": "10",
+   "issue": "4",
+   "fpage": "523",
+   "lpage": "528",
+   "biblio": "10(4), 523–528",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Song Junhua",
+     "affiliation": "Shanghai Jiaotong University",
+     "english": ""
+    },
+    {
+     "name": "Wang Junxi",
+     "affiliation": "Shanghai Jiaotong University",
+     "english": ""
+    },
+    {
+     "name": "Zhuo Bin",
+     "affiliation": "Shanghai Jiaotong University",
+     "english": ""
+    },
+    {
+     "name": "H. B. TANG",
+     "affiliation": "Shanghai Jiaotong University",
+     "english": ""
+    },
+    {
+     "name": "X. J. MAO",
+     "affiliation": "Shanghai Jiaotong University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 1,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001366268"
+  },
+  {
+   "id": "ART002595357",
+   "title": "Herbal medicine and pattern identification for treating COVID-19: a rapid review of guidelines",
+   "title_en": "Herbal medicine and pattern identification for treating COVID-19: a rapid review of guidelines",
+   "journal": "Integrative Medicine Research",
+   "year": 2020,
+   "volume": "9",
+   "issue": "2",
+   "fpage": "1",
+   "lpage": "14",
+   "biblio": "9(2), 1–14",
+   "doi": "10.1016/j.imr.2020.100407",
+   "authors": [
+    {
+     "name": "Lin Ang",
+     "affiliation": "Korea Institute of Oriental Medicine",
+     "english": ""
+    },
+    {
+     "name": "Hye Won Lee",
+     "affiliation": "Korea Institute of Oriental Medicine",
+     "english": ""
+    },
+    {
+     "name": "Jun-Yong Choi",
+     "affiliation": "Pusan National University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Zhang",
+     "affiliation": "Tianjin University of Traditional Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Myeong Soo Lee",
+     "affiliation": "Korea Institute of Oriental Medicine",
+     "english": ""
+    }
+   ],
+   "citations_kci": 19,
+   "citations_wos": 140,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002595357"
+  },
+  {
+   "id": "ART002263178",
+   "title": "Neurotoxicity of acrylonitrile evaluated by manganese enhanced magnetic resonance imaging",
+   "title_en": "Neurotoxicity of acrylonitrile evaluated by manganese enhanced magnetic resonance imaging",
+   "journal": "Molecular & Cellular Toxicology",
+   "year": 2015,
+   "volume": "11",
+   "issue": "3",
+   "fpage": "367",
+   "lpage": "372",
+   "biblio": "11(3), 367–372",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Ying Li",
+     "affiliation": "1Department of Radiology, Jinshan Hospital, Shanghai Medical College, Fudan University",
+     "english": ""
+    },
+    {
+     "name": "Lihong Mei",
+     "affiliation": "2Department of Dermatology, Jinshan Hospital, Shanghai Medical College, Fudan University",
+     "english": ""
+    },
+    {
+     "name": "Jinwei Qiang",
+     "affiliation": "1Department of Radiology, Jinshan Hospital, Shanghai Medical College, Fudan University",
+     "english": ""
+    },
+    {
+     "name": "Chi-Shing Zee",
+     "affiliation": "3Department of Radiology, Keck School of Medicine, University of Southern California,",
+     "english": ""
+    },
+    {
+     "name": "Xiuju Li",
+     "affiliation": "4Department of Occupation Disease Prevention, Jinshan Hospital, Shanghai Medical College, Fudan University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Liu",
+     "affiliation": "5Department of Radiology, Eye & ENT Hospital, Shanghai Medical College, Fudan University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002263178"
+  },
+  {
+   "id": "ART002683722",
+   "title": "외국인 대학원생의 학위논문 서론 내용 구조 분석 연구",
+   "title_en": "Analyzing the Structure of the Introduction in Korean Theses Written by Foreign Graduate Students",
+   "journal": "대학교양교육연구",
+   "year": 2018,
+   "volume": "3",
+   "issue": "2",
+   "fpage": "129",
+   "lpage": "155",
+   "biblio": "3(2), 129–155",
+   "doi": "",
+   "authors": [
+    {
+     "name": "전미화",
+     "affiliation": "회해공학원",
+     "english": "Quan, MeiHua"
+    },
+    {
+     "name": "곽준화",
+     "affiliation": "배재대학교",
+     "english": "Guo， JunHua"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002683722"
+  },
+  {
+   "id": "ART002772412",
+   "title": "Fabrication and Soft Magnetic Properties of Fe–B–Si–Zr/Hf–Cu Nanocrystalline Alloys with High Glass-Forming Ability",
+   "title_en": "Fabrication and Soft Magnetic Properties of Fe–B–Si–Zr/Hf–Cu Nanocrystalline Alloys with High Glass-Forming Ability",
+   "journal": "Metals and Materials International",
+   "year": 2021,
+   "volume": "27",
+   "issue": "11",
+   "fpage": "4886",
+   "lpage": "4893",
+   "biblio": "27(11), 4886–4893",
+   "doi": "10.1007/s12540-020-00647-3",
+   "authors": [
+    {
+     "name": "Yaoxiang Geng",
+     "affiliation": "Jiangsu University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Yingmin Wang",
+     "affiliation": "Dalian University of Technology",
+     "english": ""
+    },
+    {
+     "name": "Yuxin Wang",
+     "affiliation": "Jiangsu University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Zhijie Zhang",
+     "affiliation": "Jiangsu University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Hongbo Ju",
+     "affiliation": "Jiangsu University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Lihua Yu",
+     "affiliation": "Jiangsu University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Junhua Xu",
+     "affiliation": "Jiangsu University of Science and Technology",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 6,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002772412"
+  },
+  {
+   "id": "ART002786237",
+   "title": "PROSPERO's systematic review protocols of traditional Chinese medicine for COVID-19: An overview",
+   "title_en": "PROSPERO's systematic review protocols of traditional Chinese medicine for COVID-19: An overview",
+   "journal": "Integrative Medicine Research",
+   "year": 2021,
+   "volume": "10",
+   "issue": "",
+   "fpage": "1",
+   "lpage": "9",
+   "biblio": "10, 1–9",
+   "doi": "10.1016/j.imr.2021.100774",
+   "authors": [],
+   "citations_kci": 0,
+   "citations_wos": 7,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002786237"
+  },
+  {
+   "id": "ART002699172",
+   "title": "Efficacy and safety of herbal medicine (Lianhuaqingwen) for treating COVID-19: A systematic review and meta-analysis",
+   "title_en": "Efficacy and safety of herbal medicine (Lianhuaqingwen) for treating COVID-19: A systematic review and meta-analysis",
+   "journal": "Integrative Medicine Research",
+   "year": 2021,
+   "volume": "10",
+   "issue": "1",
+   "fpage": "1",
+   "lpage": "7",
+   "biblio": "10(1), 1–7",
+   "doi": "10.1016/j.imr.2020.100644",
+   "authors": [],
+   "citations_kci": 3,
+   "citations_wos": 58,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002699172"
+  },
+  {
+   "id": "ART002793106",
+   "title": "Welding Performance of Low-Yield-Strength Steel Shear Panel Dampers Under Large Plastic Deformation",
+   "title_en": "Welding Performance of Low-Yield-Strength Steel Shear Panel Dampers Under Large Plastic Deformation",
+   "journal": "International Journal of STEEL STRUCTURES",
+   "year": 2021,
+   "volume": "21",
+   "issue": "6",
+   "fpage": "2088",
+   "lpage": "2100",
+   "biblio": "21(6), 2088–2100",
+   "doi": "10.1007/s13296-021-00555-1",
+   "authors": [
+    {
+     "name": "Chaofeng Zhang",
+     "affiliation": "Mechanical Engineering School of Jiangnan University",
+     "english": ""
+    },
+    {
+     "name": "Shixi Chen",
+     "affiliation": "Mechanical Engineering School of Jiangnan University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Zhao",
+     "affiliation": "Mechanical Engineering School of Jiangnan University",
+     "english": ""
+    },
+    {
+     "name": "Xuchuan Lin",
+     "affiliation": "China Earthquake Administration",
+     "english": ""
+    },
+    {
+     "name": "Lingxin Zhang",
+     "affiliation": "China Earthquake Administration",
+     "english": ""
+    },
+    {
+     "name": "Jiajia Zhu",
+     "affiliation": "Suzhou Jiangnan Aerospace Mechanical and Electrical Industry Co., Ltd",
+     "english": ""
+    },
+    {
+     "name": "Weili Wang",
+     "affiliation": "Suzhou Jiangnan Aerospace Mechanical and Electrical Industry Co., Ltd",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 5,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002793106"
+  },
+  {
+   "id": "ART002465916",
+   "title": "Facile Fabrication of MCo2S4(M = Mn, Ni) Nanotube Arrays for High-Performance Supercapacitors",
+   "title_en": "Facile Fabrication of MCo2S4(M = Mn, Ni) Nanotube Arrays for High-Performance Supercapacitors",
+   "journal": "Electronic Materials Letters",
+   "year": 2019,
+   "volume": "15",
+   "issue": "4",
+   "fpage": "462",
+   "lpage": "470",
+   "biblio": "15(4), 462–470",
+   "doi": "10.1007/s13391-019-00148-5",
+   "authors": [
+    {
+     "name": "Peng Li",
+     "affiliation": "Taiyuan Institute of Technology",
+     "english": ""
+    },
+    {
+     "name": "Xiaoxiao Ma",
+     "affiliation": "Taiyuan Institute of Technology",
+     "english": ""
+    },
+    {
+     "name": "Fei Liu",
+     "affiliation": "Taiyuan Institute of Technology",
+     "english": ""
+    },
+    {
+     "name": "Junhua Tan",
+     "affiliation": "Taiyuan Institute of Technology",
+     "english": ""
+    },
+    {
+     "name": "Yanliang Zhao",
+     "affiliation": "Taiyuan Institute of Technology",
+     "english": ""
+    },
+    {
+     "name": "Liyong Wang",
+     "affiliation": "Hebei Normal University for Nationalities",
+     "english": ""
+    },
+    {
+     "name": "Kaijin Zhu",
+     "affiliation": "Taiyuan Institute of Technology",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 13,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002465916"
+  },
+  {
+   "id": "ART002010194",
+   "title": "Preparation, Characterization, and Microstructure of Poly(ε-caprolactone–co-2,2-dimethyltrimethylene carbonate) Using Metal-free Organocatalysts",
+   "title_en": "Preparation, Characterization, and Microstructure of Poly(ε-caprolactone–co-2,2-dimethyltrimethylene carbonate) Using Metal-free Organocatalysts",
+   "journal": "Bulletin of the Korean Chemical Society",
+   "year": 2015,
+   "volume": "36",
+   "issue": "7",
+   "fpage": "1799",
+   "lpage": "1805",
+   "biblio": "36(7), 1799–1805",
+   "doi": "10.1002/bkcs.10340",
+   "authors": [
+    {
+     "name": "Yan Wang",
+     "affiliation": "Shanxi Normal University",
+     "english": ""
+    },
+    {
+     "name": "Jizhe Guo",
+     "affiliation": "Shanxi Normal University",
+     "english": ""
+    },
+    {
+     "name": "Lifang Zhang",
+     "affiliation": "Shanxi Normal University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Bai",
+     "affiliation": "Shanxi Normal University",
+     "english": ""
+    },
+    {
+     "name": "Jifang Niu",
+     "affiliation": "Shanxi Normal University",
+     "english": ""
+    },
+    {
+     "name": "Lijuan Jiang",
+     "affiliation": "Shanxi Normal University",
+     "english": ""
+    },
+    {
+     "name": "Junfei Li",
+     "affiliation": "Shanxi Normal University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002010194"
+  },
+  {
+   "id": "ART002005010",
+   "title": "Arbuscular mycorrhizal fungal diversity, root colonization, and soil alkaline phosphatase activity in response to maize-wheat rotation and no-tillage in North China",
+   "title_en": "Arbuscular mycorrhizal fungal diversity, root colonization, and soil alkaline phosphatase activity in response to maize-wheat rotation and no-tillage in North China",
+   "journal": "The Journal of Microbiology",
+   "year": 2015,
+   "volume": "53",
+   "issue": "7",
+   "fpage": "454",
+   "lpage": "461",
+   "biblio": "53(7), 454–461",
+   "doi": "10.1007/s12275-015-5108-2",
+   "authors": [
+    {
+     "name": "Junli Hu",
+     "affiliation": "Chinese Academy of Sciences",
+     "english": ""
+    },
+    {
+     "name": "Anna Yang",
+     "affiliation": "Anhui Normal University",
+     "english": ""
+    },
+    {
+     "name": "Anning Zhu",
+     "affiliation": "Chinese Academy of Sciences",
+     "english": ""
+    },
+    {
+     "name": "Junhua Wang",
+     "affiliation": "Chinese Academy of Sciences",
+     "english": ""
+    },
+    {
+     "name": "Jue Dai",
+     "affiliation": "Chinese Academy of Sciences",
+     "english": ""
+    },
+    {
+     "name": "Ming Hung Wong",
+     "affiliation": "Chinese Academy of Sciences",
+     "english": ""
+    },
+    {
+     "name": "Xiangui Lin",
+     "affiliation": "Chinese Academy of Sciences",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 10,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002005010"
+  },
+  {
+   "id": "ART002558213",
+   "title": "Simulation of an X-ray Fresnel Zone Plate with Nonideal Factors",
+   "title_en": "Simulation of an X-ray Fresnel Zone Plate with Nonideal Factors",
+   "journal": "Current Optics and Photonics",
+   "year": 2020,
+   "volume": "4",
+   "issue": "1",
+   "fpage": "9",
+   "lpage": "15",
+   "biblio": "4(1), 9–15",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Jie Chen",
+     "affiliation": "Fudan University",
+     "english": ""
+    },
+    {
+     "name": "Quanping Fan",
+     "affiliation": "China Academy of Engineering Physics",
+     "english": ""
+    },
+    {
+     "name": "Dengpeng Yuan",
+     "affiliation": "China Academy of Engineering Physics",
+     "english": ""
+    },
+    {
+     "name": "Lai Wei",
+     "affiliation": "China Academy of Engineering Physics",
+     "english": ""
+    },
+    {
+     "name": "Qiangqiang Zhang",
+     "affiliation": "China Academy of Engineering Physics",
+     "english": ""
+    },
+    {
+     "name": "Junsheng Liao",
+     "affiliation": "China Academy of Engineering Physics",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 2,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002558213"
+  },
+  {
+   "id": "ART001889030",
+   "title": "A BIO-INSPIRED POLYDOPAMINE APPROACH TO PREPARATION OF GOLD-COATED Fe3O4 CORE-SHELL NANOPARTICLES: SYNTHESIS, CHARACTERIZATION AND MECHANISM",
+   "title_en": "A BIO-INSPIRED POLYDOPAMINE APPROACH TO PREPARATION OF GOLD-COATED Fe3O4 CORE-SHELL NANOPARTICLES: SYNTHESIS, CHARACTERIZATION AND MECHANISM",
+   "journal": "NANO",
+   "year": 2013,
+   "volume": "8",
+   "issue": "6",
+   "fpage": "21",
+   "lpage": "33",
+   "biblio": "8(6), 21–33",
+   "doi": "",
+   "authors": [
+    {
+     "name": "PENG AN",
+     "affiliation": "Sichuan University",
+     "english": ""
+    },
+    {
+     "name": "FANG ZUO",
+     "affiliation": "Southwest University for Nationalities",
+     "english": ""
+    },
+    {
+     "name": "XINHUA LI",
+     "affiliation": "Southwest University for Nationalities",
+     "english": ""
+    },
+    {
+     "name": "YUANPENG WU",
+     "affiliation": "Southwest Petroleum University",
+     "english": ""
+    },
+    {
+     "name": "JUNHUA ZHANG",
+     "affiliation": "Sichuan University",
+     "english": ""
+    },
+    {
+     "name": "ZHAOHUI ZHENG",
+     "affiliation": "Chinese Academy of Sciences",
+     "english": ""
+    },
+    {
+     "name": "XIAOBIN DING",
+     "affiliation": "Chinese Academy of Sciences",
+     "english": ""
+    },
+    {
+     "name": "YUXING PENG",
+     "affiliation": "Chinese Academy of Sciences",
+     "english": ""
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 21,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001889030"
+  },
+  {
+   "id": "ART002626021",
+   "title": "Bibliometric analysis of researches on traditional Chinese medicine for coronavirus disease 2019 (COVID-19)",
+   "title_en": "Bibliometric analysis of researches on traditional Chinese medicine for coronavirus disease 2019 (COVID-19)",
+   "journal": "Integrative Medicine Research",
+   "year": 2020,
+   "volume": "9",
+   "issue": "3",
+   "fpage": "1",
+   "lpage": "7",
+   "biblio": "9(3), 1–7",
+   "doi": "10.1016/j.imr.2020.100490",
+   "authors": [
+    {
+     "name": "Ke-Lu Yang",
+     "affiliation": "Evidence-based Nursing Center, School of Nursing, Lanzhou University, Lanzhou, China",
+     "english": ""
+    },
+    {
+     "name": "Xin-Yao Jin",
+     "affiliation": "Evidence-based Medicine Center, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": ""
+    },
+    {
+     "name": "Ya Gao",
+     "affiliation": "Evidence-based Medicine Center, School of Basic Medical Sciences, Lanzhou University, Lanzhou, China",
+     "english": ""
+    },
+    {
+     "name": "Jin Xie",
+     "affiliation": "Dongfang Hospital Beijing University of Chinese Medicine, Beijing, China",
+     "english": ""
+    },
+    {
+     "name": "Ming Liu",
+     "affiliation": "Evidence-based Medicine Center, School of Basic Medical Sciences, Lanzhou University, Lanzhou, China",
+     "english": ""
+    },
+    {
+     "name": "Junhua Zhang",
+     "affiliation": "Evidence-Based Medicine Center, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": "Zhang Junhua"
+    },
+    {
+     "name": "Jin-Hui Tian",
+     "affiliation": "Evidence-based Nursing Center, School of Nursing, Lanzhou University, Lanzhou, China",
+     "english": ""
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 20,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002626021"
+  },
+  {
+   "id": "ART002626252",
+   "title": "Tongue features of patients with coronavirus disease 2019: a retrospective cross-sectional study",
+   "title_en": "Tongue features of patients with coronavirus disease 2019: a retrospective cross-sectional study",
+   "journal": "Integrative Medicine Research",
+   "year": 2020,
+   "volume": "9",
+   "issue": "3",
+   "fpage": "1",
+   "lpage": "5",
+   "biblio": "9(3), 1–5",
+   "doi": "10.1016/j.imr.2020.100493",
+   "authors": [
+    {
+     "name": "Wentai Pang",
+     "affiliation": "Evidence-Based Medicine Center, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": ""
+    },
+    {
+     "name": "Dong Zhang",
+     "affiliation": "Tianjin University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Zhang",
+     "affiliation": "Tianjin University of Traditional Chinese Medicine",
+     "english": ""
+    },
+    {
+     "name": "Nan Li",
+     "affiliation": "Evidence-Based Medicine Center, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": ""
+    },
+    {
+     "name": "Wenke Zheng",
+     "affiliation": "Evidence-Based Medicine Center, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": "Zheng Wenke"
+    },
+    {
+     "name": "Hui Wang",
+     "affiliation": "Evidence-based Medicine Centre, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": ""
+    },
+    {
+     "name": "ChunxiangLiu",
+     "affiliation": "Evidence-based Medicine Centre, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": "Chunxiang Liu"
+    },
+    {
+     "name": "Fengwen Yang",
+     "affiliation": "Evidence-Based Medicine Center, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": ""
+    },
+    {
+     "name": "Pang Bo",
+     "affiliation": "Evidence-Based Medicine Center, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": "Bo Pang"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 27,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002626252"
+  },
+  {
+   "id": "ART002025402",
+   "title": "Reduced Graphene Oxide-Based Assay for Real-Time Monitoring of Cancer Cell Viability",
+   "title_en": "Reduced Graphene Oxide-Based Assay for Real-Time Monitoring of Cancer Cell Viability",
+   "journal": "NANO",
+   "year": 2015,
+   "volume": "10",
+   "issue": "7",
+   "fpage": "16",
+   "lpage": "21",
+   "biblio": "10(7), 16–21",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Jing Wu",
+     "affiliation": "Southeast University",
+     "english": ""
+    },
+    {
+     "name": "Yang Tang",
+     "affiliation": "Southeast University",
+     "english": ""
+    },
+    {
+     "name": "Zengliang Shi",
+     "affiliation": "Southeast University",
+     "english": ""
+    },
+    {
+     "name": "Zhengshan Tian",
+     "affiliation": "Southeast University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Wang",
+     "affiliation": "Southeast University",
+     "english": ""
+    },
+    {
+     "name": "Chi Yang",
+     "affiliation": "Southeast University",
+     "english": ""
+    },
+    {
+     "name": "Jitao Li",
+     "affiliation": "Southeast University",
+     "english": ""
+    },
+    {
+     "name": "Zhongdang Xiao",
+     "affiliation": "Southeast University",
+     "english": ""
+    },
+    {
+     "name": "Chunxiang Xu",
+     "affiliation": "Southeast University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002025402"
+  },
+  {
+   "id": "ART002248467",
+   "title": "A Novel Recombined Potato virus Y Isolate in China",
+   "title_en": "A Novel Recombined Potato virus Y Isolate in China",
+   "journal": "The Plant Pathology Journal",
+   "year": 2017,
+   "volume": "33",
+   "issue": "4",
+   "fpage": "382",
+   "lpage": "392",
+   "biblio": "33(4), 382–392",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Shuxin Han",
+     "affiliation": "Northeast Agricultural University",
+     "english": ""
+    },
+    {
+     "name": "Yanling Gao",
+     "affiliation": "Northeast Agricultural University",
+     "english": ""
+    },
+    {
+     "name": "Guoquan Fan",
+     "affiliation": "Virus-free Seeding Research Institute of Heilongjiang Academy of Agricultural Sciences",
+     "english": ""
+    },
+    {
+     "name": "Wei Zhang",
+     "affiliation": "Northeast Agricultural University",
+     "english": ""
+    },
+    {
+     "name": "Cailing Qiu",
+     "affiliation": "Virus-free Seeding Research Institute of Heilongjiang Academy of Agricultural Sciences",
+     "english": ""
+    },
+    {
+     "name": "Shu Zhang",
+     "affiliation": "Virus-free Seeding Research Institute of Heilongjiang Academy of Agricultural Sciences",
+     "english": ""
+    },
+    {
+     "name": "Yanju Bai",
+     "affiliation": "Virus-free Seeding Research Institute of Heilongjiang Academy of Agricultural Sciences",
+     "english": ""
+    },
+    {
+     "name": "Junhua Zhang",
+     "affiliation": "Northeast Agricultural University",
+     "english": ""
+    },
+    {
+     "name": "Carl Spetz",
+     "affiliation": "Norwegian Institute of Bieconomy Research",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 4,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002248467"
+  },
+  {
+   "id": "ART002626038",
+   "title": "Chinese medical drugs for coronavirus disease 2019: a systematic review and meta-analysis",
+   "title_en": "Chinese medical drugs for coronavirus disease 2019: a systematic review and meta-analysis",
+   "journal": "Integrative Medicine Research",
+   "year": 2020,
+   "volume": "9",
+   "issue": "3",
+   "fpage": "1",
+   "lpage": "9",
+   "biblio": "9(3), 1–9",
+   "doi": "10.1016/j.imr.2020.100477",
+   "authors": [
+    {
+     "name": "Wentai Pang",
+     "affiliation": "Evidence-Based Medicine Center, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": ""
+    },
+    {
+     "name": "Zhi Liu",
+     "affiliation": "Evidence-Based Medicine Center, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": ""
+    },
+    {
+     "name": "Nan Li",
+     "affiliation": "Evidence-Based Medicine Center, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": ""
+    },
+    {
+     "name": "Yuyun Li",
+     "affiliation": "Evidence-Based Medicine Center, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": ""
+    },
+    {
+     "name": "Fengwen Yang",
+     "affiliation": "Evidence-Based Medicine Center, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": ""
+    },
+    {
+     "name": "Pang Bo",
+     "affiliation": "Evidence-Based Medicine Center, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": "Bo Pang"
+    },
+    {
+     "name": "Xin-Yao Jin",
+     "affiliation": "Evidence-based Medicine Center, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": ""
+    },
+    {
+     "name": "Wenke Zheng",
+     "affiliation": "Evidence-Based Medicine Center, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": "Zheng Wenke"
+    },
+    {
+     "name": "Junhua Zhang",
+     "affiliation": "Evidence-Based Medicine Center, Tianjin University of Traditional Chinese Medicine, Tianjin, China",
+     "english": "Zhang Junhua"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 18,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002626038"
+  },
+  {
+   "id": "ART002192360",
+   "title": "Enhancement of Gastric Ulcer Healing and Angiogenesis by Hepatocyte Growth Factor Gene Mediated by Attenuated Salmonella in Rats",
+   "title_en": "Enhancement of Gastric Ulcer Healing and Angiogenesis by Hepatocyte Growth Factor Gene Mediated by Attenuated Salmonella in Rats",
+   "journal": "Journal of Korean Medical Science",
+   "year": 2017,
+   "volume": "32",
+   "issue": "2",
+   "fpage": "186",
+   "lpage": "194",
+   "biblio": "32(2), 186–194",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Xiaoqin Ha",
+     "affiliation": "General Hospital of Lanzhou Military Reg",
+     "english": ""
+    },
+    {
+     "name": "Junhua Peng",
+     "affiliation": "General Hospital of Lanzhou Military Reg",
+     "english": ""
+    },
+    {
+     "name": "Hongbin Zhao",
+     "affiliation": "General Hospital of Lanzhou Military Reg",
+     "english": ""
+    },
+    {
+     "name": "Zhiyun Deng",
+     "affiliation": "General Hospital of Lanzhou Military Reg",
+     "english": ""
+    },
+    {
+     "name": "Juzi Dong",
+     "affiliation": "General Hospital of Lanzhou Military Region",
+     "english": ""
+    },
+    {
+     "name": "Hongyan Fan",
+     "affiliation": "General Hospital of Lanzhou Military Region",
+     "english": ""
+    },
+    {
+     "name": "Yong Zhao",
+     "affiliation": "General Hospital of Lanzhou Military Region",
+     "english": ""
+    },
+    {
+     "name": "Bing Li",
+     "affiliation": "General Hospital of Lanzhou Military Region",
+     "english": ""
+    },
+    {
+     "name": "Qiangsheng Feng",
+     "affiliation": "General Hospital of Lanzhou Military Region",
+     "english": ""
+    },
+    {
+     "name": "Zhihua Yang",
+     "affiliation": "General Hospital of Lanzhou Military Region",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 6,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002192360"
+  },
+  {
+   "id": "ART002699170",
+   "title": "Evidence for the medicinal value of Squama Manitis (pangolin scale): A systematic review",
+   "title_en": "Evidence for the medicinal value of Squama Manitis (pangolin scale): A systematic review",
+   "journal": "Integrative Medicine Research",
+   "year": 2021,
+   "volume": "10",
+   "issue": "1",
+   "fpage": "1",
+   "lpage": "7",
+   "biblio": "10(1), 1–7",
+   "doi": "10.1016/j.imr.2020.100486",
+   "authors": [],
+   "citations_kci": 0,
+   "citations_wos": 9,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002699170"
+  },
+  {
+   "id": "ART001717963",
+   "title": "Methane reforming to syngas over LaNixFe1-xO3 (0 ≤ x ≤ 1) mixed-oxide perovskites in the presence of CO2 and O2",
+   "title_en": "Methane reforming to syngas over LaNixFe1-xO3 (0 ≤ x ≤ 1) mixed-oxide perovskites in the presence of CO2 and O2",
+   "journal": "Journal of Industrial and Engineering Chemistry",
+   "year": 2012,
+   "volume": "18",
+   "issue": "6",
+   "fpage": "2103",
+   "lpage": "2114",
+   "biblio": "18(6), 2103–2114",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Hamidreza Arandiyan",
+     "affiliation": "Tsinghua University",
+     "english": ""
+    },
+    {
+     "name": "Lei Ma",
+     "affiliation": "Tsinghua University",
+     "english": ""
+    },
+    {
+     "name": "S.M. Hashemnejad",
+     "affiliation": "Iran University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "M.Z. Mirzaei",
+     "affiliation": "Iran University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Jinghuan Chen",
+     "affiliation": "Tsinghua University",
+     "english": ""
+    },
+    {
+     "name": "Huazhen Chang",
+     "affiliation": "Tsinghua University",
+     "english": ""
+    },
+    {
+     "name": "Caixia Liu",
+     "affiliation": "Tsinghua University",
+     "english": ""
+    },
+    {
+     "name": "Chizhong Wang",
+     "affiliation": "Tsinghua University",
+     "english": ""
+    },
+    {
+     "name": "Liang Chen",
+     "affiliation": "Tsinghua University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Li",
+     "affiliation": "Tsinghua University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 78,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001717963"
+  },
+  {
+   "id": "ART001717963",
+   "title": "Methane reforming to syngas over LaNixFe1-xO3 (0 ≤ x ≤ 1) mixed-oxide perovskites in the presence of CO2 and O2",
+   "title_en": "Methane reforming to syngas over LaNixFe1-xO3 (0 ≤ x ≤ 1) mixed-oxide perovskites in the presence of CO2 and O2",
+   "journal": "Journal of Industrial and Engineering Chemistry",
+   "year": 2012,
+   "volume": "18",
+   "issue": "6",
+   "fpage": "2103",
+   "lpage": "2114",
+   "biblio": "18(6), 2103–2114",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Hamidreza Arandiyan",
+     "affiliation": "Tsinghua University",
+     "english": ""
+    },
+    {
+     "name": "Lei Ma",
+     "affiliation": "Tsinghua University",
+     "english": ""
+    },
+    {
+     "name": "S.M. Hashemnejad",
+     "affiliation": "Iran University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "M.Z. Mirzaei",
+     "affiliation": "Iran University of Science and Technology",
+     "english": ""
+    },
+    {
+     "name": "Jinghuan Chen",
+     "affiliation": "Tsinghua University",
+     "english": ""
+    },
+    {
+     "name": "Huazhen Chang",
+     "affiliation": "Tsinghua University",
+     "english": ""
+    },
+    {
+     "name": "Caixia Liu",
+     "affiliation": "Tsinghua University",
+     "english": ""
+    },
+    {
+     "name": "Chizhong Wang",
+     "affiliation": "Tsinghua University",
+     "english": ""
+    },
+    {
+     "name": "Liang Chen",
+     "affiliation": "Tsinghua University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Li",
+     "affiliation": "Tsinghua University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 78,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001717963"
+  },
+  {
+   "id": "ART002565588",
+   "title": "Acute and repeated dose 26-week oral toxicity study of 20(S)-ginsenoside Rg3 in Kunming mice and Sprague – Dawley rats",
+   "title_en": "Acute and repeated dose 26-week oral toxicity study of 20(S)-ginsenoside Rg3 in Kunming mice and Sprague – Dawley rats",
+   "journal": "Journal of Ginseng Research",
+   "year": 2020,
+   "volume": "44",
+   "issue": "2",
+   "fpage": "222",
+   "lpage": "228",
+   "biblio": "44(2), 222–228",
+   "doi": "10.1016/j.jgr.2018.10.001",
+   "authors": [
+    {
+     "name": "Chunmei Li",
+     "affiliation": "Yantai University",
+     "english": ""
+    },
+    {
+     "name": "ZhezheWang",
+     "affiliation": "Yantai University",
+     "english": ""
+    },
+    {
+     "name": "Guisheng Li",
+     "affiliation": "Yantai University",
+     "english": ""
+    },
+    {
+     "name": "ZhenhuaWang",
+     "affiliation": "Yantai University",
+     "english": ""
+    },
+    {
+     "name": "Jianrong Yang",
+     "affiliation": "Yantai University",
+     "english": ""
+    },
+    {
+     "name": "Yanshen Li",
+     "affiliation": "Yantai University",
+     "english": ""
+    },
+    {
+     "name": "Hongtao Wang",
+     "affiliation": "Yantai University",
+     "english": ""
+    },
+    {
+     "name": "Haizhu Jin",
+     "affiliation": "Wenjing College of Yantai University",
+     "english": ""
+    },
+    {
+     "name": "Junhua Qiao",
+     "affiliation": "Yantai University",
+     "english": ""
+    },
+    {
+     "name": "Hongbo Wang",
+     "affiliation": "Yantai University",
+     "english": ""
+    },
+    {
+     "name": "Jingwei Tian",
+     "affiliation": "Yantai University",
+     "english": ""
+    },
+    {
+     "name": "Albert W. Lee",
+     "affiliation": "NutraSource, Inc.,",
+     "english": ""
+    },
+    {
+     "name": "Yonglin Gao",
+     "affiliation": "Yantai University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 38,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002565588"
+  }
+ ]
+}

@@ -38,8 +38,8 @@ function aliases() {
   return a;
 }
 
-async function collect(page, slug) {
-  await page.goto(`file://${BUILD}/researchers/${slug}/index.html`);
+async function collect(page, slug, root = BUILD) {
+  await page.goto(`file://${root}/researchers/${slug}/index.html`);
   let prev = -1;
   for (let i = 0; i < 20; i++) {
     await page.waitForTimeout(300);
@@ -125,7 +125,7 @@ const DATE_FROM = BUILD ? JSON.parse(fs.readFileSync(path.join(BUILD, 'data', 'r
 // 기간 문구: dateFrom(예 2022-03-01)이 있으면 '2022년 3월 1일 이후 발표', 없으면 '2022년 이후'
 const SINCE = DATE_FROM ? (([y, m, d]) => `${y}년 ${m}월 ${d}일 이후 발표`)(DATE_FROM.split('-').map(Number)) : `${SCOPE_FROM}년 이후`;
 const SCOPE = SCOPE_FROM ? `최근 ${Number(DATE.slice(0, 4)) - SCOPE_FROM + 1}년` : '';
-function render(slug, d, all, names, al) {
+function render(slug, d, all, names, al, prefix = {}) {
   const P = d.papers, N = P.length;
   const ys = P.map(p => p.year).filter(Boolean);
   const y0 = Math.min(...ys), y1 = Math.max(...ys);
@@ -164,7 +164,7 @@ function render(slug, d, all, names, al) {
   }
   // 정대홍 교수도 함께 등재에 포함합니다(정대홍 교수 결정, 2026-12-17; 2026-12-05의 제외 결정을 바꿈).
   co.sort((a, b) => b[1] - a[1] || a[2] - b[2]);
-  const coText = co.length ? co.map(([s, n]) => `<a class="text-link" href="../${s}/analysis.html">${esc(names[s] || s)}</a> ${n}편`).join(' · ') : '확인된 공저 없음';
+  const coText = co.length ? co.map(([s, n]) => `<a class="text-link" href="${prefix[s] ?? '../'}${s}/analysis.html">${esc(names[s] || s)}</a> ${n}편`).join(' · ') : '확인된 공저 없음';
   const comp = [['학술연구논문', N], ['저술·교재', d.writings], ['특허', d.patents], ['박사학위논문', d.dissertations]].filter(x => x[1]);
   const compTotal = comp.reduce((a, b) => a + b[1], 0);
   const name = d.name;
@@ -222,14 +222,21 @@ ${rows(comp, compTotal)}
 <a href="../../methodology.html">조사 방법과 한계 보기</a></p></footer></div></body></html>`;
 }
 
-async function collectAll() {
+async function collectAll(withBase = false) {
   const slugs = fs.readdirSync(path.join(BUILD, 'researchers')).filter(s => fs.existsSync(path.join(BUILD, 'researchers', s, 'index.html')));
   const b = await chromium.launch();
   const page = await b.newPage();
   const data = {};
   for (const s of slugs) data[s] = await collect(page, s);
+  // 확장 목록(base): '함께 등재'에 쓰도록 기준 명단 연구자의 기록도 읽습니다(분석 페이지는 만들지 않음).
+  const meta = JSON.parse(fs.readFileSync(path.join(BUILD, 'data', 'researchers.json'), 'utf8'));
+  const baseData = {};
+  if (withBase && meta.base) {
+    const root = path.resolve(BUILD, meta.base);
+    for (const r of JSON.parse(fs.readFileSync(path.join(root, 'data', 'researchers.json'), 'utf8')).researchers) baseData[r.slug] = await collect(page, r.slug, root);
+  }
   await b.close();
-  return {slugs, data};
+  return {slugs, data, baseData, base: meta.base};
 }
 
 // 목록 카드의 '논문 키워드'와 data/research-categories.json 갱신
@@ -272,13 +279,15 @@ function updateCategories(slugs, data, dir = OUT) {
 // 연구자 페이지 저술·교재 절의 카드 수(gen-books.mjs 가 만든 절)
 const booksOf = (slug, dir = OUT) => (fs.readFileSync(path.join(dir, 'researchers', slug, 'index.html'), 'utf8').match(/<section class="detail-section writing-section">[\s\S]*?<\/section>/)?.[0].match(/<article class="writing-card">/g) ?? []).length;
 function withSummary(html, out, data, meta = {}) {
-  const {summaryHtml, SUMMARY_START, SUMMARY_END} = require('./categories.cjs');
+  const {summaryHtml, loadBase, SUMMARY_START, SUMMARY_END, BASE_START, BASE_END} = require('./categories.cjs');
   const rows = [];
   for (const m of html.matchAll(/<article class="person-card"[\s\S]*?researchers\/([a-z-]+)\//g)) {
     const slug = m[1], dept = meta.researchers.find(r => r.slug === slug)?.department ?? '';
     if (out[slug] && !rows.some(r => r.slug === slug)) rows.push({dept, slug, name: data[slug].name, cat: out[slug], books: booksOf(slug)});
   }
-  const block = summaryHtml(rows, meta);
+  const base = loadBase(OUT, meta);
+  if (base) { const a = html.indexOf(BASE_START), b = html.indexOf(BASE_END); if (a < 0 || b < a) throw new Error('index.html: 기준 명단 자리(base-cards)가 없습니다.'); html = html.slice(0, a) + base.html + html.slice(b + BASE_END.length); }
+  const block = summaryHtml(rows, meta, base);
   const i = html.indexOf(SUMMARY_START), j = html.indexOf(SUMMARY_END);
   if (i >= 0 && j > i) return html.slice(0, i) + block + html.slice(j + SUMMARY_END.length);
   return html.replace('<section class="toolbar">', block + '\n<section class="toolbar">');
@@ -294,13 +303,15 @@ if (MAIN && MULTI) {
     require('child_process').execFileSync(process.execPath, [__filename], {stdio: 'inherit', env: {...process.env, PORTFOLIO_DIR: d}});
   }
 } else if (MAIN) (async () => {
-  const {slugs, data} = await collectAll();
+  const {slugs, data, baseData, base} = await collectAll(true);
   const al = aliases();
-  const names = Object.fromEntries(slugs.map(s => [s, data[s].name]));
+  const all = {...data, ...baseData};
+  const names = Object.fromEntries(Object.keys(all).map(s => [s, all[s].name]));
+  const prefix = Object.fromEntries(Object.keys(baseData).map(s => [s, `../../${base}researchers/`]));
   for (const s of slugs) {
     fs.mkdirSync(path.join(OUT, 'researchers', s), {recursive: true});
     if (process.env.DUMP) fs.writeFileSync(path.join(OUT, 'researchers', s, 'cites.json'), JSON.stringify(data[s].papers.map(p => p.cites)));
-    fs.writeFileSync(path.join(OUT, 'researchers', s, 'analysis.html'), render(s, data[s], data, names, al));
+    fs.writeFileSync(path.join(OUT, 'researchers', s, 'analysis.html'), render(s, data[s], all, names, al, prefix));
     const d = data[s];
     console.log(s, d.papers.length, 'lead', d.lead.length, 'w', d.writings, 'p', d.patents, 'd', d.dissertations);
   }

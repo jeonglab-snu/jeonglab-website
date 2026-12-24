@@ -169,6 +169,8 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
 
 - **명함의 5년 단위 그림**(통산판 첫 화면, 정대홍 교수 요청 2026-12-24): 연구자 카드의 소속 오른쪽에 5년 단위 과학(왼쪽)·교육(오른쪽) 논문 수를 좌우 대칭 막대로 둡니다. 맨 위가 최근 구간이고, 구간은 '최신 자료 반영' 연도를 끝으로 5년씩입니다. 막대 길이는 연구자마다 자기 최댓값 기준이며 그 막대에만 편수를 적고, 구간별 편수는 마우스를 올리면 보입니다. `gen-categories.cjs`(와 `gen-analysis.cjs`)가 `research-categories.json`의 `trend`와 카드를 함께 다시 만들고(`categories.cjs`의 `trendOf`·`trendHtml`), 검사 14번이 확인합니다. KCI에는 2001년 이전 논문이 거의 없어 그 시기 국내 논문은 빠져 있을 수 있습니다(목록 위에 안내).
 
+- **확장 인포스피어 그룹**(정대홍 교수 요청 2026-12-24): 기존 인포스피어 명단 22명에 2002년 이후 서울대 과학교육계열 교수로 재직하고 정년퇴임한 6명(김찬종·김희백·송진웅·유재훈·전상학·홍훈기)을 더한 네 번째 숨김 폴더입니다. 두 명단을 **구별해 각각 가나다순**으로 보입니다(정대홍 교수 결정). 이 폴더의 `researchers.json`에는 6명만 있고(`career: true`), 22명은 `base`에 적은 통산판 폴더에서 카드와 요약표 줄을 그대로 읽어 `<!-- base-cards:start/end -->`와 요약표에 넣습니다. 통산판을 고친 뒤에는 이 폴더도 `gen-categories.cjs`로 다시 만듭니다(검사 16번). 연구자마다 나뉜 OpenAlex 기록은 `openalexAuthorIds`에 모두 적었지만, 월간 새 논문 후보는 첫 기록(`openalexAuthorId`)만 봅니다. 본인 확인을 기다리는 논문은 싣지 않고 `excluded.yaml`에 '본인 확인 대기'로 적었습니다.
+
 ### 포트폴리오 자동 검사 (`scripts/portfolio/check.mjs`)
 
 `npm run check`, Pull Request 검사, 배포 때 함께 돌고, 어기면 배포가 멈춥니다.
@@ -187,6 +189,7 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
 13. 주저자 근거 파일(`publication-corresponding-evidence.js`)이 저장된 확인 결과와 같음(`gen-roles.mjs --check`).
 14. 통산판 카드의 5년 단위 그림이 목록의 연도·분야별 편수와 같음.
 15. 별도 목록(최근판·통산판)의 연구자 순서가 카드·요약표·`researchers.json` 모두 이름 가나다순.
+16. 확장 목록(`base`): 기준 명단의 카드·요약표 줄이 기준 폴더와 같고 두 명단에 같은 사람이 없음.
 
 ### 논문 키워드 (목록 카드의 연구 분야 카테고리, 2026-12-05)
 

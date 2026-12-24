@@ -1,0 +1,5258 @@
+{
+ "hong-hungi": {
+  "total": 139,
+  "categories": [
+   {
+    "label": "전기화학 센서·전극",
+    "count": 22
+   },
+   {
+    "label": "자기조립 단분자막·층상 박막",
+    "count": 21
+   },
+   {
+    "label": "과학영재 교육",
+    "count": 16
+   },
+   {
+    "label": "과학교사·예비교사",
+    "count": 16
+   },
+   {
+    "label": "교육과정·화학 수업·탐구",
+    "count": 58
+   }
+  ],
+  "other": 34,
+  "papers": [
+   {
+    "title": "Catalytically Synthesized Prussian Blue by a One-Step Copolymerization of Polydopamine-Polypyrrole for Electrochemical Sensing of Hydrogen Peroxide",
+    "categories": [
+     "전기화학 센서·전극"
+    ]
+   },
+   {
+    "title": "Electrochemical Sensing of Hydrogen Peroxide Using Prussian Blue@poly(p-phenylenediamine) Coated Multi-walled Carbon Nanotubes",
+    "categories": [
+     "전기화학 센서·전극"
+    ]
+   },
+   {
+    "title": "Amperometric Glucose Biosensor Utilizing Zinc Oxide-chitosan-glucose Oxidase Hybrid Composite Films on Electrodeposited Pt-Fe(III)",
+    "categories": [
+     "전기화학 센서·전극"
+    ]
+   },
+   {
+    "title": "Nonenzymatic electrochemical sensing of hydrogen peroxide based on a polyaniline-MnO2 nanofiber-modified glassy carbon electrode",
+    "categories": [
+     "전기화학 센서·전극"
+    ]
+   },
+   {
+    "title": "A selective determination of levodopa in the presence of ascorbic acid and uric acid using a glassy carbon electrode modified with reduced graphene oxide",
+    "categories": [
+     "전기화학 센서·전극"
+    ]
+   },
+   {
+    "title": "Electrodeposition of Graphene-Zn/Al Layered Double Hydroxide (LDH) Composite for Selective Determination of Hydroquinone",
+    "categories": [
+     "전기화학 센서·전극",
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "Facile and controllable synthesis of Prussian blue on chitosan-functionalized graphene nanosheets for the electrochemical detection of hydrogen peroxide",
+    "categories": [
+     "전기화학 센서·전극"
+    ]
+   },
+   {
+    "title": "Anodic Stripping Voltammetric Detection of Arsenic(III) at Platinum-Iron(III) Nanoparticle Modified Carbon Nanotube on Glassy Carbon Electrode",
+    "categories": [
+     "전기화학 센서·전극"
+    ]
+   },
+   {
+    "title": "Electrochemical fabrication and electrocatalytic characteristics studies of gold nanopillar array electrode (AuNPE) for development of a novel electrochemical sensor",
+    "categories": [
+     "전기화학 센서·전극"
+    ]
+   },
+   {
+    "title": "Immobilization of Horseradish Peroxidase to Electrochemically Deposited Gold-Nanoparticles on Glassy Carbon Electrode for Determination of H2O2",
+    "categories": [
+     "전기화학 센서·전극"
+    ]
+   },
+   {
+    "title": "Electrocatalytic Behavior of Self-assembled Monolayer of a Novel Tetraazamacrocyclic Copper(II) Complex in Ascorbate Oxidation",
+    "categories": [
+     "전기화학 센서·전극",
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "A study of adsorption kinetics and thermodynamics of ω-mercaptoalkylhydroquinone self-assembled monolayer on a gold electrode",
+    "categories": [
+     "전기화학 센서·전극",
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "Signal enhancement for electrochemical detection at glassy carbon electrode modified with phenyl layer",
+    "categories": [
+     "전기화학 센서·전극"
+    ]
+   },
+   {
+    "title": "Unusual Electron Tunneling Constant for Long Range Electron Transfer in Hydroquinone (H2Q)-terminated Self-Assembled Monolayers on Gold in Alkaline Solution",
+    "categories": [
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "The Effect of Steric Hindrance on Rate Constant of a Diels-Alder Reaction on the Hydroquinone-Terminated Self-Assembled Monolayer",
+    "categories": [
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "Interpretation of the Mass Change Behavior in the Binary Monolayer of Hydroquinone-tethered Alkylthiol and Aminoalkythiol",
+    "categories": [
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "Electrochemical Characteristics of Hydroquinone-Terminated Self-Assembled Monolayers on Gold",
+    "categories": [
+     "전기화학 센서·전극",
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "Electrochemical characteristics of an indium–tin oxide electrode modified with 2,5-bis(phosphonomethyl)hydroquinone",
+    "categories": [
+     "전기화학 센서·전극",
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "Electrochemical Behavior of Self-assembled Monolayers(SAM) of ω-Mercaptoalkylhydroquinone on Gold",
+    "categories": [
+     "전기화학 센서·전극",
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "Electrochemical molecular recognition by 2,5-bis(phosphonomethyl)hydroquinone (BPH2Q) ionically bound to indium tin oxide electrodes",
+    "categories": [
+     "전기화학 센서·전극",
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "Electrochemical Evaluation of Electron Tunneling Constant in Self-Assembled Monolayer of w-Mercaptoalkylhydroquinone on Gold",
+    "categories": [
+     "전기화학 센서·전극",
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "Voltammetric determination of electron transfer kinetic parameters in hydroquinone-terminated self-assembled monolayers on gold",
+    "categories": [
+     "전기화학 센서·전극",
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "Kinetic behavior of a rotating gold disk electrode modified with a self-assembled ferrocenecarboxamidoyl monolayer based on zirconium phosphonate",
+    "categories": [
+     "전기화학 센서·전극",
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "Cysteine-specific surface tethering of genetically engineered cytochromes for fabrication of metalloprotein nanostructures",
+    "categories": [
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "Growth and characterization of metal(II) alkanebisphosphonate multilayer thin films on gold surfaces",
+    "categories": [
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "Optical determination of surface density in oriented metalloprotein nanostructures",
+    "categories": [
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "Layered metal phosphates and phosphonates: from crystals to monolayers",
+    "categories": [
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "Adsorption of well-ordered zirconium phosphonate multilayer films on high surface area silica",
+    "categories": [
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "Electrochemical measurements of electron transfer rates through zirconium 1,2-ethanediylbis(phosphonate) multilayer films on gold electrodes",
+    "categories": [
+     "전기화학 센서·전극",
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "Electrochemistry and photoelectrochemistry of transition metal complexes in well-ordered surface layers",
+    "categories": [
+     "전기화학 센서·전극"
+    ]
+   },
+   {
+    "title": "Inorganic analogs of Langmuir-Blodgett films: adsorption of ordered zirconium 1,10-decanebisphosphonate multilayers on silicon surfaces",
+    "categories": [
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "Adsorption of ordered zirconium phosphonate multilayer films on silicon and gold surfaces",
+    "categories": [
+     "자기조립 단분자막·층상 박막"
+    ]
+   },
+   {
+    "title": "Development and Evaluation of a Marker Arrangement-Based Mobile Augmented Reality Application for Learning Covalent and Ionic Bonding in the High School Curriculum",
+    "categories": []
+   },
+   {
+    "title": "Improving Science Conceptual Understanding and Attitudes in Elementary Science Classes through the Development and Application of a Rule-Based AI Chatbot",
+    "categories": []
+   },
+   {
+    "title": "Automated Assessment of Student Hand Drawings in Free-Response Items on the Particulate Nature of Matter",
+    "categories": []
+   },
+   {
+    "title": "University students’ perceptions of remote laboratory courses necessitated by COVID-19: differences in emergent teaching strategies at a Korean university",
+    "categories": []
+   },
+   {
+    "title": "Development of the Hands-free AI Speaker System Supporting Hands-on Science Laboratory Class: A Rapid Prototyping",
+    "categories": []
+   },
+   {
+    "title": "Development and validation of the blended laboratory and e-learning instructional design (BLEND) model for university remote laboratory sessions: responding to the COVID-19 pandemic and planning for the future",
+    "categories": []
+   },
+   {
+    "title": "The emergence of remote laboratory courses in an emergency situation: University instructors’ agency during the COVID-19 pandemic",
+    "categories": []
+   },
+   {
+    "title": "High school students' evolving alternative conception related to the volume of gas: A Lakatosian perspective",
+    "categories": []
+   },
+   {
+    "title": "보일의 법칙 설명에서 사용되는 충돌횟수의 의미에 대한 분석",
+    "categories": []
+   },
+   {
+    "title": "pH 역설: 수소 이온 농도를 이용하여 정의한 pH의 내재적 한계와 이에 대한 예비과학교사의 이해",
+    "categories": [
+     "과학교사·예비교사"
+    ]
+   },
+   {
+    "title": "‘과학을 통한 교육’을 기반으로 하는 탐구 모형 개발",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "「현장과학교육」 학술지 연구논문 및 교육자료의 동향 분석",
+    "categories": []
+   },
+   {
+    "title": "Random Forest Analysis of Factors Predicting Science Achievement Groups: Focusing on Science Activities and Learning in School",
+    "categories": []
+   },
+   {
+    "title": "과학영재교육원 수료생이 화학 주제 자유 탐구 과정에서 겪은 실험의 어려움에 관한 사례연구",
+    "categories": [
+     "과학영재 교육",
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "스캐폴딩 종류에 따른 모바일 증강현실(MAR) 교수학습 방법이 화학 학업성취도, 학습 몰입감, 학습 동기에 미치는 영향",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "화학교육에서 증강현실 활용에 대한 국외 연구 동향: 계량서지학 분석과 내용 분석을 중심으로",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "21세기 과학 교육과정 개혁 논리로서의 과학적 소양 및 핵심 역량 담론 비교 연구",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "과학교사들의 개발도상국 파견 경험에 관한 내러티브 탐구",
+    "categories": [
+     "과학교사·예비교사",
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "중학교 교과 교육목표 분석: 과학적 탐구능력을 중심으로",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "고등학교에서 과학 선택 과목의 수, 심화(Ⅱ) 과목 비율, 교과 다양성이 이과 학생의 과학에 대한 태도 성장에 미치는 효과",
+    "categories": []
+   },
+   {
+    "title": "과학영재교육원의 영재교육대상자 선발 과정에서 추천서의 유의미성 분석",
+    "categories": [
+     "과학영재 교육"
+    ]
+   },
+   {
+    "title": "화학 결합에서 모바일 증강현실을 이용한 과정기반 안내탐구학습이 과학 학업 성취도, 과학 학습 동기, 학습 몰입감에 미치는 영향",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "랜덤 포레스트를 통한 우리나라 학생들의 PISA 2015 과학 성취수준 예측 변인 분석",
+    "categories": []
+   },
+   {
+    "title": "2018학년도 대학 신입생의 진학 전형에 영향을 미친 요인: 수시 및 정시 전형을 중심으로",
+    "categories": []
+   },
+   {
+    "title": "과학 학습 동기가 높은 학생이 과학 학업 성취도가 높아지는가, 또는 그 역인가? -양자가 지닌 교차지연 효과 및 이공계 진로 동기에 미치는 효과-",
+    "categories": []
+   },
+   {
+    "title": "우리나라 예비 과학교사 교육 연구의 동향",
+    "categories": [
+     "과학교사·예비교사"
+    ]
+   },
+   {
+    "title": "The effects of cooperative flipped learning on science achievement and motivation in high school students",
+    "categories": []
+   },
+   {
+    "title": "John Amos Comenius as the prophet of modern ideas in science education: in the light of Pansophia",
+    "categories": []
+   },
+   {
+    "title": "Educational Practices in Sommerfeld School: A Case of Scientist Education from the View of Nature of Science",
+    "categories": []
+   },
+   {
+    "title": "예상하지 못한 현상에 관한 과학적 정보 제공이 고등학생들의 탐구문제 설정에 미치는 영향",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "COVID-19으로 인해 촉발된 원격 실험 수업에 대한 과학교육 전문가들의 인식",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "한국 과학과 교육과정의 지역화 동향 분석 연구: 초등학교 시⋅도 교육과정 편성⋅운영 지침을 중심으로",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "교과서 속 탐구 활동 분석을 통한 불일치 상황의 해석 - 끓는점 측정 실험에 대한 논의를 중심으로 -",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "과학과 교육과정 지역화 정책에 대한 전문가 인식 탐색 -교육과정 편성⋅운영 지침 및 성취기준 개정을 중심으로-",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "한국과 싱가포르의 과학 교육과정 비교 분석: 화학 영역을 중심으로",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "Decentralization and recentralization of Korean curriculum documents 2012–2017: a novel approach to text mining in curriculum studies",
+    "categories": []
+   },
+   {
+    "title": "k-Nearest Neighbors(k-NN)을 활용한 핵심역량 기반 진로 추천모델의 개발 : 커리어넷 Open API 학과정보의 활용",
+    "categories": []
+   },
+   {
+    "title": "Undergraduate Students’ Understanding of Surface Tension Considering Molecular Area",
+    "categories": []
+   },
+   {
+    "title": "“하위호환 인생은 살기 싫어요”: 자율형 사립고등학교에서 과학영재교육원 수료생의 내러티브 정체성 탐구",
+    "categories": [
+     "과학영재 교육",
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "반구조화된 소집단 탐구 프로그램의 개발 및 적용",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "비교직 분야의 진로를 희망하는 과학교육과 학생들에 대한 연구",
+    "categories": []
+   },
+   {
+    "title": "고등학교와 대학교의 화학과 교육과정 연계성에 대한 대학교수들의 인식 중심의 사례연구",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "코로나바이러스감염증-19 대유행에 따른 대학교 비대면 실험수업 운영에 관한 사례연구",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "교육과정 개정에 따른 과학의 본성 수준 및 반영 정도 분석: 2009 개정 교육과정과 2015 개정 교육과정 사례 분석",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "‘이방인’의 시선으로 바라본 과학교육 - 교직이수를 위하여 대학원에 입학한 예비과학교사들의 자전적 내러티브 탐구 -",
+    "categories": [
+     "과학교사·예비교사",
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정의 「과학탐구실험」이 고등학생의 과학 및 일반 핵심역량에 미치는 효과: 교수학습 방법을 중심으로",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "대학부설 과학영재교육원 학생들의 고등학교 입시 경험에 대한 내러티브 탐구",
+    "categories": [
+     "과학영재 교육",
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "한국과 핀란드의 고등학교 내신평가체제 비교분석",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "교사의 과정 중심 평가 역량에 관한 사례 연구 -중⋅고등학교 과학 교사 사례를 중심으로-",
+    "categories": [
+     "과학교사·예비교사",
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "열정, 갈등, 그리고 역설적 소외 -한 과학영재의 소집단 활동 경험에 대한 질적 사례 연구-",
+    "categories": [
+     "과학영재 교육"
+    ]
+   },
+   {
+    "title": "중등 과학교육에서 증강현실의 활용 및 발전방안 탐색",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "텍스트 분석에 기초한 영재교육원 관련 연구의 동향과 전망",
+    "categories": [
+     "과학영재 교육"
+    ]
+   },
+   {
+    "title": "교육과정 개정에 따른 화학Ⅱ 교과서의실험 제시 방식 변화 분석",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "교사관찰추천제의 연구 동향과 과제",
+    "categories": [
+     "과학교사·예비교사"
+    ]
+   },
+   {
+    "title": "텍스트 네트워크 분석법을 활용한 2015 과학과 교육과정 평가 분석 및 논의: 과정 중심 평가와의 연계를 중심으로",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "자유학기제에서 중등 과학교사의 플립러닝 실행에 대한 문화역사적 활동이론 측면에서의 이해",
+    "categories": [
+     "과학교사·예비교사"
+    ]
+   },
+   {
+    "title": "텍스트 네트워크 분석 방법을 통한 STEAM R&E 학생 연구보고서 분석",
+    "categories": []
+   },
+   {
+    "title": "교사의 과정 중심 평가 역량(T-PEC) 진단도구 개발 및 타당화",
+    "categories": [
+     "과학교사·예비교사",
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "고등학교와 대학교의 화학과 교육과정의 연계성에 대한 사례연구 - 대학생들의 인식을 중심으로 -",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "과학관 화학영역 전시물과 2015 개정 화학과 교육과정의 연계성 분석",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "전국과학전람회 출품작 분석을 통한 과학과 교육과정과 학생 과학탐구활동 간의 연계성 고찰",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "퍼트남(Hilary Putnam)의 내재적 실재론이 과학 교육과정에 갖는 함의",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "Three Dimensional Visualization of Hydrogen Atomic Orbitals Using Excel for School Science Education",
+    "categories": []
+   },
+   {
+    "title": "과학교과 역량의 다면적 이해와 쟁점의 탐색: 일반 핵심역량과의 관계를 고려하여",
+    "categories": []
+   },
+   {
+    "title": "학교 수업 현장에서 활용할 수 있는 표면장력 측정 장치 개발",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "메이커 활동에 기반을 둔 화학 탐구 R&E 프로그램의 사례연구",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "대학수학능력시험 과학탐구 영역의 심화(Ⅱ)과목 선택 요인에 관한 데이터 마이닝:한국교육고용패널 2005-2009년 자료를 활용하여",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "Flash와 Actionscript 3.0을 이용한 과학 시뮬레이션 앱의 디자인 및 효과 -중학교 과학 ‘물질의 구성’ 단원을 중심으로-",
+    "categories": []
+   },
+   {
+    "title": "끓는점 오름의 비이상성 관찰과 입자적 관점의 설명",
+    "categories": []
+   },
+   {
+    "title": "2015 개정 교육과정의 ‘과학탐구실험’ 실행에 대한 사례연구 -문화역사적 활동이론(CHAT) 측면에서의 이해-",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정의 통합과학과 과학탐구실험 성취기준 분석: 실천전통 교육관을 중심으로",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "머신 러닝을 활용한 과학 논변 구성 요소 코딩 자동화 가능성 탐색 연구",
+    "categories": []
+   },
+   {
+    "title": "앙금생성반응의 실제적 관찰을 지원하는 과학 시뮬레이션 개발",
+    "categories": []
+   },
+   {
+    "title": "예비 화학교사들의 실천적 지식(PPK) 함양을 위한 사례연구 －실행공동체(CoP) 활동의 반성적 논의를 중심으로－",
+    "categories": [
+     "과학교사·예비교사",
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정에서 도입한 ‘핵심 개념’의 의미 변화 과정 분석",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "자유 탐구 수행에 어려움을 겪는 과학영재교육원 중학생 지도 교사의 셀프스터디",
+    "categories": [
+     "과학영재 교육",
+     "과학교사·예비교사",
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "핵심 개념으로 비교한 2015 개정 교육과정의 「통합과학」과 「융합과학」",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "Bloom의 신교육목표분류학에 기반한 2009 및 2015 개정 과학과 교육과정의 화학 부분 성취기준 비교 분석",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "Bloom의 신교육목표분류학에 기반한 2015 개정 초등 과학과 교육과정 성취기준 분석",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "중학교 과학영재를 위한 팀 프로젝트 기반 적정기술 설계 프로그램의 개발 및 적용 효과",
+    "categories": [
+     "과학영재 교육"
+    ]
+   },
+   {
+    "title": "감성측정 테크놀로지의 교육적 활용방안 탐색",
+    "categories": []
+   },
+   {
+    "title": "수학, 과학 교과 중등교원양성 교육과정의 현장 적합성 분석",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "2007 개정·2009 개정 중학교 과학 교과서 화학영역에 사용된 과학 글쓰기 문항의 비교 분석",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "중학교 과학영재 학생들의 자유탐구에 대한 인식과 실태",
+    "categories": [
+     "과학영재 교육",
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "예비과학교사의 수업 실행에서 반성적 사고를 촉진하는 프로그램이 반성 분야와 반성 수준에 미치는 영향",
+    "categories": [
+     "과학교사·예비교사",
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "과학고등학교 학생의 화학 전지에 대한 이해 분석: 분자적 수준의 미시적관점에서 화학 평형과 연계하여",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "A Study of Pre-service Chemistry Teacher's Understanding on Entropy",
+    "categories": [
+     "과학교사·예비교사"
+    ]
+   },
+   {
+    "title": "중학교 과학영재들의 과학의 본성에 대한 인식 분석",
+    "categories": [
+     "과학영재 교육"
+    ]
+   },
+   {
+    "title": "과학영재들의 과학기술에 대한 견해의 주장형식 분석",
+    "categories": [
+     "과학영재 교육"
+    ]
+   },
+   {
+    "title": "고등학생의 나노기술에 대한 인식과 태도",
+    "categories": []
+   },
+   {
+    "title": "고등학교 교육과정에 도입된 최신 과학 내용이 학생들의 과학에 대한 흥미에 미치는 영향",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "유튜브 동영상을 활용한 화학 I 수업에 대한 학생들의 인식",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "과학 영재를 대상으로 한 명시적 과학의 본성 프로그램의 효과",
+    "categories": [
+     "과학영재 교육"
+    ]
+   },
+   {
+    "title": "과학영재 학생들을 대상으로 한 정서지능 프로그램의 효과에 대한 질적 접근",
+    "categories": [
+     "과학영재 교육"
+    ]
+   },
+   {
+    "title": "과학교사의 나노기술에 대한 인식과 태도",
+    "categories": [
+     "과학교사·예비교사"
+    ]
+   },
+   {
+    "title": "수업 평가와 반성 저널쓰기를 통한 예비 과학교사들의 수업 수행 능력 개선에 대한 연구",
+    "categories": [
+     "과학교사·예비교사",
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "고등학생의 내ㆍ외향성에 따른 SSC(Small-Scale Chemistry) 실험 수업의 효과",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "중등 과학 교사 수업 평가에 대한 사례 연구",
+    "categories": [
+     "과학교사·예비교사",
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "초임 중등 과학 교사의 수업 불안 실태 및 전문성 발달 노력에 관한 연구",
+    "categories": [
+     "과학교사·예비교사",
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "컴퓨터와 연결된 교육용 분광기 제작과 교육적 활용 연구",
+    "categories": []
+   },
+   {
+    "title": "과학영재 선발을 위한 선발문항 분석: 서울대학교 과학영재센터 중학교 심화과정의 화학영역 중심",
+    "categories": [
+     "과학영재 교육",
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "과학기술자와의 인터뷰가 과학 진로 지향 및 과학자 이미지에 미치는 영향",
+    "categories": []
+   },
+   {
+    "title": "기원론적 접근법에 따라 개발한 과학사 프로그램이 학생들의 입자론적 물질관 및 과학의 본성에 대한 이해에 미치는 영향",
+    "categories": []
+   },
+   {
+    "title": "과학 잡지를 활용한 수업이 과학 비전공 고등학생들의 과학에 대한 태도 및 과학자에 대한 이미지에 미치는 영향",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "과학영재와 일반학생의 리더십, 과학자에 대한 인식비교 및 ‘과학자 탐구 프로그램’의 개발과 영재수업에의 적용효과",
+    "categories": [
+     "과학영재 교육",
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "Small-Scale Chemistry(SSC)를 적용한 화학 I 수업이 자연계열 고등학생의 학업적 자기효능감 및 과학 관련 정의적 특성에 미치는 영향",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
+   },
+   {
+    "title": "과학 영재 학생들이 존경하는 과학자의 조건과 황우석 박사 사건에 대한 과학 영재들의 인식",
+    "categories": [
+     "과학영재 교육"
+    ]
+   }
+  ],
+  "international": 36,
+  "fields": {
+   "science": 32,
+   "education": 107
+  },
+  "fieldIntl": {
+   "science": 23,
+   "education": 13
+  },
+  "trend": [
+   [
+    2022,
+    2026,
+    2,
+    26
+   ],
+   [
+    2017,
+    2021,
+    1,
+    53
+   ],
+   [
+    2012,
+    2016,
+    4,
+    8
+   ],
+   [
+    2007,
+    2011,
+    2,
+    20
+   ],
+   [
+    2002,
+    2006,
+    7,
+    0
+   ],
+   [
+    1997,
+    2001,
+    7,
+    0
+   ],
+   [
+    1992,
+    1996,
+    4,
+    0
+   ],
+   [
+    1987,
+    1991,
+    5,
+    0
+   ]
+  ]
+ },
+ "jeon-sanghak": {
+  "total": 75,
+  "categories": [
+   {
+    "label": "초파리 발생·유전자 조절",
+    "count": 17
+   },
+   {
+    "label": "신경계·신경교세포",
+    "count": 18
+   },
+   {
+    "label": "생물 실험·탐구 프로그램",
+    "count": 27
+   },
+   {
+    "label": "교육과정·교과서·유전 개념",
+    "count": 16
+   },
+   {
+    "label": "예비교사·교사교육",
+    "count": 10
+   }
+  ],
+  "other": 5,
+  "papers": [
+   {
+    "title": "Pss knockdown in the midgut causes growth retardation in Drosophila similar to that in human LMHD",
+    "categories": [
+     "신경계·신경교세포"
+    ]
+   },
+   {
+    "title": "Reduced expression of Pss gene in Drosophila cortex glia causes dopaminergic cell death",
+    "categories": [
+     "신경계·신경교세포"
+    ]
+   },
+   {
+    "title": "Loss of function of phosphatidylserine synthase causes muscle atrophy in Drosophila",
+    "categories": [
+     "신경계·신경교세포"
+    ]
+   },
+   {
+    "title": "Phosphatidylserine synthase plays an essential role in glia and affects development, as well as the maintenance of neuronal function",
+    "categories": [
+     "신경계·신경교세포"
+    ]
+   },
+   {
+    "title": "CG11426 gene product negatively regulates glial population size in the Drosophila eye imaginal disc",
+    "categories": [
+     "신경계·신경교세포"
+    ]
+   },
+   {
+    "title": "Novel phenotypes of Drosophila spinster locus on the head formation during embryogenesis",
+    "categories": [
+     "초파리 발생·유전자 조절"
+    ]
+   },
+   {
+    "title": "A study of Drosophila spinster expression and its functions during embryogenesis",
+    "categories": [
+     "초파리 발생·유전자 조절"
+    ]
+   },
+   {
+    "title": "Expression of a set of glial cell-specific markers in the Drosophila embryonic central nervous system",
+    "categories": [
+     "초파리 발생·유전자 조절",
+     "신경계·신경교세포"
+    ]
+   },
+   {
+    "title": "The Pleiohomeotic Functions as a Negative Regulator of Drosophila even-skipped Gene during Embryogenesis",
+    "categories": [
+     "초파리 발생·유전자 조절"
+    ]
+   },
+   {
+    "title": "Drosophila castor is regulated negatively by the Ubx and abdA genes, but positively by the AbdB gene",
+    "categories": [
+     "초파리 발생·유전자 조절"
+    ]
+   },
+   {
+    "title": "Computational-Aided Identification of Genes Regulated by the Drosophila Vnd",
+    "categories": [
+     "초파리 발생·유전자 조절"
+    ]
+   },
+   {
+    "title": "Ectopic Repo suppresses expression of castor gene in Drosophila central nervous system",
+    "categories": [
+     "초파리 발생·유전자 조절",
+     "신경계·신경교세포"
+    ]
+   },
+   {
+    "title": "The CNS midline cells and Egfr signaling genes are required for establishment of the RP2 motoneuron lineage in the Drosophila central nervous system",
+    "categories": [
+     "신경계·신경교세포"
+    ]
+   },
+   {
+    "title": "The pleiohomeotic gene is required for maintaining expression of genes functioning in ventral appendage formation in Drosophila melanogaster",
+    "categories": [
+     "초파리 발생·유전자 조절"
+    ]
+   },
+   {
+    "title": "Dpp Represses eagle Expression at Short-Range, but Can Repress Its Expression at a Long-Range via EGFR Signal Repression",
+    "categories": [
+     "초파리 발생·유전자 조절",
+     "신경계·신경교세포"
+    ]
+   },
+   {
+    "title": "Temporal Regulation of Distalless Expression by Mutations in BX-C and Polycomb genes",
+    "categories": [
+     "초파리 발생·유전자 조절"
+    ]
+   },
+   {
+    "title": "CNS midline cells are required for establishment and differentiation of Drosophila MP2 interneurons",
+    "categories": [
+     "신경계·신경교세포"
+    ]
+   },
+   {
+    "title": "CNS midline cells influence the division and survival of lateral glia in the Drosophila nervous system",
+    "categories": [
+     "신경계·신경교세포"
+    ]
+   },
+   {
+    "title": "A Drosophila Enhancer Trap Line, P101, Expressed in Subperineurial Glia, 245-253Functions in Axon Guidance and Fasciculation as well as Glial Differentiation",
+    "categories": [
+     "신경계·신경교세포"
+    ]
+   },
+   {
+    "title": "Temporal and Spatial Expression of Homeotic Genes Is Important for Segment-specific Neuroblast 6-4 Lineage Formation in Drosophila",
+    "categories": [
+     "초파리 발생·유전자 조절",
+     "신경계·신경교세포"
+    ]
+   },
+   {
+    "title": "CNS midline cells contribute to maintenance of the initial dorsoventral patterning of theDrosophila ventral neuroectoderm",
+    "categories": [
+     "신경계·신경교세포"
+    ]
+   },
+   {
+    "title": "Interaction of Polycomb Group Proteins with Trithorax Group Proteins in Maintaining the Expression of the Ubx transgenes",
+    "categories": [
+     "초파리 발생·유전자 조절"
+    ]
+   },
+   {
+    "title": "Regulation of Drosophila Glial Cell Formation by spi/Efgr signaling",
+    "categories": [
+     "신경계·신경교세포"
+    ]
+   },
+   {
+    "title": "The Drosophila pleiohomeotic mutation enhances the Polycomblike and Polycomb mutant phenotypes during embryogenesis and in the adult",
+    "categories": [
+     "초파리 발생·유전자 조절"
+    ]
+   },
+   {
+    "title": "The Hierarchical Relationship among the spitz/Egfr Signaling Genes in Cell Fate Determination in the Drosophila Ventral Neuroectoderm",
+    "categories": [
+     "신경계·신경교세포"
+    ]
+   },
+   {
+    "title": "Local inhibition of Drosophila homeobox‐containing neural dorsoventral patterning genes by Dpp",
+    "categories": [
+     "초파리 발생·유전자 조절",
+     "신경계·신경교세포"
+    ]
+   },
+   {
+    "title": "Calcipotriol Inhibits Autocrine Phosphorylation of EGF Receptor in a Calcium-Dependent Manner, a Possible Mechanism for Its Inhibition of Cell Proliferation and Stimulation of Cell Differentiation",
+    "categories": []
+   },
+   {
+    "title": "The CNS Midline Cells Coordinate Proper Cell Cycle Progression and Identity Determination of the Drosophila Ventral Neuroectoderm",
+    "categories": [
+     "신경계·신경교세포"
+    ]
+   },
+   {
+    "title": "Effects of Polycomb Group Mutations on the Expression of Ultrabithorax in the Drosophila Visceral Mesoderm",
+    "categories": [
+     "초파리 발생·유전자 조절"
+    ]
+   },
+   {
+    "title": "Purification and Characterization of a Juvenile Hormone Binding Protein from Whole Body Homogenates of the Wax moth, Galleria mellonella Final Instar Larvae",
+    "categories": []
+   },
+   {
+    "title": "노랑초파리의 shibire 돌연변이에 나타나는 강모 발생의 온도의존적 저해",
+    "categories": [
+     "교육과정·교과서·유전 개념"
+    ]
+   },
+   {
+    "title": "Interaction of Polycomb Gene Mutants Shows Variable Transformations",
+    "categories": [
+     "초파리 발생·유전자 조절"
+    ]
+   },
+   {
+    "title": "Novel Embryonic and Adult Homeotic Phenotypes Are Produced by pleiohomeotic Mutations in Drosophila",
+    "categories": [
+     "초파리 발생·유전자 조절"
+    ]
+   },
+   {
+    "title": "Augmenting Microscopes with Smartphones: Relationships Among Academic Emotions and Learning Outcomes in 7th Grade Cell Observation Classes",
+    "categories": [
+     "생물 실험·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "Molecular and genetics inquiry program using Drosophila eyes absent gene",
+    "categories": [
+     "생물 실험·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "실험의 의미 재고를 통한 현상중심의 실험교육의 필요성 제안 -이언 해킹(Ian Hacking)의 현상의 창조를 중심으로-",
+    "categories": [
+     "생물 실험·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "행위자-네트워크 이론을 활용한 과학사 교육 방안 논의 - 멘델의 유전법칙을 중심으로 -",
+    "categories": [
+     "교육과정·교과서·유전 개념"
+    ]
+   },
+   {
+    "title": "과학교사의 과학연구자-되기 과정에 관한 자서전적 내러티브 탐구",
+    "categories": [
+     "생물 실험·탐구 프로그램",
+     "예비교사·교사교육"
+    ]
+   },
+   {
+    "title": "고등학교 LMO 실험실 운영에서 과학교사가 갖는 어려움에 관한 연구",
+    "categories": [
+     "생물 실험·탐구 프로그램",
+     "예비교사·교사교육"
+    ]
+   },
+   {
+    "title": "학교 밖 자원을 연계한 생물 다양성 프로그램 개발 - 갯벌을 주제로 한 FAME 모형의 적용 -",
+    "categories": [
+     "생물 실험·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "과학적 이론과 모델의 관계에 대한 과학교육 연구자들의 이야기 - 포커스 그룹 토의 -",
+    "categories": []
+   },
+   {
+    "title": "단일인자 유전과 다인자 유전에 관한 고등학교 생명과학Ⅰ 교과서 내용분석 연구",
+    "categories": [
+     "교육과정·교과서·유전 개념"
+    ]
+   },
+   {
+    "title": "과학자의 ‘손탄다’ 현상이 과학교육에 주는 함의 -이언 해킹의 현상의 창조를 중심으로-",
+    "categories": []
+   },
+   {
+    "title": "교과통합 진로교육을 위한 갯벌 체험 프로그램 개발 및 효과 분석",
+    "categories": [
+     "생물 실험·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "과학적 실행에서의 데이터 모델링 탐색- 현상의 생성과 증거를 만드는 과정을 중심으로 -",
+    "categories": []
+   },
+   {
+    "title": "학생의 자유 탐구 활동의 사례 분석을 통해 본 실험 모델링의 특징과 과학교육적 의미",
+    "categories": [
+     "생물 실험·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "예비교사의 원격수업 교육실습 경험에 대한 탐색",
+    "categories": [
+     "예비교사·교사교육"
+    ]
+   },
+   {
+    "title": "유전 영역에서의 우성 돌연변이에 대한 분자적인 특징의 이해",
+    "categories": [
+     "교육과정·교과서·유전 개념"
+    ]
+   },
+   {
+    "title": "현미경 사용 관찰 활동에서의 스마트폰 활용이 학생들의 식물 세포 관찰에 미치는 영향",
+    "categories": [
+     "생물 실험·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "초등 교육과정에 제시된 식물 세포 관찰 탐구 활동 개선 방안 및 적용: 설탕 용액과 스마트폰 현미경 어댑터 활용을 중심으로",
+    "categories": [
+     "생물 실험·탐구 프로그램",
+     "교육과정·교과서·유전 개념"
+    ]
+   },
+   {
+    "title": "Analyzing the Growth of a Pre-Service Science Teacher Community through the Lens of Cultural Historical Activity Theory: The Case of a Three-Year Voluntary Science Teaching Program",
+    "categories": [
+     "예비교사·교사교육"
+    ]
+   },
+   {
+    "title": "유전자의 발현 조절 관련 연구의 현황과 미래 교육과정",
+    "categories": [
+     "교육과정·교과서·유전 개념"
+    ]
+   },
+   {
+    "title": "예비교사들의 스마트 학습 환경에 대한 이미지",
+    "categories": [
+     "예비교사·교사교육"
+    ]
+   },
+   {
+    "title": "유전자 발현 조절에 의한 발생의 이해 -호미오 유전자를 중심으로-",
+    "categories": [
+     "교육과정·교과서·유전 개념"
+    ]
+   },
+   {
+    "title": "예비과학교사의 교육실습에 대한 내러티브 탐구를 통한 순환적 반성의 특징 탐색",
+    "categories": [
+     "생물 실험·탐구 프로그램",
+     "예비교사·교사교육"
+    ]
+   },
+   {
+    "title": "사범대학 예비교사의 교직 전문성 신장을 위한 프로그램 운영 및 효과",
+    "categories": [
+     "생물 실험·탐구 프로그램",
+     "예비교사·교사교육"
+    ]
+   },
+   {
+    "title": "백합과 식물을 이용한 감수분열 관찰 실험 방법의 개선",
+    "categories": [
+     "생물 실험·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "문화역사 활동이론 관점에서 예비과학교사 공동체의 수업에 대한 반성 분석 – 3년간의 생물 실험교실 프로그램 운영 사례",
+    "categories": [
+     "생물 실험·탐구 프로그램",
+     "예비교사·교사교육"
+    ]
+   },
+   {
+    "title": "생명과학Ⅱ 교육과정 및 교과서에 나타난 원핵생물의 유전자 발현 조절 내용 분석",
+    "categories": [
+     "교육과정·교과서·유전 개념"
+    ]
+   },
+   {
+    "title": "‘생명의 연속성’ 관련 개념의 통합적 이해를 위한 교육과정",
+    "categories": [
+     "교육과정·교과서·유전 개념"
+    ]
+   },
+   {
+    "title": "동물의 초기 발생 이해를 위한 현장체험교육 프로그램의 개발- 굴 발생을 중심으로 -",
+    "categories": [
+     "생물 실험·탐구 프로그램",
+     "교육과정·교과서·유전 개념"
+    ]
+   },
+   {
+    "title": "과학 수업에서 스마트폰 활용을 위한 Zooming Tools 개발 연구",
+    "categories": [
+     "생물 실험·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "소집단 실험 수업에서 나타난 예비교사-고등학생의 상호작용의 특징",
+    "categories": [
+     "생물 실험·탐구 프로그램",
+     "예비교사·교사교육"
+    ]
+   },
+   {
+    "title": "예비교사의 실험 수업에 대한 반성적 논의의 특징",
+    "categories": [
+     "생물 실험·탐구 프로그램",
+     "예비교사·교사교육"
+    ]
+   },
+   {
+    "title": "태아 돼지 해부 –기관계의 유기성 및 기관의 위치와 구조의 입체적 관찰을 중심으로 -",
+    "categories": [
+     "생물 실험·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "절지동물의 분류를 위한 단계적인 분류 학습 프로그램 개발",
+    "categories": [
+     "생물 실험·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "한국, 일본 및 미국 BSCS(청판) 생물 교과서의 발생 영역에 관한 내용 분석",
+    "categories": [
+     "교육과정·교과서·유전 개념"
+    ]
+   },
+   {
+    "title": "Rapid-cycling Brassica rapa를 이용한「식물의 구조와 기능」실험 모듈의 개발 및 적용",
+    "categories": [
+     "생물 실험·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "CPS 모형으로 개발된 동물 발생 실험수업에서 나타난 과학영재의 특성에 따른 언어적 상호작용 분석",
+    "categories": [
+     "생물 실험·탐구 프로그램",
+     "교육과정·교과서·유전 개념"
+    ]
+   },
+   {
+    "title": "중등교육현장에서 초파리를 이용한 실험교육 I. 멘델의 분리의 법칙",
+    "categories": [
+     "생물 실험·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "닭 발생 관찰을 통한 양막류 발생의 이해",
+    "categories": [
+     "생물 실험·탐구 프로그램",
+     "교육과정·교과서·유전 개념"
+    ]
+   },
+   {
+    "title": "동물 발생의 기본 단계 이해를 위한 탐구 활동 프로그램 개발 및 적용 -과학영재 학생을 대상으로-",
+    "categories": [
+     "생물 실험·탐구 프로그램",
+     "교육과정·교과서·유전 개념"
+    ]
+   },
+   {
+    "title": "천리포 해안가 동물을 이용한 야외 학습 프로그램 개발- 해양 동물 분류를 중심으로 -",
+    "categories": [
+     "생물 실험·탐구 프로그램"
+    ]
+   },
+   {
+    "title": "중학교 과학 영재를 위한 유전 심화 학습 프로그램의 개발과 적용 -초파리(돌연변이체)를 중심으로-",
+    "categories": [
+     "생물 실험·탐구 프로그램",
+     "교육과정·교과서·유전 개념"
+    ]
+   },
+   {
+    "title": "중등 과학교육과정의 생식과 발생 영역에 대한 비교 분석",
+    "categories": [
+     "교육과정·교과서·유전 개념"
+    ]
+   }
+  ],
+  "international": 21,
+  "fields": {
+   "science": 33,
+   "education": 42
+  },
+  "fieldIntl": {
+   "science": 18,
+   "education": 3
+  },
+  "trend": [
+   [
+    2022,
+    2026,
+    3,
+    13
+   ],
+   [
+    2017,
+    2021,
+    3,
+    10
+   ],
+   [
+    2012,
+    2016,
+    2,
+    9
+   ],
+   [
+    2007,
+    2011,
+    11,
+    9
+   ],
+   [
+    2002,
+    2006,
+    7,
+    1
+   ],
+   [
+    1997,
+    2001,
+    5,
+    0
+   ],
+   [
+    1992,
+    1996,
+    2,
+    0
+   ]
+  ]
+ },
+ "kim-chanjong": {
+  "total": 185,
+  "categories": [
+   {
+    "label": "자연사박물관·비형식 과학학습",
+    "count": 33
+   },
+   {
+    "label": "모델링·과학 담화·논증",
+    "count": 57
+   },
+   {
+    "label": "지구과학·지구계·야외지질 교육",
+    "count": 36
+   },
+   {
+    "label": "기후변화·과학 관련 사회쟁점",
+    "count": 30
+   },
+   {
+    "label": "교사 전문성·수업·평가",
+    "count": 52
+   }
+  ],
+  "other": 35,
+  "papers": [
+   {
+    "title": "Safety Lighting Sensor Robots Communicate in the Middle of the Highway/Roads",
+    "categories": []
+   },
+   {
+    "title": "Science Teachers’ Technical Difficulties in Using Physical Computing and the Internet of Things Into School Science Inquiry",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "Analysing the Quality of Risk-Focused Socio-Scientific Arguments on Nuclear Power Using a Risk-Benefit Oriented Model",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "탈원전 정책에 대한 초등학생의 위험 초점 추론 분석",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "Developing an Evaluation Rubric for Planning and Assessing SSI-Based STEAM Programs in Science Classrooms",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "Exploring Students’ Use of Gestures to Create Scientific Models during Geological Field Trips and Modeling Activities",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "데이터 리터러시를 강화한 R&E 프로그램의 개발 및 적용",
+    "categories": []
+   },
+   {
+    "title": "한탄강 세계지질공원 연천 지역의 자기-안내식 해설 매체를 통한 스스로 이해 가능 정도: 이독성과 교육과정 관련성을 중심으로",
+    "categories": [
+     "지구과학·지구계·야외지질 교육",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "Development of a Climate Change SSIBL-STEAM Program Aligned to the National Curriculum for SSI Elementary School in Korea",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "Using an Ecological Approach to Explore Teacher Agency during the Implementation of a Citizen Science Education Program Using Arduino",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "Deriving the Key Competencies Required as an Extreme Citizen Scientist",
+    "categories": []
+   },
+   {
+    "title": "R&E 프로그램의 운영 방식에 따른 과학영재학교 졸업생들의 인식 차이 연구",
+    "categories": []
+   },
+   {
+    "title": "평생학습적 시각을 통해 바라본 SSI 교육과 과학적 소양",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "행위자-네트워크 이론의 교육 분야 적용 연구 분석을 통한 과학교육 연구 기여 가능성 탐색",
+    "categories": []
+   },
+   {
+    "title": "예비 지구과학교사들의 기후변화 모델 평가 기준 탐색",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "지구과학·지구계·야외지질 교육",
+     "기후변화·과학 관련 사회쟁점",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "청소년 기후 시위에 대한 현상학적 연구: 신유물론적 관점을 토대로",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "The Impacts of a Climate Change SSI-STEAM Program on Junior High School Students’ Climate Literacy",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "An SSI-Based STEAM Approach to Developing Science Programs",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "Adapting Internet of Things to Arduino-based Devices for Low-Cost Remote Sensing in School Science Learning Environments",
+    "categories": []
+   },
+   {
+    "title": "A Teacher’s Practical Knowledge in an SSI-STEAM Program Dealing with Climate Change",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "고등학생의 기후변화 대응 실천역량에 대한 부모 관련 변인과 기후변화 관련 경험의 영향",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "실행 과정에서의 정체성 이론의 이해와 적용 방안",
+    "categories": []
+   },
+   {
+    "title": "과학 관련 사회적 문제 (SSI) 교육 맥락에서 초등학생의 위치짓기 양상 -실천 지향 기후변화 동아리 활동을 중심으로-",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "고등학생 기후변화 대응 실천역량 검사도구의 개발",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "사회적 실천지향 SSI 수업을 시행하면서 직면하는 초등 교사의 어려움 탐색 -구조와 행위주체성 관점에서-",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "환경실천역량에 대한 이론적 고찰",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "초등 예비교사의 기후변화 대응행동과 관련 변인의 인과적 관계",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "델파이 기법을 활용한 기후변화 대응 실천역량 탐색",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "소집단 과학적 모델링이 과학의 본성 이해에 미치는 영향에 대한 사례연구: 고등학교 지구기후 변화 수업을 중심으로",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "기후변화에 대한 방과후 과학 수업 맥락에서 집단지성 관점을 활용한 소집단 모델 구성과정의 이해",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "Analysis of Climate Change Education (CCE) Programs: Focusing on Cultivating Citizen Activists to Respond to Climate Change",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "The Impact of Project Activities on the Cultivation of Ecological Citizenship in a High School Climate Change Club",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "Analysis of Emotions of High School Students Participating in a School SSI Club Project Related to Climate Change",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "Examining Middle School Students’ Gestures on Geological Field Trips",
+    "categories": [
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "Identity Formation of Pre-service Science Teachers: Focusing on Those Who Changed Their Major to Earth Science Education in Korea",
+    "categories": [
+     "지구과학·지구계·야외지질 교육",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "한탄강 국가지질공원을 활용한 과학적 모델 및 모델링의 야외지질학습 적용",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "테라포밍에 대한 과학적 모델링 수업에서 소그룹 상호작용 중 발현되는 초등학생의 창의성",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "명시적-반성적 접근을 활용한 모델링 수업이 초등학생들의 메타모델링 지식에 미치는 영향 탐색",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "초등학생의 기후변화 대응 행동의도와 관련된 변인 탐색",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "기후변화 페임랩(FameLab) 프로그램이 초등학생의 의사소통능력과 기후변화 대응 행동의도에 미치는 영향",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "자동내용분석법(Automatic Content Analysis)을 통한 과학교육 연구동향 분석: 2008년부터 2015년까지 8년간의 JRST, IJSE 연구논문 분석",
+    "categories": []
+   },
+   {
+    "title": "고등학생의 과학의 본성 이해를 위한 과학사 롤플레잉게임(SHRPG) 개발 및 적용 -대륙이동설 스토리텔링을 중심으로-",
+    "categories": []
+   },
+   {
+    "title": "3년간의 협력적 실행연구를 통한 과학교사의 교수실행 변화과정에 관한 사례 연구",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "야외지질학습에 대한 예비 중등 지구과학 교사의 인식 탐색",
+    "categories": [
+     "지구과학·지구계·야외지질 교육",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "‘과학의 본성’ 교육 -그 다원성 고찰-",
+    "categories": []
+   },
+   {
+    "title": "과학적 모델의 사회적 구성을 활용한 야외지질학습 개발 및 적용",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "과학 교수를 기피하는 초등학교 교사의 감정 탐색",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "초등학생들의 과학 흥미 수준의 변화와 발달 특성에 관한 사례연구",
+    "categories": []
+   },
+   {
+    "title": "신문기사 읽기를 활용한 소집단 의사결정 과정 양상 -기후변화 관련 사회적 논쟁 활동을 중심으로-",
+    "categories": [
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "Teaching and Learning Science in Authoritative Classrooms: Teachers’ Power and Students’ Approval in Korean Elementary Classrooms",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "과학적 모형의 사회적 구성에서 스마트기기의 역할 모색",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "과학적 모델과 모델링에 대한 중등 과학 교사의 인식 탐색",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "과학적 모델의 사회적 구성 수업을 적용한 야외지질학습에서 나타나는 조별 모델 구성과정 이해: 제약조건을 중심으로",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "일반계 여자고등학교 학생들의 과학관련 진로선택 및 변화 이해 -과학진로 문화자본 관점을 중심으로-",
+    "categories": [
+     "자연사박물관·비형식 과학학습"
+    ]
+   },
+   {
+    "title": "공동생성적 대화가 중학생의 과학적 모델에 관한 이해와모델 구성에 미치는 영향",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "천체 전시물 비교 연구 - 전시특성 및 지구과학 교육과정의 반영 정도를 중심으로 -",
+    "categories": [
+     "자연사박물관·비형식 과학학습",
+     "지구과학·지구계·야외지질 교육",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "과학적 모델의 사회적 구성 수업을 통한 과학 영재 학생들의 모델링 능력 변화",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "Identification and Interpretation: A Framework of Naturalistic Epistemology Perceived by Korean Pre-Service Science Teachers",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "초등 4학년 학생들의 과학 관련 진로 포부와 과학 정체성 관계의 변화",
+    "categories": []
+   },
+   {
+    "title": "연소 모델의 사회적 구성과정에서 나타나는 소집단 활동 특징 탐색",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "과학 박물관 도슨트의 관람 안내 담화 내에 나타난 스캐폴딩 양상 분석",
+    "categories": [
+     "자연사박물관·비형식 과학학습",
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "초등학생들의 과학관 비형식 과학 학습 관련 기대도 조사 - 과학 학습 영역 중심으로 -",
+    "categories": [
+     "자연사박물관·비형식 과학학습"
+    ]
+   },
+   {
+    "title": "과학 관련 진로에 대한 포부가 낮은 초등 4학년 학생들의 과학 정체성 탐색",
+    "categories": []
+   },
+   {
+    "title": "비형식 환경에서 초등학생의 과학관련 참여 현황과 특징- 빈도와 동반인을 중심으로 -",
+    "categories": [
+     "자연사박물관·비형식 과학학습",
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "과학 관련 활동에 대한 초등학생의 선호 및 참여와 관련된 요인 탐색",
+    "categories": []
+   },
+   {
+    "title": "이공계와 의약계 진로 희망 초등학생의 진로 선택 이유, 과학과목과 수학과목 선호도, 과학에 대한 흥미, 과학적 포부 비교",
+    "categories": []
+   },
+   {
+    "title": "연소의 과학적 모형형성 수업에서 나타난 중학생의 사회적 상호작용 특징",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "논증 담화 분석 연구의 방법론적 고찰: 논증활동의 협력적 구성과 인식적 실행의 분석을 중심으로",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "과학적 모델의 사회적 구성 수업에서 구현된 두 과학 교사의 실천적 지식의 내용",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "초등학생들이 인식하는 과학 관련 활동에 대한 조사",
+    "categories": []
+   },
+   {
+    "title": "과학 교사-연구자간 협력적 워크숍에서 사회적 중재를 통한 집합적 이해 과정: ‘갈등’양상을 중심으로",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "교육적으로 유의미한 의사소통을 위한 지구과학 관련 전시 라벨의 서술 특징",
+    "categories": [
+     "자연사박물관·비형식 과학학습",
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "대학생 환경교육캠프 사례에서의 집단 토의 활동에 있어서 상호작용 기능과 양상에 따른 역할 형성 양상",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "관람 대화의 흐름과 상호작용의 양상에 기반한 자연사 전시관의 전시물과 관람객 간 상호작용적 학습 사례 연구",
+    "categories": [
+     "자연사박물관·비형식 과학학습",
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "중학교 과학 교과서 물질 영역의 과학적 모형 유형 분석",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "과학영재의 논증 활동에서 나타나는 반박 유형 분석",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "심장 혈액 흐름의 모형 구성 과정에서 나타난 소집단 상호작용과 소집단 규범",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "소집단 상호작용에 따른 심장 내 혈액 흐름에 대한 소집단 모델 발달 유형과 추론 과정 탐색",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "달의 위상 변화에 대한 과학적 모형 구성 수업에서 나타나는 과학 영재들의 모형 생성 및 발달 과정",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "과학적 모형의 사회적 공동구성 수업에서 나타나는 과학 영재 학생들의 상호작용 역할과 개인의 내적, 관계적 요인 사이의 관련성",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "지각 변동을 학습하는 과정에서 나타나는 중학생들의 중간 언어 유형",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "장르와 레지스터 분석에서 나타난 중학생의 지구과학 주제 글쓰기의 언어적 특징",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "과학축전 활동 경험에 대한 부스 운영 및 참여 관람 학생의 인식",
+    "categories": [
+     "자연사박물관·비형식 과학학습"
+    ]
+   },
+   {
+    "title": "지구과학 논문의 언어 특성 이해: 레지스터 분석",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "과학 학습 과정에서 나타나는 중간언어의 유형 및 과학 언어에 대한 이해수준 변화에 따른 중간언어의 특징",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "Variations in science teaching modalities and students' pedagogic subject positioning through the discourse register and language code",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "단어와 그림으로 표현된 8학년 학생들의 ‘지구’에 대한 심상에서 나타난 지구계 이해 분석",
+    "categories": [
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "자연사박물관 관람 시 중학생 소집단의 사회적 상호작용 중 대화에 드러난 환경 학습 요소: 국립과천과학관 내 자연사관을 사례로: 국립과천과학관 내 자연사관을 사례로",
+    "categories": [
+     "자연사박물관·비형식 과학학습",
+     "모델링·과학 담화·논증",
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "대기 중 물의 상태변화에 관한 중학생의 글에서 나타나는 의미관계 및 과학 언어적 특성에 관한 예비연구",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "교사 학습의 협력적 과정을 이해하기 위한 상황화된 담화 접근법과 분석 사례",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "생애사적 접근을 통한 탈북 대학생들의 학습자 정체성 유형 탐색",
+    "categories": []
+   },
+   {
+    "title": "담화양상과 의미형성전략에 관한 초임 교사의 중등 과학수업 사례 탐색",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "자연사박물관에서 관람객의 학습을 중재하는 도슨트의 담화특성에 대한 사례연구",
+    "categories": [
+     "자연사박물관·비형식 과학학습",
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "인터넷 메신저를 활용한 과학 수업에서 나타나는 학생들의 논변활동의 특성: 과학 영재 학생들의 사사과정의 사례",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "초ㆍ중등 과학 교과서 화산과 지진 관련 단원 글의 언어 구조 비교 분석",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "‘과학동아’ 지구과학 기사의 언어적 특성으로 본 과학 잡지의 과학 대중화 기제",
+    "categories": [
+     "자연사박물관·비형식 과학학습",
+     "모델링·과학 담화·논증",
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "과학 교사의 실천적 지식 탐색: 생애사적 이해를 바탕으로",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "화석 전시물에 대한 질문카드 개발 및 활용 여부에 따른 관람 중 소통의 특징 비교",
+    "categories": [
+     "자연사박물관·비형식 과학학습"
+    ]
+   },
+   {
+    "title": "과학관 교육 프로그램이 초등학생들의 과학 학습 동기에 미치는 영향",
+    "categories": [
+     "자연사박물관·비형식 과학학습"
+    ]
+   },
+   {
+    "title": "과학 및 과학교수 학습에 대한 과학교사의 인식론적 이해의 탐색",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "자연사박물관에서 일어나는 또래 아동간의 상호작용적 학습 양상",
+    "categories": [
+     "자연사박물관·비형식 과학학습",
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "담화 언어 코드로 본 과학 수업 양태의 학생 중심성",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "자연사관 관람에서 중학생 소집단의 대화적 탐구에서 나타나는 상호작용 유형",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "자연사박물관의 전시에 반영된 환경교육 내용 요소 분석",
+    "categories": [
+     "자연사박물관·비형식 과학학습",
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "지구계 수업 모듈 중 그리기 활동을 통한 학생들의 인지 특성 분석",
+    "categories": [
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "논증 구조 교육을 통한 고등학교 학생들의 과학 글쓰기 분석: 과학 글쓰기 장르에 따른 글쓰기 과제를 중심으로",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "과학 교사의 교수내용지식과 실천적 지식에 관한 연구 관점 고찰",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "반성적 실천을 통한 과학교사의 교수실행변화에 관한 사례 연구",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "생애사적 접근을 통한 과학교사의 교수실행 변화과정에 관한 사례연구",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "지구과학 MBL 수업의 과학 탐구와 논의적 의사소통에 관한 사례 연구",
+    "categories": [
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "글로벌 과학적 소양 함양을 위한 수업이 학생들의 과학의 본성에 대한 관점에 미치는 영향",
+    "categories": []
+   },
+   {
+    "title": "과학탐구공동체 제안을 위한 사회과학적 학습 자료로서 자연사박물관 전시의 교육적 잠재성 탐색: 지진 주제를 중심으로",
+    "categories": [
+     "자연사박물관·비형식 과학학습"
+    ]
+   },
+   {
+    "title": "과학수업담화의 새로운 독법: 교수학적 담화분석",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "예비 과학 교사들의 고등학교 과학반 지도 경험에 관한 내러티브 탐구: 예비 교사들이 형성하는 지식의 종류와 특징",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "중등 과학 수업의 참여구조 사례 연구: ‘혼성적 의미 창출 공간’의 형성 가능성 탐색",
+    "categories": []
+   },
+   {
+    "title": "과학 교사 전문성 연구의 방법론적 고찰",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "Creativity and Visual Images of Physical Environment in a Museum",
+    "categories": [
+     "자연사박물관·비형식 과학학습"
+    ]
+   },
+   {
+    "title": "야외 지질 학습에 대한 초임 지구과학 교사의 인식",
+    "categories": [
+     "지구과학·지구계·야외지질 교육",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "야외지질답사 보고서에 나타난 과학영재학생들의 지구계 이해와 지구계 의미 생성 탐색",
+    "categories": [
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "지식 공유의 관점에서 본 과학 교실 담화의 사례",
+    "categories": [
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "과학의 달 행사에 대한 다섯 목소리",
+    "categories": [
+     "자연사박물관·비형식 과학학습"
+    ]
+   },
+   {
+    "title": "초등학교 4학년 과학 수업에서 학생들의 포트폴리오 학습 경험 및 인식 변화",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "비형식 교육환경에서 일어나는 부도와 아동의 대화 특성: ZPD 체계를 중심으로",
+    "categories": [
+     "자연사박물관·비형식 과학학습",
+     "모델링·과학 담화·논증",
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "지구계 교육에 대한 과학 교사의 인식과 지향: 사례연구",
+    "categories": [
+     "지구과학·지구계·야외지질 교육",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "Understanding Visitor Learning in a Natural History Museum e of Dyadic Discourses",
+    "categories": [
+     "자연사박물관·비형식 과학학습",
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "지구과학 논문과 지구과학 교과서 텍스트의 과학 언어적 특성 비교",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "초등 과학 교과서 시각 이미지의 사회-기호학적 분석 : ‘날씨’와 ‘일기예보’를 중심으로",
+    "categories": []
+   },
+   {
+    "title": "교육실습에 참여한 예비 과학교사의 과학수업 실행에 대한 관심 영역과 반성적 사고",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "야외 지질 학습에서 나타난 중학생들의 귀추적 추론 사례 연구",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "교육과정 변천에 따른 초등 과학 교과서 텍스트에 대한 체계기능언어학적 분석",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "교사-연구자간 협력적 연수 프로그램에 참여한 과학 교사의 구성주의적 수업에 대한 내면화 과정",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "지구과학 교사 연구 모임 참여 교사의 야외 지질 학습 지도에 대한 인식과 실행에 대한 사례 연구",
+    "categories": [
+     "지구과학·지구계·야외지질 교육",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "구성주의적 수업을 위한 워크숍에 참여한 중등 과학 교사의 교수 지향과 수업 실행",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "자연사 박물관에서 엄마-아동의 상호 작용",
+    "categories": [
+     "자연사박물관·비형식 과학학습"
+    ]
+   },
+   {
+    "title": "자연사 박물관 전시물의 메시지 디자인 원리 분석: 미국의 자연사 박물관을 중심으로",
+    "categories": [
+     "자연사박물관·비형식 과학학습"
+    ]
+   },
+   {
+    "title": "초임 중등 과학 교사의 수업에서 과학 내용의 전개 방식과 내용 이해 전략",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "초임 중등 과학 교사의 교수활동에 대한 지향과 실행: 동기 유발과 학생 이해를 중심으로",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "과학 수업에서 초임교사의 수업담화와 내러티브 특징 분석",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "자연사 박물관 전시물의 학교 지구과학 교육과정 반영 정도와 전시 방법의 교육적 분석: 미국의 사례를 중심으로",
+    "categories": [
+     "자연사박물관·비형식 과학학습",
+     "지구과학·지구계·야외지질 교육",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "초·중등 학생들의 과학 흥미도 조사",
+    "categories": []
+   },
+   {
+    "title": "과학 교수활동에 대한 우선순위와 동기적 근접발달영역에 비추어 본 초임 과학 교사와 경력 교사와의 상호작용에 대한 사례 연구",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "미국 자연사박물관의 전시물에 반영된 학교 과학교육과정",
+    "categories": [
+     "자연사박물관·비형식 과학학습",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "창의적인 물리적 환경 유형의 탐색: 자연사 박물관을 중심으로",
+    "categories": [
+     "자연사박물관·비형식 과학학습",
+     "기후변화·과학 관련 사회쟁점"
+    ]
+   },
+   {
+    "title": "과학교실의 수업담화와 사회-과학적 규범의 특징: 초임 과학교사의 사례 연구",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "한국 지구과학 올림피아드 문항 분석을 통한 문항의 질 향상 방안",
+    "categories": [
+     "지구과학·지구계·야외지질 교육",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "초등 과학 포트폴리오 평가와 다른 과학 평가 방법 간의 상관관계 분석",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "지구과학의 한 탐구 방법으로서 귀추법에 대한 이론적 고찰",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "비형식적 과학 학습 자료의 시나리오 및 논증 구조: 영국 자연사박물관의 공룡관의 사례 연구",
+    "categories": [
+     "자연사박물관·비형식 과학학습",
+     "모델링·과학 담화·논증"
+    ]
+   },
+   {
+    "title": "자연사박물관의 전시에 반영된 과학의 본성",
+    "categories": [
+     "자연사박물관·비형식 과학학습"
+    ]
+   },
+   {
+    "title": "과학영재학교 과학교사들의 영재교육에 대한 신념과 교수활동 유형",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "Comparing the Formats and Content of the State Science Content Standards of Six States in U.S. with Emphasis on Earth Science",
+    "categories": [
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "피드백 제공자에 따른 초등학생들의 과학 학업 성취도 차이 및 피드백에 대한 반응",
+    "categories": []
+   },
+   {
+    "title": "포트폴리오 체제를 적용한 수업에서 학생들의 소집단 내 상호작용 참여 양상과 포트폴리오 성취도와의 관계",
+    "categories": [
+     "모델링·과학 담화·논증",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "지구과학 탐구의 특징을 반영한 탐구 활동의 분석틀 개발 및 '지구의 역사와 지각 변동' 단원의 탐구 활동 분석",
+    "categories": [
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "자연사 박물관의 예비 관람객의 요구 연구",
+    "categories": [
+     "자연사박물관·비형식 과학학습"
+    ]
+   },
+   {
+    "title": "세계 주요 자연사 박물관의 교육 프로그램의 종류 및 특징",
+    "categories": [
+     "자연사박물관·비형식 과학학습"
+    ]
+   },
+   {
+    "title": "Searching for Science Education in On-Line Resources Provided by Natural History Museums",
+    "categories": [
+     "자연사박물관·비형식 과학학습"
+    ]
+   },
+   {
+    "title": "초등학교 학생들의 과학 선다형 문항 풀이 과정에서의 오류 분석",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "A Study of Visitor Behavior in Informal Learning Setting: A Natural History Museum",
+    "categories": [
+     "자연사박물관·비형식 과학학습"
+    ]
+   },
+   {
+    "title": "Science Educational Interpretation of Exhibit Characteristics",
+    "categories": []
+   },
+   {
+    "title": "자연사와 자연사 박물관에 대한 학생, 교사, 학부모들의 인식연구",
+    "categories": [
+     "자연사박물관·비형식 과학학습",
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "The Effects of Portfolio Teaching on the Organization and the Quantity of Elementary Student' Science Concepts",
+    "categories": []
+   },
+   {
+    "title": "Inferences Frequently Used in Earth Science",
+    "categories": [
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "우리나라 과학교육의 현실과 자연사 박물관의 중요성",
+    "categories": [
+     "자연사박물관·비형식 과학학습"
+    ]
+   },
+   {
+    "title": "초등 과학과 포트폴리오의 채점기준 개발과 신뢰도 검증",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "초등학교 4학년 학생들이 포트폴리오를 적용한 과학수업을 받는 동안의 포트폴리오에 대한 인식 변화",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "초등학교 과학과 포트폴리오 평가의 내용 타당도 검증 및 학생 포트폴리오에서 파악할 수 있는 정보의 유형",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "초등 과학 포트폴리오 체제의 적용이 지역이나, 성별에 따라 과학 성취도, 과학 탐구 능력 및 과학 태도에 미치는 영향",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "The Effects of a Portfolio System on Elementary School Students' Socio-psychological Classroom Environment",
+    "categories": []
+   },
+   {
+    "title": "Reserch Article : The Content of Primary Science in the National Curricula of Korea , China , and Japan",
+    "categories": []
+   },
+   {
+    "title": "The Effects of a Portfolio System on Pre-service Elementary School Teachers' Science Teaching Self-Efficacy Beliefs",
+    "categories": [
+     "교사 전문성·수업·평가"
+    ]
+   },
+   {
+    "title": "A Longitudinal Trend Analysis of Science Process Skills",
+    "categories": []
+   },
+   {
+    "title": "The Effects of Portfolio Assessment on Elementary School Students' Science Knowledge, Inquiry Ability and Science Attitudes",
+    "categories": []
+   },
+   {
+    "title": "Developing National Science Assessment System:Scientific Knowledge Domain",
+    "categories": []
+   },
+   {
+    "title": "A Study on the Teaching/Learning Strategies and Materials for the Enhancement of Scientific Inquiry Skills of High School Students",
+    "categories": []
+   },
+   {
+    "title": "A Study on the Teaching/Learning Strategies and Materials for the Enhancement of Scientific Inquiry Skills of High School Students : Part II, Instructional Materials",
+    "categories": []
+   },
+   {
+    "title": "Articles : Analysis and Comparison of the Project Synthesis Goal Cluster Orientation of Korean and American Earth Science Textbooks",
+    "categories": [
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "A Study on Development of Instructional Methods in Secondary School Science",
+    "categories": []
+   },
+   {
+    "title": "The Differences In Knowledges Activated inLaboratory and Earth Environmental Contexts",
+    "categories": [
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "The Opportunity to Learn About Korean Natural Environment in Schools",
+    "categories": []
+   },
+   {
+    "title": "The Types and Characteristics of Science Inquiry Problems: An Analysis Based Upon the Laudanian Philosophy of Science",
+    "categories": []
+   },
+   {
+    "title": "Review : Item Analysis on Earth Science Area in Mathematics and Inquiry Domain in the Fifth Experimental Administration of the Scholastic Ability Test for College",
+    "categories": [
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "Articles : American Students' Intuitive Ideas About Humidifier and Electric Heater : A Cross Age Study",
+    "categories": []
+   },
+   {
+    "title": "Review : Foreign Students' Intuitive Ideas about Concepts in Earth Science (II)",
+    "categories": [
+     "지구과학·지구계·야외지질 교육"
+    ]
+   },
+   {
+    "title": "Students' Intuitive Ideas in Earth Science",
+    "categories": [
+     "지구과학·지구계·야외지질 교육"
+    ]
+   }
+  ],
+  "international": 20,
+  "fields": {
+   "science": 1,
+   "education": 184
+  },
+  "fieldIntl": {
+   "science": 1,
+   "education": 19
+  },
+  "trend": [
+   [
+    2022,
+    2026,
+    0,
+    15
+   ],
+   [
+    2017,
+    2021,
+    1,
+    38
+   ],
+   [
+    2012,
+    2016,
+    0,
+    27
+   ],
+   [
+    2007,
+    2011,
+    0,
+    52
+   ],
+   [
+    2002,
+    2006,
+    0,
+    35
+   ],
+   [
+    1997,
+    2001,
+    0,
+    6
+   ],
+   [
+    1992,
+    1996,
+    0,
+    9
+   ],
+   [
+    1987,
+    1991,
+    0,
+    2
+   ]
+  ]
+ },
+ "kim-heuibaik": {
+  "total": 157,
+  "categories": [
+   {
+    "label": "과학 논변활동",
+    "count": 34
+   },
+   {
+    "label": "과학적 모형 구성·시스템 사고",
+    "count": 44
+   },
+   {
+    "label": "교사 전문성·교수 실행",
+    "count": 36
+   },
+   {
+    "label": "생물 개념·생물 수업",
+    "count": 49
+   },
+   {
+    "label": "영재·창의성·진로·정체성",
+    "count": 41
+   }
+  ],
+  "other": 26,
+  "papers": [
+   {
+    "title": "과학 논변 활동 도입에서 나타난 두 교사의 행위주체성 발현 양상 -생태학적 관점을 중심으로-",
+    "categories": [
+     "과학 논변활동",
+     "교사 전문성·교수 실행",
+     "생물 개념·생물 수업",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "소집단 모형구성 수업 진행에서 나타난 초임 과학 교사의 인식론적 메시지 변화와 이에 대한 소집단 학생들의 반응",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "교사 전문성·교수 실행",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "불확실성의 제기 및 유지 과정에서 나타나는 소집단 과학 논변 양상과 학습 기회 탐색",
+    "categories": [
+     "과학 논변활동"
+    ]
+   },
+   {
+    "title": "소집단 모형구성 수업 진행에서 나타난 초임 과학 교사의 인식론적 프레이밍 변화 탐색 -‘빈칸 채우기’에서 ‘사회적 추론 구성’으로-",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "교사 전문성·교수 실행",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "소집단 논변 활동에서 학생들이 제기하는 불확실성의 유형과 불확실성을 다루는 과정 탐색",
+    "categories": [
+     "과학 논변활동"
+    ]
+   },
+   {
+    "title": "생태계를 주제로 한 과학적 의미 만들기 과정에서 고등학생들의 생산적인 인식론적 메시지의 공유와 구축된 생태계 개념 탐색",
+    "categories": [
+     "생물 개념·생물 수업",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "How a marginalized student’s attempts to position himself as an accepted member are constrained or afforded in small-group argumentation",
+    "categories": [
+     "과학 논변활동"
+    ]
+   },
+   {
+    "title": "COVID-19로 인한 비대면 중학교 과학 수업에서 학생의 참여 형태 변화와 실재감 인식 탐색",
+    "categories": []
+   },
+   {
+    "title": "초임 중등 과학교사들의 협력적 성찰을 통한 수업 전문성 발달",
+    "categories": [
+     "교사 전문성·교수 실행"
+    ]
+   },
+   {
+    "title": "대학수학능력시험에 출제된 생태계 관련 문항에 대한 학생들의 응답 분석-시스템 사고를 중심으로-",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "‘생태계’를 주제로 한 협력적 소집단 표상화 활동에서 나타난 고등학생들의 인식론적 메시지와 시스템 사고의 관계",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "생물 개념·생물 수업",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "코로나 뉴노멀 시대의 과학교사 행위주체성 탐색 -COVID-19에 따른 원격 수업 2년 차 실행 사례를 중심으로-",
+    "categories": [
+     "교사 전문성·교수 실행",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "비생산적 논변에서 생산적 논변으로의 실행 변화 탐색-인식론적 자원과 맥락을 중심으로-",
+    "categories": [
+     "과학 논변활동",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "변화의 주체로서 과학 교사의 행위주체성 탐색-COVID-19에 따른 원격 수업 실행 사례를 중심으로-",
+    "categories": [
+     "교사 전문성·교수 실행",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "초등학교의 협력적 과학 모델링 수업에서 나타난 리더의 행위주체성 탐색",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "예비교사들의 과학 교사 정체성 형성 -생명과학 탐구 수업 시연 및 반성 과정을 중심으로-",
+    "categories": [
+     "교사 전문성·교수 실행",
+     "생물 개념·생물 수업",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "Framing Oneself and One Another as Collaborative Contributors in Small Group Argumentation in a Science Classroom",
+    "categories": [
+     "과학 논변활동"
+    ]
+   },
+   {
+    "title": "가상현실 특성을 반영한 VR 프로그램 기반 수업 적용 및 효과",
+    "categories": []
+   },
+   {
+    "title": "소집단의 과학적 모형 구성 과정에서 나타난 리더십 분산",
+    "categories": [
+     "과학적 모형 구성·시스템 사고"
+    ]
+   },
+   {
+    "title": "과학 논변 활동 수업에서 교사의 반응성과 반응성 향상 맥락 탐색",
+    "categories": [
+     "과학 논변활동",
+     "교사 전문성·교수 실행"
+    ]
+   },
+   {
+    "title": "과학 모델링 수업에서 나타난 초등 교사의 수업 실행 변화 -모델링 PCK를 중심으로-",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "교사 전문성·교수 실행"
+    ]
+   },
+   {
+    "title": "탐구 수업 설계 강좌에서 예비 중등 과학 교사의 위치짓기와 인식적 이해 탐색",
+    "categories": [
+     "교사 전문성·교수 실행"
+    ]
+   },
+   {
+    "title": "소집단 과학 논변 활동에서 초임 교사의 반응적 교수 실행의 특징과 한계 탐색 -프레이밍을 중심으로-",
+    "categories": [
+     "과학 논변활동",
+     "교사 전문성·교수 실행"
+    ]
+   },
+   {
+    "title": "학생 주도의 R&E 활동에서 드러나는 연구 활동의 주요 단계 및 학생의 인식적 행위주체성",
+    "categories": [
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "가상현실 특성을 반영한 생물 수업 적용 방안 탐색",
+    "categories": [
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "학생 중심의 과학 학습 공동체 이해를 위한 행위주체성에 대한 이론적 고찰",
+    "categories": [
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "소집단 논변 활동에서 협력적 성찰의 역할 탐색 -학생들의 인식적 고려와 실행을 중심으로-",
+    "categories": [
+     "과학 논변활동"
+    ]
+   },
+   {
+    "title": "Peer Coaching in a Research-Based Teachers’ Professional Learning Method for Lifelong Learning: A Perspective",
+    "categories": [
+     "교사 전문성·교수 실행"
+    ]
+   },
+   {
+    "title": "Elementary Students’ Modeling Using Analogy Models to Reveal the Hidden Mechanism of the Human Respiratory System",
+    "categories": [
+     "과학적 모형 구성·시스템 사고"
+    ]
+   },
+   {
+    "title": "Argumentation Activity about the Sense of Vibration: Prediction-Observation-Explanation Strategy Based on the Resources Perspective",
+    "categories": [
+     "과학 논변활동"
+    ]
+   },
+   {
+    "title": "Experimental science: Joseph Priestley’s influence in the infrastructure of the seventeenth-century science education",
+    "categories": []
+   },
+   {
+    "title": "자유탐구 활동에서 나타난 과학고등학교 학생들의 인식적 목표, 인식적 이해와 추론의 복잡성 탐색",
+    "categories": [
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "논변 활동 중심 과학 수업에서 교사의 반응적 교수 실행 탐색 -논변의 구조적⋅대화적 측면을 중심으로-",
+    "categories": [
+     "과학 논변활동",
+     "교사 전문성·교수 실행"
+    ]
+   },
+   {
+    "title": "모형 구성 참여 양상에서 나타나는 내성적인 초등학생의 인식적 감정 구성",
+    "categories": [
+     "과학적 모형 구성·시스템 사고"
+    ]
+   },
+   {
+    "title": "소집단 논변 활동 후 전체 논의에서 이루어진 교사의 반응적 교수 실행과 인식론적 프레이밍 탐색",
+    "categories": [
+     "과학 논변활동",
+     "교사 전문성·교수 실행",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "스마트 기기를 활용한 모형 구성 활동에서 드러난 개념 특성의 변화 및 변화 지원 요인 탐색",
+    "categories": [
+     "과학적 모형 구성·시스템 사고"
+    ]
+   },
+   {
+    "title": "머신 러닝을 활용한 과학 논변 구성 요소 코딩 자동화 가능성 탐색 연구",
+    "categories": [
+     "과학 논변활동"
+    ]
+   },
+   {
+    "title": "Becoming teacher-researchers: teachers’ reflections on collaborative professional development",
+    "categories": [
+     "교사 전문성·교수 실행"
+    ]
+   },
+   {
+    "title": "Framing negotiation: Dynamics of epistemological and positional framing in small groups during scientific modeling",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "Modeling Activity on Blood Filtration in the Nephron",
+    "categories": [
+     "과학적 모형 구성·시스템 사고"
+    ]
+   },
+   {
+    "title": "배설에 대한 협력적 모델링 과정에서 나타난 중학교 학생들의 대화적 논변활동 탐색",
+    "categories": [
+     "과학 논변활동",
+     "과학적 모형 구성·시스템 사고"
+    ]
+   },
+   {
+    "title": "소집단 활동과 전체 논의 과정에서 나타나는 중학생들의 배설에 관한 사전 모형 탐색",
+    "categories": [
+     "과학적 모형 구성·시스템 사고"
+    ]
+   },
+   {
+    "title": "시각 개념을 다루는 중학교 과학 교과서에서 시각자료의 시스템 사고 지원 가능성 탐색",
+    "categories": [
+     "과학적 모형 구성·시스템 사고"
+    ]
+   },
+   {
+    "title": "‘애완동물 안내문 만들기’ 수업에서 나타나는 초등학생들의 역할 인식과 인식적 권위",
+    "categories": []
+   },
+   {
+    "title": "소집단 논변 활동에서 반응적 교수법이 학생들의 인식론적 프레이밍에 미치는 영향 탐색",
+    "categories": [
+     "과학 논변활동",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "과학교육에서 발명교육에 관한 과학교육자의 인식 조사",
+    "categories": []
+   },
+   {
+    "title": "모형 구성 과정에서 나타나는 초등학생의 인지, 감정적 반박 -인식적 감정을 중심으로-",
+    "categories": [
+     "과학적 모형 구성·시스템 사고"
+    ]
+   },
+   {
+    "title": "중학교 과학 교과서의 탐구활동에 의한 학생들의 개념 구성 지원 가능성 탐색",
+    "categories": []
+   },
+   {
+    "title": "과학고등학교 학생들이 R&E 참여 과정에서 드러내는 과학적 실행 및 인식 변화 -실행공동체 내에서의 합법적 주변 참여의 관점에서-",
+    "categories": [
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "실험 설계에서 나타난 소집단 논변활동 탐색: 활동에 대한 인식적 목표와 인식적 이해를 중심으로",
+    "categories": [
+     "과학 논변활동"
+    ]
+   },
+   {
+    "title": "유전 문제 해결 활동에서 나타나는 중학교 3학년 학생들의 인지적 협력 과정",
+    "categories": [
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "과학적 모형 구성 과정에서 나타난 사고 질문의 개념적 자원 활성화의 이해 -인식론적 프레이밍과 위치 짓기 프레이밍을 중심으로-",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "소집단 논변활동에 대한 협력적 성찰을 통한 중학생들의 소집단 규범과 논변활동 능력 발달 탐색",
+    "categories": [
+     "과학 논변활동"
+    ]
+   },
+   {
+    "title": "눈 비유 모형을 활용한 소집단 활동에서 나타나는 중학생들의 시스템 사고 탐색",
+    "categories": [
+     "과학적 모형 구성·시스템 사고"
+    ]
+   },
+   {
+    "title": "생태계의 단계적 외적표상화 과정에서 나타난 고등학생들의 시스템사고 발달",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "과학적 모델의 사회적 구성 수업을 통한 과학 영재 학생들의 모델링 능력 변화",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "탐구의 개방수준과 지식의 추상수준에 따른 학생들의 지식 구성과 과학적 논변활동에 대한 이해",
+    "categories": [
+     "과학 논변활동"
+    ]
+   },
+   {
+    "title": "협력적 성찰과 과학 논변수업 실행에서 드러난 교사의 논변특이적 PCK 탐색",
+    "categories": [
+     "과학 논변활동",
+     "교사 전문성·교수 실행"
+    ]
+   },
+   {
+    "title": "초등학교 과학 수업에서 드러나는 학생의 행위주체성 : 교수학습 맥락을 중심으로",
+    "categories": [
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "변칙 사례에 대한 과학 영재 학생들의 반응에서 드러난 인식론적 프레이밍과 소집단 논변활동 탐색",
+    "categories": [
+     "과학 논변활동",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "초등 4학년 학생들의 과학 관련 진로 포부와 과학 정체성 관계의 변화",
+    "categories": [
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "연소 모델의 사회적 구성과정에서 나타나는 소집단 활동 특징 탐색",
+    "categories": [
+     "과학적 모형 구성·시스템 사고"
+    ]
+   },
+   {
+    "title": "Changes in Students’ Participation and Small Group Norms in Scientific Argumentation",
+    "categories": [
+     "과학 논변활동"
+    ]
+   },
+   {
+    "title": "Exploring the Impact of Students’ Learning Approach on Collaborative Group Modeling of Blood Circulation",
+    "categories": [
+     "과학적 모형 구성·시스템 사고"
+    ]
+   },
+   {
+    "title": "생물 예비 교사들의 탐구 수업 시연에서 나타난 설명 구성 비계 설정 :학습 접근 양식과 교수 지향을 중심으로",
+    "categories": [
+     "교사 전문성·교수 실행",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "과학 수업의 혼성공간에서 드러나는 중학생의 지식자본 및 교수학습 특성: 7학년 생명 영역을 중심으로",
+    "categories": [
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "초파리 유전 실험 결과 해석에서 보인 중학교 과학영재들의 설명모형 탐색",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "생물 개념·생물 수업",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "소집단 논변활동에서 학습자의 학습접근방식과 지식수준에 따른 사회적 상호작용 양상",
+    "categories": [
+     "과학 논변활동"
+    ]
+   },
+   {
+    "title": "소집단 과학 논변 활동에 대한 협력적 성찰에서 드러난 학생들의 메타인지 발달 탐색",
+    "categories": [
+     "과학 논변활동"
+    ]
+   },
+   {
+    "title": "과학 관련 진로에 대한 포부가 낮은 초등 4학년 학생들의 과학 정체성 탐색",
+    "categories": [
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "비형식 환경에서 초등학생의 과학관련 참여 현황과 특징- 빈도와 동반인을 중심으로 -",
+    "categories": []
+   },
+   {
+    "title": "과학 관련 활동에 대한 초등학생의 선호 및 참여와 관련된 요인 탐색",
+    "categories": []
+   },
+   {
+    "title": "이공계와 의약계 진로 희망 초등학생의 진로 선택 이유, 과학과목과 수학과목 선호도, 과학에 대한 흥미, 과학적 포부 비교",
+    "categories": [
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "연소의 과학적 모형형성 수업에서 나타난 중학생의 사회적 상호작용 특징",
+    "categories": [
+     "과학적 모형 구성·시스템 사고"
+    ]
+   },
+   {
+    "title": "Exploring Secondary Students’ Epistemological Features Depending on the Evaluation Levels of the Group Model on Blood Circulation",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "'신기한 스쿨버스’만화영화 도입이 식물의 구조와 기능에 대한 초등학생의 개념 이해와 흥미에 미치는 영향",
+    "categories": [
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "초등학생의 먹이 그물 모형 구성에서 교사 질문 단서의 역할",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "교사 전문성·교수 실행",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "생물 예비교사들의 수업 실습에서 대화적 담화를 중심으로 나타난 수업 전문성",
+    "categories": [
+     "교사 전문성·교수 실행",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "데이터 출처 유형에 따른 중학생의 소집단 논변활동의 인식론적 수준",
+    "categories": [
+     "과학 논변활동",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "초등학생들이 인식하는 과학 관련 활동에 대한 조사",
+    "categories": []
+   },
+   {
+    "title": "사회 속 과학 쟁점에 대한 소집단 논변 상호작용 분석을 위한 방법론 고찰",
+    "categories": [
+     "과학 논변활동"
+    ]
+   },
+   {
+    "title": "'먹이 그물과 먹이 피라미드’ 모형 구성에서 나타난 초등학생의 추론 유형",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "중학생들의 생물분류에 대한 소집단 논변활동의 이해 -리더의 역할을 중심으로-",
+    "categories": [
+     "과학 논변활동",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "분류 과제 속성에 따른 소집단 논변의 추론 양상 차이",
+    "categories": [
+     "과학 논변활동"
+    ]
+   },
+   {
+    "title": "중학교 과학 교과서 물질 영역의 과학적 모형 유형 분석",
+    "categories": [
+     "과학적 모형 구성·시스템 사고"
+    ]
+   },
+   {
+    "title": "심장 혈액 흐름의 모형 구성 과정에서 나타난 소집단 상호작용과 소집단 규범",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "소집단 상호작용에 따른 심장 내 혈액 흐름에 대한 소집단 모델 발달 유형과 추론 과정 탐색",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "달의 위상 변화에 대한 과학적 모형 구성 수업에서 나타나는 과학 영재들의 모형 생성 및 발달 과정",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "과학적 모형의 사회적 공동구성 수업에서 나타나는 과학 영재 학생들의 상호작용 역할과 개인의 내적, 관계적 요인 사이의 관련성",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "초등 예비교사의 사회 속의 과학 쟁점에 대한 논변에서 나타나는 소집단 상호작용 분석",
+    "categories": [
+     "과학 논변활동",
+     "교사 전문성·교수 실행"
+    ]
+   },
+   {
+    "title": "과학 잡지 프로젝트를 통한 중학생의 학습 변화 탐색: 참여의 관점을 중심으로",
+    "categories": []
+   },
+   {
+    "title": "연구 참여 경험을 통한 과학 교사의 전문성 발달 과정 탐색",
+    "categories": [
+     "교사 전문성·교수 실행"
+    ]
+   },
+   {
+    "title": "갈등 상황에서 구성된 중학생들의 소집단 논변활동 유형",
+    "categories": [
+     "과학 논변활동"
+    ]
+   },
+   {
+    "title": "과학중점학교의 과학 관련 비교과 체험활동 운영 실태",
+    "categories": []
+   },
+   {
+    "title": "소집단의 논변활동을 위한 과학 탐구 과제의 개발과 적용",
+    "categories": [
+     "과학 논변활동"
+    ]
+   },
+   {
+    "title": "과학 수업에서 나타난 예비교사들의 교수 전략 지식과 수업 실행 사이의 차이: ARCS 동기 모형 적용을 중심으로",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "교사 전문성·교수 실행"
+    ]
+   },
+   {
+    "title": "The Relationship Between Diverse Components of Intelligence and Creativity",
+    "categories": [
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "고등학교 과학 교과의 중복 개념에 대한 분석 : 생물 과목의 주요 개념을 중심으로",
+    "categories": [
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "「증거 기반 설명 활동」이 고등학생들의 논변 수준과 진화 개념 변화에 미치는 영향",
+    "categories": [
+     "과학 논변활동",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "교과서와 자연사박물관의 진화에 관한 증거 기반 설명의 특성",
+    "categories": [
+     "과학 논변활동",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "한국의 생물교육 연구 동향",
+    "categories": [
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "학생 중심 비유 활용 수업이 중학생의 광합성 개념 이해에 미치는 영향",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "중학교 생물 수업에서 나타나는 대화적 담화의 수업 맥락과 상호작용 패턴에 관한 사례 연구 : 교사의 말하기를 중심으로",
+    "categories": [
+     "교사 전문성·교수 실행",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "중등 과학영재 지도교사의 수업 전문성에 관한 사례연구",
+    "categories": [
+     "교사 전문성·교수 실행",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "과학적 창의력과 정서적 감수성의 관계에 대한 뇌영상 연구",
+    "categories": [
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "중등 과학 교과서의 생명 영역에 제시된 과학적 모형들의 유형 분석",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "경력 교사의 수업 전문성 발달에 영향을 미치는 요인 : 모형 활용 생물 수업을 중심으로",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "교사 전문성·교수 실행",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "생물 수업에서 나타난 수업 중 반성과 수업 후 반성의 수준별 차이와PCK 구성 요소와의 관련성",
+    "categories": [
+     "교사 전문성·교수 실행",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "교과서의 증거를 바탕으로 구성한 고등학생들의 진화적 설명에서 나타나는 논변 구조와 진화 개념 유형",
+    "categories": [
+     "과학 논변활동",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "경력 교사의 모형 활용 생물 수업에서 나타나는 수업 전문성",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "교사 전문성·교수 실행",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "관악구 생활과학교실의 과학학습에서 나타난 부모의 역할",
+    "categories": []
+   },
+   {
+    "title": "중학생들의 과학과 과학 학습에 대한 이미지와 과학 진로 선택 사이의 관계",
+    "categories": [
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "과학 교사의 교수내용지식과 실천적 지식에 관한 연구 관점 고찰",
+    "categories": [
+     "교사 전문성·교수 실행"
+    ]
+   },
+   {
+    "title": "생애사적 접근을 통한 과학교사의 교수실행 변화과정에 관한 사례연구",
+    "categories": [
+     "교사 전문성·교수 실행"
+    ]
+   },
+   {
+    "title": "개방적 참탐구 활동에서 학생들의 과학의 본성에 대한 이해에 영향을 미치는 요인 탐색",
+    "categories": []
+   },
+   {
+    "title": "혈당량 조절에 관한 CPS 소집단 활동이 과학고등학교 학생들의 과학 창의성과 개념 이해에 미치는 영향",
+    "categories": [
+     "생물 개념·생물 수업",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "예비 과학 교사들의 고등학교 과학반 지도 경험에 관한 내러티브 탐구: 예비 교사들이 형성하는 지식의 종류와 특징",
+    "categories": [
+     "교사 전문성·교수 실행"
+    ]
+   },
+   {
+    "title": "과학 영재의 창의적 문제 해결력 신장을 위한 진화 수업 프로그램 개발과 적용",
+    "categories": [
+     "생물 개념·생물 수업",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "과학 교사 전문성 연구의 방법론적 고찰",
+    "categories": [
+     "교사 전문성·교수 실행"
+    ]
+   },
+   {
+    "title": "학생들이 제시한 질문의 유형 분석을 통한 개방적 참탐구 활동의 인지적 추론 측면의 효과",
+    "categories": []
+   },
+   {
+    "title": "혈액 순환 모형 기반 수업에서 고등학생들의 개념 변화 분석",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "국내의 과학교육 연구 동향 분석 -한국과학교육학회지와 한국생물교육학회지의 논문을 중심으로-",
+    "categories": [
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "실험 해석 과정에서 체계적 비유 사용에 의한 중학교 영재반 학생의 효소 개념 변화",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "고등학교 생물 교과의 개방적 참탐구 활동 프로그램 개발 및 적용",
+    "categories": [
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "생명 윤리 내용에 대한 준거 카드 활용 가치 판단 프로그램의 개발 및 적용 효과",
+    "categories": [
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "실험 결과 해석 과정에서 사용한 체계적 비유가 고등학생들의 효소 개념 변화에 미친 영향",
+    "categories": [
+     "과학적 모형 구성·시스템 사고"
+    ]
+   },
+   {
+    "title": "모형 기반 수업을 통한 혈액 순환 개념 변화의 다차원적 분석",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "제7차 교육과정에 제시된 효소 개념 및 학생들의 효소 개념 이해에 대한 횡단적 연구",
+    "categories": []
+   },
+   {
+    "title": "성 통합적 과학수업이 교사－학생 간 상호작용의 성 차이에 미치는 영향－중학교 과학 ‘빛’과 ‘소화와 순환’ 단원－",
+    "categories": [
+     "교사 전문성·교수 실행"
+    ]
+   },
+   {
+    "title": "과학영재교육원 사사교육 대상자들의 지능과 창의력 수준 분석",
+    "categories": [
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "고등학교 학생을 위한 생태학사 활용 CPS 수업 프로그램의 개발",
+    "categories": [
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "현행 과학고등학교 생물 교과 실험 분석 - 참과학 탐구의 추론 특성을 중심으로 -",
+    "categories": [
+     "생물 개념·생물 수업",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "혈액 순환 요소별 학생들의 개념 분석 : 횡단적 연구",
+    "categories": [
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "TIMSS 2003 과학 공개 문항 내용 분석에서 나타난 성별 문항 응답 특성",
+    "categories": []
+   },
+   {
+    "title": "과학 영재의 창의적 문제 해결력 신장을 위한 발생학 수업 프로그램 적용 효과 분석",
+    "categories": [
+     "생물 개념·생물 수업",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "A Neurobiological Measure of General Intelligence in the Gifted",
+    "categories": []
+   },
+   {
+    "title": "중등 예비 생물 교사들의 생명공학에 대한 인식 조사",
+    "categories": [
+     "교사 전문성·교수 실행",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "과학영재교육프로그램 분석 모형의 고안과 국내의 과학영재를 위한 생물프로그램의 실태 분석",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "생물 개념·생물 수업",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "미국 자연사박물관의 전시물에 반영된 학교 과학교육과정",
+    "categories": []
+   },
+   {
+    "title": "비형식적 과학 학습 자료의 시나리오 및 논증 구조: 영국 자연사박물관의 공룡관의 사례 연구",
+    "categories": [
+     "과학 논변활동"
+    ]
+   },
+   {
+    "title": "과학 창의성 향상을 위한 고등학교 생물 분류 단원 수업 프로그램의 개발과 적용",
+    "categories": [
+     "생물 개념·생물 수업",
+     "영재·창의성·진로·정체성"
+    ]
+   },
+   {
+    "title": "생명윤리와 생명윤리교육에 대한 중·고등학교 교사의 인식 조사",
+    "categories": [
+     "교사 전문성·교수 실행",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "교과서에 제시된 생명윤리교육 실태 - ‘국어’, ‘도덕’, ‘사회’, ‘과학’, ‘기술·가정’ 교과를 중심으로 -",
+    "categories": [
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "과학사와 CPS 모형에 기초한 발생 생물의 수업 프로그램 개발",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "유전과 진화에 관한 학생의 대안 개념 분석-존재론적 속성을 중심으로-",
+    "categories": [
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "ICT 활용 교육이 과학ㆍ기술ㆍ사회(STS) 관계에 대한 학생들의 인식에 미치는 영향-고등학교 과학 ‘탐구’ 단원을 중심으로-",
+    "categories": []
+   },
+   {
+    "title": "일반계 고등학생의 성별 과학 선호도와 인과 요인 분석",
+    "categories": []
+   },
+   {
+    "title": "과학사 프로그램의 개발 및 고등학교 과학 수업에의 적용 효과",
+    "categories": []
+   },
+   {
+    "title": "고등학생의 생태계에 대한 오개념 유형",
+    "categories": [
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "고등학교 과학 이수 과정에서 학생들의 과학,기술과 사회의 관계에 대한 견해 변화",
+    "categories": []
+   },
+   {
+    "title": "중학교 과학에서 소집단 구성을 달리한 협동 학습의 학습자 수준에 따른 효과",
+    "categories": []
+   },
+   {
+    "title": "유전 개념의 이해를 위한 염색체 모형 이용 수업의 효과",
+    "categories": [
+     "과학적 모형 구성·시스템 사고",
+     "생물 개념·생물 수업"
+    ]
+   },
+   {
+    "title": "Classroom Environment and Teacher Interpersonal Behaviour in Secondary Science Classes in Korea",
+    "categories": [
+     "교사 전문성·교수 실행"
+    ]
+   },
+   {
+    "title": "Assessment and Investigation of Constructivist Science Learning Environments in Korea",
+    "categories": []
+   },
+   {
+    "title": "Perceptions on Science Laboratory Classroom Environments and Attitudes toward Science and Science Courses of Secondary Students",
+    "categories": []
+   },
+   {
+    "title": "Secondary Students' Attitudes toward Science-technology Related Issues in Korea",
+    "categories": []
+   },
+   {
+    "title": "A Status Survey on the Preservice Education of Secondary Science Teachers",
+    "categories": [
+     "교사 전문성·교수 실행"
+    ]
+   }
+  ],
+  "international": 15,
+  "fields": {
+   "science": 0,
+   "education": 157
+  },
+  "fieldIntl": {
+   "science": 0,
+   "education": 15
+  },
+  "trend": [
+   [
+    2022,
+    2026,
+    0,
+    10
+   ],
+   [
+    2017,
+    2021,
+    0,
+    38
+   ],
+   [
+    2012,
+    2016,
+    0,
+    41
+   ],
+   [
+    2007,
+    2011,
+    0,
+    42
+   ],
+   [
+    2002,
+    2006,
+    0,
+    21
+   ],
+   [
+    1997,
+    2001,
+    0,
+    2
+   ],
+   [
+    1992,
+    1996,
+    0,
+    3
+   ]
+  ]
+ },
+ "song-jinwoong": {
+  "total": 164,
+  "categories": [
+   {
+    "label": "물리 개념·물리학습",
+    "count": 50
+   },
+   {
+    "label": "과학문화·과학관·참여",
+    "count": 16
+   },
+   {
+    "label": "과학교실문화·실행공동체·교사",
+    "count": 53
+   },
+   {
+    "label": "과학사·과학철학·과학의 본성",
+    "count": 22
+   },
+   {
+    "label": "맥락·태도·과학자 이미지",
+    "count": 33
+   }
+  ],
+  "other": 28,
+  "papers": [
+   {
+    "title": "Energy Education across School Subjects in Korea: a Conceptual Framework and Comparative Analysis of the 2015 and 2022 Revised National Curricula",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "Graphing in Korean middle school science education: literature review and textbook analysis",
+    "categories": []
+   },
+   {
+    "title": "‘참여와 실천’을 지향하는 과학교육 프로그램에 대한 과학교사 실행공동체의 형성 과정 탐색",
+    "categories": [
+     "과학문화·과학관·참여",
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "고교 과학교사가 느끼는 서·논술형 평가의 어려움과 개선 방향:IB DP 평가 경험을 참고하여",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "초등학생의 과학적 의사소통에서 제기되는 의문의 특징 -풍선 가열 실험 사례를 중심으로-",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "비형식 과학 프로그램에 참여한 초등학생의 과학자본 특징 사례 연구",
+    "categories": [
+     "과학문화·과학관·참여"
+    ]
+   },
+   {
+    "title": "과학교육을 위한 과학 불확실성의 분류틀 탐색 및 제안 -고등학교 과학탐구실험 교과 내용을 중심으로-",
+    "categories": [
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "Exploring the intersection of disasters and science education with preservice science teachers through a disaster case study",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "TPACK expression patterns in preservice teachers' design of innovative physics teaching and learning materials",
+    "categories": [
+     "물리 개념·물리학습",
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "University Students' Understanding of the Behavior of Light and Their Reasoning to the Particle-like Nature of Light in the Photoelectric Effect",
+    "categories": [
+     "물리 개념·물리학습",
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "물리 전공이 아닌 중학교 과학교사가 물리 영역을 가르칠 때의 어려움",
+    "categories": [
+     "물리 개념·물리학습",
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "‘참여와 실천’ 차원을 강조한 비형식 초등 과학교육 프로그램의 개발 및 적용",
+    "categories": [
+     "과학문화·과학관·참여"
+    ]
+   },
+   {
+    "title": "빅 히스토리를 활용한 AI 기반 융합질문 생성 교육용 서비스 ‘OASIS’ 개발",
+    "categories": []
+   },
+   {
+    "title": "중등 예비교사의 통합사회 교사 전문성 함양을 위한 교과목 및 교재 개발 방향 탐색",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "Development and Impact of an Intercultural STEAM Program on Science Classroom Creativity",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "Exploring the Potential of Teacher-Learner Interactions Through Feedback in Online Formative Assessment: Demonstration Cases of Pre-service Physics Teachers",
+    "categories": [
+     "물리 개념·물리학습",
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "Unexpected Situations in Elementary School Electric Circuit Lessons: an Experienced Teacher's Responses and Science Teaching Beliefs",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "성인들의 과학문화 활동 경험에서 나타난 과학 관련 태도 -과학소설 독서토론 활동 사례를 중심으로-",
+    "categories": [
+     "과학문화·과학관·참여",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "언어 네트워크 분석을 활용한 일본 슈퍼 사이언스 하이스쿨의 특징 분석",
+    "categories": []
+   },
+   {
+    "title": "Preservice Elementary Teachers’ Socioscientific Reasoning During a Decision-Making Activity in the Context of COVID-19",
+    "categories": [
+     "과학교실문화·실행공동체·교사",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "The assessment of science classroom creativity: scale development",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "“It’s a lesson with no correct answer”: design issues in preservice teachers’ use of history of science for lesson planning",
+    "categories": [
+     "과학교실문화·실행공동체·교사",
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "온라인 형성평가에 대한 예비 과학교사의 인식과 실행 사례를 통해 살펴본 교사 교육의 시사점",
+    "categories": [
+     "과학교실문화·실행공동체·교사",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "Why People Trust Something Other than Science: Cases of Acupuncture and Four Pillars of Destiny in Korea",
+    "categories": [
+     "과학문화·과학관·참여"
+    ]
+   },
+   {
+    "title": "The nature of technology and engineering (NOTE) as perceived by science and technology teachers in Korea",
+    "categories": [
+     "과학교실문화·실행공동체·교사",
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "Looking back at “our science” and “our history”: an exploration of Korean preservice science teachers’ encounters with East Asian history of science",
+    "categories": [
+     "과학교실문화·실행공동체·교사",
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "초등 과학영재 학생들의 에너지에 대한 개념이해수준 탐색",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "한 초등 경력교사의 과학수업에서 나타나는 과학 교수지향과 PCK 요소들 사이의 관련성 탐색 -물체의 운동과 빛과 렌즈 단원을 중심으로-",
+    "categories": [
+     "물리 개념·물리학습",
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "역량중심 교육과정에서의 물리 교과 ‘지식’의 방향성 -2015 개정 교육과정과 IB의 비교 분석을 중심으로-",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "Eliciting students’ understanding of nature of science with text-based tasks: insights from new Korean high school textbooks",
+    "categories": [
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "Exploring How Students Construct Collaborative Thought Experiments During Physics Problem-Solving Activities",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "A componential model of Science Classroom Creativity (SCC) for understanding collective creativity in the science classroom",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "Investigating the Purposes of Thought Experiments: Based on the Students’ Performance",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "과학 교수학습 모바일 활동에 대한 국내 문헌 분석 -학습자 주체성 지원에 관하여-",
+    "categories": []
+   },
+   {
+    "title": "불간섭주의와 교사협력 - 과학수업을 위한 두 초등교사의 교사협력 사례 연구 -",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "계량서지 정보 분석을 통한 과학 자기효능감 관련 연구 동향 탐색",
+    "categories": []
+   },
+   {
+    "title": "토픽 모델링을 활용한 양자역학 관련 기사 분석: LDA 모형, CTM 모형, STM 모형 결과 비교를 중심으로",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "2015 개정 교육과정에 따른 초등학교 과학과 교사용 지도서의 참고자료 분석- 3~6학년 물리영역을 중심으로 -",
+    "categories": [
+     "물리 개념·물리학습",
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "유튜브 과학 채널에 대한 이용실태 분석 및 채널 판별 예측 모형 평가 -소셜 빅데이터 분석 및 머신 러닝 활용을 중심으로-",
+    "categories": [
+     "과학문화·과학관·참여"
+    ]
+   },
+   {
+    "title": "Factors Triggering Thought Experiments in Small Group Physics Problem-solving Activities",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "물리식의 존재론적 의미와 인식론적 의미에 대한 학생들의 이해",
+    "categories": [
+     "물리 개념·물리학습",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "중학교 과학 전기회로 교수에서 교사의 비유 사용 방식과 어려움",
+    "categories": [
+     "물리 개념·물리학습",
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "When Modern Physics Meets Nature of Science: The Representation of Nature of Science in General Relativity in New Korean Physics Textbooks",
+    "categories": [
+     "물리 개념·물리학습",
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "미국 차세대과학교육표준(NGSS)과 한국 미래세대과학교육표준(KSES)의 종합적 비교와 TIMSS Science Framework 준거를 통한 수행기대의 물리 내용 요소 분석",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "MOOC 물리학 강의의 학생 질문 분석: 칸 아카데미를 중심으로",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "초등학교 과학 디지털교과서에 제시된 테크놀로지를 활용한 탐구 활동의 특징 - 가상실험, 가상현실, 증강현실 활용 사례들을 중심으로 -",
+    "categories": []
+   },
+   {
+    "title": "미래세대를 위한 ‘과학교육표준’의 주요 내용과 특징",
+    "categories": []
+   },
+   {
+    "title": "Do Physics Textbooks Present the Ideas of Thought Experiments?: A Case in Indonesia",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "The Factors and Features of Museum Fatigue in Science Centres Felt by Korean Students",
+    "categories": [
+     "과학문화·과학관·참여"
+    ]
+   },
+   {
+    "title": "A comparison of science classroom environments between Korea and Thailand with a focus on their cultural features",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "How Is Intuitive Thinking Shared and Elaborated During Small-Group Problem-Solving Activities on Thermal Phenomena?",
+    "categories": []
+   },
+   {
+    "title": "Goethe’s Conception of “Experiment as Mediator” and Implications for Practical Work in School Science",
+    "categories": [
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "Experimental science: Joseph Priestley’s influence in the infrastructure of the seventeenth-century science education",
+    "categories": [
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "열역학 과정에서 계의 에너지 변화에 대한 대학생들의 이해 분석",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "‘과학의 지혜’에 대한 탐색적 연구 -지혜 지향적 과학교육을 향하여-",
+    "categories": [
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "언어네트워크분석을 통해 본 과학중점학교 과학수업의 특징",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "교육정책이 적용되는 현장의 갈등요인 분석: - 자유학기제를 중심으로 한 질적 연구-",
+    "categories": []
+   },
+   {
+    "title": "“온라인 학습 공동체” 관련 국내 연구동향 분석: 초·중등 온라인 과학 학습 공동체 구성을 위한 시사점을 중심으로",
+    "categories": []
+   },
+   {
+    "title": "The Meanings of Physics Equations and Physics Education",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "서책형교과서와 디지털교과서에 제시된 외적 표상의 특징 비교: 2009 및 2015 개정 교육과정의 중학교 ‘힘’ 관련 단원을 중심으로",
+    "categories": []
+   },
+   {
+    "title": "고등학생들의 과학적 역량에 있어서 과학수업 활동과 학습동기의 역할 -경로모형의 검증-",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "실행공동체로서의 과학교실이 가지는 구조적 요인 사이의 관계 탐색 -초등과학 실험수업의 모둠활동 사례를 중심으로-",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "열 현상에 대한 초등학생들의 문제해결 과정에서 나타나는 직관적 사고의 특징 －발현의 맥락 및 논리적 사고와의 관계를 중심으로－",
+    "categories": [
+     "물리 개념·물리학습",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "‘지혜’의 개념과 과학교사들의 ‘지혜’에 대한 인식",
+    "categories": [
+     "과학교실문화·실행공동체·교사",
+     "과학사·과학철학·과학의 본성",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "통합 주제로서의 시스템 개념에 대한 대학생들의 인식 분석",
+    "categories": [
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "과학교육을 위한 전략적 실행공동체의 형성 가능성 탐색 -과학중점학교를 중심으로-",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "An Analysis of STEM/STEAM Teacher Education in Korea with a Case Study of Two Schools from a Community of Practice Perspective",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "A case study on the formation and sharing process of science classroom norms",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "Unintended knowledge learnt in primary science practical lessons",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "초등 교사의 과학 관련 사회적 쟁점에 대한 윤리적 민감성",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "나는 왜 그렇게 대처하였는가?: 초등 과학실험 수업 중 발생한 불일치 상황에서의 교사의 대처",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "물리식의 의미에 대한 분석: 존재론 차원과 인식론 차원을 중심으로",
+    "categories": [
+     "물리 개념·물리학습",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "전자기 복사와 물질 사이의 상호작용 관련 현상에 대한 학생의 모형",
+    "categories": []
+   },
+   {
+    "title": "고전역학 물리식에 관한 과학영재 학생들의 인식",
+    "categories": [
+     "물리 개념·물리학습",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "역학의 보존법칙 문제풀이 과정에서 나타난 대학생들의 계에 대한 이해의 특징 분석",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "동시성의 상대성에 관한 대학생들의 개념 이해 분석",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "Unintended Learning in Primary School Practical Science Lessons from Polanyi’s Perspective of Intellectual Passion",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "2015 과학과 교육과정 개정의 주요 방향 및 쟁점 그리고 과학교실문화",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "초등학교 과학 수업의 탐구활동에서 형성되는 교실 규범의 특징에 대한 사례 연구",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "문화적 관점에서 학습환경 검사 도구 재해석하기 - 과학 교실문화 이해를 위한 활용가능성 탐색 -",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "과학수업에서 나타나는 학생들의 행동적 참여 분석을 위한 영상 분석 도구의 개발",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "초등학생들이 생각하는 과학수업의 특징: 과학수업 문화 분석틀 개발을 위한 기초 연구",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "‘실행공동체’ 관점에서 과학교실문화 분석을 위한 조사도구의 개발 및 적용",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "창의융합의 과학교육적 의미와 과학 교실문화의 방향",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "과학수업에서 학생의 일상경험 도입에 대한 초등교사의 인식과 실행 및 배경요인",
+    "categories": [
+     "과학문화·과학관·참여",
+     "과학교실문화·실행공동체·교사",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "유체 속 물체의 위치와 운동에 대한 예비교사의 이해",
+    "categories": [
+     "물리 개념·물리학습",
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "테크놀로지 도입에 대한 과학교육학 연구동향의 분석 및 과학교사의 테크놀로지 활용 교수내용지식(TPCK)을 위한 시사점",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "초등 과학 교과전담 교사의 실험수업에서 형성되는 사회문화적 맥락의 특징 - 사회문화적 요인 및 요인들 간 상호작용을 중심으로 -",
+    "categories": [
+     "과학교실문화·실행공동체·교사",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "Different Levels of the Meaning of Wave-Particle Duality and a Suspensive Perspective on the Interpretation of Quantum Theory",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "Why Everyday Experience? Interpreting Primary Students’ Science Discourse from the Perspective of John Dewey",
+    "categories": [
+     "과학문화·과학관·참여"
+    ]
+   },
+   {
+    "title": "A New Method of Understanding Learning in Science Centers: Context Diagrams of Learning Experiences",
+    "categories": [
+     "과학문화·과학관·참여",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "비가역 단열과정에서 열역학적 평형상태로의 이동에 관한 과학고 학생들의 이해",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "통합 과학교육을 실천하고 있는 두 중등학교의 사례 -무엇이 통합 과학교육을 가능하게 하는가?-",
+    "categories": []
+   },
+   {
+    "title": "Views on the Orientation of Science in Decision-Making Revealed in Undergraduate Students' Discussion on Socio-Scientific Issues",
+    "categories": []
+   },
+   {
+    "title": "When Science Met People Through Education: the Mechanics' Institute Movement in the 19th Century Britain",
+    "categories": [
+     "과학문화·과학관·참여",
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "개방형 과학 탐구를 위한 효과적인 지도 전략의 탐색 - 과학고등학교의 KYPT문제 해결 사례를 중심으로-",
+    "categories": []
+   },
+   {
+    "title": "초등학생의 과학 담화에서 나타나는 몸짓의 유형과 특징",
+    "categories": []
+   },
+   {
+    "title": "중학 과학 수업에서 예의 선정, 사용, 역할에 관한 교사의 의견",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "Religious science teachers’ views on the relationship between science and religion and their practices in the classroom",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "THE DYNAMICS OF LEARNING SCIENCE IN EVERYDAY CONTEXTS: A CASE STUDY OF EVERYDAY SCIENCE CLASS IN KOREA",
+    "categories": [
+     "과학문화·과학관·참여",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "How to compare the social foundations of science culture: A trial with five cities in Korea",
+    "categories": [
+     "과학문화·과학관·참여"
+    ]
+   },
+   {
+    "title": "쏠림 체험에 대한 부주의한 해석과 관성력의 이른 도입에 대한 비판적 고찰: 뉴턴 역학의 관점에서",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "에너지 및 에너지 보존 개념에 대한 존재론적 분석과 교육적 시사점",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "입자-파동 이중성에 대한 교재의 표현에 대한 분석",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "불일치 상황에서 나타나는 초등학생들의 관찰 유형과 학습자의 과학의 관점이 관찰 활동에 미치는 효과 분석",
+    "categories": []
+   },
+   {
+    "title": "An Analysis of Reflective Thinking of Pre-Service Science Teachers during a Science Methodology Course",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "A Confirmatory Structural Equation Model of Achievement Estimated by Dichotomous Attitudes, Interest, and Conceptual Understanding",
+    "categories": [
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "과학의 본성에 대한 검사 도구를 활용한 연구의 개관과 분석 (1990~2009)",
+    "categories": [
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "포스트모더니즘의 관점에서 본 과학 관련 사회적 쟁점에 대한 온라인 토론의 과학교육적 함의: 광우병 사례를 중심으로",
+    "categories": []
+   },
+   {
+    "title": "과학관련 사회적 이슈에 대한 과학문화지표의 개발: ‘기후변화’를 중심으로",
+    "categories": [
+     "과학문화·과학관·참여"
+    ]
+   },
+   {
+    "title": "과학 교과서의 예시 유형 분석틀 개발",
+    "categories": []
+   },
+   {
+    "title": "교사용 지도자료가 과학교사의 수업에 미친 영향: <7학년 과학 탐구수업 지도자료> 사례를 중심으로",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "The Effects of Dichotomous Attitudes toward Science on Interest and Conceptual Understanding in Physics",
+    "categories": [
+     "물리 개념·물리학습",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "일반물리학 교과서의 엔트로피 개념에 대한 설명 분석",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "스털링 기관의 열효율에 대한 설명방식 및 대학생들의 사고과정 분석",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "학생들은 어떤 과학수업에 호응하는가?: 학교 과학에 대한 중고등학생들의 가치 인식과 호응 양상",
+    "categories": [
+     "과학교실문화·실행공동체·교사",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "Patterns of Linguistic Communication in Teaching and Learning Science: A case study of Korean middle school science classes",
+    "categories": []
+   },
+   {
+    "title": "전형적 인식 상황과 결정적 예의 특징: 힘과 역학적 에너지 전환에 대한 중등학생의 생각을 중심으로",
+    "categories": [
+     "물리 개념·물리학습",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "‘몸물리 실험 활동’에서 학생 간 언어적 상호작용의 특징",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "과학을 잘 하는 모습에 대한 고등학생의 인식",
+    "categories": [
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "국가 수준의 과학문화 실태 진단을 위한 지표 체제 개발",
+    "categories": [
+     "과학문화·과학관·참여"
+    ]
+   },
+   {
+    "title": "물리 전공 학생들의 엔트로피 개념에 대한 이해의 어려움",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "교과서의 과학 단위 관련 내용 분석",
+    "categories": []
+   },
+   {
+    "title": "몸물리 활동이 고등학생의 실험동기에 미치는 영향",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "Developing a Web-Based System for Testing Students' Physics Misconceptions (WEBSYSTEM) and its Implementation",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "과학 수업에 대한 반성적 사고의 개념적 정의와 유형: 예비 과학교사를 중심으로",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "맥락 중심 접근법을 통한 인간주의적 과학 교육",
+    "categories": [
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "20세기 과학교육의 분수령 J. J. Schwab",
+    "categories": [
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "에릭 로저스(1902-1990): 20세기 물리교육의 징검다리",
+    "categories": [
+     "물리 개념·물리학습",
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "원심력에 관한 대학생들의 이해 유형 조사",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "Peirce의 귀추법에 관한 이론적 고찰을 통한 과학교육적 함의 탐색",
+    "categories": [
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "Pierce의 귀추법 양식을 이용한 교육대학생들이 생성한 가설의 특징분석",
+    "categories": [
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "The Features of Peer Argumentation in Middle School Students' Scientific Inquiry",
+    "categories": []
+   },
+   {
+    "title": "힘의 작용에 관한 교육대학생들의 ‘전형적 인식상황(TPS)’ 분석",
+    "categories": [
+     "물리 개념·물리학습",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "학생의 논변활동을 강조한 개방적 과학탐구활동 모형의 탐색",
+    "categories": []
+   },
+   {
+    "title": "'전형적 인식상황(TPS)' 분석을 통한 6학년 학샏들의 힘의 작용데 관한 생각 조사",
+    "categories": [
+     "물리 개념·물리학습",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "빛을 주제로 한 11학년 학생의과제 유형에 따른 글쓰기 분석",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "소집단 실험활동에서 나타난 중학생 질문-응답의 유형과 빈도",
+    "categories": []
+   },
+   {
+    "title": "어림 활동이 문제 해결 과정에서 개념 이해, 해답 예측, 계산에 미치는 영향 : 속력과 밀도의 사례를 중심으로",
+    "categories": []
+   },
+   {
+    "title": "Science-Related Attitudes of Korean Housewives",
+    "categories": [
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "구성주의적 과학교육과 학생의 물리 誤槪念 地圖",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "과학관 전시물의 특징과 학생들의 전시물에 대한 인식 -서울시 소재 3개 과학관을 중심으로-",
+    "categories": [
+     "과학문화·과학관·참여",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "과학 실험 목적에 대한 중학생의 인식 조사",
+    "categories": [
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "계통도 분석법을 통한 초등학생과 초등교사의 ‘과학학습의 필요성’에 대한 관점 조사",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "1930 - 50 년대 영국의 `과학시민의식` 운동과 L . Hogben 의 Science for the Citizen",
+    "categories": [
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "T. H. Huxley as a Pioneer of British School Science Education - focused on his life and activities",
+    "categories": [
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "Korean University Students' Understanding of Idealization in Mechanics and Its Implications for Physics Education",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "The Contents of Physics in the National Curricula of East Asian Countries.",
+    "categories": [
+     "물리 개념·물리학습"
+    ]
+   },
+   {
+    "title": "How Korean students see scientists: the images of the scientist",
+    "categories": [
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "The Process of the Quickening and Development of Science-Technology- Society Education in the United Kingdom (I) - Between the Beginning of the 19th Century and the Middle of the 20th Century -",
+    "categories": []
+   },
+   {
+    "title": "Exploring the parallelism between change in students' conceptions and historical change in the concept of inertia",
+    "categories": [
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "Review and Analysis of the Studies on Contexts in Science Education",
+    "categories": [
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "The Images of Science Education Illustrated in the Books Written by Modern Philosophers of Science",
+    "categories": [
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "Students' preferences for different contexts for learning science",
+    "categories": [
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "The Ways to Improve the Training, Employment and Retraining of Science Teachers",
+    "categories": [
+     "과학교실문화·실행공동체·교사"
+    ]
+   },
+   {
+    "title": "Students' Conceptions and the Historical Change of the Concep t: Free - fall Motion",
+    "categories": [
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "A Model and an Index for the Balance of Researches in Science Education",
+    "categories": []
+   },
+   {
+    "title": "A Study on Development of Instructional Methods in Secondary School Science",
+    "categories": []
+   },
+   {
+    "title": "Teachers' Images of Scientists and Their Respected Scientists",
+    "categories": [
+     "과학교실문화·실행공동체·교사",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "The effects of concept requirements and task contexts on pupils’ performance in control of variables",
+    "categories": [
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "Attitudes of Boys and Girls in Elementary and Secondary Schools towards Science Lessons and Scientists",
+    "categories": [
+     "과학교실문화·실행공동체·교사",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "The Changes of postgraduate Students' Conceptions towards the Nature of Science through the Course related to Philosophy of Science",
+    "categories": [
+     "과학사·과학철학·과학의 본성"
+    ]
+   },
+   {
+    "title": "The Co-research on Learning Physics across the Various Contexts(The Proceedings of the Second US/P.R.China/Japan Conference on Physics Education)",
+    "categories": [
+     "물리 개념·물리학습",
+     "맥락·태도·과학자 이미지"
+    ]
+   },
+   {
+    "title": "The effects of task contexts on pupils’ performance in science process skills",
+    "categories": [
+     "맥락·태도·과학자 이미지"
+    ]
+   }
+  ],
+  "international": 42,
+  "fields": {
+   "science": 0,
+   "education": 164
+  },
+  "fieldIntl": {
+   "science": 0,
+   "education": 42
+  },
+  "trend": [
+   [
+    2022,
+    2026,
+    0,
+    23
+   ],
+   [
+    2017,
+    2021,
+    0,
+    43
+   ],
+   [
+    2012,
+    2016,
+    0,
+    33
+   ],
+   [
+    2007,
+    2011,
+    0,
+    27
+   ],
+   [
+    2002,
+    2006,
+    0,
+    18
+   ],
+   [
+    1997,
+    2001,
+    0,
+    9
+   ],
+   [
+    1992,
+    1996,
+    0,
+    10
+   ],
+   [
+    1987,
+    1991,
+    0,
+    1
+   ]
+  ]
+ },
+ "yu-jaehoon": {
+  "total": 73,
+  "categories": [
+   {
+    "label": "RNA 결합 분자·압타머",
+    "count": 27
+   },
+   {
+    "label": "양친매성·세포투과 펩타이드",
+    "count": 42
+   },
+   {
+    "label": "항체·당 분해 효소·인공 렉틴",
+    "count": 18
+   },
+   {
+    "label": "항균·항암·신경 보호 활성",
+    "count": 15
+   },
+   {
+    "label": "단백질 상호작용·후성유전 조절",
+    "count": 10
+   }
+  ],
+  "other": 4,
+  "papers": [
+   {
+    "title": "The α-Helical Amphipathic Peptide Alleviates Colistin-Induced Nephrotoxicity by Maintaining Mitochondrial Function in Both In Vitro and In Vivo Infection Models",
+    "categories": [
+     "양친매성·세포투과 펩타이드",
+     "항균·항암·신경 보호 활성"
+    ]
+   },
+   {
+    "title": "Hinged amphipathic peptides with pH-inducible positive charges: A selective battering ram against bacterial outer membrane in infection sites",
+    "categories": [
+     "양친매성·세포투과 펩타이드",
+     "항균·항암·신경 보호 활성"
+    ]
+   },
+   {
+    "title": "De Novo Designed Cell-Penetrating Peptide Self-Assembly Featuring Distinctive Tertiary Structure",
+    "categories": [
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "Cyclohexylalanine-Containing α-Helical Amphipathic Peptide Targets Cardiolipin, Rescuing Mitochondrial Dysfunction in Kidney Injury",
+    "categories": [
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "Proline-Hinged α-Helical Peptides Sensitize Gram-Positive Antibiotics, Expanding Their Physicochemical Properties to Be Used as Gram-Negative Antibiotics",
+    "categories": [
+     "양친매성·세포투과 펩타이드",
+     "항균·항암·신경 보호 활성"
+    ]
+   },
+   {
+    "title": "Design and Optimization of an α-Helical Bundle Dimer Cell-Penetrating Peptide for In Vivo Drug Delivery",
+    "categories": [
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "One-bead-one-compound screening approach to the identification of cyclic peptoid inhibitors of cyclophilin D as neuroprotective agents from mitochondrial dysfunction",
+    "categories": []
+   },
+   {
+    "title": "A dimeric α-helical cell penetrating peptide mounted with an HER2-selective affibody",
+    "categories": [
+     "양친매성·세포투과 펩타이드",
+     "항체·당 분해 효소·인공 렉틴"
+    ]
+   },
+   {
+    "title": "pH-Activatable cell penetrating peptide dimers for potent delivery of anticancer drug to triple-negative breast cancer",
+    "categories": [
+     "양친매성·세포투과 펩타이드",
+     "항균·항암·신경 보호 활성"
+    ]
+   },
+   {
+    "title": "Proline Hinged Amphipathic α-Helical Peptide Sensitizes Gram-Negative Bacteria to Various Gram-Positive Antibiotics",
+    "categories": [
+     "양친매성·세포투과 펩타이드",
+     "항균·항암·신경 보호 활성"
+    ]
+   },
+   {
+    "title": "Intracellular delivery of immunoglobulin G at nanomolar concentrations with domain Z-fused multimeric α-helical cell penetrating peptides",
+    "categories": [
+     "양친매성·세포투과 펩타이드",
+     "항체·당 분해 효소·인공 렉틴"
+    ]
+   },
+   {
+    "title": "α-Helical cell-penetrating peptide-mediated nasal delivery of resveratrol for inhibition of epithelial-to-mesenchymal transition",
+    "categories": [
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "An amphipathic cell penetrating peptide aids cell penetration of cyclosporin A and increases its therapeutic effect in an in vivo mouse model for dry eye disease",
+    "categories": [
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "Photoswitching of Cell Penetration of Amphipathic Peptides by Control of α-Helical Conformation",
+    "categories": [
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "Construction of histidine-containing hydrocarbon stapled cell penetrating peptides for in vitro and in vivo delivery of siRNAs",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "Multimeric Amphipathic α‐Helical Sequences for Rapid and Efficient Intracellular Protein Transport at Nanomolar Concentrations",
+    "categories": [
+     "양친매성·세포투과 펩타이드",
+     "단백질 상호작용·후성유전 조절"
+    ]
+   },
+   {
+    "title": "Oligomer Formation Propensities of Dimeric Bundle Peptides Correlate with Cell Penetration Abilities",
+    "categories": [
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "Screening of Pre-miRNA-155 Binding Peptides for Apoptosis Inducing Activity Using Peptide Microarrays",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "양친매성·세포투과 펩타이드",
+     "항균·항암·신경 보호 활성"
+    ]
+   },
+   {
+    "title": "Protective effects of a dimeric derivative of ferulic acid in animal models of Alzheimer's disease",
+    "categories": [
+     "항균·항암·신경 보호 활성"
+    ]
+   },
+   {
+    "title": "Nonhemolytic Cell-Penetrating Peptides: Site Specific Introduction of Glutamine and Lysine Residues into the α-Helical Peptide Causes Deletion of Its Direct Membrane Disrupting Ability but Retention of Its Cell Penetrating Ability",
+    "categories": [
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "An Amphiphilic Peptide Induces Apoptosis Through the miR29b-p53 Pathway in Cancer Cells",
+    "categories": [
+     "양친매성·세포투과 펩타이드",
+     "항균·항암·신경 보호 활성"
+    ]
+   },
+   {
+    "title": "Cell‐Penetrating, Dimeric α‐Helical Peptides: Nanomolar Inhibitors of HIV‐1 Transcription",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "Apoptosis Inducing, Conformationally Constrained, Dimeric Peptide Analogs of KLA with Submicromolar Cell Penetrating Abilities",
+    "categories": [
+     "양친매성·세포투과 펩타이드",
+     "항균·항암·신경 보호 활성"
+    ]
+   },
+   {
+    "title": "In vitro selection of RNA aptamers that selectively bind danofloxacin",
+    "categories": [
+     "RNA 결합 분자·압타머"
+    ]
+   },
+   {
+    "title": "Two helices in the third intracellular loop determine anoctamin 1 (TMEM16A) activation by calcium",
+    "categories": []
+   },
+   {
+    "title": "Dicer Nuclease‐Promoted Production of Let7a‐1 MicroRNA Is Enhanced in the Presence of Tryptophan‐Containing Amphiphilic Peptides",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "Disruption of Interactions between Hydrophobic Residues on Nonpolar Faces is a Key Determinant in Decreasing Hemolysis and Increasing Antimicrobial Activities of α‐Helical Amphipathic Peptides",
+    "categories": [
+     "양친매성·세포투과 펩타이드",
+     "항균·항암·신경 보호 활성"
+    ]
+   },
+   {
+    "title": "High-Throughput Profiling of Peptide–RNA Interactions Using Peptide Microarrays",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "Reduction of Helical Content by Insertion of a Disulfide Bond Leads to an Antimicrobial Peptide with Decreased Hemolytic Activity",
+    "categories": [
+     "양친매성·세포투과 펩타이드",
+     "항균·항암·신경 보호 활성"
+    ]
+   },
+   {
+    "title": "An approach for differentiating isozymes. Construction of libraries containing short aromatic peptides as part of a method to design selective inhibitors against lipases",
+    "categories": [
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "Methylation-mediated control of aurora kinase B and Haspin with epigenetically modified histone H3 N-terminal peptides",
+    "categories": [
+     "양친매성·세포투과 펩타이드",
+     "단백질 상호작용·후성유전 조절"
+    ]
+   },
+   {
+    "title": "An RNA Aptamer That Selectively Recognizes Symmetric Dimethylation of Arginine 8 in the Histone H3 N-Terminal Peptide",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "양친매성·세포투과 펩타이드",
+     "단백질 상호작용·후성유전 조절"
+    ]
+   },
+   {
+    "title": "Selective α-glucosidase substrates and inhibitors containing short aromatic peptidyl moieties",
+    "categories": [
+     "항체·당 분해 효소·인공 렉틴"
+    ]
+   },
+   {
+    "title": "RNA Grooves Can Accommodate Disulfide‐Bridged Bundles of α‐Helical Peptides",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "An Approach to the Construction of Tailor-Made Amphiphilic Peptides That Strongly and Selectively Bind to Hairpin RNA Targets",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "Histone H3 N‐Terminal Peptide Binds Directly to Its Own mRNA: A Possible Mode of Feedback Inhibition to Control Translation",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "양친매성·세포투과 펩타이드",
+     "단백질 상호작용·후성유전 조절"
+    ]
+   },
+   {
+    "title": "Photocrosslinking of RNA and PhotoMet‐Containing Amphiphilic α‐Helical Peptides",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "Phosphorylation of hepatitis B virus core C-terminally truncated protein (Cp149) by PKC increases capsid assembly and stability",
+    "categories": [
+     "단백질 상호작용·후성유전 조절"
+    ]
+   },
+   {
+    "title": "Effects of Asymmetric Arginine Dimethylation on RNA‐Binding Peptides",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "양친매성·세포투과 펩타이드",
+     "단백질 상호작용·후성유전 조절"
+    ]
+   },
+   {
+    "title": "Tentacle type peptides as artificial lectins against sulfated Lewis X and A",
+    "categories": [
+     "양친매성·세포투과 펩타이드",
+     "항체·당 분해 효소·인공 렉틴"
+    ]
+   },
+   {
+    "title": "β-Catenin Regulates Multiple Steps of RNA Metabolism as Revealed by the RNA Aptamer in Colon Cancer Cells",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "항균·항암·신경 보호 활성",
+     "단백질 상호작용·후성유전 조절"
+    ]
+   },
+   {
+    "title": "Amphiphilic Helical Peptides Containing Two Acridine Moieties Display Picomolar Affinity toward HIV‐1 RRE and TAR",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "α-Helical Peptide Containing N,N-Dimethyl Lysine Residues Displays Low-Nanomolar and Highly Specific Binding to RRE RNA",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "Elucidation of the RNA target of linezolid by using a linezolid–neomycin B heteroconjugate and genomic SELEX",
+    "categories": [
+     "RNA 결합 분자·압타머"
+    ]
+   },
+   {
+    "title": "An RNA aptamer that recognizes a specific conformation of the protein calsenilin",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "단백질 상호작용·후성유전 조절"
+    ]
+   },
+   {
+    "title": "Intracellular expression of the T-cell factor-1 RNA aptamer as an intramer",
+    "categories": [
+     "RNA 결합 분자·압타머"
+    ]
+   },
+   {
+    "title": "Phosphorylation of hepatitis B virus Cp at Ser87 facilitates core assembly",
+    "categories": [
+     "단백질 상호작용·후성유전 조절"
+    ]
+   },
+   {
+    "title": "A strategy for the design of selective RNA binding agents. Preparation and RRE RNA binding affinities of a neomycin-peptide nucleic acid heteroconjugate library",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "Cell-penetrating autoantibody induces caspase-mediated apoptosis through catalytic hydrolysis of DNA",
+    "categories": [
+     "양친매성·세포투과 펩타이드",
+     "항체·당 분해 효소·인공 렉틴",
+     "항균·항암·신경 보호 활성"
+    ]
+   },
+   {
+    "title": "Selection and syntheses of tentacle type peptides as ‘artificial’ lectins against various cell-surface carbohydrates",
+    "categories": [
+     "양친매성·세포투과 펩타이드",
+     "항체·당 분해 효소·인공 렉틴"
+    ]
+   },
+   {
+    "title": "Enhanced Binding Affinity of Neomycin-Chloramphenicol (or Linezolid) Conjugates to A-Site Model of 16S Ribosomal RNA",
+    "categories": [
+     "RNA 결합 분자·압타머"
+    ]
+   },
+   {
+    "title": "A hybrid molecule that prohibits amyloid fibrils and alleviates neuronal toxicity induced by β-amyloid (1–42)",
+    "categories": [
+     "항균·항암·신경 보호 활성"
+    ]
+   },
+   {
+    "title": "Quantitative analysis of shape‐specific interactions of Rev response element with a positively charged Rev peptide by capillary electrophoresis",
+    "categories": [
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "An Approach To Enhance Specificity against RNA Targets Using Heteroconjugates of Aminoglycosides and Chloramphenicol (or Linezolid)",
+    "categories": [
+     "RNA 결합 분자·압타머"
+    ]
+   },
+   {
+    "title": "An RNA aptamer that binds to the β-catenin interaction domain of TCF-1 protein",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "단백질 상호작용·후성유전 조절"
+    ]
+   },
+   {
+    "title": "Library construction of neomycin–dipeptide heteroconjugates and selection against RRE RNA",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "양친매성·세포투과 펩타이드"
+    ]
+   },
+   {
+    "title": "Preparation and Characterization of Reconstructed Small Intestinal Brush Border Membranes for Surface Plasmon Resonance Analysis",
+    "categories": []
+   },
+   {
+    "title": "Comparison of properties of polyclonal anti-N-acetylchitooligosaccharides and anti-chitooligosaccharides antibodies produced for ELISA",
+    "categories": [
+     "항체·당 분해 효소·인공 렉틴"
+    ]
+   },
+   {
+    "title": "Specific modulation of the anti-DNA autoantibody–nucleic acids interaction by the high affinity RNA aptamer",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "항체·당 분해 효소·인공 렉틴"
+    ]
+   },
+   {
+    "title": "DNA-specific autoantibody cleaves DNA by hydrolysis of phosphodiester and glycosidic bond",
+    "categories": [
+     "항체·당 분해 효소·인공 렉틴"
+    ]
+   },
+   {
+    "title": "Betulinic Acid Inhibits Growth Factor‐induced in vitro Angiogenesis via the Modulation of Mitochondrial Function in Endothelial Cells",
+    "categories": [
+     "항균·항암·신경 보호 활성"
+    ]
+   },
+   {
+    "title": "Identification of hNopp140 as a Binding Partner for Doxorubicin with a Phage Display Cloning Method",
+    "categories": []
+   },
+   {
+    "title": "Mimicry of Tandem Repeat Peptides against Cell Surface Carbohydrates",
+    "categories": [
+     "양친매성·세포투과 펩타이드",
+     "항체·당 분해 효소·인공 렉틴"
+    ]
+   },
+   {
+    "title": "Enzymatic Characterization of Glycosidase Antibodies Raised against a Chair Transition State Analog and the Retained Catalytic Activity from the Expressed Single Chain Antibody Fragments",
+    "categories": [
+     "항체·당 분해 효소·인공 렉틴"
+    ]
+   },
+   {
+    "title": "In Vitro Selection of the RNA Aptamer against the Sialyl Lewis X and Its Inhibition of the Cell Adhesion",
+    "categories": [
+     "RNA 결합 분자·압타머",
+     "항체·당 분해 효소·인공 렉틴"
+    ]
+   },
+   {
+    "title": "In Vitro Selection of RNA against Kanamycin B",
+    "categories": [
+     "RNA 결합 분자·압타머"
+    ]
+   },
+   {
+    "title": "Cholesterol Esterase Activity by in Vitro Selection of RNA against a Phosphate Transition-State Analogue",
+    "categories": [
+     "RNA 결합 분자·압타머"
+    ]
+   },
+   {
+    "title": "A glycosidase antibody elicited against a chair-like transition state analog by in vitro immunization",
+    "categories": [
+     "항체·당 분해 효소·인공 렉틴"
+    ]
+   },
+   {
+    "title": "Synthesis and Activity as a Glycosidase Inhibitor of 2,8-Dihydroxyindolizidines",
+    "categories": [
+     "항체·당 분해 효소·인공 렉틴"
+    ]
+   },
+   {
+    "title": "α-Mannosidase activity from antibody raised against a glucal antigen",
+    "categories": [
+     "항체·당 분해 효소·인공 렉틴"
+    ]
+   },
+   {
+    "title": "Antibody-catalysed glycosyl transfer reactions from in vitro immunization",
+    "categories": [
+     "항체·당 분해 효소·인공 렉틴"
+    ]
+   },
+   {
+    "title": "Preparation of Antibodies with Glycosidase Activity Using in Vitro and in Vivo Immunizations",
+    "categories": [
+     "항체·당 분해 효소·인공 렉틴"
+    ]
+   },
+   {
+    "title": "Progress toward an Antibody Glycosidase",
+    "categories": [
+     "항체·당 분해 효소·인공 렉틴"
+    ]
+   }
+  ],
+  "international": 68,
+  "fields": {
+   "science": 73,
+   "education": 0
+  },
+  "fieldIntl": {
+   "science": 68,
+   "education": 0
+  },
+  "trend": [
+   [
+    2022,
+    2026,
+    6,
+    0
+   ],
+   [
+    2017,
+    2021,
+    11,
+    0
+   ],
+   [
+    2012,
+    2016,
+    13,
+    0
+   ],
+   [
+    2007,
+    2011,
+    15,
+    0
+   ],
+   [
+    2002,
+    2006,
+    19,
+    0
+   ],
+   [
+    1997,
+    2001,
+    7,
+    0
+   ],
+   [
+    1992,
+    1996,
+    2,
+    0
+   ]
+  ]
+ }
+}

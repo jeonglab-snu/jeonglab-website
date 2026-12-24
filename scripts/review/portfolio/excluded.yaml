@@ -252,3 +252,69 @@ excluded:
     title: "자율주행 버스의 주행 안전을 위한 차량 간 통신 및 모델 예측 제어 기반 종 방향 거동 계획"
     reason: "동명이인(주제·소속 불일치)"
     decided: "2026-12-17"
+  - researcher: hong-hungi
+    title: "The Effect of Small-Scale Chemistry(SSC) Lab Program in High School Science Classes"
+    doi: "10.5012/jkcs.2006.50.3.256"
+    reason: "중복: 대한화학회지 50(3) 2006의 KCI 기록과 같은 논문"
+    decided: "2026-12-24"
+  - researcher: jeon-sanghak
+    title: "The Present Situation and Characteristics of Gaya Ancient Tomb in North Jeolla Province."
+    reason: "동명이인(고고학)"
+    decided: "2026-12-24"
+  - researcher: jeon-sanghak
+    title: "Epidemiology of the Eastern Region of North Jeolla Province through Tomb Data"
+    doi: "10.59592/jbst.2025.15.3"
+    reason: "동명이인(고고학)"
+    decided: "2026-12-24"
+  - researcher: jeon-sanghak
+    title: "Effects of"
+    doi: "10.1007/s100590050006"
+    reason: "중복: 제목이 잘린 같은 논문의 기록"
+    decided: "2026-12-24"
+  - researcher: song-jinwoong
+    title: "Field Application of A Forest Landscape Zoning Method"
+    doi: "10.15684/formath.10.45"
+    reason: "동명이인(산림)"
+    decided: "2026-12-24"
+  - researcher: song-jinwoong
+    title: "Validation and analysis of 12,000 AI-driven CAR-T designs in the Bits to Binders competition"
+    doi: "10.1038/s44320-026-00246-1"
+    reason: "동명이인(CAR-T 의학)"
+    decided: "2026-12-24"
+  - researcher: song-jinwoong
+    title: "Literacy, Numeracy, and Skill Utilization of Older Workers in South Korea - The Effect of Learning Experiences and Organizational- and Individual-Level Factors"
+    doi: "10.51636/jotd.2018.06.14.2.23"
+    reason: "본인 확인 대기(중고령 근로자 문해력, KCI ART002360460과 같은 논문)"
+    decided: "2026-12-24"
+  - researcher: kim-chanjong
+    title: "1992년도 정기총희 학술발표회 논문요약 ( Abstract ) : 맥락에 따른 고등학교학생들의 과학개념이해차이"
+    reason: "학회 초록(1992)"
+    decided: "2026-12-24"
+  - researcher: kim-heuibaik
+    title: "A Study on the Environmental Factors and Matter Production in Opuntia lanceolata Communities in Hanrim-Eup, Jeju-Do"
+    reason: "본인 확인 대기(1983~1990 생태학, 장남기 공저)"
+    decided: "2026-12-24"
+  - researcher: kim-heuibaik
+    title: "Mathematical and Simulation Models for the Orientation of the Terminal Cladodes of Platyopuntia"
+    reason: "본인 확인 대기(1983~1990 생태학, 장남기 공저)"
+    decided: "2026-12-24"
+  - researcher: kim-heuibaik
+    title: "The Relationship between Photosynthetic Active Radiation and Leaf Orientation"
+    reason: "본인 확인 대기(1983~1990 생태학, 장남기 공저)"
+    decided: "2026-12-24"
+  - researcher: kim-heuibaik
+    title: "A Study on the Decomposition of Litter and the Leaching of Mineral Nutrients in the Stands of Pinus rigida on Mt. Gwan-ak and Pseudosasa japonica on Odong-do"
+    reason: "본인 확인 대기(1983~1990 생태학, 장남기 공저)"
+    decided: "2026-12-24"
+  - researcher: kim-heuibaik
+    title: "A Study of Nitrogen Metabolism in Lemnaceae -Limiting Factors of Distribution of Spirodela Polyrhiza and Lemna aequinoctialis-"
+    reason: "본인 확인 대기(1983~1990 생태학, 장남기 공저)"
+    decided: "2026-12-24"
+  - researcher: kim-heuibaik
+    title: "Environmental factors affecting development of Aspergillus nidulans"
+    reason: "본인 확인 대기(2003 미생물학, 원광대 기록)"
+    decided: "2026-12-24"
+  - researcher: song-jinwoong
+    art: ART002360460
+    reason: "본인 확인 대기(중고령 근로자 문해력)"
+    decided: "2026-12-24"

@@ -2265,12 +2265,6 @@
   "other": 0,
   "papers": [
    {
-    "title": "『The Evolution of Physics (1938)』 에 제시된 ‘전기와 자기’ 영역의 내용 체계 분석",
-    "categories": [
-     "물리 교재·교육과정·물리학사"
-    ]
-   },
-   {
     "title": "고등학교 물리학 I 전자기파 수업 관련 어려움을 극복하기 위한 교사들의 협력적 실천 -‘좋은’ 과학 수업에 관한 인식과 실천의 변화를 중심으로-",
     "categories": [
      "물리 학습의 어려움·문제 해결",
@@ -2311,6 +2305,12 @@
     ]
    },
    {
+    "title": "『The Evolution of Physics (1938)』 에 제시된 ‘전기와 자기’ 영역의 내용 체계 분석",
+    "categories": [
+     "물리 교재·교육과정·물리학사"
+    ]
+   },
+   {
     "title": "과학교과내용학과 과학교육학의 본질 탐구 -‘본질적-총체적’ 관점과 실천전통을 중심으로-",
     "categories": [
      "과학교사 교육·좋은 수업"
@@ -2319,8 +2319,8 @@
   ],
   "international": 0,
   "fields": {
-   "science": 1,
-   "education": 7
+   "science": 0,
+   "education": 8
   },
   "fieldIntl": {
    "science": 0,
@@ -3687,25 +3687,19 @@
     ]
    },
    {
-    "title": "Analysis of the infinite potential well models in the modern physics textbooks",
-    "categories": [
-     "물리 교과서·개념 이해"
-    ]
-   },
-   {
     "title": "Quantum fisher information of an optomechanical force sensor driven by a squeezed vacuum field",
     "categories": [
      "양자광학·광역학"
     ]
    },
    {
-    "title": "전기 회로에 대한 물 회로 비유 모형의 비교 분석",
+    "title": "레이저에 의한 유사 무리(Halo) 현상에 대한 초등예비교사의 이해",
     "categories": [
-     "전기 회로·비유 모형"
+     "물리 교과서·개념 이해"
     ]
    },
    {
-    "title": "레이저에 의한 유사 무리(Halo) 현상에 대한 초등예비교사의 이해",
+    "title": "Analysis of the infinite potential well models in the modern physics textbooks",
     "categories": [
      "물리 교과서·개념 이해"
     ]
@@ -3716,16 +3710,22 @@
      "물리 교과서·개념 이해",
      "전기 회로·비유 모형"
     ]
+   },
+   {
+    "title": "전기 회로에 대한 물 회로 비유 모형의 비교 분석",
+    "categories": [
+     "전기 회로·비유 모형"
+    ]
    }
   ],
   "international": 4,
   "fields": {
-   "science": 5,
-   "education": 2
+   "science": 3,
+   "education": 4
   },
   "fieldIntl": {
-   "science": 4,
-   "education": 0
+   "science": 3,
+   "education": 1
   }
  },
  "shim-jimin": {

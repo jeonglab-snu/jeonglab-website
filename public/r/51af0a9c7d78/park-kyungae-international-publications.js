@@ -300,19 +300,6 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationUrl": "https://openalex.org/W2983821319"
   },
   {
-    "title": "Development of Sea Surface Temperature Retrieval Algorithms for Geostationary Satellite Data (Himawari-8/AHI)",
-    "authors": "Kyung-Ae Park, Hye-Jin Woo, Sung-Rae Chung, Seong-Hoon Cheong",
-    "year": 2019,
-    "venue": "Asia-Pacific Journal of Atmospheric Sciences, 56(2), 187–206",
-    "doi": "10.1007/s13143-019-00148-3",
-    "citations": 21,
-    "citationDatabase": "OpenAlex",
-    "url": "https://doi.org/10.1007/s13143-019-00148-3",
-    "citationCheckedAt": "2026-12-23",
-    "citationUrl": "https://openalex.org/W2986155606",
-    "isDomestic": true
-  },
-  {
     "title": "High-Resolution Sea Surface Temperature Retrieval from Landsat 8 OLI/TIRS Data at Coastal Regions",
     "authors": "Jae-Cheol Jang, Kyung-Ae Park",
     "year": 2019,

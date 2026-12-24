@@ -7838,6 +7838,19 @@
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001112989"
     },
     {
+     "title": "중학교 화학에 적용한 해결자 ·청취자 활동에서 의사소통 불안 수준에 따른 소집단 구성의 효과",
+     "authors": "노태희, 강훈식, 이정순, 김경순, 전경문",
+     "year": 2007,
+     "venue": "대한화학회지, 51(6), 569–576",
+     "doi": "",
+     "kind": "국내 학술논문",
+     "citationCount": 1,
+     "citationDatabase": "KCI",
+     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001207538",
+     "citationCheckedAt": "2026-12-17",
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001207538"
+    },
+    {
      "title": "개념 학습에서 학생들의 개념 이해 수준에 적응적인 CAI의 효과",
      "authors": "김경순, 노태희, 권혁순, 강이영, 왕혜남",
      "year": 2006,
@@ -8200,6 +8213,19 @@
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001114239",
      "citationCheckedAt": "2026-12-23",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001114239"
+    },
+    {
+     "title": "중등 과학 교과서의 화학 단원에 포함된 STS 내용 중 윤리· 가치 영역에 대한 분석",
+     "authors": "차정호, 이혜인, 노태희",
+     "year": 2005,
+     "venue": "대한화학회지, 49(2), 215–223",
+     "doi": "",
+     "kind": "국내 학술논문",
+     "citationCount": 6,
+     "citationDatabase": "KCI",
+     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000954406",
+     "citationCheckedAt": "2026-12-17",
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000954406"
     },
     {
      "title": "7차 초등학교 과학 교과서의 삽화에 나타난 성역할 고정 관념 분석",
@@ -9455,7 +9481,7 @@
      "authors": "박경애, 우혜진, 정성래, 정성훈",
      "year": 2020,
      "venue": "Asia-Pacific Journal of Atmospheric Sciences, 56(2), 187–206",
-     "doi": "",
+     "doi": "10.1007/s13143-019-00148-3",
      "kind": "국내 학술논문",
      "citationCount": 3,
      "citationDatabase": "KCI",
@@ -10387,18 +10413,6 @@
      "citationCount": 69,
      "citationDatabase": "OpenAlex",
      "citationUrl": "https://openalex.org/W2983821319",
-     "citationCheckedAt": "2026-12-23"
-    },
-    {
-     "title": "Development of Sea Surface Temperature Retrieval Algorithms for Geostationary Satellite Data (Himawari-8/AHI)",
-     "authors": "Kyung-Ae Park, Hye-Jin Woo, Sung-Rae Chung, Seong-Hoon Cheong",
-     "year": 2019,
-     "venue": "Asia-Pacific Journal of Atmospheric Sciences, 56(2), 187–206",
-     "doi": "10.1007/s13143-019-00148-3",
-     "kind": "해외 학술논문",
-     "citationCount": 21,
-     "citationDatabase": "OpenAlex",
-     "citationUrl": "https://openalex.org/W2986155606",
      "citationCheckedAt": "2026-12-23"
     },
     {
@@ -20494,7 +20508,7 @@
      "authors": "Jay Hyun Jo, 이신범, Jonathan Hanjin Lee, 장서형, 채승철, 정창욱",
      "year": 2010,
      "venue": "Current Applied Physics, 10(3), 817–820",
-     "doi": "",
+     "doi": "10.1016/j.cap.2009.09.021",
      "kind": "국내 학술논문",
      "citationCount": 0,
      "citationDatabase": "KCI",
@@ -21128,18 +21142,6 @@
      "citationCount": 125,
      "citationDatabase": "OpenAlex",
      "citationUrl": "https://openalex.org/W2016813801",
-     "citationCheckedAt": "2026-12-23"
-    },
-    {
-     "title": "Effects of electrode polarity on filament ruptures during unipolar resistance switchings",
-     "authors": "Jay Hyun Jo, Shin Buhm Lee, Jonathan Hanjin Lee, Seo Hyoung Chang, Seung Chul Chae, Chang Uk Jung",
-     "year": 2009,
-     "venue": "Current Applied Physics, 10(3), 817–820",
-     "doi": "10.1016/j.cap.2009.09.021",
-     "kind": "해외 학술논문",
-     "citationCount": 1,
-     "citationDatabase": "OpenAlex",
-     "citationUrl": "https://openalex.org/W2022634641",
      "citationCheckedAt": "2026-12-23"
     },
     {

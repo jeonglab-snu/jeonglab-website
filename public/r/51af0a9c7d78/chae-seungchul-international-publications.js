@@ -600,18 +600,6 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationUrl": "https://openalex.org/W2016813801"
   },
   {
-    "title": "Effects of electrode polarity on filament ruptures during unipolar resistance switchings",
-    "authors": "Jay Hyun Jo, Shin Buhm Lee, Jonathan Hanjin Lee, Seo Hyoung Chang, Seung Chul Chae, Chang Uk Jung",
-    "year": 2009,
-    "venue": "Current Applied Physics, 10(3), 817–820",
-    "doi": "10.1016/j.cap.2009.09.021",
-    "citations": 1,
-    "citationDatabase": "OpenAlex",
-    "url": "https://doi.org/10.1016/j.cap.2009.09.021",
-    "citationCheckedAt": "2026-12-23",
-    "citationUrl": "https://openalex.org/W2022634641"
-  },
-  {
     "title": "Large 1/f noise of unipolar resistance switching and its percolating nature",
     "authors": "S. B. Lee, S. Park, J. S. Lee, S. C. Chae, S. H. Chang, M. H. Jung, Y. Jo, B. Kahng, B. S. Kang, M.-J. Lee, T. W. Noh",
     "year": 2009,

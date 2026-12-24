@@ -328,7 +328,8 @@
    "과학 영재 학생들이 존경하는 과학자의 조건과 황우석 박사 사건에 대한 과학 영재들의 인식": "R",
    "과학 잡지를 활용한 수업이 과학 비전공 고등학생들의 과학에 대한 태도 및 과학자에 대한 이미지에 미치는 영향": "R",
    "과학영재와 일반학생의 리더십, 과학자에 대한 인식비교 및 ‘과학자 탐구 프로그램’의 개발과 영재수업에의 적용효과": "R",
-   "기원론적 접근법에 따라 개발한 과학사 프로그램이 학생들의 입자론적 물질관 및 과학의 본성에 대한 이해에 미치는 영향": "QR"
+   "기원론적 접근법에 따라 개발한 과학사 프로그램이 학생들의 입자론적 물질관 및 과학의 본성에 대한 이해에 미치는 영향": "QR",
+   "Small-Scale Chemistry(SSC)를 적용한 고등학교 과학 수업의 효과": "R"
   },
   "jeon-sanghak": {
    "Augmenting Microscopes with Smartphones: Relationships Among Academic Emotions and Learning Outcomes in 7th Grade Cell Observation Classes": "R",
@@ -898,7 +899,14 @@
    "인지갈등과 개념변화의 필요조건과 충분조건": "R",
    "The Change of High School Students' Mechanics Conceptions by the Types of Cognitive Conflict Situations": "PR",
    "A Longitudinal Trend Analysis in Scientific Knowledge Achievement Progress": "R",
-   "Students' Responses Confronted with Discrepant Situation Patterns about Inertia Concept": "PR"
+   "Students' Responses Confronted with Discrepant Situation Patterns about Inertia Concept": "PR",
+   "『The Evolution of Physics (1938)』 에 제시된 ‘전기와 자기’ 영역의 내용 체계 분석": "P",
+   "새로운 일반물리학 교재 개발의 가능성과 방향: Leon Cooper 일반물리학 교재의 ‘원자의 구조’단원 특징을 중심으로": "PR",
+   "일반물리학 교재에 나타난 마찰력 관련 서술의 특징: 요철설과 응착설을 중심으로": "P",
+   "대학 일반물리학 교재에 대한 반성과 전망: '원자의 구조' 단원을 중심으로": "PR",
+   "물리 문제 해결의 새로운 접근: House Model의 개발을 중심으로": "R",
+   "각운동량 보존법칙을 이용한 `회전하는 좌표계에서의 여러 가지 운동 예들’에 대한 일관된 설명": "P",
+   "주간보고서에 나타난 전공역학 수강생들의 마찰력에 대한 어려움과 그 어려움의 원인 구조": "P"
   },
   "lee-joonkyu": {
    "생명과학 교과서에 수록된 DNA 종이 모형 분석과 개선된 DNA 종이 모형의 개발": "P",
@@ -1229,7 +1237,9 @@
    "초등학교 과학 수업에 적용한 협동학습 전략에서 보상구조의 효과": "R",
    "해결자？청취자 문제해결 활동에서의 소집단 과정": "R",
    "협동적 CAI에서 소집단 구성 방법의 효과": "R",
-   "협동학습에서 학생의 유화성에 따른 집단 구성의 효과": "R"
+   "협동학습에서 학생의 유화성에 따른 집단 구성의 효과": "R",
+   "중등 과학 교과서의 화학 단원에 포함된 STS 내용 중 윤리· 가치 영역에 대한 분석": "R",
+   "중학교 화학에 적용한 해결자 ·청취자 활동에서 의사소통 불안 수준에 따른 소집단 구성의 효과": "R"
   },
   "park-kyungae": {
    "게이미피케이션 기반 ARCS 동기이론을 적용한 박물관 전시연계 교육프로그램 개발 연구: 국립인천해양박물관 사례를 중심으로": "QR",
@@ -1261,7 +1271,8 @@
    "해양관측을 통해 획득된 과학적 지식에 기반한 과학교과서 동해 해류도": "P",
    "고등학교 과학 교과서 인공위성 해수면온도 영상 오류 분석과 예비교사들의 반응": "P",
    "중등 과학 교과서의 동해 해류도 분석": "P",
-   "중등 과학교과서에서 사용된 염분 단위 분석 및 단위 개정을 위한 제안": "P"
+   "중등 과학교과서에서 사용된 염분 단위 분석 및 단위 개정을 위한 제안": "P",
+   "해양에 대한 호기심과 친근감 향상을 위한 해양캠프 프로그램의 적용: 2004~2012년": "Q"
   },
   "seo-kiweon": {
    "진앙 위치 및 진원 깊이 결정 탐구 프로그램 개발": "PQ",
@@ -1271,7 +1282,10 @@
    "레이저에 의한 유사 무리(Halo) 현상에 대한 초등예비교사의 이해": "PQ",
    "2015 개정 교육과정 물리학 II 교과서의 트랜지스터에 관한 내용 분석": "P",
    "스마트폰 보호 필름을 이용한 빛의 편광 실험": "P",
-   "굴절률에 대한 과학교사들의 인식": "P"
+   "굴절률에 대한 과학교사들의 인식": "P",
+   "Analysis of the infinite potential well models in the modern physics textbooks": "P",
+   "전기 회로에 대한 물 회로 비유 모형의 비교 분석": "P",
+   "대학 물리학 교재에 제시된 반도체와 다이오드의 원리에 관한 내용 분석": "P"
   },
   "shim-jimin": {
    "A Multiweek Experimental Project Bringing Real-World Lithium Batteries into a Third-Year Undergraduate Analytical Chemistry Laboratory": "Q"
@@ -1492,7 +1506,8 @@
    "중학생 과학탐구활동 수행평가 시 채점 방식 및 척도의 수에 따른 신뢰도 분석": "R",
    "관 내 공기 진동 및 종파에 대한 중학교 상위권 학생들의 이해": "P",
    "중학교 통합학급에서 과학 수업 중 정신 지체 학생의 학습 활동 분석": "R",
-   "과학 영재 학생들의 진로 선택 과정에영향을 주는 과학 영재 캠프의 요인 분석": "R"
+   "과학 영재 학생들의 진로 선택 과정에영향을 주는 과학 영재 캠프의 요인 분석": "R",
+   "일반 직업 영역에서 물리 전공의 유용성에 대한 물리 전공자의 인식 조사": "R"
   },
   "yu-junhua": {
    "지능형 과학실 기반 AI 융합 교육 프로그램의 개발": "R",

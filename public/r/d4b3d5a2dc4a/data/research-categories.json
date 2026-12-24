@@ -1,6 +1,6 @@
 {
  "hong-hungi": {
-  "total": 139,
+  "total": 140,
   "categories": [
    {
     "label": "전기화학 센서·전극",
@@ -20,7 +20,7 @@
    },
    {
     "label": "교육과정·화학 수업·탐구",
-    "count": 58
+    "count": 59
    }
   ],
   "other": 34,
@@ -818,12 +818,18 @@
     "categories": [
      "과학영재 교육"
     ]
+   },
+   {
+    "title": "Small-Scale Chemistry(SSC)를 적용한 고등학교 과학 수업의 효과",
+    "categories": [
+     "교육과정·화학 수업·탐구"
+    ]
    }
   ],
   "international": 36,
   "fields": {
    "science": 32,
-   "education": 107
+   "education": 108
   },
   "fieldIntl": {
    "science": 23,
@@ -894,14 +900,14 @@
     2002,
     2006,
     7,
-    0,
+    1,
     [
      0,
      0,
      0,
      0,
      0,
-     0,
+     1,
      0
     ]
    ],

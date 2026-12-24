@@ -1208,6 +1208,14 @@
    "yu-jaehoon"
   ]
  },
+ "10.5012/jkcs.2006.50.3.256": {
+  "title": "Small-Scale Chemistry(SSC)를 적용한 고등학교 과학 수업의 효과",
+  "year": 2006,
+  "url": "https://doi.org/10.5012/jkcs.2006.50.3.256",
+  "researchers": [
+   "hong-hungi"
+  ]
+ },
  "10.5070/t581020235": {
   "title": "Using Lexical Analysis Software to Assess Student Writing in Statistics",
   "year": 2014,
@@ -3717,14 +3725,6 @@
    "jeon-sanghak"
   ]
  },
- "ART001449494": {
-  "title": "Effects of electrode polarity on filament ruptures during unipolar resistance switchings",
-  "year": 2010,
-  "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001449494",
-  "researchers": [
-   "chae-seungchul"
-  ]
- },
  "ART001459498": {
   "title": "중등 과학영재 지도교사의 수업 전문성에 관한 사례연구",
   "year": 2010,
@@ -5029,14 +5029,6 @@
    "jeon-sanghak"
   ]
  },
- "ART002587555": {
-  "title": "Development of Sea Surface Temperature Retrieval Algorithms for Geostationary Satellite Data (Himawari-8/AHI)",
-  "year": 2020,
-  "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002587555",
-  "researchers": [
-   "park-kyungae"
-  ]
- },
  "ART002593563": {
   "title": "유전 영역에서의 우성 돌연변이에 대한 분자적인 특징의 이해",
   "year": 2020,
@@ -5645,6 +5637,14 @@
   "url": "https://openalex.org/W943164693",
   "researchers": [
    "martin-sonya"
+  ]
+ },
+ "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000954406": {
+  "title": "중등 과학 교과서의 화학 단원에 포함된 STS 내용 중 윤리· 가치 영역에 대한 분석",
+  "year": 2005,
+  "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000954406",
+  "researchers": [
+   "noh-taehee"
   ]
  }
 }

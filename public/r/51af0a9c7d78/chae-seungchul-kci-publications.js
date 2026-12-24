@@ -103,7 +103,7 @@ window.KCI_PUBLICATIONS = [
     "authors": "Jay Hyun Jo, 이신범, Jonathan Hanjin Lee, 장서형, 채승철, 정창욱",
     "year": 2010,
     "venue": "Current Applied Physics, 10(3), 817–820",
-    "doi": "",
+    "doi": "10.1016/j.cap.2009.09.021",
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001449494",

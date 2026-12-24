@@ -35,6 +35,19 @@
     '물리식의 의미에 대한 분석': 'education',
     'How to compare the social foundations of science culture': 'education',
     'A New Method of Understanding Learning in Science Centers': 'education',
+    // 과학 학술지에 실린 물리·해양 교육 연구(정대홍 교수 확인, 2026-12-24)
+    '『The Evolution of Physics (1938)』': 'education',
+    '새로운 일반물리학 교재 개발의 가능성과 방향': 'education',
+    '일반물리학 교재에 나타난 마찰력 관련 서술': 'education',
+    '대학 일반물리학 교재에 대한 반성과 전망': 'education',
+    '물리 문제 해결의 새로운 접근': 'education',
+    '각운동량 보존법칙을 이용한 `회전하는 좌표계': 'education',
+    '주간보고서에 나타난 전공역학 수강생들의 마찰력': 'education',
+    '해양에 대한 호기심과 친근감 향상을 위한 해양캠프': 'education',
+    'Analysis of the infinite potential well models in the modern physics textbooks': 'education',
+    '전기 회로에 대한 물 회로 비유 모형': 'education',
+    '대학 물리학 교재에 제시된 반도체와 다이오드': 'education',
+    '일반 직업 영역에서 물리 전공의 유용성': 'education',
   };
   const norm = s => String(s || '').normalize('NFC').toLowerCase().replace(/\s+/g, ' ').trim();
   const ov = Object.entries(OVERRIDES).map(([k, v]) => [norm(k), v]);

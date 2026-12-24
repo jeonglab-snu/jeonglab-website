@@ -1,6 +1,6 @@
 {
  "chae-seungchul": {
-  "total": 76,
+  "total": 75,
   "categories": [
    {
     "label": "강유전체 박막(HfO₂·ZrO₂)",
@@ -19,7 +19,7 @@
     "count": 15
    }
   ],
-  "other": 23,
+  "other": 22,
   "papers": [
    {
     "title": "Bulklike Costless Domain Walls Driven by Phonon Pair Condensation in HfO 2",
@@ -358,10 +358,6 @@
     "categories": []
    },
    {
-    "title": "Effects of electrode polarity on filament ruptures during unipolar resistance switchings",
-    "categories": []
-   },
-   {
     "title": "Large 1/f noise of unipolar resistance switching and its percolating nature",
     "categories": []
    },
@@ -460,13 +456,13 @@
     "categories": []
    }
   ],
-  "international": 63,
+  "international": 62,
   "fields": {
-   "science": 70,
+   "science": 69,
    "education": 6
   },
   "fieldIntl": {
-   "science": 63,
+   "science": 62,
    "education": 0
   },
   "trend": [
@@ -518,7 +514,7 @@
    [
     2007,
     2011,
-    18,
+    17,
     0,
     [
      0,
@@ -7539,47 +7535,6 @@
   "other": 7,
   "papers": [
    {
-    "title": "『The Evolution of Physics (1938)』 에 제시된 ‘전기와 자기’ 영역의 내용 체계 분석",
-    "categories": [
-     "물리 교재·교육과정·물리학사"
-    ]
-   },
-   {
-    "title": "새로운 일반물리학 교재 개발의 가능성과 방향: Leon Cooper 일반물리학 교재의 ‘원자의 구조’단원 특징을 중심으로",
-    "categories": [
-     "물리 교재·교육과정·물리학사"
-    ]
-   },
-   {
-    "title": "일반물리학 교재에 나타난 마찰력 관련 서술의 특징: 요철설과 응착설을 중심으로",
-    "categories": [
-     "물리 학습의 어려움·문제 해결",
-     "물리 교재·교육과정·물리학사"
-    ]
-   },
-   {
-    "title": "대학 일반물리학 교재에 대한 반성과 전망: '원자의 구조' 단원을 중심으로",
-    "categories": [
-     "물리 교재·교육과정·물리학사"
-    ]
-   },
-   {
-    "title": "물리 문제 해결의 새로운 접근: House Model의 개발을 중심으로",
-    "categories": [
-     "물리 학습의 어려움·문제 해결"
-    ]
-   },
-   {
-    "title": "각운동량 보존법칙을 이용한 `회전하는 좌표계에서의 여러 가지 운동 예들’에 대한 일관된 설명",
-    "categories": []
-   },
-   {
-    "title": "주간보고서에 나타난 전공역학 수강생들의 마찰력에 대한 어려움과 그 어려움의 원인 구조",
-    "categories": [
-     "물리 학습의 어려움·문제 해결"
-    ]
-   },
-   {
     "title": "고등학교 물리학 I 전자기파 수업 관련 어려움을 극복하기 위한 교사들의 협력적 실천 -‘좋은’ 과학 수업에 관한 인식과 실천의 변화를 중심으로-",
     "categories": [
      "물리 학습의 어려움·문제 해결",
@@ -7616,6 +7571,12 @@
     "title": "고등학교 양자역학 내용 체계 정립을 위한 기초 연구 1: 『The Evolution of Physics』를 중심으로",
     "categories": [
      "물리 학습의 어려움·문제 해결",
+     "물리 교재·교육과정·물리학사"
+    ]
+   },
+   {
+    "title": "『The Evolution of Physics (1938)』 에 제시된 ‘전기와 자기’ 영역의 내용 체계 분석",
+    "categories": [
      "물리 교재·교육과정·물리학사"
     ]
    },
@@ -7666,6 +7627,12 @@
     ]
    },
    {
+    "title": "새로운 일반물리학 교재 개발의 가능성과 방향: Leon Cooper 일반물리학 교재의 ‘원자의 구조’단원 특징을 중심으로",
+    "categories": [
+     "물리 교재·교육과정·물리학사"
+    ]
+   },
+   {
     "title": "Reflection and Outlook on Special Relativity Education from the Perspective of Einstein: Focusing on Research Papers Published in Korea",
     "categories": [
      "물리 교재·교육과정·물리학사"
@@ -7707,6 +7674,13 @@
     ]
    },
    {
+    "title": "일반물리학 교재에 나타난 마찰력 관련 서술의 특징: 요철설과 응착설을 중심으로",
+    "categories": [
+     "물리 학습의 어려움·문제 해결",
+     "물리 교재·교육과정·물리학사"
+    ]
+   },
+   {
     "title": "해석학과 과학교육 : 개념변화이론에의 함의를 중심으로",
     "categories": [
      "개념변화·정신모형"
@@ -7715,6 +7689,18 @@
    {
     "title": "Why students still can't solve physics problems after solving over 2000 problems",
     "categories": []
+   },
+   {
+    "title": "대학 일반물리학 교재에 대한 반성과 전망: '원자의 구조' 단원을 중심으로",
+    "categories": [
+     "물리 교재·교육과정·물리학사"
+    ]
+   },
+   {
+    "title": "물리 문제 해결의 새로운 접근: House Model의 개발을 중심으로",
+    "categories": [
+     "물리 학습의 어려움·문제 해결"
+    ]
    },
    {
     "title": "초등학교 자기장 수업에서 한 교사가 경험한 딜레마에 관한 고찰",
@@ -7775,6 +7761,16 @@
    },
    {
     "title": "Comparison of Difficulties Experienced by Undergraduate and Graduate Student in Learning Lagrange's Equation in Mechanics Courses",
+    "categories": [
+     "물리 학습의 어려움·문제 해결"
+    ]
+   },
+   {
+    "title": "각운동량 보존법칙을 이용한 `회전하는 좌표계에서의 여러 가지 운동 예들’에 대한 일관된 설명",
+    "categories": []
+   },
+   {
+    "title": "주간보고서에 나타난 전공역학 수강생들의 마찰력에 대한 어려움과 그 어려움의 원인 구조",
     "categories": [
      "물리 학습의 어려움·문제 해결"
     ]
@@ -7959,8 +7955,8 @@
   ],
   "international": 10,
   "fields": {
-   "science": 7,
-   "education": 62
+   "science": 0,
+   "education": 69
   },
   "fieldIntl": {
    "science": 0,
@@ -7970,10 +7966,10 @@
    [
     2022,
     2026,
-    1,
-    7,
+    0,
+    8,
     [
-     2,
+     3,
      0,
      0,
      0,
@@ -7985,13 +7981,13 @@
    [
     2017,
     2021,
-    1,
-    11,
+    0,
+    12,
     [
      3,
      0,
      0,
-     3,
+     4,
      0,
      5,
      0
@@ -8000,25 +7996,25 @@
    [
     2012,
     2016,
-    3,
-    12,
+    0,
+    15,
     [
-     2,
-     0,
-     2,
-     5,
-     0,
      3,
+     0,
+     2,
+     6,
+     0,
+     4,
      0
     ]
    ],
    [
     2007,
     2011,
-    2,
-    19,
+    0,
+    21,
     [
-     5,
+     7,
      0,
      0,
      2,
@@ -8757,7 +8753,7 @@
   ]
  },
  "noh-taehee": {
-  "total": 265,
+  "total": 267,
   "categories": [
    {
     "label": "교사 발문·노티싱",
@@ -8765,11 +8761,11 @@
    },
    {
     "label": "과학의 본성(NOS)·STS",
-    "count": 21
+    "count": 22
    },
    {
     "label": "교과서·지도서·평가 분석",
-    "count": 51
+    "count": 52
    },
    {
     "label": "증강현실·디지털 학습",
@@ -8780,7 +8776,7 @@
     "count": 49
    }
   ],
-  "other": 143,
+  "other": 144,
   "papers": [
    {
     "title": "ERRATUM",
@@ -9824,6 +9820,10 @@
     "categories": []
    },
    {
+    "title": "중학교 화학에 적용한 해결자 ·청취자 활동에서 의사소통 불안 수준에 따른 소집단 구성의 효과",
+    "categories": []
+   },
+   {
     "title": "개념 학습에서 학생들의 개념 이해 수준에 적응적인 CAI의 효과",
     "categories": []
    },
@@ -9946,6 +9946,13 @@
    {
     "title": "협동적 CAI에서 소집단 구성 방법에 따른 언어적 상호작용",
     "categories": []
+   },
+   {
+    "title": "중등 과학 교과서의 화학 단원에 포함된 STS 내용 중 윤리· 가치 영역에 대한 분석",
+    "categories": [
+     "과학의 본성(NOS)·STS",
+     "교과서·지도서·평가 분석"
+    ]
    },
    {
     "title": "7차 초등학교 과학 교과서의 삽화에 나타난 성역할 고정 관념 분석",
@@ -10124,7 +10131,7 @@
   "international": 0,
   "fields": {
    "science": 1,
-   "education": 264
+   "education": 266
   },
   "fieldIntl": {
    "science": 0,
@@ -10180,14 +10187,14 @@
     2007,
     2011,
     0,
-    70,
+    71,
     [
      1,
      0,
      0,
      25,
      9,
-     35,
+     36,
      0
     ]
    ],
@@ -10195,14 +10202,14 @@
     2002,
     2006,
     0,
-    67,
+    68,
     [
      1,
      0,
      0,
      13,
      11,
-     42,
+     43,
      0
     ]
    ]
@@ -10711,15 +10718,15 @@
   ]
  },
  "park-kyungae": {
-  "total": 157,
+  "total": 156,
   "categories": [
    {
     "label": "위성 해양 원격탐사",
-    "count": 87
+    "count": 86
    },
    {
     "label": "해양 물리·해양환경",
-    "count": 84
+    "count": 83
    },
    {
     "label": "해양 위험물질·선박 탐지",
@@ -11068,13 +11075,6 @@
     ]
    },
    {
-    "title": "Development of Sea Surface Temperature Retrieval Algorithms for Geostationary Satellite Data (Himawari-8/AHI)",
-    "categories": [
-     "위성 해양 원격탐사",
-     "해양 물리·해양환경"
-    ]
-   },
-   {
     "title": "High-Resolution Sea Surface Temperature Retrieval from Landsat 8 OLI/TIRS Data at Coastal Regions",
     "categories": [
      "해양 물리·해양환경"
@@ -11352,10 +11352,6 @@
      "위성 해양 원격탐사",
      "해양 물리·해양환경"
     ]
-   },
-   {
-    "title": "해양에 대한 호기심과 친근감 향상을 위한 해양캠프 프로그램의 적용: 2004~2012년",
-    "categories": []
    },
    {
     "title": "Effects of El Niño on spring phenology of the highest mountain in north-east Asia",
@@ -11686,6 +11682,10 @@
     ]
    },
    {
+    "title": "해양에 대한 호기심과 친근감 향상을 위한 해양캠프 프로그램의 적용: 2004~2012년",
+    "categories": []
+   },
+   {
     "title": "고등학교 과학 교과서 인공위성 해수면온도 영상 오류 분석과 예비교사들의 반응",
     "categories": [
      "위성 해양 원격탐사",
@@ -11709,8 +11709,8 @@
   ],
   "international": 65,
   "fields": {
-   "science": 127,
-   "education": 30
+   "science": 125,
+   "education": 31
   },
   "fieldIntl": {
    "science": 65,
@@ -11735,7 +11735,7 @@
    [
     2017,
     2021,
-    54,
+    53,
     7,
     [
      5,
@@ -11750,12 +11750,12 @@
    [
     2012,
     2016,
-    22,
-    3,
+    21,
+    4,
     [
      3,
      0,
-     0,
+     1,
      0,
      0,
      0,
@@ -12614,12 +12614,6 @@
   "other": 4,
   "papers": [
    {
-    "title": "Analysis of the infinite potential well models in the modern physics textbooks",
-    "categories": [
-     "물리 교과서·개념 이해"
-    ]
-   },
-   {
     "title": "Dissipative control of mechanical steady states in quadratic optomechanics",
     "categories": [
      "양자광학·광역학"
@@ -12638,20 +12632,10 @@
     ]
    },
    {
-    "title": "전기 회로에 대한 물 회로 비유 모형의 비교 분석",
-    "categories": [
-     "전기 회로·비유 모형"
-    ]
-   },
-   {
     "title": "Quantum Metrology Based on Nonclassical Atomic States",
     "categories": [
      "양자광학·광역학"
     ]
-   },
-   {
-    "title": "대학 물리학 교재에 제시된 반도체와 다이오드의 원리에 관한 내용 분석",
-    "categories": []
    },
    {
     "title": "Squeezed-light-driven force detection with an optomechanical cavity in a Mach–Zehnder interferometer",
@@ -12718,6 +12702,12 @@
     "categories": []
    },
    {
+    "title": "Analysis of the infinite potential well models in the modern physics textbooks",
+    "categories": [
+     "물리 교과서·개념 이해"
+    ]
+   },
+   {
     "title": "레이저에 의한 유사 무리(Halo) 현상에 대한 초등예비교사의 이해",
     "categories": [
      "물리 교과서·개념 이해"
@@ -12731,6 +12721,16 @@
     ]
    },
    {
+    "title": "전기 회로에 대한 물 회로 비유 모형의 비교 분석",
+    "categories": [
+     "전기 회로·비유 모형"
+    ]
+   },
+   {
+    "title": "대학 물리학 교재에 제시된 반도체와 다이오드의 원리에 관한 내용 분석",
+    "categories": []
+   },
+   {
     "title": "스마트폰 보호 필름을 이용한 빛의 편광 실험",
     "categories": []
    },
@@ -12741,21 +12741,21 @@
   ],
   "international": 15,
   "fields": {
-   "science": 18,
-   "education": 4
+   "science": 15,
+   "education": 7
   },
   "fieldIntl": {
-   "science": 15,
-   "education": 0
+   "science": 14,
+   "education": 1
   },
   "trend": [
    [
     2022,
     2026,
-    5,
-    2,
+    3,
+    4,
     [
-     1,
+     3,
      1,
      0,
      0,
@@ -12767,10 +12767,10 @@
    [
     2017,
     2021,
-    6,
-    2,
+    5,
+    3,
     [
-     2,
+     3,
      0,
      0,
      0,
@@ -13511,12 +13511,6 @@
   "other": 32,
   "papers": [
    {
-    "title": "일반 직업 영역에서 물리 전공의 유용성에 대한 물리 전공자의 인식 조사",
-    "categories": [
-     "물리 개념 학습"
-    ]
-   },
-   {
     "title": "유물 편경의 음향 분석을 통한 아악 황종음고의 추정",
     "categories": []
    },
@@ -13644,6 +13638,12 @@
     "categories": []
    },
    {
+    "title": "일반 직업 영역에서 물리 전공의 유용성에 대한 물리 전공자의 인식 조사",
+    "categories": [
+     "물리 개념 학습"
+    ]
+   },
+   {
     "title": "표면전하분포모형을 강조한 전기회로에 대한 중등학생의 이해",
     "categories": [
      "물리 개념 학습"
@@ -13726,8 +13726,8 @@
   ],
   "international": "N.A.",
   "fields": {
-   "science": 4,
-   "education": 42
+   "science": 3,
+   "education": 43
   },
   "fieldIntl": {
    "science": "N.A.",
@@ -13767,15 +13767,15 @@
    [
     2012,
     2016,
-    1,
-    25,
+    0,
+    26,
     [
      2,
      0,
      1,
      5,
      7,
-     10,
+     11,
      0
     ]
    ],

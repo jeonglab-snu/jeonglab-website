@@ -1054,5 +1054,16 @@ window.KCI_PUBLICATIONS = [
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002060830",
     "citationCheckedAt": "2026-12-24"
+  },
+  {
+    "title": "Small-Scale Chemistry(SSC)를 적용한 고등학교 과학 수업의 효과",
+    "authors": "홍훈기, 유미현, 윤희숙",
+    "year": 2006,
+    "venue": "대한화학회지, 50(3), 256–262",
+    "doi": "10.5012/jkcs.2006.50.3.256",
+    "citations": 15,
+    "citationDatabase": "KCI",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001012974",
+    "citationCheckedAt": "2026-12-24"
   }
 ];

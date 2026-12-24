@@ -2178,6 +2178,17 @@ window.KCI_PUBLICATIONS = [
     "citationCheckedAt": "2026-12-23"
   },
   {
+    "title": "중학교 화학에 적용한 해결자 ·청취자 활동에서 의사소통 불안 수준에 따른 소집단 구성의 효과",
+    "authors": "노태희, 강훈식, 이정순, 김경순, 전경문",
+    "year": 2007,
+    "venue": "대한화학회지, 51(6), 569–576",
+    "doi": "",
+    "citations": 1,
+    "citationDatabase": "KCI",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001207538",
+    "citationCheckedAt": "2026-12-17"
+  },
+  {
     "title": "개념 학습에서 학생들의 개념 이해 수준에 적응적인 CAI의 효과",
     "authors": "김경순, 노태희, 권혁순, 강이영, 왕혜남",
     "year": 2006,
@@ -2484,6 +2495,17 @@ window.KCI_PUBLICATIONS = [
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001114239",
     "citationCheckedAt": "2026-12-23"
+  },
+  {
+    "title": "중등 과학 교과서의 화학 단원에 포함된 STS 내용 중 윤리· 가치 영역에 대한 분석",
+    "authors": "차정호, 이혜인, 노태희",
+    "year": 2005,
+    "venue": "대한화학회지, 49(2), 215–223",
+    "doi": "",
+    "citations": 6,
+    "citationDatabase": "KCI",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000954406",
+    "citationCheckedAt": "2026-12-17"
   },
   {
     "title": "7차 초등학교 과학 교과서의 삽화에 나타난 성역할 고정 관념 분석",

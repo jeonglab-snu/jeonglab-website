@@ -78,5 +78,7 @@ export function dupKeys(p) {
   if (p.title) keys.push(`title:${p.year}:${norm(p.title)}`);
   const vp = volPage(p.venue);
   if (vp && p.year) keys.push(`vp:${p.year}:${vp}`);
+  // 온라인 게재 연도와 권·호 연도가 달라도 제목과 권·쪽이 같으면 같은 논문
+  if (vp && p.title) keys.push(`title+vp:${norm(p.title)}:${vp}`);
   return keys;
 }

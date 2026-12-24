@@ -444,7 +444,7 @@ window.KCI_PUBLICATIONS = [
     "authors": "박경애, 우혜진, 정성래, 정성훈",
     "year": 2020,
     "venue": "Asia-Pacific Journal of Atmospheric Sciences, 56(2), 187–206",
-    "doi": "",
+    "doi": "10.1007/s13143-019-00148-3",
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002587555",

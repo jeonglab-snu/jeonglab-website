@@ -1,0 +1,1 @@
+window.KCI_PUBLICATIONS = [];

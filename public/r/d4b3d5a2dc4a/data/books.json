@@ -1,0 +1,419 @@
+{
+ "checkedAt": "2026-12-24",
+ "method": "YES24 저자명 검색과 각 도서의 저자 소개·목차, OpenAlex 저자 기록의 책·북 챕터를 대조했습니다. 저자 소개나 소속, 본인 연구 주제·공동연구자로 본인임을 확인한 것만 싣습니다. 감수만 한 책은 넣지 않습니다.",
+ "pending": {
+  "jeon-sanghak": "본인 확인을 기다리는 도서: 캠벨 생명과학·캠벨 생명과학 포커스, 유전학의 이해, 유전학 입문, 발생생물학, 생명과학 길라잡이(이상 역서), 생명과학의 이해(2002). 옮긴이 이름은 같지만 서점 페이지에 저자 소개가 없어 건수에 넣지 않았습니다.",
+  "song-jinwoong": "본인 확인을 기다리는 도서: 동아출판 고등학교 통합과학 자습서·평가문제집(2018). 저자 소개가 없어 건수에 넣지 않았습니다.",
+  "kim-chanjong": "본인 확인을 기다리는 도서: 동아출판 중학교 과학 1 자습서·평가문제집. 저자 소개가 없어 건수에 넣지 않았습니다."
+ },
+ "researchers": {
+  "kim-chanjong": {
+   "items": [
+    {
+     "year": 2022,
+     "published": "2022-03-05",
+     "title": "지구과학교육론",
+     "type": "저서",
+     "region": "국내",
+     "meta": "북스힐 · 공저(김찬종, 곽영순, 김종희, 김형범, 남윤경, 박영신 외)",
+     "note": "ISBN 9791159714160 · 본인 연구 주제·공저자와 일치",
+     "url": "https://www.yes24.com/product/goods/108192018",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2012,
+     "published": "2012-02-28",
+     "title": "포트폴리오 교수 학습 및 평가",
+     "type": "저서",
+     "region": "국내",
+     "meta": "교육과학사 · 김찬종",
+     "note": "ISBN 9788925405704 · 본인 연구 주제·공저자와 일치",
+     "url": "https://www.yes24.com/product/goods/6745854",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2010,
+     "published": "2010-02-20",
+     "title": "비형식 과학 학습의 이해",
+     "type": "저서",
+     "region": "국내",
+     "meta": "북스힐 · 김찬종 외",
+     "note": "ISBN 9788955266597 · 본인 연구 주제·공저자와 일치",
+     "url": "https://www.yes24.com/product/goods/3731652",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2008,
+     "published": "2008-03-01",
+     "title": "지구과학 교재 연구 및 지도",
+     "type": "교재·교육자료",
+     "region": "국내",
+     "meta": "자유아카데미 · 김찬종 외",
+     "note": "ISBN 9788973386918 · 본인 연구 주제·공저자와 일치",
+     "url": "https://www.yes24.com/product/goods/3444512",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2002,
+     "published": "2002-09-30",
+     "title": "과학교육학개론",
+     "type": "저서",
+     "region": "국내",
+     "meta": "북스힐 · 공저(김찬종, 채동현, 임채성)",
+     "note": "ISBN 9788988441091 · 본인 연구 주제·공저자와 일치",
+     "url": "https://www.yes24.com/product/goods/27566",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2023,
+     "published": "2023",
+     "title": "Republic of Korea: Cultivating Key Competences",
+     "type": "북 챕터",
+     "region": "해외",
+     "meta": "Springer · UNIPA Springer Series · 공저(Junehee Yoo, Euichang Choi, Dongil Kim, Kyunghee So, Chan-Jong Kim 외)",
+     "note": "OpenAlex 저자 기록에서 확인",
+     "url": "https://doi.org/10.1007/978-3-031-23281-7_7",
+     "link": "출판사 서지"
+    },
+    {
+     "year": 2017,
+     "published": "2017",
+     "title": "Understanding students’ co-construction processes of scientific modelling in Korean junior high school classrooms",
+     "type": "북 챕터",
+     "region": "해외",
+     "meta": "Routledge · Studies in Science Education in the Asia-Pacific Region · 공저(Chan-Jong Kim, Min-Suk Kim, Hyun Seok Oh, Jeong A Lee, Seung-Urn Choe 외)",
+     "note": "OpenAlex 저자 기록에서 확인",
+     "url": "https://doi.org/10.4324/9781315717678-5",
+     "link": "출판사 서지"
+    },
+    {
+     "year": 2013,
+     "published": "2013",
+     "title": "Employing a Sociohistorical Perspective for Understanding the Impact of Ideology and Policy on Educational Achievement in the Republic of Korea",
+     "type": "북 챕터",
+     "region": "해외",
+     "meta": "Springer · Closing the Achievement Gap from an International Perspective · 공저(Sonya N. Martin, Seung-Urn Choe, Chan-Jong Kim, Youngsun Kwak)",
+     "note": "OpenAlex 저자 기록에서 확인",
+     "url": "https://doi.org/10.1007/978-94-007-4357-1_11",
+     "link": "출판사 서지"
+    },
+    {
+     "year": 2013,
+     "published": "2013",
+     "title": "Learning Affordances: Understanding Visitors’ Learning in Science Museum Environment",
+     "type": "북 챕터",
+     "region": "해외",
+     "meta": "Springer · Contributions from Science Education Research · 공저(Hyeonjeong Shin, Eun Ji Park, Chan-Jong Kim)",
+     "note": "OpenAlex 저자 기록에서 확인",
+     "url": "https://doi.org/10.1007/978-94-007-7281-6_19",
+     "link": "출판사 서지"
+    }
+   ]
+  },
+  "kim-heuibaik": {
+   "items": [
+    {
+     "year": 2013,
+     "published": "2013-03-15",
+     "title": "생명과학 교재 연구 및 지도",
+     "type": "교재·교육자료",
+     "region": "국내",
+     "meta": "교육과학사 · 공저(김희백, 심규철 외)",
+     "note": "ISBN 9788925406923 · 본인 연구 주제·공저자와 일치",
+     "url": "https://www.yes24.com/product/goods/8646006",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2019,
+     "published": "2019",
+     "title": "과학 논변활동을 위한 반응적 교수",
+     "type": "저서",
+     "region": "국내",
+     "meta": "북스힐",
+     "note": "생물교육과 교수 소개 페이지의 저술 목록에서 확인",
+     "url": "https://biologyedu.snu.ac.kr/snu__professor/%EA%B9%80%ED%9D%AC%EB%B0%B1/",
+     "link": "학과 교수 소개"
+    },
+    {
+     "year": 2012,
+     "published": "2012",
+     "title": "Exploring Middle School Students’ Attitudinal Changes Towards Science Through Participation in Club Activities in Creating and Publishing a Science Magazine",
+     "type": "북 챕터",
+     "region": "해외",
+     "meta": "SensePublishers · Biology Education for Social and Sustainable Development · 공저(Minjoo Lee, Heui-Baik Kim)",
+     "note": "OpenAlex 저자 기록에서 확인",
+     "url": "https://doi.org/10.1007/978-94-6091-927-5_27",
+     "link": "출판사 서지"
+    },
+    {
+     "year": 2012,
+     "published": "2012",
+     "title": "Fostering Creativity and Sustainability through the 2009 Science Curriculum in Korea",
+     "type": "북 챕터",
+     "region": "해외",
+     "meta": "SensePublishers · Biology Education for Social and Sustainable Development · 공저(Heui-Baik Kim, Sun-Kyung Lee)",
+     "note": "OpenAlex 저자 기록에서 확인",
+     "url": "https://doi.org/10.1007/978-94-6091-927-5_38",
+     "link": "출판사 서지"
+    },
+    {
+     "year": 2012,
+     "published": "2012",
+     "title": "The Influence of Prompts on Students’ Thinking Processes in Dinosaur Exhibits",
+     "type": "북 챕터",
+     "region": "해외",
+     "meta": "SensePublishers · Biology Education for Social and Sustainable Development · 공저(Eunhee Kang, Jane Jiyoung Lee, Heui-Baik Kim)",
+     "note": "OpenAlex 저자 기록에서 확인",
+     "url": "https://doi.org/10.1007/978-94-6091-927-5_20",
+     "link": "출판사 서지"
+    },
+    {
+     "year": 2002,
+     "published": "2002",
+     "title": "Curriculum Development and Learning Environment Research in Korea",
+     "type": "북 챕터",
+     "region": "해외",
+     "meta": "World Scientific · Studies in Educational Learning Environments · 공저(Seon Uk Lee, Heui Baik Kim)",
+     "note": "OpenAlex 저자 기록에서 확인",
+     "url": "https://doi.org/10.1142/9789812777133_0008",
+     "link": "출판사 서지"
+    }
+   ]
+  },
+  "song-jinwoong": {
+   "items": [
+    {
+     "year": 2024,
+     "published": "2024-04-30",
+     "title": "서울대 석학이 알려주는 자녀 교육법: 과학",
+     "type": "저서",
+     "region": "국내",
+     "meta": "서울대학교출판문화원 · 송진웅",
+     "note": "ISBN 9788952134028 · 서울대 교수 총서",
+     "url": "https://www.yes24.com/product/goods/126307699",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2019,
+     "published": "2019-06-10",
+     "title": "미래 학교교육",
+     "type": "저서",
+     "region": "국내",
+     "meta": "북스힐 · 송진웅 외",
+     "note": "ISBN 9791159712159 · 본인 연구 주제·공저자와 일치",
+     "url": "https://www.yes24.com/product/goods/95923848",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2018,
+     "published": "2018-06-27",
+     "title": "교실과 문화",
+     "type": "저서",
+     "region": "국내",
+     "meta": "북스힐 · 송진웅 외",
+     "note": "ISBN 9791159711459 · 본인 연구 주제·공저자와 일치",
+     "url": "https://www.yes24.com/product/goods/62275764",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2016,
+     "published": "2016-05-16",
+     "title": "과학과 사회주의",
+     "type": "역서",
+     "region": "국내",
+     "meta": "한국문화사 · 게리 워스키 지음, 송진웅 옮김",
+     "note": "ISBN 9788968173622 · YES24 저자 소개로 본인 확인",
+     "url": "https://www.yes24.com/product/goods/27639079",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2008,
+     "published": "2008-08-05",
+     "title": "패션이 물리천지",
+     "type": "저서",
+     "region": "국내",
+     "meta": "이치 · 공저(송진웅, 조광희, 곽성일, 김소희, 남정아, 박미화)",
+     "note": "ISBN 9788991215535 · YES24 저자 소개로 본인 확인",
+     "url": "https://www.yes24.com/product/goods/3033791",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2007,
+     "published": "2007-03-09",
+     "title": "과학적 발견의 패턴",
+     "type": "역서",
+     "region": "국내",
+     "meta": "사이언스북스 · 노우드 러셀 핸슨 지음, 송진웅·조숙경 옮김",
+     "note": "ISBN 9788983711946 · YES24 저자 소개로 본인 확인",
+     "url": "https://www.yes24.com/product/goods/2500130",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2006,
+     "published": "2006-07-25",
+     "title": "물리학의 역사와 철학",
+     "type": "역서",
+     "region": "국내",
+     "meta": "북스힐 · 쿠싱 지음, 송진웅 외 옮김",
+     "note": "ISBN 9788955263350 · 본인 연구 주제·공저자와 일치",
+     "url": "https://www.yes24.com/product/goods/2159194",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2004,
+     "published": "2004-04-05",
+     "title": "학생의 물리 오개념지도",
+     "type": "교재·교육자료",
+     "region": "국내",
+     "meta": "북스힐 · 송진웅 외",
+     "note": "ISBN 9788955261721 · 본인 연구 주제·공저자와 일치",
+     "url": "https://www.yes24.com/product/goods/1394727",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2003,
+     "published": "2003-03-15",
+     "title": "과학과 교재연구 및 지도",
+     "type": "교재·교육자료",
+     "region": "국내",
+     "meta": "시그마프레스 · 공저(송진웅, 권성기 외)",
+     "note": "ISBN 9788984452497 · 본인 연구 주제·공저자와 일치",
+     "url": "https://www.yes24.com/product/goods/379864",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2023,
+     "published": "2023",
+     "title": "The Meanings of Physics Equations in the Context of the Interplay between Physics and Mathematics",
+     "type": "북 챕터",
+     "region": "해외",
+     "meta": "AIP Publishing · The International Handbook of Physics Education Research: Special Topics · 공저(Minchul Kim, Yongwook Cheong, Jinwoong Song)",
+     "note": "OpenAlex 저자 기록에서 확인",
+     "url": "https://doi.org/10.1063/9780735425514_019",
+     "link": "출판사 서지"
+    },
+    {
+     "year": 2021,
+     "published": "2021",
+     "title": "The Pursuit of Understanding Science Classroom Culture in Korea and East Asia",
+     "type": "북 챕터",
+     "region": "해외",
+     "meta": "Springer · Science Education Research and Practice from Japan",
+     "note": "OpenAlex 저자 기록에서 확인",
+     "url": "https://doi.org/10.1007/978-981-16-2746-0_2",
+     "link": "출판사 서지"
+    },
+    {
+     "year": 2020,
+     "published": "2020",
+     "title": "Representations of Nature of Science in New Korean Science Textbooks: The Case of ‘Scientific Inquiry and Experimentation’",
+     "type": "북 챕터",
+     "region": "해외",
+     "meta": "Springer · Science Education in the 21st Century · 공저(Seungran Yang, Wonyong Park, Jinwoong Song)",
+     "note": "OpenAlex 저자 기록에서 확인",
+     "url": "https://doi.org/10.1007/978-981-15-5155-0_2",
+     "link": "출판사 서지"
+    },
+    {
+     "year": 2019,
+     "published": "2019",
+     "title": "Between realism and constructivism",
+     "type": "북 챕터",
+     "region": "해외",
+     "meta": "Routledge · The Past, Present, and Future of Integrated History and Philosophy of Science · 공저(Wonyong Park, Jinwoong Song)",
+     "note": "OpenAlex 저자 기록에서 확인",
+     "url": "https://doi.org/10.4324/9781351214827-14",
+     "link": "출판사 서지"
+    },
+    {
+     "year": 2013,
+     "published": "2013",
+     "title": "Trends in HPS/NOS Research in Korean Science Education",
+     "type": "북 챕터",
+     "region": "해외",
+     "meta": "Springer · International Handbook of Research in History, Philosophy and Science Teaching · 공저(Jinwoong Song, Yong Jae Joung)",
+     "note": "OpenAlex 저자 기록에서 확인",
+     "url": "https://doi.org/10.1007/978-94-007-7654-8_67",
+     "link": "출판사 서지"
+    },
+    {
+     "year": 2013,
+     "published": "2013",
+     "title": "The Disparity Between Achievement and Engagement in Students’ Science Learning: A Case of East-Asian Regions",
+     "type": "북 챕터",
+     "region": "해외",
+     "meta": "Springer · Valuing Assessment in Science Education: Pedagogy, Curriculum, Policy",
+     "note": "OpenAlex 저자 기록에서 확인",
+     "url": "https://doi.org/10.1007/978-94-007-6668-6_15",
+     "link": "출판사 서지"
+    },
+    {
+     "year": 2010,
+     "published": "2010",
+     "title": "Rethinking the Context and Social Foundation of Science Education",
+     "type": "북 챕터",
+     "region": "해외",
+     "meta": "Brill · The World of Science Education",
+     "note": "OpenAlex 저자 기록에서 확인",
+     "url": "https://doi.org/10.1163/9789460910746_011",
+     "link": "출판사 서지"
+    }
+   ]
+  },
+  "yu-jaehoon": {
+   "items": []
+  },
+  "jeon-sanghak": {
+   "items": [
+    {
+     "year": 2024,
+     "published": "2024-09-05",
+     "title": "슈퍼 심플 4: 생물",
+     "type": "역서",
+     "region": "국내",
+     "meta": "북스힐 · 전상학 옮김",
+     "note": "ISBN 9791159716058 · YES24 저자 소개로 본인 확인",
+     "url": "https://www.yes24.com/product/goods/134029141",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 2023,
+     "published": "2023-01-05",
+     "title": "진화의 렌즈로 본 생명의 아름다움",
+     "type": "역서",
+     "region": "국내",
+     "meta": "북스힐 · 에그버트 자일스 리·크리스티안 지글러 지음, 전상학·박기석·심현표·안주현·유금복 옮김",
+     "note": "ISBN 9791159714498 · YES24 저자 소개로 본인 확인",
+     "url": "https://www.yes24.com/product/goods/116766743",
+     "link": "YES24 서지"
+    }
+   ]
+  },
+  "hong-hungi": {
+   "items": [
+    {
+     "year": 2008,
+     "published": "2008-08-14",
+     "title": "쉬운 화학",
+     "type": "역서",
+     "region": "국내",
+     "meta": "교문사 · 이안 구츠 지음, 홍훈기 옮김",
+     "note": "ISBN 9788936307424 · YES24 저자 소개로 본인 확인",
+     "url": "https://www.yes24.com/product/goods/1499044",
+     "link": "YES24 서지"
+    },
+    {
+     "year": 1997,
+     "published": "1997",
+     "title": "Modular Assembly of Surface Heterostructures from Inorganic Clusters and Polyelectrolytes",
+     "type": "북 챕터",
+     "region": "해외",
+     "meta": "Springer · Modular Chemistry · 공저(Daniel L. Feldheim, Hyuk-Nyun Kim, Hun-Gi Hong 외)",
+     "note": "OpenAlex 저자 기록에서 확인",
+     "url": "https://doi.org/10.1007/978-94-011-5582-3_4",
+     "link": "출판사 서지"
+    }
+   ]
+  }
+ }
+}

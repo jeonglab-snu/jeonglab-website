@@ -338,3 +338,76 @@ jo-duseong:
       keywords: [ozone, air quality, 대기질, no2, no x, co budget, chemical mechanism, korus, pollution, wrf-chem, nh 3, emission, no 2, gems]
     - label: 기후 영향·복사강제력
       keywords: [climate, radiative, precipitation, optical, health, fire]
+# 확장 명단(정년퇴임 교수, 2026-12-24)
+kim-chanjong:
+  categories:
+    - label: 자연사박물관·비형식 과학학습
+      keywords: [박물관, museum, 비형식, 전시, 과학관, visitor, informal, 과학축전, 과학의 달, 과학동아]
+    - label: 모델링·과학 담화·논증
+      keywords: [모델, 모형, 담화, 논증, 논변, 대화, 언어, 레지스터, 상호작용, model, discourse, argument, 귀추]
+    - label: 지구과학·지구계·야외지질 교육
+      keywords: [지구과학, 지구계, 지질, 천체, 달의, 화산, earth, geolog]
+    - label: 기후변화·과학 관련 사회쟁점
+      keywords: [기후, ssi, 환경, 탈원전, climate, socioscientific, 사회적 논쟁, 사회적 문제]
+    - label: 교사 전문성·수업·평가
+      keywords: [교사, 포트폴리오, 평가, 문항, 교수활동, 교육실습, teacher, 교육과정]
+kim-heuibaik:
+  categories:
+    - label: 과학 논변활동
+      keywords: [논변, 논증, argument, 불확실성, 증거]
+    - label: 과학적 모형 구성·시스템 사고
+      keywords: [모형, 모델, 시스템, 표상, model, 비유]
+    - label: 교사 전문성·교수 실행
+      keywords: [교사, 교수 실행, 전문성, pck, teacher, 수업 실행]
+    - label: 생물 개념·생물 수업
+      keywords: [생물, 생태, 유전, 진화, 생명, 광합성, 발생, 혈, 식물, 먹이, 심장]
+    - label: 영재·창의성·진로·정체성
+      keywords: [영재, 창의, 진로, 정체성, 행위주체성, 인식론, creativ, epistemolog, 과학고]
+song-jinwoong:
+  categories:
+    - label: 물리 개념·물리학습
+      keywords: [물리, physic, 역학, 엔트로피, 열, 힘의, 원심력, 에너지, energy, entropy, 전기, 빛, light, 파동, wave, 상대성, 유체, thought experiment]
+    - label: 과학문화·과학관·참여
+      keywords: [과학문화, 문화지표, 과학관, 비형식, science cent, museum, 참여와 실천, 과학소설, 유튜브, everyday, 일상, public, people, science culture, 과학자본]
+    - label: 과학교실문화·실행공동체·교사
+      keywords: [교실, 실행공동체, 교사, classroom, teacher, 수업, community of practice, lesson]
+    - label: 과학사·과학철학·과학의 본성
+      keywords: [본성, nature of, 과학사, 철학, 귀추, 로저스, schwab, huxley, hogben, goethe, priestley, 지혜, histor, mechanics' inst, 불확실성, tradition]
+    - label: 맥락·태도·과학자 이미지
+      keywords: [맥락, context, 태도, attitude, image, 인식, interest, 흥미, preference]
+yu-jaehoon:
+  categories:
+    - label: RNA 결합 분자·압타머
+      keywords: [rna, aptamer, aminoglycoside, neomycin, kanamycin, dicer, hiv]
+    - label: 양친매성·세포투과 펩타이드
+      keywords: [peptide, helical, helix, amphipathic, amphiphilic, penetrat, bundle]
+    - label: 항체·당 분해 효소·인공 렉틴
+      keywords: [antibod, glycosidase, glucosidase, mannosidase, glycosyl, lectin, carbohydrate, lewis, chitool, immunoglobulin, affibody, saccharide]
+    - label: 항균·항암·신경 보호 활성
+      keywords: [antimicrobial, antibiotic, bacteria, cancer, apoptosis, apoptotic, alzheimer, amyloid, anticancer, colistin, angiogenesis]
+    - label: 단백질 상호작용·후성유전 조절
+      keywords: [histone, methylation, dimethylation, phosphorylation, catenin, protein, epigenetic]
+jeon-sanghak:
+  categories:
+    - label: 초파리 발생·유전자 조절
+      keywords: [homeotic, polycomb, pleiohomeotic, trithorax, distalless, ultrabithorax, even-skipped, homeobox, embryo, dpp, castor, segment, vnd, spinster]
+    - label: 신경계·신경교세포
+      keywords: [glia, cns, neural, nervous, neuro, midline, dopaminergic, spi/egfr, egfr, muscle, phosphatidylserine, pss]
+    - label: 생물 실험·탐구 프로그램
+      keywords: [실험, 관찰, 프로그램, 현미경, 해부, 체험, 탐구, 스마트폰, microscope, inquiry, 야외]
+    - label: 교육과정·교과서·유전 개념
+      keywords: [교육과정, 교과서, 유전, 발생, 교육과정에]
+    - label: 예비교사·교사교육
+      keywords: [예비, 교사, 교직, teacher]
+hong-hungi:
+  categories:
+    - label: 전기화학 센서·전극
+      keywords: [electrochem, electrode, voltammetr, amperometric, sensing, sensor, prussian, electrocatal, electrodepos, peroxidase, glucose, levodopa]
+    - label: 자기조립 단분자막·층상 박막
+      keywords: [monolayer, multilayer, phosphonate, self-assembled, langmuir, layered, cytochrome, metalloprotein, tunneling, hydroquinone]
+    - label: 과학영재 교육
+      keywords: [영재]
+    - label: 과학교사·예비교사
+      keywords: [교사, teacher]
+    - label: 교육과정·화학 수업·탐구
+      keywords: [교육과정, 교과서, 화학, 탐구, 실험, 핵심 개념, 수업, 증강현실, 성취기준, 평가]

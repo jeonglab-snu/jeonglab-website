@@ -18,6 +18,7 @@
 //  13. 주저자 근거 파일이 저장된 확인 결과와 같음(gen-roles.mjs --check).
 //  14. 통산 목록(career) 카드의 5년 단위 과학·교육 논문 수 그림(2026-12-24)이 목록의 연도·분야별 편수와 같음.
 //  15. 별도 목록(최근판·통산판)의 연구자 순서가 이름 가나다순(2026-12-24).
+//  16. 확장 목록(base, 2026-12-24): 기준 명단(인포스피어)의 카드·요약표 줄이 기준 폴더와 같고, 두 명단이 겹치지 않음.
 //  10. 분야 구분(2026-12-21): 폴더마다 같은 publication-fields.js, 연구자 기록 페이지가 publication-fields.js·field-groups.js 를 불러옴,
 //      카드의 '과학 분야 N편 · 교육 분야 N편'이 data/research-categories.json 의 fields 와 같고 합이 총 연구논문 수.
 //   1~7번은 폴더마다 따로 검사합니다.
@@ -25,7 +26,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { portfolioDirs, loadData, readBlocks, listFiles, norm, dupKeys } from './lib.mjs';
-const { loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, trendOf, trendHtml, SUMMARY_START, SUMMARY_END } = createRequire(import.meta.url)('./categories.cjs');
+const { loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, trendOf, trendHtml, summaryHtml, loadBase, SUMMARY_START, SUMMARY_END } = createRequire(import.meta.url)('./categories.cjs');
 
 import { run as syncCheck } from './sync-subset.mjs';
 import { run as datesCheck } from './apply-pub-dates.mjs';
@@ -60,7 +61,9 @@ const recs = data.researchers ?? [];
 const index = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
 const cards = [...index.matchAll(/<article class="person-card"[\s\S]*?<\/article>/g)].map((m) => m[0]);
 const countText = index.match(/(\d+)명 연구자/);
-if (!countText || Number(countText[1]) !== recs.length) errors.push(`index.html: 상단 연구자 수(${countText?.[1] ?? '없음'})가 데이터의 ${recs.length}명과 다릅니다.`);
+const base = loadBase(dir, data);
+const people = recs.length + (base?.rows.length ?? 0);
+if (!countText || Number(countText[1]) !== people) errors.push(`index.html: 상단 연구자 수(${countText?.[1] ?? '없음'})가 데이터의 ${people}명과 다릅니다.`);
 if (cards.length !== recs.length) errors.push(`index.html: 연구자 카드 ${cards.length}개, 데이터 ${recs.length}명.`);
 if (!index.includes(`최신 자료 반영 ${dot(data.asOf)}`)) errors.push(`index.html: '최신 자료 반영' 날짜가 데이터 asOf(${data.asOf})와 다릅니다.`);
 
@@ -174,6 +177,12 @@ if (data.yearFrom != null || data.career === true) {
       const want = c?.fields && c.fieldIntl ? [c.fields.science, c.fieldIntl.science, c.fields.education, c.fieldIntl.education, c.total, books].map(String) : null;
       if (!nums || !want || nums.join('|') !== want.join('|')) errors.push(`index.html: 분야별 요약표의 ${r.name} 줄이 data/research-categories.json 과 다릅니다. gen-categories.cjs 를 다시 실행하세요.`);
     }
+  }
+  // 16. 확장 목록(base): 기준 명단의 카드와 묶음별 요약표가 기준 폴더와 같고, 두 명단에 같은 사람이 없음
+  if (base) {
+    const rows = recs.map((r) => ({ dept: r.department, slug: r.slug, name: r.name, cat: catData[r.slug], books: (fs.readFileSync(path.join(dir, 'researchers', r.slug, 'index.html'), 'utf8').match(/<article class="writing-card">/g) ?? []).length }));
+    if (!index.includes(base.html) || !index.includes(summaryHtml(rows, data, base))) errors.push('index.html: 기준 명단의 카드나 요약표가 기준 폴더와 다릅니다. gen-categories.cjs 를 다시 실행하세요.');
+    for (const r of recs) if (base.rows.some((b) => b.slug === r.slug)) errors.push(`확장 목록: ${r.name}(${r.slug})이 기준 명단에도 있습니다.`);
   }
   // 15. 별도 목록은 연구자 이름 가나다순(정대홍 교수 결정, 2026-12-24): 카드·요약표·researchers.json 이 같은 순서. 한글 이름 다음에 영문 이름.
   {

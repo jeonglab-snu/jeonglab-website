@@ -291,6 +291,7 @@ window.PUBLICATION_ROLE_EVIDENCE = {
     "10.1007/s11191-024-00515-1": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4393949964"}],
     "10.1007/s11191-024-00526-y": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4397033468"}],
     "10.1007/s11423-023-10327-9": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4390062508"}],
+    "10.1007/s12564-021-09677-x": [{"role":"제1저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002729834"}],
     "10.1016/j.electacta.2023.142949": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4385306597"}],
     "10.1109/tlt.2024.3401457": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4396941333"}],
     "10.29333/ejmste/13633": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4386390239"}],

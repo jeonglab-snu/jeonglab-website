@@ -13,6 +13,28 @@
     '계획과 검토 단계를 강조한 문제 해결 전략의 효과': 'education',
     '거꾸로 교실을 적용한 일반화학실험 강좌': 'education',
     'National Science Museum Administrators': 'education',
+    // 확장 명단(정년퇴임 교수, 2026-12-24): 과학 학술지에 실렸거나 학술지 이름으로 가려지지 않는 과학교육 연구
+    'Creativity and Visual Images of Physical Environment in a Museum': 'education',
+    'Inferences Frequently Used in Earth Science': 'education',
+    '초등 과학 포트폴리오 체제의 적용이': 'education',
+    '한국 지구과학 올림피아드 문항 분석': 'education',
+    'A Study of Visitor Behavior in Informal Learning Setting': 'education',
+    '자연사박물관의 전시에 반영된 과학의 본성': 'education',
+    'Comparing the Formats and Content of the State Science': 'education',
+    '‘과학동아’ 지구과학 기사의 언어적 특성': 'education',
+    '지구과학 탐구의 특징을 반영한 탐구 활동의 분석틀': 'education',
+    '지구과학 논문의 언어 특성 이해': 'education',
+    'Review : Item Analysis on Earth Science Area': 'education',
+    'Articles : Analysis and Comparison of the Project Synthesis': 'education',
+    'k-Nearest Neighbors(k-NN)을 활용한 핵심역량': 'education',
+    'The Relationship Between Diverse Components of Intelligence and Creativity': 'education',
+    '쏠림 체험에 대한 부주의한 해석': 'education',
+    '토픽 모델링을 활용한 양자역학 관련 기사': 'education',
+    'Factors Triggering Thought Experiments in Small Group': 'education',
+    '입자-파동 이중성에 대한 교재의 표현': 'education',
+    '물리식의 의미에 대한 분석': 'education',
+    'How to compare the social foundations of science culture': 'education',
+    'A New Method of Understanding Learning in Science Centers': 'education',
   };
   const norm = s => String(s || '').normalize('NFC').toLowerCase().replace(/\s+/g, ' ').trim();
   const ov = Object.entries(OVERRIDES).map(([k, v]) => [norm(k), v]);

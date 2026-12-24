@@ -1,0 +1,2516 @@
+{
+ "name": "유재훈",
+ "checkedAt": "2026-12-24",
+ "total": 65,
+ "records": [
+  {
+   "id": "ART003248531",
+   "title": "고정익 항공기 조종사의 UAM 교육에 대한 인식 및 교육적 발전 방안",
+   "title_en": "Awareness and Educational Development Plan for UAM Education of Fixed-Wing Aircraft Pilots",
+   "journal": "한국항공운항학회지",
+   "year": 2025,
+   "volume": "33",
+   "issue": "3",
+   "fpage": "172",
+   "lpage": "184",
+   "biblio": "33(3), 172–184",
+   "doi": "10.12985/ksaa.2025.33.3.172",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "한국한국항공대학교",
+     "english": ""
+    },
+    {
+     "name": "김현덕",
+     "affiliation": "한국항공대학교 항공운항학과",
+     "english": "Kim Hyeon deok"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003248531"
+  },
+  {
+   "id": "ART000988470",
+   "title": "세일링 요트의 선형 및 부가물 개발에 관한 연구",
+   "title_en": "Hull Form Development of Sailing Yacht with Sails and Appendages",
+   "journal": "한국마린엔지니어링학회지",
+   "year": 2006,
+   "volume": "30",
+   "issue": "1",
+   "fpage": "109",
+   "lpage": "115",
+   "biblio": "30(1), 109–115",
+   "doi": "",
+   "authors": [
+    {
+     "name": "안해성",
+     "affiliation": "한국해양연구원",
+     "english": ""
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "한국해양연구원",
+     "english": ""
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000988470"
+  },
+  {
+   "id": "ART001131338",
+   "title": "요트세일의 성능에 관한 수치해석 및 실험",
+   "title_en": "Evaluation of Yacht Sails Performance by CFD and Experiments",
+   "journal": "한국마린엔지니어링학회지",
+   "year": 2006,
+   "volume": "30",
+   "issue": "1",
+   "fpage": "125",
+   "lpage": "133",
+   "biblio": "30(1), 125–133",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "한국해양연구원",
+     "english": ""
+    },
+    {
+     "name": "안해성",
+     "affiliation": "한국해양연구원",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001131338"
+  },
+  {
+   "id": "ART001087915",
+   "title": "Moonpool과 Azimuth Thruster를 장치한 Drillship의 저항추진성능",
+   "title_en": "Performance of Drillship with Moonpool and Azimuth Thrusters",
+   "journal": "대한조선학회 논문집",
+   "year": 2004,
+   "volume": "41",
+   "issue": "6",
+   "fpage": "33",
+   "lpage": "39",
+   "biblio": "41(6), 33–39",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "한국해양연구원",
+     "english": ""
+    },
+    {
+     "name": "최순호",
+     "affiliation": "삼성중공업",
+     "english": ""
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001087915"
+  },
+  {
+   "id": "ART000962555",
+   "title": "30피트급 요트의 유체력에 대한 실험적 연구",
+   "title_en": "Experimental Study on the Hydrodynamic Forces of 30 Feet Sailing Yacht",
+   "journal": "대한조선학회 논문집",
+   "year": 2005,
+   "volume": "42",
+   "issue": "3",
+   "fpage": "233",
+   "lpage": "240",
+   "biblio": "42(3), 233–240",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "한국해양연구원",
+     "english": ""
+    },
+    {
+     "name": "안해성",
+     "affiliation": "한국해양연구원 해양시스템안전연구소",
+     "english": "Haeseong Ahn"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000962555"
+  },
+  {
+   "id": "ART001224546",
+   "title": "공진형 인버터를 이용한 2단 유도가열 시스템의 주파수제어에 관한 연구",
+   "title_en": "A Study on the Frequency Control on the Induction Heating System Using Two StepResonant Inverter",
+   "journal": "조명.전기설비학회논문지",
+   "year": 2008,
+   "volume": "22",
+   "issue": "1",
+   "fpage": "95",
+   "lpage": "103",
+   "biblio": "22(1), 95–103",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "㈜ATS",
+     "english": ""
+    },
+    {
+     "name": "신대철",
+     "affiliation": "호서대학교",
+     "english": "Shin,Dae-Chul"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001224546"
+  },
+  {
+   "id": "ART001416458",
+   "title": "유도가열 증기발생장치의 온도제어",
+   "title_en": "A Study on the Temperature Control of Vapor System Using Induction Heating",
+   "journal": "조명.전기설비학회논문지",
+   "year": 2010,
+   "volume": "24",
+   "issue": "1",
+   "fpage": "117",
+   "lpage": "123",
+   "biblio": "24(1), 117–123",
+   "doi": "",
+   "authors": [
+    {
+     "name": "신대철",
+     "affiliation": "호서대학교",
+     "english": "Shin,Dae-Chul"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "호서대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001416458"
+  },
+  {
+   "id": "ART001764495",
+   "title": "열유실층이 있는 오일샌드 유전에서 질소주입을 통한 SAGD 기법의 효율 개선",
+   "title_en": "Improvement of SAGD by N2 Injection in Oil Sand Reservoir with Thief Zone",
+   "journal": "한국자원공학회지",
+   "year": 2013,
+   "volume": "50",
+   "issue": "2",
+   "fpage": "252",
+   "lpage": "263",
+   "biblio": "50(2), 252–263",
+   "doi": "",
+   "authors": [
+    {
+     "name": "최영락",
+     "affiliation": "한국석유공사",
+     "english": ""
+    },
+    {
+     "name": "정승필",
+     "affiliation": "한국석유공사",
+     "english": ""
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "강원대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001764495"
+  },
+  {
+   "id": "ART001577283",
+   "title": "변형을 고려한 요트 세일의 2차원 단면 해석",
+   "title_en": "Analysis of a Two-Dimensional Section of Deforming Yacht Sails",
+   "journal": "대한조선학회 논문집",
+   "year": 2011,
+   "volume": "48",
+   "issue": "4",
+   "fpage": "308",
+   "lpage": "316",
+   "biblio": "48(4), 308–316",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이희범",
+     "affiliation": "서울대학교",
+     "english": "Heebum Lee"
+    },
+    {
+     "name": "이신형",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "목포대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001577283"
+  },
+  {
+   "id": "ART000993919",
+   "title": "풍동 실험시 요트 세일 공력에 미치는 차폐효과에 대한 수치해석",
+   "title_en": "Numerical Analysis of Blockage Effects on Aerodynamic Forces for Yacht Sails in Wind Tunnel Experiment",
+   "journal": "대한조선학회 논문집",
+   "year": 2006,
+   "volume": "43",
+   "issue": "4",
+   "fpage": "431",
+   "lpage": "439",
+   "biblio": "43(4), 431–439",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이평국",
+     "affiliation": "충남대학교",
+     "english": ""
+    },
+    {
+     "name": "김형태",
+     "affiliation": "충남대학교",
+     "english": "Hyoung-Tae Kim"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "한국해양연구원",
+     "english": ""
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000993919"
+  },
+  {
+   "id": "ART001617090",
+   "title": "석유회수증진분야의 나노기술 활용",
+   "title_en": "Utilization of Nanotechnology in Enhanced Oil Recovery",
+   "journal": "한국자원공학회지",
+   "year": 2011,
+   "volume": "48",
+   "issue": "6",
+   "fpage": "794",
+   "lpage": "801",
+   "biblio": "48(6), 794–801",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "강원대학교",
+     "english": ""
+    },
+    {
+     "name": "박창협",
+     "affiliation": "강원대학교",
+     "english": "PARK CHANG HYUP"
+    },
+    {
+     "name": "김현태",
+     "affiliation": "한국지질자원연구원",
+     "english": ""
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001617090"
+  },
+  {
+   "id": "ART001455029",
+   "title": "가로세로비가 큰 항공기 날개의 다분야 통합 최적설계를 위한 자동화 공력-구조 연계 시스템 개발",
+   "title_en": "Development of an Automated Aero-Structure Interaction System for Multidisciplinary Design Optimization for the Large AR Aircraft Wing",
+   "journal": "한국항공우주학회지",
+   "year": 2010,
+   "volume": "38",
+   "issue": "7",
+   "fpage": "716",
+   "lpage": "726",
+   "biblio": "38(7), 716–726",
+   "doi": "",
+   "authors": [
+    {
+     "name": "조대식",
+     "affiliation": "경상대학교",
+     "english": ""
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "경상대학교",
+     "english": ""
+    },
+    {
+     "name": "조창열",
+     "affiliation": "울산대학교",
+     "english": "Chang-Yeol Joh"
+    },
+    {
+     "name": "박찬우",
+     "affiliation": "경상대학교",
+     "english": "PARK, CHANWOO"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001455029"
+  },
+  {
+   "id": "ART001164992",
+   "title": "MP3 기능 스마트 재킷의 상용화 모형 개발",
+   "title_en": "The Development of Smart Jacket Incorporating MP3 Functionality for Commercial Use",
+   "journal": "감성과학",
+   "year": 2006,
+   "volume": "9",
+   "issue": "4",
+   "fpage": "377",
+   "lpage": "383",
+   "biblio": "9(4), 377–383",
+   "doi": "",
+   "authors": [
+    {
+     "name": "조현승",
+     "affiliation": "연세대학교",
+     "english": ""
+    },
+    {
+     "name": "김진형",
+     "affiliation": "연세대학교",
+     "english": ""
+    },
+    {
+     "name": "이주현",
+     "affiliation": "연세대학교",
+     "english": "Joo-Hyeon Lee"
+    },
+    {
+     "name": "박선민",
+     "affiliation": "연세대학교",
+     "english": "Sunmin Park"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "연세대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001164992"
+  },
+  {
+   "id": "ART000935071",
+   "title": "30피트급 요트의 선형개발 및 성능추정",
+   "title_en": "Development of 30 Feet Sailing Yacht and Performance Predictions",
+   "journal": "대한조선학회 논문집",
+   "year": 2005,
+   "volume": "42",
+   "issue": "1",
+   "fpage": "34",
+   "lpage": "42",
+   "biblio": "42(1), 34–42",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "한국해양연구원",
+     "english": ""
+    },
+    {
+     "name": "김상현",
+     "affiliation": "인하대학교",
+     "english": "Sanghyun Kim"
+    },
+    {
+     "name": "반석호",
+     "affiliation": "한국해양연구원 해양시스템안전연구소",
+     "english": "Suak Ho Van"
+    },
+    {
+     "name": "안해성",
+     "affiliation": "한국해양연구원 해양시스템안전연구소",
+     "english": "Haeseong Ahn"
+    },
+    {
+     "name": "김진",
+     "affiliation": "한국해양연구원선박해양공학분소",
+     "english": "Kim Jin"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000935071"
+  },
+  {
+   "id": "ART001551421",
+   "title": "Nitrox 공기통의 기체 분석에 의한 스쿠버다이버 사망원인 추정에관한 사례연구",
+   "title_en": "Case on the Death of Scuba Diver by Analyzing the Air in Nitrox Cylinder",
+   "journal": "한국안전학회지",
+   "year": 2011,
+   "volume": "26",
+   "issue": "2",
+   "fpage": "42",
+   "lpage": "47",
+   "biblio": "26(2), 42–47",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이준배",
+     "affiliation": "국립과학수사연구원 동부분원",
+     "english": ""
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "국립과학수사연구원 동부분원",
+     "english": ""
+    },
+    {
+     "name": "손성건",
+     "affiliation": "국립과학수사연구원 동부분원",
+     "english": ""
+    },
+    {
+     "name": "성태명",
+     "affiliation": "국방부 조사본부 이화학과",
+     "english": ""
+    },
+    {
+     "name": "팽기정",
+     "affiliation": "연세대학교",
+     "english": "Ki Jung Paeng"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001551421"
+  },
+  {
+   "id": "ART003396538",
+   "title": "민간 항공 조종사의 성격유형이 이직의도에 미치는 영향: 개인 자원으로서 자기효능감의 조절효과",
+   "title_en": "The Effect of Big Five Personality Traits on Turnover Intention among Commercial Airline Pilots: The Moderating Role of Self-Efficacy as a Personal Resource",
+   "journal": "산업융합연구",
+   "year": 2026,
+   "volume": "24",
+   "issue": "10",
+   "fpage": "31",
+   "lpage": "46",
+   "biblio": "24(10), 31–46",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "청주대학교",
+     "english": "Jae-Hoon Yoo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003396538"
+  },
+  {
+   "id": "ART003329258",
+   "title": "기상 정보를 활용한 항공 운항 지연 초과 위험 확률 예측과 보정 성능 평가",
+   "title_en": "Probabilistic Prediction and Calibration of Flight Delay Exceedance Risk Using Meteorological Information",
+   "journal": "한국콘텐츠학회 논문지",
+   "year": 2026,
+   "volume": "26",
+   "issue": "4",
+   "fpage": "13",
+   "lpage": "25",
+   "biblio": "26(4), 13–25",
+   "doi": "10.5392/jkca.2026.26.04.013",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "한국항공대학교 항공운항관리학과",
+     "english": "Jae-Hoon Yoo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003329258"
+  },
+  {
+   "id": "ART003389901",
+   "title": "설명가능 인공지능 기반 비행 센서 이상 탐지 연구",
+   "title_en": "Explainable Artificial Intelligence-Based Anomaly Detection in Flight Sensor Data",
+   "journal": "한국콘텐츠학회 논문지",
+   "year": 2026,
+   "volume": "26",
+   "issue": "9",
+   "fpage": "1",
+   "lpage": "9",
+   "biblio": "26(9), 1–9",
+   "doi": "10.5392/jkca.2026.26.09.001",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "청주대학교 항공운항학과",
+     "english": "Jae-Hoon Yoo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003389901"
+  },
+  {
+   "id": "ART003372808",
+   "title": "다국어 토픽 모델링 기반 항공사고 보고서 위험 요인 분류",
+   "title_en": "Data Risk Factor Classification of Aviation Accident Reports Based on Multilingual Topic Modeling",
+   "journal": "한국콘텐츠학회 논문지",
+   "year": 2026,
+   "volume": "26",
+   "issue": "8",
+   "fpage": "35",
+   "lpage": "45",
+   "biblio": "26(8), 35–45",
+   "doi": "10.5392/jkca.2026.26.08.035",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "가톨릭관동대학교 항공운항전공",
+     "english": "Jae-Hoon Yoo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003372808"
+  },
+  {
+   "id": "ART000993683",
+   "title": "소형 요트의 기본 구조 설계 및 구조 해석 기법에 대한 연구",
+   "title_en": "A Study on the Structural Design and Structural Analysis for Small Yacht",
+   "journal": "대한조선학회 논문집",
+   "year": 2006,
+   "volume": "43",
+   "issue": "1",
+   "fpage": "791",
+   "lpage": "802",
+   "biblio": "43(1), 791–802",
+   "doi": "",
+   "authors": [
+    {
+     "name": "신종계",
+     "affiliation": "서울대학교",
+     "english": "Jong Gye Shin"
+    },
+    {
+     "name": "이재열",
+     "affiliation": "㈜지노스",
+     "english": ""
+    },
+    {
+     "name": "이장현",
+     "affiliation": "인하대학교",
+     "english": "Jang Hyun Lee"
+    },
+    {
+     "name": "반석호",
+     "affiliation": "한국해양연구원",
+     "english": "Suak Ho Van"
+    },
+    {
+     "name": "이상홍",
+     "affiliation": "(주) 어드밴스드마린테크",
+     "english": ""
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "한국해양연구원",
+     "english": ""
+    }
+   ],
+   "citations_kci": 12,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000993683"
+  },
+  {
+   "id": "ART001736443",
+   "title": "엔진윤활유 중 Ethylene Glycol의 용제추출후 bistrimethylsilyltrifluoroacetamide(BSTFA)를 이용한 GC/MS 분석에 관한 연구",
+   "title_en": "GC/MS Analysis of Ethylene Glycol in the Contaminated Lubricant Oil Through Solvent Extraction Followed by Derivatization using Bistrimethylsilyltrifluoroacetamide (BSTFA)",
+   "journal": "한국트라이볼로지학회지",
+   "year": 2012,
+   "volume": "28",
+   "issue": "6",
+   "fpage": "315",
+   "lpage": "320",
+   "biblio": "28(6), 315–320",
+   "doi": "10.9725/kstle-2012.28.6.315",
+   "authors": [
+    {
+     "name": "이준배",
+     "affiliation": "국립과학수사연구원",
+     "english": "Joon-Bae Lee"
+    },
+    {
+     "name": "권오성",
+     "affiliation": "국립과학수사연구소",
+     "english": ""
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "국립과학수사연구원",
+     "english": ""
+    },
+    {
+     "name": "손성건",
+     "affiliation": "국립과학수사연구원",
+     "english": ""
+    },
+    {
+     "name": "성태명",
+     "affiliation": "국방부",
+     "english": ""
+    },
+    {
+     "name": "팽기정",
+     "affiliation": "연세대학교",
+     "english": "Ki Jung Paeng"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001736443"
+  },
+  {
+   "id": "ART002128443",
+   "title": "히스토아크릴을 이용한 십이지장 궤양 출혈의 지혈 후 발생한 급성췌장염",
+   "title_en": "Acute Pancreatitis Developed after Histoacryl Injection Theraphy in Acute Duodenal Ulcer Bleeding",
+   "journal": "고신대학교 의과대학 학술지",
+   "year": 2010,
+   "volume": "25",
+   "issue": "1",
+   "fpage": "102",
+   "lpage": "105",
+   "biblio": "25(1), 102–105",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "동의의료원 내과",
+     "english": ""
+    },
+    {
+     "name": "문원",
+     "affiliation": "고신대학교",
+     "english": "Won Moon"
+    },
+    {
+     "name": "노지훈",
+     "affiliation": "동의의료원",
+     "english": "Ji Hun Roh"
+    },
+    {
+     "name": "구동영",
+     "affiliation": "동의의료원 내과",
+     "english": ""
+    },
+    {
+     "name": "조영화",
+     "affiliation": "동의의료원 내과",
+     "english": ""
+    },
+    {
+     "name": "김기수",
+     "affiliation": "동의의료원",
+     "english": "Ki-Su Kim"
+    },
+    {
+     "name": "윤준모",
+     "affiliation": "동의의료원 내과",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002128443"
+  },
+  {
+   "id": "ART001794916",
+   "title": "크론병 환자에서 아자치오프린 용량 적정은 어떻게 할 것인가? 백혈구 정상 하한치와 내약성에 근거한 최대 용량 적정 방법",
+   "title_en": "How Should Azathioprine Be Dosed in Crohn’s Disease? A Novel Strategy of Maximum Dose-titration Based on the Lower Limit of Leukocyte Count and Tolerability",
+   "journal": "대한소화기학회지",
+   "year": 2013,
+   "volume": "62",
+   "issue": "2",
+   "fpage": "111",
+   "lpage": "116",
+   "biblio": "62(2), 111–116",
+   "doi": "",
+   "authors": [
+    {
+     "name": "임창섭",
+     "affiliation": "고신대학교 의과대학 내과학교실",
+     "english": ""
+    },
+    {
+     "name": "문원",
+     "affiliation": "고신대학교",
+     "english": "Won Moon"
+    },
+    {
+     "name": "박선자",
+     "affiliation": "고신대학교",
+     "english": "Seun Ja Park"
+    },
+    {
+     "name": "박무인",
+     "affiliation": "고신대학교",
+     "english": "Moo In Park"
+    },
+    {
+     "name": "최정문",
+     "affiliation": "고신대학교 의과대학 내과학교실",
+     "english": ""
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "고신대학교 의과대학 내과학교실",
+     "english": ""
+    },
+    {
+     "name": "김종빈",
+     "affiliation": "고신대학교 의과대학 내과학교실",
+     "english": ""
+    },
+    {
+     "name": "이준식",
+     "affiliation": "고신대학교 의과대학 내과학교실",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001794916"
+  },
+  {
+   "id": "ART000935070",
+   "title": "요트의 Main세일과 Jib세일 사이의 간섭 효과에 대한 수치해석",
+   "title_en": "Calculations on the Interactions between Main and Jib Sails",
+   "journal": "대한조선학회 논문집",
+   "year": 2005,
+   "volume": "42",
+   "issue": "1",
+   "fpage": "24",
+   "lpage": "33",
+   "biblio": "42(1), 24–33",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "한국해양연구원",
+     "english": ""
+    },
+    {
+     "name": "박일룡",
+     "affiliation": "동의대학교",
+     "english": "ILRYONG PARK"
+    },
+    {
+     "name": "김진",
+     "affiliation": "한국해양연구원선박해양공학분소",
+     "english": "Kim Jin"
+    },
+    {
+     "name": "반석호",
+     "affiliation": "한국해양연구원 해양시스템안전연구소",
+     "english": "Suak Ho Van"
+    },
+    {
+     "name": "안해성",
+     "affiliation": "한국해양연구원 해양시스템안전연구소",
+     "english": "Haeseong Ahn"
+    },
+    {
+     "name": "이평국",
+     "affiliation": "충남대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 9,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000935070"
+  },
+  {
+   "id": "ART001467434",
+   "title": "밴드결찰술 및 올가미를 이용하여 내시경 점막절제술을 시행한 직장 유암종 3예",
+   "title_en": "Three Cases of Endoscopic Mucosal Resection of Rectal Carcinoid Tumor by Band Ligation and the Snare Resection Technique",
+   "journal": "Clinical Endoscopy",
+   "year": 2010,
+   "volume": "41",
+   "issue": "1",
+   "fpage": "45",
+   "lpage": "51",
+   "biblio": "41(1), 45–51",
+   "doi": "",
+   "authors": [
+    {
+     "name": "조영화",
+     "affiliation": "동의의료원 내과",
+     "english": ""
+    },
+    {
+     "name": "노지훈",
+     "affiliation": "동의의료원",
+     "english": "Ji Hun Roh"
+    },
+    {
+     "name": "구동영",
+     "affiliation": "동의의료원 내과",
+     "english": ""
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "동의의료원 내과",
+     "english": ""
+    },
+    {
+     "name": "김기수",
+     "affiliation": "동의의료원",
+     "english": "Ki-Su Kim"
+    },
+    {
+     "name": "신영민",
+     "affiliation": "동의의료원",
+     "english": ""
+    },
+    {
+     "name": "김성훈",
+     "affiliation": "동의의료원 내과",
+     "english": ""
+    },
+    {
+     "name": "박지은",
+     "affiliation": "동의대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001467434"
+  },
+  {
+   "id": "ART001504485",
+   "title": "생체시료에서 GC/MS에 의한 에틸렌글리콜 및 대사체인 글리콜산 동시분석",
+   "title_en": "Simultaneous analysis of ethylene glycol and glycolic acid in bio-specimens by GC/MS",
+   "journal": "분석과학",
+   "year": 2010,
+   "volume": "23",
+   "issue": "6",
+   "fpage": "544",
+   "lpage": "550",
+   "biblio": "23(6), 544–550",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이준배",
+     "affiliation": "국립과학수사연구원",
+     "english": "Joon-Bae Lee"
+    },
+    {
+     "name": "박미정",
+     "affiliation": "국립과학수사연구원",
+     "english": "Meejung Park"
+    },
+    {
+     "name": "성태명",
+     "affiliation": "국방부",
+     "english": ""
+    },
+    {
+     "name": "최병하",
+     "affiliation": "국립과학수사연구원",
+     "english": "Byung-Ha Choi"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "국립과학수사연구원",
+     "english": ""
+    },
+    {
+     "name": "팽기정",
+     "affiliation": "연세대학교",
+     "english": "Ki Jung Paeng"
+    },
+    {
+     "name": "손성건",
+     "affiliation": "국립과학수사연구원",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001504485"
+  },
+  {
+   "id": "ART003280284",
+   "title": "비행 데이터 모니터링 시스템에서의 이상 탐지 AI 알고리즘 연구",
+   "title_en": "AI-Based Anomaly Detection Algorithms in Flight Data Monitoring Systems",
+   "journal": "한국콘텐츠학회 논문지",
+   "year": 2025,
+   "volume": "25",
+   "issue": "12",
+   "fpage": "13",
+   "lpage": "24",
+   "biblio": "25(12), 13–24",
+   "doi": "10.5392/jkca.2025.25.12.013",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "한국항공대학교 항공운항관리학과",
+     "english": "Jae-Hoon Yoo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003280284"
+  },
+  {
+   "id": "ART001877188",
+   "title": "Differential Diagnosis of Colorectal Polyps with Narrow Band Imaging Colonoscopy without Magnification",
+   "title_en": "Differential Diagnosis of Colorectal Polyps with Narrow Band Imaging Colonoscopy without Magnification",
+   "journal": "대한소화기학회지",
+   "year": 2014,
+   "volume": "63",
+   "issue": "5",
+   "fpage": "276",
+   "lpage": "282",
+   "biblio": "63(5), 276–282",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김봉진",
+     "affiliation": "고신대학교",
+     "english": ""
+    },
+    {
+     "name": "박무인",
+     "affiliation": "고신대학교",
+     "english": "Moo In Park"
+    },
+    {
+     "name": "박선자",
+     "affiliation": "고신대학교",
+     "english": "Seun Ja Park"
+    },
+    {
+     "name": "문원",
+     "affiliation": "고신대학교",
+     "english": "Won Moon"
+    },
+    {
+     "name": "박은택",
+     "affiliation": "고신대학교",
+     "english": ""
+    },
+    {
+     "name": "김성은",
+     "affiliation": "고신대학교",
+     "english": "Kim Sung Eun"
+    },
+    {
+     "name": "임창섭",
+     "affiliation": "고신대학교 의과대학 내과학교실",
+     "english": ""
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "고신대학교 의과대학 내과학교실",
+     "english": ""
+    },
+    {
+     "name": "강성주",
+     "affiliation": "고신대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001877188"
+  },
+  {
+   "id": "ART003417042",
+   "title": "한·유럽 특허 분석 기반의 고부가가치 액화가스 운반선 기술 아키텍처 비대칭성 및 공백 진단",
+   "title_en": "Diagnosis of Technology Architecture Asymmetry and Gaps in Liquefied Gas Carriers Based on Korea-Europe Patent Analysis",
+   "journal": "대한조선학회 논문집",
+   "year": 2026,
+   "volume": "63",
+   "issue": "6",
+   "fpage": "528",
+   "lpage": "537",
+   "biblio": "63(6), 528–537",
+   "doi": "10.3744/snak.2026.63.6.528",
+   "authors": [
+    {
+     "name": "정요한",
+     "affiliation": "국립목포대학교 조선해양공학과",
+     "english": "Jeong Yohan"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "국립목포대학교",
+     "english": "Jaehoon Yoo"
+    },
+    {
+     "name": "박세라",
+     "affiliation": "MNU-KRISO HSE 연구소",
+     "english": "Park Sera"
+    },
+    {
+     "name": "최정규",
+     "affiliation": "국립목포대학교",
+     "english": "Jung-Kyu Choi"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003417042"
+  },
+  {
+   "id": "ART003417045",
+   "title": "특허 데이터를 활용한 조선산업의 기술 축적과 수주 성과 간 구조적 연관 분석",
+   "title_en": "Structural Analysis of the Relationship between Technological Accumulation and Order Performance in the Shipbuilding Industry Using Patent Data",
+   "journal": "대한조선학회 논문집",
+   "year": 2026,
+   "volume": "63",
+   "issue": "6",
+   "fpage": "538",
+   "lpage": "548",
+   "biblio": "63(6), 538–548",
+   "doi": "10.3744/snak.2026.63.6.538",
+   "authors": [
+    {
+     "name": "정요한",
+     "affiliation": "국립목포대학교 조선해양공학과",
+     "english": "Jeong Yohan"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "국립목포대학교",
+     "english": "Jaehoon Yoo"
+    },
+    {
+     "name": "박세라",
+     "affiliation": "국립목포대학교 MNU-KRISO HSE 공동연구소",
+     "english": "Sera  Park"
+    },
+    {
+     "name": "최정규",
+     "affiliation": "국립목포대학교",
+     "english": "Jung-Kyu Choi"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003417045"
+  },
+  {
+   "id": "ART003084424",
+   "title": "부모의 양육 태도가 청소년의 그릿에 미치는 종단적 영향: 청소년의 주관적 안녕감의 매개 효과",
+   "title_en": "The Longitudinal Effects of Parenting Styles on Adolescents’ Grit: The Mediating Role of Subjective Well-Being",
+   "journal": "아동학회지",
+   "year": 2024,
+   "volume": "45",
+   "issue": "2",
+   "fpage": "73",
+   "lpage": "85",
+   "biblio": "45(2), 73–85",
+   "doi": "10.5723/kjcs.2024.45.2.73",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "성균관대학교",
+     "english": "Jaehoon Yoo"
+    },
+    {
+     "name": "박다은",
+     "affiliation": "성균관대학교",
+     "english": "Daeun Park"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003084424"
+  },
+  {
+   "id": "ART003180340",
+   "title": "첨단기술산업 융합인재 양성 정책집행 분석 - 바이오헬스산업을 중심으로 -",
+   "title_en": "Analysis of Policy Implementation for Convergence Talent, in Advanced Technology Industries",
+   "journal": "기술혁신학회지",
+   "year": 2025,
+   "volume": "28",
+   "issue": "1",
+   "fpage": "101",
+   "lpage": "118",
+   "biblio": "28(1), 101–118",
+   "doi": "10.35978/jktis.2025.2.28.1.101",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "한양대학교",
+     "english": "Jaehun Yu"
+    },
+    {
+     "name": "김태윤",
+     "affiliation": "한양대학교 과학기술정책학과",
+     "english": "Tae-Yun Kim"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003180340"
+  },
+  {
+   "id": "ART003162062",
+   "title": "Text Mining 기법을 활용한 항공안전관리 분석 및 항공 서비스 개선 방안 연구",
+   "title_en": "Study on Aviation Safety Management Analysis and Improvement Strategies for Aviation Services using Text Mining",
+   "journal": "한국항공운항학회지",
+   "year": 2024,
+   "volume": "32",
+   "issue": "4",
+   "fpage": "8",
+   "lpage": "15",
+   "biblio": "32(4), 8–15",
+   "doi": "10.12985/ksaa.2024.32.4.8",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "한국항공대학교 항공운항관리학과",
+     "english": "Jae-Hoon Yoo"
+    },
+    {
+     "name": "이정현",
+     "affiliation": "한국항공대학교 항공운항관리학과",
+     "english": "Jung-Hyun Lee"
+    },
+    {
+     "name": "김현덕",
+     "affiliation": "한국항공대학교",
+     "english": "Hyeon-Deok Kim"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003162062"
+  },
+  {
+   "id": "ART003109414",
+   "title": "Efficacy of Light and Odor Barriers in Controlling Insect Pest Evasion by Modulating Light and Gas Environments",
+   "title_en": "Efficacy of Light and Odor Barriers in Controlling Insect Pest Evasion by Modulating Light and Gas Environments",
+   "journal": "한국환경과학회지",
+   "year": 2024,
+   "volume": "33",
+   "issue": "8",
+   "fpage": "575",
+   "lpage": "581",
+   "biblio": "33(8), 575–581",
+   "doi": "10.5322/jesi.2024.33.8.575",
+   "authors": [
+    {
+     "name": "나자현",
+     "affiliation": "Institute of Life Science and Natural Resources, Korea University",
+     "english": "Jahyun Na"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "Sihwa Factory 101, SPC SAMLIP Co., ltd.",
+     "english": "Jae Hun Yoo"
+    },
+    {
+     "name": "권영후",
+     "affiliation": "R&D Center, DSE Co., ltd.",
+     "english": "Yong-Hoo Kwon"
+    },
+    {
+     "name": "여상헌",
+     "affiliation": "HIPOS R&C Co., Ltd., Korea University",
+     "english": "Sanghun Yeo"
+    },
+    {
+     "name": "한경덕",
+     "affiliation": "Biology and Agriculture Lab., Department of Practical Arts Education, Cheongju National University of Education",
+     "english": "Gyung Deok Han"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003109414"
+  },
+  {
+   "id": "ART003194523",
+   "title": "이미지 분석을 통한 메탄올 이중 연료 추진선 연료 저장 탱크에 적용된 징크 도장 성능 평가 방법 기초 연구",
+   "title_en": "A Fundamental Study on the Performance Evaluation Method of Zinc Painting Applied in Fuel Storage Tank of Methanol Propulsion Ship Using Image Analysis",
+   "journal": "대한조선학회 논문집",
+   "year": 2025,
+   "volume": "62",
+   "issue": "2",
+   "fpage": "67",
+   "lpage": "76",
+   "biblio": "62(2), 67–76",
+   "doi": "10.3744/snak.2025.62.2.67",
+   "authors": [
+    {
+     "name": "심천식",
+     "affiliation": "국립목포대학교",
+     "english": "Chunsik Shim"
+    },
+    {
+     "name": "위성국",
+     "affiliation": "국립목포대학교",
+     "english": "Sungkuk Wi"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "국립목포대학교",
+     "english": "Jaehoon Yoo"
+    },
+    {
+     "name": "김주인",
+     "affiliation": "국립목포대학교",
+     "english": "Juin Kim"
+    },
+    {
+     "name": "노희창",
+     "affiliation": "국립목포대학교",
+     "english": "Heechang Noh"
+    },
+    {
+     "name": "정대성",
+     "affiliation": "(주)대한조선",
+     "english": "Daesung Jung"
+    },
+    {
+     "name": "김광옥",
+     "affiliation": "(주)대한조선",
+     "english": "Kwangok Kim"
+    },
+    {
+     "name": "김철훈",
+     "affiliation": "(주)대한조선",
+     "english": "Chulhoon Kim"
+    },
+    {
+     "name": "조현덕",
+     "affiliation": "(주)대한조선",
+     "english": "Hyundeok Cho"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003194523"
+  },
+  {
+   "id": "ART003044811",
+   "title": "모바일 소형 로봇 무선 통신 프로토콜 및 연관 서비스 동향 분석과 고려사항에 대한 고찰",
+   "title_en": "Analysis and Consideration of Wireless Protocols and Services for Small-Scaled Mobile Robot",
+   "journal": "한국통신학회논문지",
+   "year": 2024,
+   "volume": "49",
+   "issue": "1",
+   "fpage": "142",
+   "lpage": "156",
+   "biblio": "49(1), 142–156",
+   "doi": "10.7840/kics.2024.49.1.142",
+   "authors": [
+    {
+     "name": "심수민",
+     "affiliation": "현대자동차",
+     "english": "Soomin Shim"
+    },
+    {
+     "name": "오정민",
+     "affiliation": "성신여자대학교",
+     "english": "Jeong Min Oh"
+    },
+    {
+     "name": "송효진",
+     "affiliation": "성신여자대학교",
+     "english": "Hyo Jin Song"
+    },
+    {
+     "name": "박시현",
+     "affiliation": "성신여자대학교",
+     "english": "Si Hyeon Park"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "현대자동차",
+     "english": "Jae Hoon You"
+    },
+    {
+     "name": "김원희",
+     "affiliation": "현대자동차",
+     "english": "Won Hee Kim"
+    },
+    {
+     "name": "황성욱",
+     "affiliation": "성신여자대학교",
+     "english": "Hwang Seong Wook"
+    },
+    {
+     "name": "이희상",
+     "affiliation": "성균관대학교",
+     "english": "Heesang Lee"
+    },
+    {
+     "name": "김준영",
+     "affiliation": "성신여자대학교",
+     "english": "Joon Young Kim"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003044811"
+  },
+  {
+   "id": "ART002119020",
+   "title": "『화상보』에 나타난 자아실현의 의미",
+   "title_en": "The Meaning of Self-realization in Hwasangbo",
+   "journal": "현대문학이론연구",
+   "year": 2016,
+   "volume": "",
+   "issue": "65",
+   "fpage": "187",
+   "lpage": "210",
+   "biblio": "187–210",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "고려대학교",
+     "english": "YU JAEHOON"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002119020"
+  },
+  {
+   "id": "ART002100445",
+   "title": "20피트급 파워보트의 구조강도 평가 및 최적화",
+   "title_en": "Structural Strength Assessment and Optimization for 20 Feet Class Power Boat",
+   "journal": "대한조선학회 논문집",
+   "year": 2016,
+   "volume": "53",
+   "issue": "2",
+   "fpage": "108",
+   "lpage": "114",
+   "biblio": "53(2), 108–114",
+   "doi": "",
+   "authors": [
+    {
+     "name": "염재선",
+     "affiliation": "목포대학교",
+     "english": "Jae-Seon Yum"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "목포대학교",
+     "english": "Jaehoon Yoo"
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002100445"
+  },
+  {
+   "id": "ART002554794",
+   "title": "Chebyshev 필터 함수의 특성 개선에 관한 연구",
+   "title_en": "A Study on the Characteristics Improvement of Chebyshev Filter Function",
+   "journal": "한국산학기술학회논문지",
+   "year": 2020,
+   "volume": "21",
+   "issue": "1",
+   "fpage": "753",
+   "lpage": "759",
+   "biblio": "21(1), 753–759",
+   "doi": "10.5762/kais.2020.21.1.753",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "전북대학교 산업기술대학원",
+     "english": "Jae-Hoon You"
+    },
+    {
+     "name": "최석우",
+     "affiliation": "전북대학교",
+     "english": "Seok-Woo Choi"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002554794"
+  },
+  {
+   "id": "ART002217600",
+   "title": "빅데이터 및 대용량 샘플의 반복선택을 위한 효율적인 알고리즘",
+   "title_en": "Efficient algorithms for iterative selection of big data and large samples",
+   "journal": "예술인문사회 융합 멀티미디어 논문지",
+   "year": 2017,
+   "volume": "7",
+   "issue": "4",
+   "fpage": "251",
+   "lpage": "260",
+   "biblio": "7(4), 251–260",
+   "doi": "10.35873/ajmahs.2017.7.4.025",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "충남대학교 대학원 소프트웨어공학연구실",
+     "english": "Jae-Hoon You"
+    },
+    {
+     "name": "윤청",
+     "affiliation": "충남대학교",
+     "english": "CHEONG YOUN"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002217600"
+  },
+  {
+   "id": "ART001652754",
+   "title": "파라메트릭 설계법에 의한 파워보트 설계를 위한 연구",
+   "title_en": "A Study on The Parametric Design Method for Power Boat",
+   "journal": "대한조선학회 논문집",
+   "year": 2012,
+   "volume": "49",
+   "issue": "2",
+   "fpage": "182",
+   "lpage": "188",
+   "biblio": "49(2), 182–188",
+   "doi": "",
+   "authors": [
+    {
+     "name": "정요한",
+     "affiliation": "목포대학교",
+     "english": ""
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "목포대학교",
+     "english": "Jaehoon Yoo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001652754"
+  },
+  {
+   "id": "ART001760960",
+   "title": "수치계산에 의한 활주선의 항주 자세 및 저항 추정",
+   "title_en": "Numerical Prediction of Running Attitude and Resistance of Planing Craft",
+   "journal": "대한조선학회 논문집",
+   "year": 2013,
+   "volume": "50",
+   "issue": "2",
+   "fpage": "95",
+   "lpage": "103",
+   "biblio": "50(2), 95–103",
+   "doi": "",
+   "authors": [
+    {
+     "name": "오광호",
+     "affiliation": "목포대학교 해양시스템공학과",
+     "english": "oh gwange ho"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "목포대학교",
+     "english": "Jaehoon Yoo"
+    }
+   ],
+   "citations_kci": 10,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001760960"
+  },
+  {
+   "id": "ART002208895",
+   "title": "유비쿼터스 환경에 기반한 U-City의 법적, 제도적 활용 방법에 대한 연구",
+   "title_en": "A study on legal and institutional utilization of U-City based on ubiquitous environment",
+   "journal": "예술인문사회 융합 멀티미디어 논문지",
+   "year": 2017,
+   "volume": "7",
+   "issue": "3",
+   "fpage": "439",
+   "lpage": "449",
+   "biblio": "7(3), 439–449",
+   "doi": "10.35873/ajmahs.2017.7.3.044",
+   "authors": [
+    {
+     "name": "유재훈",
+     "affiliation": "충남대학교 대학원 소프트웨어공학연구실",
+     "english": "Jae-Hoon You"
+    },
+    {
+     "name": "윤청",
+     "affiliation": "충남대학교",
+     "english": "CHEONG YOUN"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002208895"
+  },
+  {
+   "id": "ART002395278",
+   "title": "리그변형을 고려한 세일 성능의 유체-구조 연성해석",
+   "title_en": "FSI Simulation of the Sail Performance considering Standing Rig Deformation",
+   "journal": "대한조선학회 논문집",
+   "year": 2018,
+   "volume": "55",
+   "issue": "5",
+   "fpage": "421",
+   "lpage": "430",
+   "biblio": "55(5), 421–430",
+   "doi": "10.3744/snak.2018.55.5.421",
+   "authors": [
+    {
+     "name": "박세라",
+     "affiliation": "목포대학교 해양시스템공학과",
+     "english": "Sera  Park"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "목포대학교",
+     "english": "Jaehoon Yoo"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002395278"
+  },
+  {
+   "id": "ART002159764",
+   "title": "혁신형 중소기업의 조직자본과 성과분석",
+   "title_en": "Performance Analysis on Innovative SMEs Using Organizational Capital",
+   "journal": "산업경제연구",
+   "year": 2016,
+   "volume": "29",
+   "issue": "5",
+   "fpage": "1901",
+   "lpage": "1919",
+   "biblio": "29(5), 1901–1919",
+   "doi": "",
+   "authors": [
+    {
+     "name": "권세훈",
+     "affiliation": "상명대학교",
+     "english": "Sehoon Kwon"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "한국예탁결제원",
+     "english": "Yoo, Jae-Hoon"
+    },
+    {
+     "name": "한상범",
+     "affiliation": "경기대학교",
+     "english": "Sang B. Hahn"
+    }
+   ],
+   "citations_kci": 15,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002159764"
+  },
+  {
+   "id": "ART001781044",
+   "title": "Fluid-structure interaction analysis of deformation of sail of 30-foot yacht",
+   "title_en": "Fluid-structure interaction analysis of deformation of sail of 30-foot yacht",
+   "journal": "International Journal of Naval Architecture and Ocean Engineering",
+   "year": 2013,
+   "volume": "5",
+   "issue": "2",
+   "fpage": "263",
+   "lpage": "276",
+   "biblio": "5(2), 263–276",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박세라",
+     "affiliation": "목포대학교 해양시스템공학과",
+     "english": "Sera Park"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "목포대학교",
+     "english": "Jaehoon Yoo"
+    },
+    {
+     "name": "송창용",
+     "affiliation": "목포대학교",
+     "english": "Song, Chang Yong"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 4,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001781044"
+  },
+  {
+   "id": "ART002446885",
+   "title": "FSI analysis on the sail performance of a yacht with rig deformation",
+   "title_en": "FSI analysis on the sail performance of a yacht with rig deformation",
+   "journal": "International Journal of Naval Architecture and Ocean Engineering",
+   "year": 2019,
+   "volume": "11",
+   "issue": "2",
+   "fpage": "648",
+   "lpage": "661",
+   "biblio": "11(2), 648–661",
+   "doi": "10.1016/j.ijnaoe.2019.02.003",
+   "authors": [
+    {
+     "name": "Sera Bak",
+     "affiliation": "Mokpo National University",
+     "english": ""
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "목포대학교",
+     "english": "Jaehoon Yoo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 5,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002446885"
+  },
+  {
+   "id": "ART001425895",
+   "title": "FSI Analysis of TLP Tether System for Floating Wind Turbine",
+   "title_en": "FSI Analysis of TLP Tether System for Floating Wind Turbine",
+   "journal": "한국해양공학회지",
+   "year": 2010,
+   "volume": "24",
+   "issue": "1",
+   "fpage": "10",
+   "lpage": "19",
+   "biblio": "24(1), 10–19",
+   "doi": "",
+   "authors": [
+    {
+     "name": "전정수",
+     "affiliation": "목포대학교 해양공학과",
+     "english": "Zheng-Shou Chen"
+    },
+    {
+     "name": "김우전",
+     "affiliation": "목포대학교",
+     "english": "KimWuJoan"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "목포대학교",
+     "english": "Jaehoon Yoo"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001425895"
+  },
+  {
+   "id": "ART001373344",
+   "title": "고속 활주선 모형 주위의 유동해석",
+   "title_en": "Flow Analysis around a High-speed Planing Hull Model",
+   "journal": "한국해양공학회지",
+   "year": 2009,
+   "volume": "23",
+   "issue": "4",
+   "fpage": "38",
+   "lpage": "46",
+   "biblio": "23(4), 38–46",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김병남",
+     "affiliation": "중소조선연구원",
+     "english": ""
+    },
+    {
+     "name": "김우전",
+     "affiliation": "목포대학교",
+     "english": "KimWuJoan"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "목포대학교",
+     "english": "Jaehoon Yoo"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001373344"
+  },
+  {
+   "id": "ART001742498",
+   "title": "단순형태 세일의 변형에 대한 유체-구조 연성 해석",
+   "title_en": "Fluid-Structure Interaction Analysis on the Deformation of Simplified Yacht Sails",
+   "journal": "대한조선학회 논문집",
+   "year": 2013,
+   "volume": "50",
+   "issue": "1",
+   "fpage": "33",
+   "lpage": "40",
+   "biblio": "50(1), 33–40",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박세라",
+     "affiliation": "목포대학교 해양시스템공학과",
+     "english": "Sera  Park"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "목포대학교",
+     "english": "Jaehoon Yoo"
+    },
+    {
+     "name": "송창용",
+     "affiliation": "목포대학교",
+     "english": "Song, Chang Yong"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001742498"
+  },
+  {
+   "id": "ART001887125",
+   "title": "혁신 중소기업의 재무적 행태에 관한 연구",
+   "title_en": "A Study on the Financial Characteristics of Innovative Small and Medium Enterprises(SMEs) in Korea",
+   "journal": "경제발전연구",
+   "year": 2014,
+   "volume": "20",
+   "issue": "1",
+   "fpage": "1",
+   "lpage": "23",
+   "biblio": "20(1), 1–23",
+   "doi": "",
+   "authors": [
+    {
+     "name": "권세훈",
+     "affiliation": "상명대학교",
+     "english": "Sehoon Kwon"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "한국예탁결제원",
+     "english": "Yoo, Jae-Hoon"
+    },
+    {
+     "name": "이기영",
+     "affiliation": "경기대학교",
+     "english": "Kiyoung Lee"
+    },
+    {
+     "name": "한상범",
+     "affiliation": "경기대학교",
+     "english": "Sang B. Hahn"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001887125"
+  },
+  {
+   "id": "ART002718495",
+   "title": "Application of Monte Carlo simulations to uncertainty assessment of ship powering prediction by the 1978 ITTC method",
+   "title_en": "Application of Monte Carlo simulations to uncertainty assessment of ship powering prediction by the 1978 ITTC method",
+   "journal": "International Journal of Naval Architecture and Ocean Engineering",
+   "year": 2021,
+   "volume": "13",
+   "issue": "",
+   "fpage": "292",
+   "lpage": "305",
+   "biblio": "13, 292–305",
+   "doi": "10.1016/j.ijnaoe.2021.03.006",
+   "authors": [
+    {
+     "name": "서정화",
+     "affiliation": "충남대학교",
+     "english": "Jeonghwa Seo"
+    },
+    {
+     "name": "박종열",
+     "affiliation": "서울대학교",
+     "english": "Jongyeol Park"
+    },
+    {
+     "name": "고석천",
+     "affiliation": "현대중공업(주) 선박해양연구소",
+     "english": "Seokcheon Go"
+    },
+    {
+     "name": "이신형",
+     "affiliation": "서울대학교",
+     "english": "S.H. Rhee"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "목포대학교",
+     "english": "Jaehoon Yoo"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 3,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002718495"
+  },
+  {
+   "id": "ART001438520",
+   "title": "CFD를 이용한 모형선과 실선 스케일의 반류 비교",
+   "title_en": "Wake Comparison between Model and Full Scale Ships Using CFD",
+   "journal": "대한조선학회 논문집",
+   "year": 2010,
+   "volume": "47",
+   "issue": "2",
+   "fpage": "150",
+   "lpage": "162",
+   "biblio": "47(2), 150–162",
+   "doi": "",
+   "authors": [
+    {
+     "name": "양해욱",
+     "affiliation": "목포대학교 기계조선해양공학부 해양공학전공",
+     "english": ""
+    },
+    {
+     "name": "김병남",
+     "affiliation": "중소조선연구원",
+     "english": ""
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "목포대학교",
+     "english": "Jaehoon Yoo"
+    },
+    {
+     "name": "김우전",
+     "affiliation": "목포대학교",
+     "english": "KimWuJoan"
+    }
+   ],
+   "citations_kci": 19,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001438520"
+  },
+  {
+   "id": "ART002173223",
+   "title": "순차적 설계기법에 의한 DWT 75,000 정유운반선의 선형설계",
+   "title_en": "Stepwise Hull Form Design of DWT 75,000 Product Oil Carrier",
+   "journal": "대한조선학회 논문집",
+   "year": 2016,
+   "volume": "53",
+   "issue": "6",
+   "fpage": "456",
+   "lpage": "464",
+   "biblio": "53(6), 456–464",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박연석",
+     "affiliation": "목포대학교",
+     "english": ""
+    },
+    {
+     "name": "박세라",
+     "affiliation": "목포대학교",
+     "english": "Sera  Park"
+    },
+    {
+     "name": "정요한",
+     "affiliation": "목포대학교",
+     "english": ""
+    },
+    {
+     "name": "최정규",
+     "affiliation": "목포대학교",
+     "english": "Jung-Kyu Choi"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "목포대학교",
+     "english": "Jaehoon Yoo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002173223"
+  },
+  {
+   "id": "ART002147480",
+   "title": "Model tests on resistance and seakeeping performance of wave-piercing high-speed vessel with spray rails",
+   "title_en": "Model tests on resistance and seakeeping performance of wave-piercing high-speed vessel with spray rails",
+   "journal": "International Journal of Naval Architecture and Ocean Engineering",
+   "year": 2016,
+   "volume": "8",
+   "issue": "5",
+   "fpage": "442",
+   "lpage": "455",
+   "biblio": "8(5), 442–455",
+   "doi": "",
+   "authors": [
+    {
+     "name": "서정화",
+     "affiliation": "서울대학교",
+     "english": "Jeonghwa Seo"
+    },
+    {
+     "name": "최학규",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "정우철",
+     "affiliation": "인하공업전문대학",
+     "english": "Uh-Cheul Jeong"
+    },
+    {
+     "name": "이동건",
+     "affiliation": "목포해양대학교",
+     "english": "Lee Dong Kun"
+    },
+    {
+     "name": "이신형",
+     "affiliation": "서울대학교",
+     "english": "S.H. Rhee"
+    },
+    {
+     "name": "정철민",
+     "affiliation": "국방과학연구소",
+     "english": ""
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "목포대학교",
+     "english": "Jaehoon Yoo"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 18,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002147480"
+  },
+  {
+   "id": "ART002684125",
+   "title": "부분 침수 조건에서 작동하는 프로펠러의 공기유입과 축계 기진력에 대한 실험적 연구",
+   "title_en": "Experimental Study on Ventilation and Shaft Excitation Force of a Propeller in Partially Submerged Condition",
+   "journal": "대한조선학회 논문집",
+   "year": 2021,
+   "volume": "58",
+   "issue": "1",
+   "fpage": "40",
+   "lpage": "48",
+   "biblio": "58(1), 40–48",
+   "doi": "10.3744/snak.2021.58.1.040",
+   "authors": [
+    {
+     "name": "하정수",
+     "affiliation": "해군사관학교",
+     "english": "Jeongsoo Ha"
+    },
+    {
+     "name": "서정화",
+     "affiliation": "충남대학교",
+     "english": "Jeonghwa Seo"
+    },
+    {
+     "name": "박격포",
+     "affiliation": "서울대학교",
+     "english": "Park GyukPo"
+    },
+    {
+     "name": "박종열",
+     "affiliation": "서울대학교",
+     "english": "Jongyeol Park"
+    },
+    {
+     "name": "이신형",
+     "affiliation": "서울대학교",
+     "english": "S.H. Rhee"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "목포대학교",
+     "english": "Jaehoon Yoo"
+    },
+    {
+     "name": "박수영",
+     "affiliation": "㈜현대중공업 선박연구소",
+     "english": "Suyeong Park"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002684125"
+  },
+  {
+   "id": "ART001545484",
+   "title": "CSR적용 극비대선의 저항성능 개선에 관한 연구",
+   "title_en": "Study on the Resistance Improvement for an Extremely Full Ship Under CSR",
+   "journal": "대한조선학회 논문집",
+   "year": 2011,
+   "volume": "48",
+   "issue": "2",
+   "fpage": "99",
+   "lpage": "106",
+   "biblio": "48(2), 99–106",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박현석",
+     "affiliation": "대한조선주식회사",
+     "english": ""
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "목포대학교",
+     "english": "Jaehoon Yoo"
+    },
+    {
+     "name": "김태훈",
+     "affiliation": "대한조선주식회사",
+     "english": "Tae-Hoon Kim"
+    },
+    {
+     "name": "오세형",
+     "affiliation": "대한조선주식회사",
+     "english": "Se-Hyung Oh"
+    },
+    {
+     "name": "김병남",
+     "affiliation": "중소조선연구원",
+     "english": "Byoung-Nam Kim"
+    },
+    {
+     "name": "김우전",
+     "affiliation": "목포대학교",
+     "english": "KimWuJoan"
+    },
+    {
+     "name": "조성훈",
+     "affiliation": "목포대학교",
+     "english": "Seong-Hoon Cho"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001545484"
+  },
+  {
+   "id": "ART002556113",
+   "title": "Comparison of palonosetron and ondansetron to prevent postoperative nausea and vomiting in women using intravenous patient-controlled analgesia",
+   "title_en": "Comparison of palonosetron and ondansetron to prevent postoperative nausea and vomiting in women using intravenous patient-controlled analgesia",
+   "journal": "Anesthesia and Pain Medicine",
+   "year": 2020,
+   "volume": "15",
+   "issue": "1",
+   "fpage": "28",
+   "lpage": "34",
+   "biblio": "15(1), 28–34",
+   "doi": "10.17085/apm.2020.15.1.28",
+   "authors": [],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002556113"
+  },
+  {
+   "id": "ART001338135",
+   "title": "노출 혈관을 가진 위궤양 출혈에서 히스토아크릴(N-Butyl-2-Cyanoacrylate)을 이용하여 내시경적 지혈을 실시한 3예",
+   "title_en": "Three Cases of Endoscopic Hemostasis of Gastric Ulcer Bleeding from an Exposed Blood Vessel with Using Histoacryl (N-Butyl-2-Cyanoacrylate)",
+   "journal": "Clinical Endoscopy",
+   "year": 2009,
+   "volume": "38",
+   "issue": "4",
+   "fpage": "218",
+   "lpage": "223",
+   "biblio": "38(4), 218–223",
+   "doi": "",
+   "authors": [
+    {
+     "name": "성용완",
+     "affiliation": "동의의료원",
+     "english": ""
+    },
+    {
+     "name": "신영민",
+     "affiliation": "동의의료원",
+     "english": ""
+    },
+    {
+     "name": "노지훈",
+     "affiliation": "동의의료원",
+     "english": "Ji Hun Roh"
+    },
+    {
+     "name": "조영화",
+     "affiliation": "동의의료원",
+     "english": ""
+    },
+    {
+     "name": "구동영",
+     "affiliation": "동의의료원",
+     "english": ""
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "동의의료원",
+     "english": "Jae-Hoon Yoo"
+    },
+    {
+     "name": "윤준모",
+     "affiliation": "동의의료원",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001338135"
+  },
+  {
+   "id": "ART001658677",
+   "title": "당뇨병 환자에서 발생한 식도 방선균증 1예",
+   "title_en": "A Case of Esophageal Actinomycosis in a Patient with Diabetes Mellitus",
+   "journal": "대한내과학회지",
+   "year": 2012,
+   "volume": "82",
+   "issue": "5",
+   "fpage": "580",
+   "lpage": "584",
+   "biblio": "82(5), 580–584",
+   "doi": "10.3904/kjm.2012.82.5.580",
+   "authors": [
+    {
+     "name": "구동영",
+     "affiliation": "동의의료원",
+     "english": ""
+    },
+    {
+     "name": "노지훈",
+     "affiliation": "동의의료원",
+     "english": "Ji Hun Roh"
+    },
+    {
+     "name": "임대관",
+     "affiliation": "새부산병원",
+     "english": ""
+    },
+    {
+     "name": "조영화",
+     "affiliation": "동의의료원",
+     "english": ""
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "동의의료원",
+     "english": "Jae-Hoon Yoo"
+    },
+    {
+     "name": "윤준모",
+     "affiliation": "동의의료원",
+     "english": ""
+    },
+    {
+     "name": "김기수",
+     "affiliation": "동의의료원",
+     "english": "Ki-Su Kim"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001658677"
+  },
+  {
+   "id": "ART001460865",
+   "title": "Successful Treatment of an Iatrogenic Giant Femoral Artery Pseudoaneurysm With Percutaneous Thrombin Injection",
+   "title_en": "Successful Treatment of an Iatrogenic Giant Femoral Artery Pseudoaneurysm With Percutaneous Thrombin Injection",
+   "journal": "Korean Circulation Journal",
+   "year": 2010,
+   "volume": "40",
+   "issue": "6",
+   "fpage": "292",
+   "lpage": "294",
+   "biblio": "40(6), 292–294",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김기수",
+     "affiliation": "동의의료원",
+     "english": "Ki-Su Kim"
+    },
+    {
+     "name": "윤준모",
+     "affiliation": "동의의료원 내과",
+     "english": ""
+    },
+    {
+     "name": "윤영진",
+     "affiliation": "동의의료원",
+     "english": "Young-Jin Yoon"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "동의의료원",
+     "english": "Jae-Hoon Yoo"
+    },
+    {
+     "name": "구동영",
+     "affiliation": "동의의료원 내과",
+     "english": ""
+    },
+    {
+     "name": "이일",
+     "affiliation": "동의의료원",
+     "english": "Il Rhee"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001460865"
+  },
+  {
+   "id": "ART002762321",
+   "title": "자외선 및 블루영역 차단 화장품 응용을 위한 박막 판형 인공 칼라민 소재의 합성 및 특성 평가 연구",
+   "title_en": "Preparation and Characterization of Planar-type Artificial Calamine Powder with a High Aspect Ratio for the Application to Ultraviolet and Blue Band Protection Cosmetics",
+   "journal": "대한화장품학회지",
+   "year": 2021,
+   "volume": "47",
+   "issue": "3",
+   "fpage": "227",
+   "lpage": "235",
+   "biblio": "47(3), 227–235",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이정환",
+     "affiliation": "주식회사 덕진 에너지사업부",
+     "english": "Jung-Hwan Lee"
+    },
+    {
+     "name": "이건섭",
+     "affiliation": "(주)덕진 에너지사업부 연구소",
+     "english": "Gun-Sub Lee"
+    },
+    {
+     "name": "조동현",
+     "affiliation": "(주)덕진 에너지사업부 연구소",
+     "english": "Dong-Hyeon Jo"
+    },
+    {
+     "name": "홍다희",
+     "affiliation": "한국산업기술대학교 신소재공학과",
+     "english": "Da-Hee Hong"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "한국산업기술대학교",
+     "english": "Jae-Hoon Yu"
+    },
+    {
+     "name": "곽지유",
+     "affiliation": "한국산업기술대학교",
+     "english": "Gwack JiYoo"
+    },
+    {
+     "name": "이희철",
+     "affiliation": "한국산업기술대학교",
+     "english": "Lee, Hee Chul"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002762321"
+  },
+  {
+   "id": "ART002663880",
+   "title": "전산유체역학을 활용한 자주도하장비 문교 상태의 저항 및 자항 성능 평가",
+   "title_en": "EVALUATION OF RESISTANCE AND SELF-PROPULSION PERFORMANCE FOR AN AMPHIBIOUS RIG IN FERRY MODE",
+   "journal": "한국전산유체공학회지",
+   "year": 2020,
+   "volume": "25",
+   "issue": "4",
+   "fpage": "126",
+   "lpage": "132",
+   "biblio": "25(4), 126–132",
+   "doi": "10.6112/kscfe.2020.25.4.126",
+   "authors": [
+    {
+     "name": "이인수",
+     "affiliation": "서울대학교",
+     "english": "I. Lee"
+    },
+    {
+     "name": "서정화",
+     "affiliation": "충남대학교",
+     "english": "Jeonghwa Seo"
+    },
+    {
+     "name": "석우찬",
+     "affiliation": "서울대학교",
+     "english": "Woochan Seok"
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "목포대학교",
+     "english": "Jaehoon Yoo"
+    },
+    {
+     "name": "이강일",
+     "affiliation": "한화디펜스 기동체계팀",
+     "english": "K.I. Lee"
+    },
+    {
+     "name": "김도현",
+     "affiliation": "한화디펜스 기동체계팀",
+     "english": "D.H. Kim"
+    },
+    {
+     "name": "이남훈",
+     "affiliation": "한화디펜스 기동화력연구소 연구기획팀",
+     "english": "N. Lee"
+    },
+    {
+     "name": "이성오",
+     "affiliation": "한화디펜스 기동체계팀",
+     "english": "S.O. Lee"
+    },
+    {
+     "name": "이신형",
+     "affiliation": "서울대학교",
+     "english": "S.H. Rhee"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002663880"
+  },
+  {
+   "id": "ART002194974",
+   "title": "내시경적 절제로 진단된 폴립 형태의 심재성 낭종성 위염 2예",
+   "title_en": "Two Cases of Polyp Type Gastritis Cystica Profunda Diagnosed by Endoscopic Polypectomy",
+   "journal": "고신대학교 의과대학 학술지",
+   "year": 2008,
+   "volume": "23",
+   "issue": "2",
+   "fpage": "96",
+   "lpage": "99",
+   "biblio": "23(2), 96–99",
+   "doi": "",
+   "authors": [
+    {
+     "name": "허종현",
+     "affiliation": "동의대학교",
+     "english": "Hur,Jong-Hyun"
+    },
+    {
+     "name": "조영화",
+     "affiliation": "동의의료원",
+     "english": ""
+    },
+    {
+     "name": "성용완",
+     "affiliation": "동의의료원",
+     "english": ""
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "동의의료원",
+     "english": "Jae-Hoon Yoo"
+    },
+    {
+     "name": "구동영",
+     "affiliation": "동의의료원",
+     "english": ""
+    },
+    {
+     "name": "김갑식",
+     "affiliation": "동의의료원",
+     "english": ""
+    },
+    {
+     "name": "노지훈",
+     "affiliation": "동의의료원",
+     "english": "Ji Hun Roh"
+    },
+    {
+     "name": "문원",
+     "affiliation": "고신대학교",
+     "english": "Won Moon"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002194974"
+  },
+  {
+   "id": "ART002194981",
+   "title": "내시경적 밴드 결찰술로 치료한 출혈을 동반한 위 혈관이형성증 1예",
+   "title_en": "A Case of Gastric Angiodysplasia with Bleeding Treated by Endoscopic Band Ligation",
+   "journal": "고신대학교 의과대학 학술지",
+   "year": 2008,
+   "volume": "23",
+   "issue": "2",
+   "fpage": "122",
+   "lpage": "125",
+   "biblio": "23(2), 122–125",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김갑식",
+     "affiliation": "동의의료원",
+     "english": ""
+    },
+    {
+     "name": "문원",
+     "affiliation": "고신대학교",
+     "english": "Won Moon"
+    },
+    {
+     "name": "허종현",
+     "affiliation": "동의의료원",
+     "english": ""
+    },
+    {
+     "name": "성용완",
+     "affiliation": "동의의료원",
+     "english": ""
+    },
+    {
+     "name": "조영화",
+     "affiliation": "동의의료원",
+     "english": ""
+    },
+    {
+     "name": "구동영",
+     "affiliation": "동의의료원",
+     "english": ""
+    },
+    {
+     "name": "유재훈",
+     "affiliation": "동의의료원",
+     "english": "Jae-Hoon Yoo"
+    },
+    {
+     "name": "노지훈",
+     "affiliation": "동의의료원",
+     "english": "Ji Hun Roh"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002194981"
+  }
+ ]
+}

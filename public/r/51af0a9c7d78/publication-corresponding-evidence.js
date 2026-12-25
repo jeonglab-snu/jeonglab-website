@@ -1,5 +1,5 @@
 // 논문별 저자 역할(제1저자·교신저자) 근거. scripts/portfolio/gen-roles.mjs 가 만듭니다(직접 고치지 않음).
-// 키: KCI 논문 번호(ART…) 또는 DOI.
+// 키: KCI 논문 번호(ART…) 또는 DOI, 둘 다 없으면 목록의 주소.
 window.PUBLICATION_ROLE_EVIDENCE = {
   "kwon-woojin": {
     "10.1017/s1743921316008061": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2519237524"}],
@@ -286,7 +286,8 @@ window.PUBLICATION_ROLE_EVIDENCE = {
     "ART003375362": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375362"}],
     "ART003397049": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003397049"}],
     "ART003397050": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003397050"}],
-    "ART003403467": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003403467"}]
+    "ART003403467": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003403467"}],
+    "https://digitalcommons.unl.edu/teachlearnfacpub/379/": [{"role":"교신저자","label":"공개 저장소 PDF","url":"https://digitalcommons.unl.edu/teachlearnfacpub/379/"}]
   },
   "ryu-eunjin": {
     "10.1073/pnas.2315759121": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4401611555"}]
@@ -559,7 +560,8 @@ window.PUBLICATION_ROLE_EVIDENCE = {
     "10.1039/d2cc02678c": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4283330717"}],
     "10.1063/1.4974515": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2582157604"}],
     "10.1080/00219266.2020.1757483": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W3020244622"}],
-    "10.1186/1556-276x-9-129": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2117350343"}]
+    "10.1186/1556-276x-9-129": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2117350343"}],
+    "ART003340751": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003340751"}]
   },
   "yoo-junhee": {
     "ART001006808": [{"role":"제1저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001006808"}],
@@ -584,8 +586,26 @@ window.PUBLICATION_ROLE_EVIDENCE = {
   "lee-gyoungho": {
     "10.1002/tea.10099": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2059220892"}],
     "10.1007/s10763-012-9356-x": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2096190014"}],
+    "10.1007/s11165-011-9234-5": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W1978776355"}],
     "10.1007/s11191-012-9465-5": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2034570706"}],
-    "10.3938/jkps.73.422": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2887627466"}]
+    "10.29333/ejmste/9148": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W3095388852"}],
+    "10.3938/jkps.73.422": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2887627466"}],
+    "ART001043791": [{"role":"제1저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001043791"}],
+    "ART001748293": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001748293"}],
+    "ART001879148": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001879148"}],
+    "ART001988649": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001988649"}],
+    "ART002110295": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002110295"}],
+    "ART002465888": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002465888"}],
+    "ART002493642": [{"role":"제1저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002493642"}],
+    "ART002678185": [{"role":"제1저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002678185"}],
+    "ART002698181": [{"role":"제1저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002698181"}],
+    "ART002884458": [{"role":"제1저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002884458"}],
+    "ART003091319": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003091319"}],
+    "ART003121261": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003121261"}],
+    "ART003217993": [{"role":"제1저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003217993"}],
+    "ART003218015": [{"role":"제1저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003218015"}],
+    "ART003236550": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003236550"}],
+    "ART003333148": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333148"}]
   },
   "lee-joonkyu": {
     "10.1002/2211-5463.13917": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4403802033"}],

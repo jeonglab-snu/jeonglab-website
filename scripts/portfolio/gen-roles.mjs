@@ -99,7 +99,8 @@ export function plan() {
         const art = artOf(p.url);
         const doi = doiOf(p.doi);
         const kci = byKey[art] ?? byKey[doi] ?? byKey[`${p.year}:${norm(p.title)}`];
-        const keys = [kci?.art, art, doi].filter(Boolean);
+        const own = art ?? (doi || p.url); // DOI도 KCI 번호도 없는 논문은 목록의 주소로 구분
+        const keys = [kci?.art, art, doi, p.url].filter(Boolean);
         const ev = [];
         const add = (role, label, url) => { if (!ev.some((e) => e.role === role)) ev.push({ role, label, url }); };
         for (const [group, slugs] of Object.entries(manual)) {
@@ -117,13 +118,13 @@ export function plan() {
         if (me && me.part.includes('교신')) add('교신저자', 'KCI', kciUrl(kci.art));
         const others = kci?.authors.some((a) => a.part.includes('교신'));
         if (openalex[doi]?.corr.includes(r.slug) && !others) add('교신저자', 'OpenAlex', `https://api.openalex.org/works/${openalex[doi].id}`);
-        if (ev.length) mine[art ?? doi] = ev;
+        if (ev.length && own) mine[own] = ev;
       }
       out[r.slug] = Object.fromEntries(Object.entries(mine).sort(([a], [b]) => (a < b ? -1 : 1)));
     }
     const body = Object.entries(out).map(([slug, m]) => `  ${JSON.stringify(slug)}: {${Object.entries(m).map(([k, v]) => `\n    ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',')}\n  }`).join(',\n');
     files[path.join(dir, 'publication-corresponding-evidence.js')] =
-      `// 논문별 저자 역할(제1저자·교신저자) 근거. scripts/portfolio/gen-roles.mjs 가 만듭니다(직접 고치지 않음).\n// 키: KCI 논문 번호(ART…) 또는 DOI.\nwindow.PUBLICATION_ROLE_EVIDENCE = {\n${body}\n};\n`;
+      `// 논문별 저자 역할(제1저자·교신저자) 근거. scripts/portfolio/gen-roles.mjs 가 만듭니다(직접 고치지 않음).\n// 키: KCI 논문 번호(ART…) 또는 DOI, 둘 다 없으면 목록의 주소.\nwindow.PUBLICATION_ROLE_EVIDENCE = {\n${body}\n};\n`;
   }
   return files;
 }

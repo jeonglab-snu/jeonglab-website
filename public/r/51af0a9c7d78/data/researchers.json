@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-23",
+ "asOf": "2026-12-25",
  "collection": "인포스피어 사업단",
  "career": true,
  "pair": "../1c165f56d8c0/",
@@ -8735,16 +8735,102 @@
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000921682"
     }
    ],
-   "publications": [],
-   "lastUpdatedAt": "2026-12-23",
+   "publications": [
+    {
+     "title": "A Study on the Elementary School Teachers’ Awareness of Students’ Alternative Conceptions about Change of States and Dissolution",
+     "authors": "Chanho Yang, Taehee Noh, Lawrence C. Scharmann, Sukjin Kang",
+     "year": 2013,
+     "venue": "The Asia-Pacific Education Researcher, 23(3), 683–698",
+     "doi": "10.1007/s40299-013-0140-7",
+     "kind": "해외 학술논문",
+     "citationCount": 21,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W2017497142",
+     "citationCheckedAt": "2026-12-25"
+    },
+    {
+     "title": "Cognitive conflict and situational interest as factors influencing conceptual change",
+     "authors": "Hun-Sik Kang, Lawrence C. Scharmann, Sukjin Kang, Taehee Noh",
+     "year": 2010,
+     "venue": "International Journal of Environmental and Science Education, 5(4), 383–405",
+     "doi": "",
+     "url": "https://digitalcommons.unl.edu/teachlearnfacpub/379/",
+     "kind": "해외 학술논문",
+     "citationCount": 146,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W375500689",
+     "citationCheckedAt": "2026-12-25"
+    },
+    {
+     "title": "Examining students' views on the nature of science: Results from Korean 6th, 8th, and 10th graders",
+     "authors": "Sukjin Kang, Lawrence C. Scharmann, Taehee Noh",
+     "year": 2005,
+     "venue": "Science Education, 89(2), 314–334",
+     "doi": "10.1002/sce.20053",
+     "kind": "해외 학술논문",
+     "citationCount": 244,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W2083703787",
+     "citationCheckedAt": "2026-12-25"
+    },
+    {
+     "title": "The Effects of Thinking Aloud Pair Problem Solving on High School Students' Chemistry Problem-Solving Performance and Verbal Interactions",
+     "authors": "Taehee Noh, Kyung-Moon Jeon, Douglas Huffman",
+     "year": 2005,
+     "venue": "Journal of Chemical Education, 82(10), 1558",
+     "doi": "10.1021/ed082p1558",
+     "kind": "해외 학술논문",
+     "citationCount": 53,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W2007207320",
+     "citationCheckedAt": "2026-12-25"
+    },
+    {
+     "title": "The influence of students’ cognitive and motivational variables in respect of cognitive conflict and conceptual change",
+     "authors": "Sukjin Kang, Lawrence C. Scharmann, Taehee Noh, Han-Joong Koh",
+     "year": 2005,
+     "venue": "International Journal of Science Education, 27(9), 1037–1058",
+     "doi": "10.1080/09500690500038553",
+     "kind": "해외 학술논문",
+     "citationCount": 131,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W2148685706",
+     "citationCheckedAt": "2026-12-25"
+    },
+    {
+     "title": "Perceived professional needs of Korean science teachers majoring in chemical education and their preferences for online and on‐site training",
+     "authors": "Taehee Noh, Jeongho Cha, Sukjin Kang, Lawrence C. Scharmann",
+     "year": 2004,
+     "venue": "International Journal of Science Education, 26(10), 1269–1289",
+     "doi": "10.1080/0950069042000205422",
+     "kind": "해외 학술논문",
+     "citationCount": 27,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W2091852598",
+     "citationCheckedAt": "2026-12-25"
+    },
+    {
+     "title": "Reexamining the Role of Cognitive Conflict in Science Concept Learning",
+     "authors": "Sukjin Kang, Lawrence C. Scharmann, Taehee Noh",
+     "year": 2004,
+     "venue": "Research in Science Education, 34(1), 71–96",
+     "doi": "10.1023/b:rise.0000021001.77568.b3",
+     "kind": "해외 학술논문",
+     "citationCount": 183,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W2115650503",
+     "citationCheckedAt": "2026-12-25"
+    }
+   ],
+   "lastUpdatedAt": "2026-12-25",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=노태희"
    },
    "publicationCoverage": {
     "source": "기관 프로필·KCI OpenAPI·ORCID 연결 OpenAlex",
     "url": "https://serc.snu.ac.kr/snu__professor/%eb%85%b8%ed%83%9c%ed%9d%ac/",
-    "asOf": "2026-12-17",
-    "note": "ORCID가 없어 KCI를 기준으로 했습니다. KCI OpenAPI 저자명 검색(노태희 270건) 중 2022년 이후 서울대학교 소속 45건을 반영했습니다(KCI 저자 식별번호 CRT000274988). OpenAlex 기록(A5053356613·A5111570693)의 국내 학술지 논문은 KCI 기록과 같은 논문이고, 한양대학교 소속 반도체 소자 논문 3건은 동명이인이라 싣지 않았습니다."
+    "asOf": "2026-12-25",
+    "note": "ORCID가 없어 KCI를 기준으로 했습니다. KCI OpenAPI 저자명 검색(노태희 270건) 중 동명이인·중복을 뺀 267건을 반영했습니다(KCI 저자 식별번호 CRT000274988). OpenAlex 기록(A5053356613·A5111570693)의 국내 학술지 논문은 KCI 기록과 같은 논문이고, 한양대학교 소속 반도체 소자 논문 3건은 동명이인이라 싣지 않았습니다. 해외 학술지 논문 7건은 OpenAlex에 한양대학교 동명이인과 섞여 있어, 서울대학교 소속과 공동연구자(강석진·Lawrence C. Scharmann 등)로 본인 논문임을 확인해 실었습니다."
    }
   },
   {
@@ -14466,7 +14552,7 @@
    "profileUrl": "https://serc.snu.ac.kr/snu__professor/%ec%9c%a0%ec%a4%80%ed%9d%ac/",
    "labUrl": null,
    "orcid": null,
-   "openalexAuthorId": null,
+   "openalexAuthorId": "A5102209835",
    "kciPublications": [
     {
      "title": "중등 과학교육용 챗봇 대화 로그 기반의 학생 연속 질의응답 분석",
@@ -15067,16 +15153,77 @@
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001006808"
     }
    ],
-   "publications": [],
-   "lastUpdatedAt": "2026-12-23",
+   "publications": [
+    {
+     "title": "Students' Recognition of Concepts of Reflection and Refraction in Multiple Representational Formats",
+     "authors": "Danilo Tadeo, Junehee Yoo",
+     "year": 2022,
+     "venue": "Jurnal Pendidikan Fisika, 10(2), 75–92",
+     "doi": "10.26618/jpf.v10i2.7639",
+     "kind": "해외 학술논문",
+     "citationCount": 8,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W4312858823",
+     "citationCheckedAt": "2026-12-25"
+    },
+    {
+     "title": "Topic modeling of the student emails sent before and during the birth of COVID-19 in physics and math classes",
+     "authors": "Danilo Tadeo, Junehee Yoo",
+     "year": 2022,
+     "venue": "Eurasia Journal of Mathematics, Science and Technology Education, 18(10), em2167",
+     "doi": "10.29333/ejmste/12455",
+     "kind": "해외 학술논문",
+     "citationCount": 5,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W4295359919",
+     "citationCheckedAt": "2026-12-25"
+    },
+    {
+     "title": "Analysis of student engagement in an online annotation system in the context of a flipped introductory physics class",
+     "authors": "Kelly Miller, Sacha Zyto, David Ron Karger, Junehee Yoo, Eric Mazur",
+     "year": 2016,
+     "venue": "Physical Review Physics Education Research, 12(2), 020143",
+     "doi": "10.1103/physrevphyseducres.12.020143",
+     "kind": "해외 학술논문",
+     "citationCount": 76,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W2563279640",
+     "citationCheckedAt": "2026-12-25"
+    },
+    {
+     "title": "Geometrical effects on the tuning of Chinese and Korean stone chimes",
+     "authors": "Junehee Yoo, Thomas D. Rossing",
+     "year": 2006,
+     "venue": "The Journal of the Acoustical Society of America, 120(6), EL78–EL83",
+     "doi": "10.1121/1.2218983",
+     "kind": "해외 학술논문",
+     "citationCount": 9,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W1999975489",
+     "citationCheckedAt": "2026-12-25"
+    },
+    {
+     "title": "Acoustics of percussion instruments: An update",
+     "authors": "Thomas D. Rossing, Junehee Yoo, Andrew C. Morrison",
+     "year": 2004,
+     "venue": "Acoustical Science and Technology, 25(6), 406–412",
+     "doi": "10.1250/ast.25.406",
+     "kind": "해외 학술논문",
+     "citationCount": 38,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W2084335636",
+     "citationCheckedAt": "2026-12-25"
+    }
+   ],
+   "lastUpdatedAt": "2026-12-25",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=유준희"
    },
    "publicationCoverage": {
     "source": "기관 프로필·KCI OpenAPI·ORCID 연결 OpenAlex",
     "url": "https://serc.snu.ac.kr/snu__professor/%ec%9c%a0%ec%a4%80%ed%9d%ac/",
-    "asOf": "2026-12-17",
-    "note": "OpenAlex에서 ORCID가 연결된 본인 저자 기록을 찾지 못해 해외 논문은 확인하지 못했습니다(N.A.). KCI는 OpenAPI 저자명 검색(유준희 61건) 중 2022년 이후 서울대학교 소속 4건만 반영했고, 같은 기간 다른 소속(번역학·커뮤니케이션·초등학교) 4건은 동명이인으로 보고 뺐습니다. 과학교육연구소 교수 소개 페이지에는 다른 교수의 연구 소개가 섞여 있어 연구 분야는 KCI 논문 주제로 정리했습니다."
+    "asOf": "2026-12-25",
+    "note": "KCI는 OpenAPI 저자명 검색(유준희 61건)에서 본인 논문 46건을 반영하고, 다른 소속(번역학·커뮤니케이션·초등학교)의 논문은 동명이인으로 보고 뺐습니다. ORCID가 없어 해외 학술지 논문은 OpenAlex의 'Junehee Yoo' 기록에서 소속과 전자우편, 공동연구자로 본인 논문임을 확인한 5건을 실었습니다. 과학교육연구소 교수 소개 페이지에는 다른 교수의 연구 소개가 섞여 있어 연구 분야는 KCI 논문 주제로 정리했습니다."
    }
   },
   {

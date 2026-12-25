@@ -196,6 +196,8 @@ yoo-junhee:
       keywords: [인지 진단, 평가]
     - label: 물리 개념 학습
       keywords: [옴의 법칙, 전기, 물리]
+  overrides:
+    "Students' Recognition of Concepts of Reflection and Refraction": [물리 개념 학습]
 chae-seungchul:
   categories:
     - label: 강유전체 박막(HfO₂·ZrO₂)
@@ -258,6 +260,9 @@ noh-taehee:
       keywords: [증강현실, 메타버스, 디지털]
     - label: 예비교사 교육·PCK
       keywords: [예비, pck, 교육실습, 교수 설계]
+  overrides:
+    "Examining students' views on the nature of science": [과학의 본성(NOS)·STS]
+    "Perceived professional needs of Korean science teachers": []
 lee-joonkyu:
   categories:
     - label: DNA 이중가닥 절단 수리

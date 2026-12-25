@@ -10,10 +10,12 @@
     'yu-jaehoon': ['유재훈', 'Jaehoon Yu', 'Jae Hoon Yu', 'Jae-Hoon Yu'],
     'jeon-sanghak': ['전상학', 'Sang-Hak Jeon', 'Sang Hak Jeon', 'Sanghak Jeon'],
     'hong-hungi': ['홍훈기', 'Hun-Gi Hong', 'Hun Gi Hong', 'Hungi Hong', 'Hun-Gi. Hong'],
-    'yoo-junhee': ['유준희', 'Jun Hee Yoo', 'Jun-Hee Yoo', 'Junhee Yoo'],
-    'chae-seungchul': ['채승철', 'Seung Chul Chae', 'Seung-Chul Chae'],
+    'lee-gyoungho': ['이경호', 'Gyoungho Lee', 'Gyoung-Ho Lee', 'Gyoung Ho Lee'],
+    'yu-junhua': ['유준화', 'Junhua Yu', 'Jun-Hua Yu', 'Yu Junhua'],
+    'yoo-junhee': ['유준희', 'Jun Hee Yoo', 'Jun-Hee Yoo', 'Junhee Yoo', 'Junehee Yoo', 'June-Hee Yoo'],
+    'chae-seungchul': ['채승철', 'Seung Chul Chae', 'Seung-Chul Chae', 'S. C. Chae'],
     'jo-junghyo': ['조정효', 'Junghyo Jo', 'Jung Hyo Jo', 'Jung-Hyo Jo'],
-    'seok-hyojun': ['석효준', 'Hyojun Seok', 'Hyo Jun Seok', 'Hyo-Jun Seok'],
+    'seok-hyojun': ['석효준', 'Hyojun Seok', 'Hyo Jun Seok', 'Hyo-Jun Seok', 'H. Seok'],
     'noh-taehee': ['노태희', 'Taehee Noh', 'Tae Hee Noh', 'Tae-Hee Noh'],
     'lee-joonkyu': ['이준규', 'Joon-Kyu Lee', 'Joon Kyu Lee', 'Joonkyu Lee'],
     'kim-jaegeun': ['김재근', 'Jae Geun Kim', 'Jae-Geun Kim', 'Jaegeun Kim'],
@@ -21,9 +23,9 @@
     'martin-sonya': ['마틴산야', '마틴 산야', 'Sonya Martin', 'Sonya N. Martin', 'Sonya Nichole Martin'],
     'choi-byeongak': ['최변각', 'Byeon-Gak Choi', 'Byeon Gak Choi', 'Byun Gak Choi'],
     'park-kyungae': ['박경애', 'Kyung-Ae Park', 'Kyung Ae Park', 'Kyungae Park'],
-    'seo-kiweon': ['서기원', 'Ki-Weon Seo', 'Ki Weon Seo', 'Kiweon Seo'],
+    'seo-kiweon': ['서기원', 'Ki-Weon Seo', 'Ki Weon Seo', 'Kiweon Seo', 'K. W. Seo'],
     'kwon-woojin': ['권우진', 'Woojin Kwon', 'Woo Jin Kwon'],
-    'jo-duseong': ['조두성', 'Duseong S. Jo', 'Duseong Jo', 'Du-Seong Jo'],
+    'jo-duseong': ['조두성', 'Duseong S. Jo', 'Duseong Jo', 'Du-Seong Jo', 'D. S. Jo'],
     'jeong-dae-hong': ['정대홍', 'Dae Hong Jeong', 'Dae-Hong Jeong', 'Daehong Jeong'],
     'kim-jinyeong': ['김진영', 'Jin Yeong Kim', 'Jin-Yeong Kim', 'Jinyeong Kim'],
     'shim-jimin': ['심지민', 'Jimin Shim', 'Ji Min Shim', 'Ji-Min Shim'],
@@ -75,10 +77,12 @@
       || (work?.id ? work.id.replace('https://openalex.org/', 'https://api.openalex.org/works/') : '');
     if (ownNames.has(normalizeName(firstName))) addEvidence(entry, '제1저자', kci ? 'KCI' : '서지', firstSource);
 
-    // 원문·KCI·OpenAlex에서 확인한 역할 근거(gen-roles.mjs 가 만든 파일). 키는 KCI 논문 번호 또는 DOI.
+    // 원문·KCI·OpenAlex에서 확인한 역할 근거(gen-roles.mjs 가 만든 파일). 키는 KCI 논문 번호 또는 DOI(둘 다 없으면 목록의 주소).
     const evidence = window.PUBLICATION_ROLE_EVIDENCE?.[slug] || {};
     const art = (kci?.url?.match(/ART\d+/) || [])[0];
-    for (const item of evidence[art] || evidence[doi] || []) addEvidence(entry, item.role, item.label, item.url);
+    // DOI가 없는 해외 논문은 목록의 주소가 키
+    const intl = !doi && !art ? (window.INTERNATIONAL_PUBLICATIONS || []).find(record => titleKey(record.title, record.year) === title) : null;
+    for (const item of evidence[art] || evidence[doi] || evidence[intl?.url] || []) addEvidence(entry, item.role, item.label, item.url);
     if (work) {
       const authorship = (work.authorships || []).find(item => ownNames.has(normalizeName(item.author?.display_name)));
       const url = String(work.id || '').replace('https://openalex.org/', 'https://api.openalex.org/works/');

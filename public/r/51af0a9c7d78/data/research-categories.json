@@ -8753,7 +8753,7 @@
   ]
  },
  "noh-taehee": {
-  "total": 267,
+  "total": 274,
   "categories": [
    {
     "label": "교사 발문·노티싱",
@@ -8761,7 +8761,7 @@
    },
    {
     "label": "과학의 본성(NOS)·STS",
-    "count": 22
+    "count": 23
    },
    {
     "label": "교과서·지도서·평가 분석",
@@ -8776,7 +8776,7 @@
     "count": 49
    }
   ],
-  "other": 144,
+  "other": 150,
   "papers": [
    {
     "title": "ERRATUM",
@@ -9396,6 +9396,10 @@
     "categories": []
    },
    {
+    "title": "A Study on the Elementary School Teachers’ Awareness of Students’ Alternative Conceptions about Change of States and Dissolution",
+    "categories": []
+   },
+   {
     "title": "2007 개정 중학교 과학 교과서의 화학 영역에 사용된 비유의 분석",
     "categories": [
      "교과서·지도서·평가 분석"
@@ -9536,6 +9540,10 @@
    },
    {
     "title": "측정의 본성에 대한 초등학생들의 인식론적 견해",
+    "categories": []
+   },
+   {
+    "title": "Cognitive conflict and situational interest as factors influencing conceptual change",
     "categories": []
    },
    {
@@ -9900,6 +9908,20 @@
     "categories": []
    },
    {
+    "title": "Examining students' views on the nature of science: Results from Korean 6th, 8th, and 10th graders",
+    "categories": [
+     "과학의 본성(NOS)·STS"
+    ]
+   },
+   {
+    "title": "The Effects of Thinking Aloud Pair Problem Solving on High School Students' Chemistry Problem-Solving Performance and Verbal Interactions",
+    "categories": []
+   },
+   {
+    "title": "The influence of students’ cognitive and motivational variables in respect of cognitive conflict and conceptual change",
+    "categories": []
+   },
+   {
     "title": "개념 변화 수업에서 협동학습 환경이 학생들의 인지적, 정의적 결과에 미치는 효과",
     "categories": []
    },
@@ -9953,6 +9975,14 @@
      "과학의 본성(NOS)·STS",
      "교과서·지도서·평가 분석"
     ]
+   },
+   {
+    "title": "Perceived professional needs of Korean science teachers majoring in chemical education and their preferences for online and on‐site training",
+    "categories": []
+   },
+   {
+    "title": "Reexamining the Role of Cognitive Conflict in Science Concept Learning",
+    "categories": []
    },
    {
     "title": "7차 초등학교 과학 교과서의 삽화에 나타난 성역할 고정 관념 분석",
@@ -10128,14 +10158,14 @@
     "categories": []
    }
   ],
-  "international": 0,
+  "international": 7,
   "fields": {
    "science": 1,
-   "education": 266
+   "education": 273
   },
   "fieldIntl": {
    "science": 0,
-   "education": 0
+   "education": 7
   },
   "trend": [
    [
@@ -10172,9 +10202,9 @@
     2012,
     2016,
     0,
-    47,
+    48,
     [
-     2,
+     3,
      0,
      0,
      3,
@@ -10187,12 +10217,12 @@
     2007,
     2011,
     0,
-    71,
+    72,
     [
      1,
      0,
      0,
-     25,
+     26,
      9,
      36,
      0
@@ -10202,14 +10232,14 @@
     2002,
     2006,
     0,
-    68,
+    73,
     [
      1,
      0,
      0,
-     13,
+     15,
      11,
-     43,
+     46,
      0
     ]
    ]
@@ -13493,7 +13523,7 @@
   ]
  },
  "yoo-junhee": {
-  "total": 46,
+  "total": 51,
   "categories": [
    {
     "label": "AI 챗봇·질의응답 분석",
@@ -13505,10 +13535,10 @@
    },
    {
     "label": "물리 개념 학습",
-    "count": 8
+    "count": 9
    }
   ],
-  "other": 32,
+  "other": 36,
   "papers": [
    {
     "title": "유물 편경의 음향 분석을 통한 아악 황종음고의 추정",
@@ -13519,7 +13549,15 @@
     "categories": []
    },
    {
+    "title": "Geometrical effects on the tuning of Chinese and Korean stone chimes",
+    "categories": []
+   },
+   {
     "title": "편경의 진동모드 분석",
+    "categories": []
+   },
+   {
+    "title": "Acoustics of percussion instruments: An update",
     "categories": []
    },
    {
@@ -13540,6 +13578,16 @@
      "과학 평가·인지 진단",
      "물리 개념 학습"
     ]
+   },
+   {
+    "title": "Students' Recognition of Concepts of Reflection and Refraction in Multiple Representational Formats",
+    "categories": [
+     "물리 개념 학습"
+    ]
+   },
+   {
+    "title": "Topic modeling of the student emails sent before and during the birth of COVID-19 in physics and math classes",
+    "categories": []
    },
    {
     "title": "Doc2Vec을 이용한 중학교 과학 질문-답변 챗봇 개발 및 학생 질의 분석",
@@ -13575,6 +13623,10 @@
    },
    {
     "title": "뉴턴의 운동법칙에 대한 문제 해결에서 동료 교수(peer instruction)는 학습 진전에 어떠한 방식으로 기여하는가?",
+    "categories": []
+   },
+   {
+    "title": "Analysis of student engagement in an online annotation system in the context of a flipped introductory physics class",
     "categories": []
    },
    {
@@ -13724,28 +13776,28 @@
     "categories": []
    }
   ],
-  "international": "N.A.",
+  "international": 5,
   "fields": {
-   "science": 3,
-   "education": 43
+   "science": 5,
+   "education": 46
   },
   "fieldIntl": {
-   "science": "N.A.",
-   "education": "N.A."
+   "science": 2,
+   "education": 3
   },
   "trend": [
    [
     2022,
     2026,
     0,
-    4,
+    6,
     [
-     1,
+     2,
      0,
      0,
      0,
      0,
-     3,
+     4,
      0
     ]
    ],
@@ -13768,14 +13820,14 @@
     2012,
     2016,
     0,
-    26,
+    27,
     [
      2,
      0,
      1,
      5,
      7,
-     11,
+     12,
      0
     ]
    ],
@@ -13797,7 +13849,7 @@
    [
     2002,
     2006,
-    1,
+    3,
     1,
     [
      0,

@@ -55,10 +55,12 @@
       || (work?.id ? work.id.replace('https://openalex.org/', 'https://api.openalex.org/works/') : '');
     if (ownNames.has(normalizeName(firstName))) addEvidence(entry, '제1저자', kci ? 'KCI' : '서지', firstSource);
 
-    // 원문·KCI·OpenAlex에서 확인한 역할 근거(gen-roles.mjs 가 만든 파일). 키는 KCI 논문 번호 또는 DOI.
+    // 원문·KCI·OpenAlex에서 확인한 역할 근거(gen-roles.mjs 가 만든 파일). 키는 KCI 논문 번호 또는 DOI(둘 다 없으면 목록의 주소).
     const evidence = window.PUBLICATION_ROLE_EVIDENCE?.[slug] || {};
     const art = (kci?.url?.match(/ART\d+/) || [])[0];
-    for (const item of evidence[art] || evidence[doi] || []) addEvidence(entry, item.role, item.label, item.url);
+    // DOI가 없는 해외 논문은 목록의 주소가 키
+    const intl = !doi && !art ? (window.INTERNATIONAL_PUBLICATIONS || []).find(record => titleKey(record.title, record.year) === title) : null;
+    for (const item of evidence[art] || evidence[doi] || evidence[intl?.url] || []) addEvidence(entry, item.role, item.label, item.url);
     if (work) {
       const authorship = (work.authorships || []).find(item => ownNames.has(normalizeName(item.author?.display_name)));
       const url = String(work.id || '').replace('https://openalex.org/', 'https://api.openalex.org/works/');

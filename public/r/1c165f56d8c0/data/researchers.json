@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17",
+ "asOf": "2026-12-25",
  "yearFrom": 2022,
  "dateFrom": "2022-03-01",
  "pair": "../51af0a9c7d78/",
@@ -2452,15 +2452,15 @@
     }
    ],
    "publications": [],
-   "lastUpdatedAt": "2026-12-17",
+   "lastUpdatedAt": "2026-12-25",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=노태희"
    },
    "publicationCoverage": {
     "source": "기관 프로필·KCI OpenAPI·ORCID 연결 OpenAlex",
     "url": "https://serc.snu.ac.kr/snu__professor/%eb%85%b8%ed%83%9c%ed%9d%ac/",
-    "asOf": "2026-12-17",
-    "note": "ORCID가 없어 KCI를 기준으로 했습니다. KCI OpenAPI 저자명 검색(노태희 270건) 중 2022년 이후 서울대학교 소속 45건을 반영했습니다(KCI 저자 식별번호 CRT000274988). OpenAlex 기록(A5053356613·A5111570693)의 국내 학술지 논문은 KCI 기록과 같은 논문이고, 한양대학교 소속 반도체 소자 논문 3건은 동명이인이라 싣지 않았습니다."
+    "asOf": "2026-12-25",
+    "note": "ORCID가 없어 KCI를 기준으로 했습니다. KCI OpenAPI 저자명 검색(노태희 270건) 중 2022년 3월 이후 서울대학교 소속 44건을 반영했습니다(KCI 저자 식별번호 CRT000274988). OpenAlex 기록(A5053356613·A5111570693)의 국내 학술지 논문은 KCI 기록과 같은 논문이고, 한양대학교 소속 반도체 소자 논문 3건은 동명이인이라 싣지 않았습니다. 기간 안의 해외 학술지 논문은 확인되지 않았습니다."
    }
   },
   {
@@ -4727,7 +4727,7 @@
    "profileUrl": "https://serc.snu.ac.kr/snu__professor/%ec%9c%a0%ec%a4%80%ed%9d%ac/",
    "labUrl": null,
    "orcid": null,
-   "openalexAuthorId": null,
+   "openalexAuthorId": "A5102209835",
    "kciPublications": [
     {
      "title": "중등 과학교육용 챗봇 대화 로그 기반의 학생 연속 질의응답 분석",
@@ -4786,16 +4786,43 @@
      "published": "2022-09"
     }
    ],
-   "publications": [],
-   "lastUpdatedAt": "2026-12-17",
+   "publications": [
+    {
+     "title": "Students' Recognition of Concepts of Reflection and Refraction in Multiple Representational Formats",
+     "authors": "Danilo Tadeo, Junehee Yoo",
+     "year": 2022,
+     "venue": "Jurnal Pendidikan Fisika, 10(2), 75–92",
+     "doi": "10.26618/jpf.v10i2.7639",
+     "kind": "해외 학술논문",
+     "citationCount": 8,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W4312858823",
+     "citationCheckedAt": "2026-12-25",
+     "published": "2022-04-16"
+    },
+    {
+     "title": "Topic modeling of the student emails sent before and during the birth of COVID-19 in physics and math classes",
+     "authors": "Danilo Tadeo, Junehee Yoo",
+     "year": 2022,
+     "venue": "Eurasia Journal of Mathematics, Science and Technology Education, 18(10), em2167",
+     "doi": "10.29333/ejmste/12455",
+     "kind": "해외 학술논문",
+     "citationCount": 5,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W4295359919",
+     "citationCheckedAt": "2026-12-25",
+     "published": "2022-09-13"
+    }
+   ],
+   "lastUpdatedAt": "2026-12-25",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=유준희"
    },
    "publicationCoverage": {
     "source": "기관 프로필·KCI OpenAPI·ORCID 연결 OpenAlex",
     "url": "https://serc.snu.ac.kr/snu__professor/%ec%9c%a0%ec%a4%80%ed%9d%ac/",
-    "asOf": "2026-12-17",
-    "note": "OpenAlex에서 ORCID가 연결된 본인 저자 기록을 찾지 못해 해외 논문은 확인하지 못했습니다(N.A.). KCI는 OpenAPI 저자명 검색(유준희 61건) 중 2022년 이후 서울대학교 소속 4건만 반영했고, 같은 기간 다른 소속(번역학·커뮤니케이션·초등학교) 4건은 동명이인으로 보고 뺐습니다. 과학교육연구소 교수 소개 페이지에는 다른 교수의 연구 소개가 섞여 있어 연구 분야는 KCI 논문 주제로 정리했습니다."
+    "asOf": "2026-12-25",
+    "note": "KCI는 OpenAPI 저자명 검색(유준희 61건)에서 본인 논문 4건을 반영하고, 다른 소속(번역학·커뮤니케이션·초등학교)의 논문은 동명이인으로 보고 뺐습니다. ORCID가 없어 해외 학술지 논문은 OpenAlex의 'Junehee Yoo' 기록에서 소속과 전자우편, 공동연구자로 본인 논문임을 확인한 2건을 실었습니다. 과학교육연구소 교수 소개 페이지에는 다른 교수의 연구 소개가 섞여 있어 연구 분야는 KCI 논문 주제로 정리했습니다."
    }
   },
   {

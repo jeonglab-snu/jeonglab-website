@@ -80,6 +80,8 @@ open_copy:
     10.1002/anie.202116154: { roles: [corr], url: 'https://orca.cardiff.ac.uk/id/eprint/165572/1/PP.pdf', label: 저자 원고 }
   ha-minsu:
     10.32890/mjli2023.20.2.5: { roles: [corr], url: 'https://doi.org/10.32890/mjli2023.20.2.5', label: 학술지 PDF }
+  noh-taehee:
+    https://digitalcommons.unl.edu/teachlearnfacpub/379/: { roles: [corr], url: 'https://digitalcommons.unl.edu/teachlearnfacpub/379/', label: 공개 저장소 PDF }
 
 # 원문을 확인해 끝난 논문: 다른 사람이 교신저자(또는 유일한 연락 저자)이거나 교신저자 표기가 없음.
 # 화면에는 쓰지 않고, 미확인 목록(roles-pending.json)에서만 뺍니다. 키는 DOI·KCI 번호·(DOI가 없으면) 목록의 주소.
@@ -88,7 +90,7 @@ settled:
   10.1063/1.4987021: 교신 Yung Woo Park·Byung Hoon Kim (Chalmers 저장소 PDF)
   10.1063/1.1596854: 연락 전자우편 Dongho Kim·Atsuhiro Osuka (교토대 저장소 PDF)
   https://openalex.org/W3196676357: 연락 전자우편 Y. H. Kim
-  https://digitalcommons.unl.edu/teachlearnfacpub/379/: Correspondence 노태희 (공개 저장소 PDF)
+  10.1063/1.1524175: 연락 전자우편 Dongho Kim·Taiha Joo (공개 PDF)
   10.32672/jsi.v25i1.1241: 교신 Lilit Rusyati (학술지 PDF)
   https://ejurnal.stkip-pessel.ac.id/index.php/jmp/article/view/18: 교신 Fanny Rahmatina Rahim (학술지 PDF)
   10.15700/saje.v39n1a1611: 연락 전자우편 Jisun Park (학술지 PDF)

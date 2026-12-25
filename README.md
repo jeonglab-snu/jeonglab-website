@@ -148,6 +148,7 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
 - 주의: 공개 저장소 + GitHub Pages라서 **주소를 아는 사람은 누구나 볼 수 있고 저장소에서도 파일이 보입니다.** 비밀 자료는 넣지 않습니다.
 - 정대홍 교수 본인 페이지(`researchers/jeong-dae-hong`, `kci-publications.js`·`jeong-publication-tabs.js`, OpenAlex 스냅샷 A5006933139)도 넣습니다(정대홍 교수 결정, 2026-12-16. 예전에는 넣지 않았음). 서지 분석의 '함께 등재'에도 정대홍 교수를 포함하고 정대홍 교수 페이지로 링크합니다(정대홍 교수 결정, 2026-12-17).
 - 연구자를 추가할 때(2026-12-16 김진영·심지민·박진균·권승룡 추가 방식): 기관·연구실 페이지에서 이메일·경력·ORCID 확인 → ORCID가 연결된 OpenAlex 저자 기록의 학술지 논문을 `*-international-publications.js`로 큐레이션(같은 이름의 다른 사람 논문이 섞이면 연구실 논문 목록으로 걸러 `excluded.yaml`에 기록) → Actions `Portfolio KCI author search`(Run workflow, 이름 입력)로 KCI OpenAPI 저자 검색 결과를 `scripts/review/portfolio/kci-search/<이름>.json`에 받아 소속으로 본인 논문만 `*-kci-publications.js`에 반영 → `index.html` 카드, `data/researchers.json`(`orcid`, `openalexAuthorId` 포함), `researchers/<slug>/`, `other-publication-tabs.js` 이름 목록, `research-categories.yaml` 규칙 추가 → `gen-analysis.cjs` → `check.mjs`.
+- 새 연구자는 폴더마다 `other-publication-tabs.js`의 이름 별칭 목록에 한글·영문 이름을 꼭 넣습니다. 논문에 `S. C. Chae`처럼 머리글자로만 적힌 이름도 함께 넣어야 제1저자 논문이 주저자 목록에 나옵니다.
 - 원본은 이 폴더입니다(처음 자료는 Claude 아티팩트 "연구자 학술 포트폴리오"에서 가져옴). 갱신은 Claude 프로젝트 "연구자 포트폴리오 관리"가 이 폴더를 직접 고쳐 main에 push합니다.
   - 연구자별 `*-kci-publications.js`(KCI 국내 논문·피인용), `*-international-publications.js`(해외 논문), `openalex-snapshot.js`(OpenAlex 저자 ID별 논문 목록), `data/researchers.json`(소속·이메일·분야·asOf), `researchers/<slug>/` 페이지를 고칩니다. 상대 경로만 씁니다.
   - 화면은 목록 js 파일을 씁니다. `data/researchers.json`의 KCI 목록·피인용은 목록 js와 같아야 합니다(검사가 확인).
@@ -221,7 +222,7 @@ Actions 탭에서 `Monthly paper update`를 골라 **Run workflow**를 누르면
 
 - **주저자 = 제1저자 또는 교신저자.** 교신저자는 논문에 적힌 표기로 확인합니다. 마지막 저자라는 이유만으로 교신저자로 보지 않습니다.
 - 근거는 이 순서로 씁니다. 새 논문을 넣을 때도 똑같이 확인합니다.
-  1. `scripts/review/portfolio/author-roles.yaml`: 논문 원문 첫 쪽(각주 '교신저자', 이름의 * 표시, 연락 전자우편)이나 출판사 저자 정보에서 직접 확인한 것. KCI 저자 순서가 원문과 다르면 여기에 `first`로 적습니다.
+  1. `scripts/review/portfolio/author-roles.yaml`: 논문 원문 첫 쪽(각주 '교신저자', 이름의 * 표시, 연락 전자우편)이나 출판사 저자 정보에서 직접 확인한 것. KCI 저자 순서가 원문과 다르면 여기에 `first`로 적습니다. DOI도 KCI 번호도 없는 논문은 목록의 `url`을 키로 씁니다.
   2. `scripts/review/portfolio/kci-roles.json`: KCI OpenAPI `articleDetail`의 '제1·교신·단독' 구분. Actions `Portfolio KCI author search`를 `roles` 켜고 실행하면 새 논문만 받아 저장합니다. `part`가 비었거나 아무도 '교신'이 아닌 논문은 원문을 열어 확인합니다.
   3. `scripts/review/portfolio/openalex-roles.json`: OpenAlex `is_corresponding: true`. KCI에 다른 사람이 교신저자로 적혀 있으면 쓰지 않습니다.
 - `node scripts/portfolio/gen-roles.mjs --openalex`가 OpenAlex 표시를 새로 받고 폴더마다 `publication-corresponding-evidence.js`를 다시 만듭니다(직접 고치지 않음). 검사 13번이 근거 파일과 맞는지 확인합니다. 그다음 `gen-analysis.cjs`로 서지 분석의 주저자 수를 맞춥니다.

@@ -1,5 +1,5 @@
 // 논문별 저자 역할(제1저자·교신저자) 근거. scripts/portfolio/gen-roles.mjs 가 만듭니다(직접 고치지 않음).
-// 키: KCI 논문 번호(ART…) 또는 DOI.
+// 키: KCI 논문 번호(ART…) 또는 DOI, 둘 다 없으면 목록의 주소.
 window.PUBLICATION_ROLE_EVIDENCE = {
   "kim-chanjong": {
     "10.1002/sce.20429": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2029196340"}],

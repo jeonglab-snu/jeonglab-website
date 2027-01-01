@@ -39,6 +39,12 @@ export async function sspaceTheses(wantNames, { pages = 2 } = {}) {
     if (!res.ok) throw new Error(`S-Space ${res.status}`);
     const html = await res.text();
     const rows = [...html.matchAll(/<a href="(\/handle\/[\d/]+)">[\s\S]*?<p class="author_t">([\s\S]*?)<\/p>/g)];
+    // 정대홍 교수 지도 논문은 수십 편이 있으므로 첫 쪽이 비면 '졸업자 없음'이 아니라 조회 실패입니다
+    // (검색 화면 구조가 바뀌었거나 접속 차단 안내 화면이 온 경우).
+    if (page === 0 && rows.length === 0) {
+      const title = decode(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] ?? '');
+      throw new Error(`S-Space 검색 결과를 읽지 못함 (응답 ${res.status}, ${html.length}자, 주소 ${res.url}, 제목 "${title}", handle 링크 ${(html.match(/\/handle\//g) ?? []).length}개)`);
+    }
     for (const [, handle, au] of rows) {
       const authors = [...au.matchAll(/>([^<>]+)<\/a>/g)].map((m) => decode(m[1]));
       if (authors.length === 1 && want.has(letters(authors[0]))) hits.push(handle);

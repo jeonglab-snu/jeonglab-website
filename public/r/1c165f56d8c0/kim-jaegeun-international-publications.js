@@ -74,7 +74,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s11252-026-02146-6",
     "citationCheckedAt": "2027-01-01",
-    "citationUrl": "https://openalex.org/W7220673843"
+    "citationUrl": "https://openalex.org/W7220673843",
+    "published": "2026-10"
   },
   {
     "title": "Environmental and growth variation of Peucedanum japonicum in coastal areas of South Korea",
@@ -126,7 +127,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.aspen.2026.102565",
     "citationCheckedAt": "2027-01-01",
-    "citationUrl": "https://openalex.org/W7160623607"
+    "citationUrl": "https://openalex.org/W7160623607",
+    "published": "2026-06"
   },
   {
     "title": "Understanding Ecological Literacy Development Types in Elementary Students",

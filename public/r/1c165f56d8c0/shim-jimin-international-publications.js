@@ -100,7 +100,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "url": "https://doi.org/10.1016/j.cej.2026.182444",
     "citationDatabase": "OpenAlex",
     "citationUrl": "https://openalex.org/W7214533998",
-    "citationCheckedAt": "2027-01-01"
+    "citationCheckedAt": "2027-01-01",
+    "published": "2026-12"
   },
   {
     "title": "A Tough, Adhesive, and Protective Binder Shield for Stabilizing High‐Nickel Cathodes in Lithium‐Ion Batteries",

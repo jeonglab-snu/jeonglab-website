@@ -68,7 +68,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003425150",
-    "citationCheckedAt": "2027-01-01"
+    "citationCheckedAt": "2027-01-01",
+    "published": "2026-12"
   },
   {
     "title": "예비 교사의 인식과 경험에 기반한 교원양성기관의 통합과학 교육과정 개선 방향",

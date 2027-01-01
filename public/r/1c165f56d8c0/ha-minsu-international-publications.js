@@ -9,7 +9,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "url": "https://doi.org/10.24815/jipi.v10i4.3811",
     "citationDatabase": "OpenAlex",
     "citationUrl": "https://openalex.org/W7255069817",
-    "citationCheckedAt": "2027-01-01"
+    "citationCheckedAt": "2027-01-01",
+    "published": "2026-11-12"
   },
   {
     "title": "DISTRACTOR SELECTIONS, CONFIDENCE JUDGMENTS, AND REASONING PROCESSES AMONG FILIPINO PRE-SERVICE SCIENCE TEACHERS",
@@ -21,7 +22,8 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "url": "https://doi.org/10.33225/jbse/26.25.1004",
     "citationDatabase": "OpenAlex",
     "citationUrl": "https://openalex.org/W7253696476",
-    "citationCheckedAt": "2027-01-01"
+    "citationCheckedAt": "2027-01-01",
+    "published": "2026-12-20"
   },
   {
     "title": "THE IMPACT OF REDUCED EDUCATIONAL TIME ON PERFORMANCE, CONFIDENCE, AND METACOGNITIVE ACCURACY IN LOWER SECONDARY GENETICS LEARNING",

@@ -44,7 +44,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003290590",
-    "citationCheckedAt": "2027-01-01"
+    "citationCheckedAt": "2027-01-01",
+    "published": "2025-12"
   },
   {
     "title": "교체실험 시리즈를 이용한식물의 상호작용에 대한 실험 프로그램 개발",

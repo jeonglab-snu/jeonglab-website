@@ -260,7 +260,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014630",
-    "citationCheckedAt": "2027-01-01"
+    "citationCheckedAt": "2027-01-01",
+    "published": "2023-10"
   },
   {
     "title": "인공위성 Sentinel-2 자료를 이용한 경기만 수중 탁도 산출",

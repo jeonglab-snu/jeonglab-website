@@ -1130,7 +1130,8 @@
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003290590",
      "citationCheckedAt": "2027-01-01",
-     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003290590"
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003290590",
+     "published": "2025-12"
     },
     {
      "title": "교체실험 시리즈를 이용한식물의 상호작용에 대한 실험 프로그램 개발",
@@ -1349,7 +1350,8 @@
      "citationCount": 0,
      "citationDatabase": "OpenAlex",
      "citationUrl": "https://openalex.org/W7220673843",
-     "citationCheckedAt": "2027-01-01"
+     "citationCheckedAt": "2027-01-01",
+     "published": "2026-10"
     },
     {
      "title": "Environmental and growth variation of Peucedanum japonicum in coastal areas of South Korea",
@@ -1401,7 +1403,8 @@
      "citationCount": 1,
      "citationDatabase": "OpenAlex",
      "citationUrl": "https://openalex.org/W7160623607",
-     "citationCheckedAt": "2027-01-01"
+     "citationCheckedAt": "2027-01-01",
+     "published": "2026-06"
     },
     {
      "title": "Understanding Ecological Literacy Development Types in Elementary Students",
@@ -2936,7 +2939,8 @@
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014630",
      "citationCheckedAt": "2027-01-01",
-     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014630"
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014630",
+     "published": "2023-10"
     },
     {
      "title": "인공위성 Sentinel-2 자료를 이용한 경기만 수중 탁도 산출",
@@ -4145,6 +4149,7 @@
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003431037",
      "citationCheckedAt": "2027-01-01",
+     "published": "2026-12",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003431037"
     },
     {
@@ -4510,7 +4515,8 @@
      "citationCount": 0,
      "citationDatabase": "OpenAlex",
      "citationUrl": "https://openalex.org/W7214533998",
-     "citationCheckedAt": "2027-01-01"
+     "citationCheckedAt": "2027-01-01",
+     "published": "2026-12"
     },
     {
      "title": "A Tough, Adhesive, and Protective Binder Shield for Stabilizing High‐Nickel Cathodes in Lithium‐Ion Batteries",
@@ -6994,6 +7000,7 @@
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003425150",
      "citationCheckedAt": "2027-01-01",
+     "published": "2026-12",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003425150"
     },
     {
@@ -7302,7 +7309,8 @@
      "citationCount": 0,
      "citationDatabase": "OpenAlex",
      "citationUrl": "https://openalex.org/W7255069817",
-     "citationCheckedAt": "2027-01-01"
+     "citationCheckedAt": "2027-01-01",
+     "published": "2026-11-12"
     },
     {
      "title": "DISTRACTOR SELECTIONS, CONFIDENCE JUDGMENTS, AND REASONING PROCESSES AMONG FILIPINO PRE-SERVICE SCIENCE TEACHERS",
@@ -7314,7 +7322,8 @@
      "citationCount": 0,
      "citationDatabase": "OpenAlex",
      "citationUrl": "https://openalex.org/W7253696476",
-     "citationCheckedAt": "2027-01-01"
+     "citationCheckedAt": "2027-01-01",
+     "published": "2026-12-20"
     },
     {
      "title": "THE IMPACT OF REDUCED EDUCATIONAL TIME ON PERFORMANCE, CONFIDENCE, AND METACOGNITIVE ACCURACY IN LOWER SECONDARY GENETICS LEARNING",

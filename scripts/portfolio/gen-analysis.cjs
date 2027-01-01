@@ -248,8 +248,9 @@ function updateCategories(slugs, data, dir = OUT) {
   let html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
   const meta = JSON.parse(fs.readFileSync(path.join(dir, 'data', 'researchers.json'), 'utf8'));
   const y0 = meta.yearFrom ?? null;
-  // 5년 단위 그림의 끝 연도: 목록의 '최신 자료 반영' 연도(더 늦은 연도의 논문이 있으면 그 연도). 모든 연구자가 같은 구간을 씁니다.
-  const trendEnd = Math.max(Number(String(meta.asOf).slice(0, 4)), ...slugs.flatMap(s => data[s].papers.map(p => p.year || 0)));
+  // 5년 단위 그림의 끝 연도: '최신 자료 반영' 연도의 전년(끝난 해)이고, 더 늦은 연도의 논문이 있으면 그 연도. 모든 연구자가 같은 구간을 씁니다.
+  // (2027-01-01: 해만 바뀌었다고 구간이 2023–2027로 밀려 빈 해가 생기지 않게 함)
+  const trendEnd = Math.max(Number(String(meta.asOf).slice(0, 4)) - 1, ...slugs.flatMap(s => data[s].papers.map(p => p.year || 0)));
   for (const s of slugs) {
     if (!rules[s]) { console.warn(`논문 키워드 규칙 없음: ${s} (scripts/review/portfolio/research-categories.yaml 에 추가하세요)`); continue; }
     const r = classify(rules[s], data[s].papers.map(p => p.title));

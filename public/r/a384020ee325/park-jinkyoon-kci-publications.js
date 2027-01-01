@@ -8,7 +8,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003298980",
-    "citationCheckedAt": "2026-12-16"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Synthesis of thiazolium salts and their screening for catalytic activity",
@@ -19,6 +19,6 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001990574",
-    "citationCheckedAt": "2026-12-16"
+    "citationCheckedAt": "2027-01-01"
   }
 ];

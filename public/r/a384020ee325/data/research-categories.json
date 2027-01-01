@@ -203,11 +203,11 @@
   }
  },
  "ha-minsu": {
-  "total": 207,
+  "total": 210,
   "categories": [
    {
     "label": "평가·AI 자동채점",
-    "count": 74
+    "count": 75
    },
    {
     "label": "진화·생명과학 개념",
@@ -215,11 +215,11 @@
    },
    {
     "label": "인지편향·메타인지",
-    "count": 29
+    "count": 30
    },
    {
     "label": "과학 학습 동기·태도·인식",
-    "count": 81
+    "count": 83
    },
    {
     "label": "과학 탐구·수업·교육과정",
@@ -233,6 +233,19 @@
     "categories": [
      "진화·생명과학 개념",
      "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "DISTRACTOR SELECTIONS, CONFIDENCE JUDGMENTS, AND REASONING PROCESSES AMONG FILIPINO PRE-SERVICE SCIENCE TEACHERS",
+    "categories": [
+     "인지편향·메타인지"
+    ]
+   },
+   {
+    "title": "Development of Education for Sustainable Development-Oriented Virtual Learning Media to Enhance Students’ Numeracy Literacy and Science Motivation",
+    "categories": [
+     "평가·AI 자동채점",
+     "과학 학습 동기·태도·인식"
     ]
    },
    {
@@ -266,6 +279,12 @@
     "title": "생명 영역에서 의인화의 강도에 따른 예비 초등교사의 설명 적합성 판단과 판단 근거 유형",
     "categories": [
      "진화·생명과학 개념"
+    ]
+   },
+   {
+    "title": "영재학교에 지원한 중학생의 영재성 인식과 수학·과학 정체성: 네 사례에 대한 질적 다중사례연구",
+    "categories": [
+     "과학 학습 동기·태도·인식"
     ]
    },
    {
@@ -1564,18 +1583,18 @@
     ]
    }
   ],
-  "international": 64,
+  "international": 66,
   "fields": {
    "science": 0,
-   "education": 207
+   "education": 210
   },
   "fieldIntl": {
    "science": 0,
-   "education": 64
+   "education": 66
   }
  },
  "hyesun-you": {
-  "total": 27,
+  "total": 28,
   "categories": [
    {
     "label": "학제간 과학 학습·탄소 순환",
@@ -1587,11 +1606,11 @@
    },
    {
     "label": "AI·머신러닝·데이터 분석",
-    "count": 9
+    "count": 10
    },
    {
     "label": "교사 전문성 개발",
-    "count": 6
+    "count": 7
    }
   ],
   "other": 2,
@@ -1601,6 +1620,13 @@
     "categories": [
      "학제간 과학 학습·탄소 순환",
      "평가 도구 개발·타당화"
+    ]
+   },
+   {
+    "title": "Authors’ Response to “From Output Quality to Classroom Effectiveness: Evaluating Custom GPT for Science Lesson Planning” (2026)",
+    "categories": [
+     "AI·머신러닝·데이터 분석",
+     "교사 전문성 개발"
     ]
    },
    {
@@ -1768,18 +1794,18 @@
     ]
    }
   ],
-  "international": 25,
+  "international": 26,
   "fields": {
    "science": 0,
-   "education": 27
+   "education": 28
   },
   "fieldIntl": {
    "science": 0,
-   "education": 25
+   "education": 26
   }
  },
  "jeong-dae-hong": {
-  "total": 229,
+  "total": 237,
   "categories": [
    {
     "label": "과학교육·과학탐구",
@@ -1787,18 +1813,18 @@
    },
    {
     "label": "표면증강 라만 분광(SERS)",
-    "count": 76
+    "count": 79
    },
    {
     "label": "플라즈모닉 나노소재·바이오 센싱",
-    "count": 120
+    "count": 126
    },
    {
     "label": "이차전지·에너지 소재",
     "count": 14
    }
   ],
-  "other": 27,
+  "other": 28,
   "papers": [
    {
     "title": "Composition Engineering of Mn-Based Disordered Rocksalt for Understanding Electrode Degradation Behavior",
@@ -1875,6 +1901,13 @@
     "title": "Chiral-Induced Surface-Enhanced Raman Optical Activity on a Single-Particle Substrate",
     "categories": [
      "표면증강 라만 분광(SERS)"
+    ]
+   },
+   {
+    "title": "Real‐Time Monitoring of Volatile Organic Compound‐Mediated Plant Intercommunication Using Surface‐Enhanced Raman Scattering Nanosensor",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
     ]
    },
    {
@@ -1995,8 +2028,21 @@
     ]
    },
    {
+    "title": "4-Mercaptobenzoic Acid Labeled Gold-Silver-Alloy-Embedded Silica Nanoparticles as an Internal Standard Containing Nanostructures for Sensitive Quantitative Thiram Detection",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
     "title": "Characterization and validation of multimodal annihilation-gamma/near-infrared/visible laparoscopic system",
     "categories": []
+   },
+   {
+    "title": "Control of Silver Coating on Raman Label Incorporated Gold Nanoparticles Assembled Silica Nanoparticles",
+    "categories": [
+     "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
    },
    {
     "title": "Effect of Alkylamines on Morphology Control of Silver Nanoshells for Highly Enhanced Raman Scattering",
@@ -2027,6 +2073,12 @@
     "title": "Reaction Kinetics‐Mediated Control over Silver Nanogap Shells as Surface‐Enhanced Raman Scattering Nanoprobes for Detection of Alzheimer's Disease Biomarkers",
     "categories": [
      "표면증강 라만 분광(SERS)",
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Sensitive and selective detection of 4-aminophenol in the presence of acetaminophen using gold–silver core–shell nanoparticles embedded in silica nanostructures",
+    "categories": [
      "플라즈모닉 나노소재·바이오 센싱"
     ]
    },
@@ -2192,6 +2244,12 @@
     ]
    },
    {
+    "title": "Analysis and Optimization of Antibody Immobilization for Immunoassay Using Fiber-Optic Localized Surface Plasmon Resonance Biosensors",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
     "title": "Fabrication and independent control of patterned polymer gate for a few-layer WSe2 field-effect transistor",
     "categories": []
    },
@@ -2204,6 +2262,10 @@
    },
    {
     "title": "Magnetoresistance (MR) of twisted bilayer graphene on electron transparent substrate",
+    "categories": []
+   },
+   {
+    "title": "Manipulation of electrical properties in CVD-grown twisted bilayer graphene induced by dissociative hydrogen adsorption",
     "categories": []
    },
    {
@@ -2665,6 +2727,12 @@
     "categories": []
    },
    {
+    "title": "Photochemical Kinetics of Maleic to Fumaric Acid on Silver Nanoparticle Surfaces",
+    "categories": [
+     "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
     "title": "Raman spectroscopic studies on interactions of water soluble cationic oxovanadyl (IV) meso-tetrakis(1-methylpyridium-4-yl) porphyrin with nucleic acids",
     "categories": [
      "표면증강 라만 분광(SERS)"
@@ -2791,6 +2859,12 @@
     "title": "A Simple Flow Method to Study Photochemistry of Molecules Adsorbed on Ag Colloid Surface",
     "categories": [
      "플라즈모닉 나노소재·바이오 센싱"
+    ]
+   },
+   {
+    "title": "Real-Time Monitoring of Aspirin Synthesis Using Raman Spectroscopy: A Kinetics Experiment for Physical Chemistry Laboratory",
+    "categories": [
+     "표면증강 라만 분광(SERS)"
     ]
    },
    {
@@ -3189,18 +3263,18 @@
     ]
    }
   ],
-  "international": 151,
+  "international": 158,
   "fields": {
-   "science": 161,
-   "education": 68
+   "science": 168,
+   "education": 69
   },
   "fieldIntl": {
-   "science": 150,
-   "education": 1
+   "science": 156,
+   "education": 2
   }
  },
  "kang-hunsik": {
-  "total": 131,
+  "total": 132,
   "categories": [
    {
     "label": "과학영재교육",
@@ -3208,7 +3282,7 @@
    },
    {
     "label": "창의성·과학 정의적 영역",
-    "count": 53
+    "count": 54
    },
    {
     "label": "개념 학습·다중 표상·비유",
@@ -3216,7 +3290,7 @@
    },
    {
     "label": "교사 전문성·PCK",
-    "count": 48
+    "count": 49
    }
   ],
   "other": 2,
@@ -3239,6 +3313,13 @@
     "title": "초등학생의 언어 창의성이 창의적 문제해결력에 미치는 영향",
     "categories": [
      "창의성·과학 정의적 영역"
+    ]
+   },
+   {
+    "title": "화학 탐구 강좌에서 초등 예비교사의 인포그래픽 생성 과정의 특징",
+    "categories": [
+     "창의성·과학 정의적 영역",
+     "교사 전문성·PCK"
     ]
    },
    {
@@ -4070,7 +4151,7 @@
   "international": 2,
   "fields": {
    "science": 0,
-   "education": 131
+   "education": 132
   },
   "fieldIntl": {
    "science": 0,
@@ -4512,13 +4593,13 @@
     ]
    },
    {
-    "title": "물의 냉각에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
+    "title": "금속의 산화 환원 반응에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
     "categories": [
      "화학교육·실험"
     ]
    },
    {
-    "title": "금속의 산화 환원 반응에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
+    "title": "물의 냉각에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
     "categories": [
      "화학교육·실험"
     ]
@@ -4794,7 +4875,7 @@
   }
  },
  "kwon-seungryong": {
-  "total": 41,
+  "total": 42,
   "categories": [
    {
     "label": "나노포어·나노채널 전기화학",
@@ -4802,11 +4883,11 @@
    },
    {
     "label": "역전기투석·에너지 저장",
-    "count": 13
+    "count": 14
    },
    {
     "label": "전기화학 센서·분석",
-    "count": 10
+    "count": 11
    },
    {
     "label": "전극 표면·촉매·분자 화학",
@@ -4854,6 +4935,13 @@
     "title": "Dual-function Pt/Ir-doped CdS catalysts: defect engineering for visible-light HMF photo-oxidation and hydrogen evolution reaction",
     "categories": [
      "전극 표면·촉매·분자 화학"
+    ]
+   },
+   {
+    "title": "Recent Progress in Soft‐Material‐Enabled Self‐Powered Sensors: Electrochemical Principles and Operating Strategies",
+    "categories": [
+     "역전기투석·에너지 저장",
+     "전기화학 센서·분석"
     ]
    },
    {
@@ -5070,13 +5158,13 @@
     ]
    }
   ],
-  "international": 41,
+  "international": 42,
   "fields": {
-   "science": 41,
+   "science": 42,
    "education": 0
   },
   "fieldIntl": {
-   "science": 41,
+   "science": 42,
    "education": 0
   }
  },
@@ -6158,11 +6246,11 @@
   }
  },
  "shim-jimin": {
-  "total": 43,
+  "total": 44,
   "categories": [
    {
     "label": "바인더·양극 안정화",
-    "count": 11
+    "count": 12
    },
    {
     "label": "고분자 전해질·전극 계면",
@@ -6226,6 +6314,12 @@
     "categories": [
      "바인더·양극 안정화",
      "고분자 전해질·전극 계면"
+    ]
+   },
+   {
+    "title": "Structural-interfacial co-stabilization of high-nickel cathodes enabled by a multifunctional covalent binder network",
+    "categories": [
+     "바인더·양극 안정화"
     ]
    },
    {
@@ -6450,22 +6544,22 @@
     ]
    }
   ],
-  "international": 43,
+  "international": 44,
   "fields": {
-   "science": 42,
+   "science": 43,
    "education": 1
   },
   "fieldIntl": {
-   "science": 42,
+   "science": 43,
    "education": 1
   }
  },
  "shim-sooyean": {
-  "total": 26,
+  "total": 27,
   "categories": [
    {
     "label": "교사학습공동체·교사 학습",
-    "count": 17
+    "count": 18
    },
    {
     "label": "과학 논변·소집단 담화",
@@ -6488,6 +6582,12 @@
      "교사학습공동체·교사 학습",
      "과학 논변·소집단 담화",
      "인식론적 프레이밍·행위주체성"
+    ]
+   },
+   {
+    "title": "과학교사학습공동체 네트워크 허브로서 진행자 모임 -여러 공동체의 상호 발전을 이끄는 협력적 탐구",
+    "categories": [
+     "교사학습공동체·교사 학습"
     ]
    },
    {
@@ -6662,7 +6762,7 @@
   "international": 10,
   "fields": {
    "science": 0,
-   "education": 26
+   "education": 27
   },
   "fieldIntl": {
    "science": 0,
@@ -7116,7 +7216,7 @@
   }
  },
  "yoon-jihyun": {
-  "total": 66,
+  "total": 67,
   "categories": [
    {
     "label": "메이커·디자인씽킹",
@@ -7139,13 +7239,17 @@
     "count": 22
    }
   ],
-  "other": 0,
+  "other": 1,
   "papers": [
    {
     "title": "순환적 학습경험 기반 온라인 석사학위과정 운영 설계와 사례 제시: 교육대학원 운영 사례를 중심으로",
     "categories": [
      "교수학습 방법·평가"
     ]
+   },
+   {
+    "title": "학생 정신건강 지원 정책의 성과 및 개선 방향에 대한 전문가 인식 분석: A 교육청 사례를 중심으로",
+    "categories": []
    },
    {
     "title": "대학 과학 교양 수업에서 지역사회 문제 해결 중심 활동이 학생의 STS 인식에 미친 효과 분석",
@@ -7573,7 +7677,7 @@
   "international": 5,
   "fields": {
    "science": 0,
-   "education": 66
+   "education": 67
   },
   "fieldIntl": {
    "science": 0,

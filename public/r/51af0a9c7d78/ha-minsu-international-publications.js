@@ -1,5 +1,29 @@
 window.INTERNATIONAL_PUBLICATIONS = [
   {
+    "title": "Development of Education for Sustainable Development-Oriented Virtual Learning Media to Enhance Students’ Numeracy Literacy and Science Motivation",
+    "authors": "Anita Anita, Fenny Roshayanti, Ary Susatyo Nugroho, Minsu Ha",
+    "year": 2026,
+    "venue": "Jurnal IPA & Pembelajaran IPA, 10(4), 1097–1112",
+    "doi": "10.24815/jipi.v10i4.3811",
+    "citations": 0,
+    "url": "https://doi.org/10.24815/jipi.v10i4.3811",
+    "citationDatabase": "OpenAlex",
+    "citationUrl": "https://openalex.org/W7255069817",
+    "citationCheckedAt": "2027-01-01"
+  },
+  {
+    "title": "DISTRACTOR SELECTIONS, CONFIDENCE JUDGMENTS, AND REASONING PROCESSES AMONG FILIPINO PRE-SERVICE SCIENCE TEACHERS",
+    "authors": "Chelcea Mae Lagmay Darang, Sarah Meilani Fadillah, Rico Aquino Reyes, Joshua Joye Odon Caguioa, Minsu Ha",
+    "year": 2026,
+    "venue": "Journal of Baltic Science Education, 25(6), 1004",
+    "doi": "10.33225/jbse/26.25.1004",
+    "citations": 0,
+    "url": "https://doi.org/10.33225/jbse/26.25.1004",
+    "citationDatabase": "OpenAlex",
+    "citationUrl": "https://openalex.org/W7253696476",
+    "citationCheckedAt": "2027-01-01"
+  },
+  {
     "title": "THE IMPACT OF REDUCED EDUCATIONAL TIME ON PERFORMANCE, CONFIDENCE, AND METACOGNITIVE ACCURACY IN LOWER SECONDARY GENETICS LEARNING",
     "authors": "Chelcea Mae Lagmay Darang, Kiyoung Lee, Minsu Ha",
     "year": 2026,

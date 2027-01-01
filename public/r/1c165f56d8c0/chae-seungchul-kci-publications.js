@@ -8,7 +8,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003078642",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "published": "2024-04"
   },
   {
@@ -20,7 +20,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938599",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "published": "2023-02"
   },
   {
@@ -32,7 +32,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 8,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002965417",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "published": "2023-05"
   },
   {
@@ -44,7 +44,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003044947",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "published": "2023-03"
   }
 ];

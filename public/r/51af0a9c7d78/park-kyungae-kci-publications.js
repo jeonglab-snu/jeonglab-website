@@ -8,7 +8,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003402004",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "게이미피케이션 기반 ARCS 동기이론을 적용한 박물관 전시연계 교육프로그램 개발 연구: 국립인천해양박물관 사례를 중심으로",
@@ -19,7 +19,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003321589",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "광학 위성영상을 활용한 클러스터링 기반 선박탐지 및 크기 추정",
@@ -30,7 +30,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003358723",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "북극항로 기반 해양 STEAM 교육프로그램 개발 및 적용: 데이터 기반 탐구와 생성형 인공지능 활용을 중심으로",
@@ -41,7 +41,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003402009",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "주제범위 문헌고찰을 통한 국내 박물관‧미술관 어린이 교육 연구 동향 분석",
@@ -52,7 +52,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003415386",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "해양 AI-STEAM 교수·학습 자료 개발: 이어도 해양과학기지 주변 해역의 부유물질 탐구를 중심으로",
@@ -63,7 +63,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003402003",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "대학부설 및 교육청 영재교육원의 중학생 연구지도 현황 비교 분석",
@@ -74,7 +74,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003293229",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "동해 및 이어도 해양과학기지 주변 해역에서 SWOT 위성 기반 아중규모 표층 해류와 OSCAR 자료의 비교",
@@ -85,7 +85,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003263325",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "이어도 해양과학기지 부근 위성 관측 기반 엽록소-a 농도의 장기변동 추세와 해양 온난화와의 관련성",
@@ -96,7 +96,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003263324",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "인공위성 데이터 기반 RGB 합성 영상 제작 다학제간 탐구 활동 개발",
@@ -107,7 +107,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003262566",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "해수 탁도 기반 STEAM 탐구 활동 자료 개발-인공위성 자료와 현장 센서 활용을 중심으로-",
@@ -118,7 +118,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003262563",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "해양 실측 및 위성자료를 활용한 한반도 서해 연안탁도 변화와 수직 수중시야 연구",
@@ -129,7 +129,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003201106",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Earth Nullschool과 온라인 협업 도구를 활용한 태풍 탐구 활동 자료 개발",
@@ -140,7 +140,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115999",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Recent Multifaceted Studies on the Physical, Chemical, Geological, and Biological Processes in the Yellow and East China Seas and Implications to Global Environmental Changes",
@@ -151,7 +151,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003145563",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Sea Water Turbidity Variability and Relation to Tides and Environmental Factors in the Korean Coastal Region of the Yellow Sea",
@@ -162,7 +162,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003145507",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "인공위성 RGB 영상 기반 중등학교 교과서태풍 풍속 산출 및 데이터 시각화 프로그램 개발",
@@ -173,7 +173,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003099481",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "천리안 위성 2A호 영상을 활용한 태풍 경로 시각화탐구활동 수업자료 개발",
@@ -184,7 +184,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003059049",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "한반도 연안 해역에서의 Sentinel-3A/B SLSTR 피층 해수면온도 검증",
@@ -195,7 +195,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003135618",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "항공 초분광 원격탐사 실험 기반 선박 스펙트럼 분석 및 탐지",
@@ -206,7 +206,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003099484",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "북태평양과 북대서양에서의 위성 고도계 관측유의파고 검증 (1992-2016)",
@@ -217,7 +217,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002957087",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "위성 영상 및 모형 실험 기반 유체 소용돌이STEAM 교수-학습 자료 개발",
@@ -228,7 +228,18 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938605",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
+  },
+  {
+    "title": "이어도 해양과학기지 관측 자료를 활용한 인공위성 고도계 해수면고도 검증",
+    "authors": "우혜진, 박경애, 정광영, 권석재, 오현주",
+    "year": 2023,
+    "venue": "대한원격탐사학회지, 39(5), 467–479",
+    "doi": "10.7780/kjrs.2023.39.5.1.1",
+    "citations": 0,
+    "citationDatabase": "KCI",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014630",
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "인공위성 Sentinel-2 자료를 이용한 경기만 수중 탁도 산출",
@@ -239,7 +250,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014915",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등학교 교과서 기후변화 관련 온실 기체 데이터 시각화 수업 활동 자료 개발",
@@ -250,7 +261,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014463",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등학교 교과서 황해난류 오개념 분석 및해류 데이터 시각화 수업자료 개발",
@@ -261,7 +272,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938070",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "한반도 주변해역에서의 NOAA-20/VIIRS 해수면온도 검증과 오차 특성",
@@ -272,7 +283,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014914",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "해양 수치모델 데이터를 활용한 데이터 시각화 수업 자료 개발",
@@ -283,7 +294,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014462",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "황해와 동중국해에서의 유의파고와 파향의 시공간 변동성",
@@ -294,7 +305,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938069",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "공공 플랫폼 기반 중학교 과학 교과서 해양 조석 데이터 시각화 탐구 활동 개발",
@@ -305,7 +316,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 15,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002894763",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "분광정합 및 혼합 분석 방법을 활용한 위험·유해물질 스티렌 탐지",
@@ -316,7 +327,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002920351",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "인공위성 광학 스펙트럼 기반 이어도 해양과학기지주변 해수의 수형 분류",
@@ -327,7 +338,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002894317",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등학교 교과서 해양 수온의 계절변화 이해를 위한 위성 해수면온도 데이터 시각화 프로그램",
@@ -338,7 +349,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 12,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002846686",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "파이썬 기반 해양 데이터 시각화 수업 자료 개발 -지구과학 Ⅱ 교과서 조석 위상 지연을 중심으로-",
@@ -349,7 +360,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002894765",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "한반도 주변해 GMI 마이크로파 해수면온도 검증과 환경적 요인",
@@ -360,7 +371,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002894318",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "연안 혼탁 해수에 적합한 위성 클로로필-a 농도 산출 알고리즘 개관과 전망",
@@ -371,7 +382,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002736378",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "인공위성 고도계와 이어도 해양과학기지 관측 자료를 활용한 유의파고 극값 추정 기법 비교",
@@ -382,7 +393,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002773400",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초분광 원격탐사 기반 위험·유해물질 톨루엔 탐지",
@@ -393,7 +404,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002800627",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "한반도 연안해역에서 인공위성 산란계(MetOp-A/B ASCAT) 해상풍 검증",
@@ -404,7 +415,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002773401",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "한반도 주변해역 일별 위성 해수면온도 합성장 스펙트럼 특성",
@@ -415,7 +426,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002800628",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "2015 개정 교육과정 기반 중등학교 과학 및 지구과학 교과서의 통합 해류도 분석",
@@ -426,7 +437,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002605906",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Accuracy and Error Characteristics of SMOS Sea Surface Salinity in the Seas around Korea",
@@ -437,7 +448,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002622886",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Development of Sea Surface Temperature Retrieval Algorithms for Geostationary Satellite Data (Himawari-8/AHI)",
@@ -448,7 +459,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002587555",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Retrievals of Sea Surface Current Vectors from Geostationary Satellite Data (Himawari-8/AHI)",
@@ -459,7 +470,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002587590",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "이어도 해양과학기지 자료를 활용한 SMAP 인공위성 염분 검증",
@@ -470,7 +481,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002643935",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "적외선 라디오미터 관측 자료를 활용한 해양 피층 수온 산출",
@@ -481,7 +492,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002674045",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "전구 대양의 극저 해수면온도 공간 분포와 지구과학교과서 데이터 시각화 분석",
@@ -492,7 +503,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 8,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002674041",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등학교 과학 및 지구과학 교과서 북한한류 오개념 분석",
@@ -503,7 +514,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002643943",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등학교 과학 및 지구과학 교과서 조경 수역 및 어장에 관한 오개념 분석",
@@ -514,7 +525,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002643947",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "KOMPSAT-5 후방산란계수의 보정식 산출 및 적용을 통한 해상풍 산출 결과 개선",
@@ -525,7 +536,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 6,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002538253",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Overview of Chlorophyll-a Concentration Retrieval Algorithms from Multi-Satellite Data",
@@ -536,7 +547,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002500847",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "이어도 해양과학기지 관측 수온과 위성 해수면온도 합성장 자료와의 비교",
@@ -547,7 +558,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 8,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002547455",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "인공위성 SAR 영상 기반 태풍 중심 산정",
@@ -558,7 +569,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002520565",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "인공위성 고도계 자료와 해색 위성 자료 기반의 동해 중규모 소용돌이 탐지 비교",
@@ -580,7 +591,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002520557",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "KOMPSAT-5 후방산란계수 자료로 산출된 해상풍 검증",
@@ -591,7 +602,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 10,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002419423",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Status and Prospects of Marine Wind Observations from Geostationary and Polar-Orbiting Satellites for Tropical Cyclone Studies",
@@ -602,7 +613,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002381345",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Validation of Sea Surface Temperature (SST) from Satellite Passive Microwave Sensor (GPM/GMI) and Causes of SST Errors in the Northwest Pacific",
@@ -613,7 +624,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002317498",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "δ13C and δ15N values of sediment-trap particles in the Japan and Yamato Basins and comparison with the core-top values in the East/Japan Sea",
@@ -624,7 +635,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002325583",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "고해상도 광학 인공위성 영상을 활용한 선박탐지 방법",
@@ -635,7 +646,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002364410",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "고해상도 위성자료를 활용한 과학 영재 대상 해수면 온도 산출 R&E 프로그램 개발",
@@ -646,7 +657,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 12,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002324719",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "이어도 해양과학기지 관측 파고와 인공위성 관측 유의파고 차이의 특성 연구 (2004~2016)",
@@ -657,7 +668,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 12,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002322707",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "이어도 해양과학기지 풍속 자료의 실시간 운용을 위한 기준 고도 변환 과정",
@@ -668,7 +679,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002410263",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "인공위성 고도계 해상풍 검증과 해상상태편차와의 관련성- 이어도, 마라도, 외연도 해상풍 관측치를 중심으로 -",
@@ -679,7 +690,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 12,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002344491",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "한반도 서해 연안 해역에서의 해양 부이 관측 수온과 위성 마이크로파 관측 해수면온도의 비교",
@@ -690,7 +701,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002428414",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "A Scattering-Based Over-Land Rainfall Retrieval Algorithm for South Korea Using GCOM-W1/AMSR-2 Data",
@@ -701,7 +712,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002259465",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "관측 기반 과학적 지식에 근거한 과학교과서 황해 및 동중국해 해류모식도",
@@ -712,7 +723,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 15,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002289282",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "위성 영상을 활용한 과학 영재 대상 R&E 교육 프로그램 개발 -시흥시 주변 지표이용분류를 중심으로-",
@@ -723,7 +734,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 15,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002204939",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초분광 원격탐사 기반 항공관측 및 현장자료를 활용한 선박탐지",
@@ -734,7 +745,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002305641",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Himawari-8/AHI 자료를 활용한 표층 해류 산출 알고리즘 비교",
@@ -745,7 +756,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002188432",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "북서태평양 GCOM-W1/AMSR2 해수면온도 검증 및 오차 특성",
@@ -756,7 +767,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002188614",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "해류도 그리기를 통한 중등학교 지구과학 교사들의 동해해류에 대한 지식의 변화분석",
@@ -767,7 +778,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002010955",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등학교 과학교과서의 황해 및 동중국해 해류도 분석",
@@ -778,7 +789,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 6,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001926774",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Application of Bimodal Histogram Method to Oil Spill Detection from a Satellite Synthetic Aperture Radar Image",
@@ -789,7 +800,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001843060",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Validation of Significant Wave Height from Satellite Altimeter in the Seas around Korea and Error Characteristics",
@@ -800,7 +811,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001843041",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "해양관측을 통해 획득된 과학적 지식에 기반한 과학교과서 동해 해류도",
@@ -811,7 +822,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 18,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001825917",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "해양에 대한 호기심과 친근감 향상을 위한 해양캠프 프로그램의 적용: 2004~2012년",
@@ -822,7 +833,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001810529",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Comparison of Composite Methods of Satellite Chlorophyll-a Concentration Data in the East Sea",
@@ -833,7 +844,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001734922",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "L밴드 인공위성 SAR를 이용한 동해 연안 해상풍 산출 및 오차 특성",
@@ -844,7 +855,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001710219",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Spatial Scales of Mesoscale Eddies from GOCI Chlorophyll-a Concentration Images in the East/Japan Sea",
@@ -855,7 +866,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001696093",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Estimation of Coastal Suspended Sediment Concentration using Satellite Data and Oceanic In-Situ Measurements",
@@ -866,7 +877,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001625568",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Estimation of Polarization Ratio for Sea Surface Wind Retrieval from SIR-C SAR Data",
@@ -877,7 +888,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001625584",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "고등학교 과학 교과서 인공위성 해수면온도 영상 오류 분석과 예비교사들의 반응",
@@ -888,7 +899,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001624785",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등 과학 교과서의 동해 해류도 분석",
@@ -899,7 +910,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 12,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001624794",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Wind Vector Retrieval from SIR-C SAR Data off the East Coast of Korea",
@@ -910,7 +921,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001487980",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "동해 SeaWiFS 클로로필-a 농도의 스펙클 오차 특성",
@@ -921,7 +932,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001341324",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "인공위성 해수면온도 3-D 최적 내삽 합성장 생산 방법과 한계점",
@@ -932,7 +943,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001341323",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등 과학교과서에서 사용된 염분 단위 분석 및 단위 개정을 위한 제안",
@@ -943,7 +954,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001375274",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "북동아시아 해역에서 인공위성관측에 의한 해수면온도의 오차 특성",
@@ -954,7 +965,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 12,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001250362",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "인공위성관측 해수면온도와 현장관측 수온의 비교를 통해 본 해양 피층-표층 수온의 차이",
@@ -965,7 +976,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 23,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001274904",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Long-term and Real-time Monitoring System of the East/Japan Sea",
@@ -976,6 +987,6 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001109945",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   }
 ];

@@ -1,0 +1,118 @@
+{
+ "checkedAt": "2027-01-01",
+ "kciArtFix": {},
+ "kciNew": {
+  "ha-minsu": [
+   {
+    "art": "ART003425150",
+    "title": "영재학교에 지원한 중학생의 영재성 인식과 수학·과학 정체성: 네 사례에 대한 질적 다중사례연구",
+    "authors": "공진주, 하민수",
+    "year": 2026,
+    "journal": "영재교육연구",
+    "vol": "36",
+    "issue": "4",
+    "fp": "581",
+    "lp": "602",
+    "doi": "",
+    "cites": 0,
+    "evidence": "KCI OpenAPI 저자 하민수, 소속 서울대학교, 영문명 Minsu Ha"
+   }
+  ],
+  "shim-sooyean": [
+   {
+    "art": "ART003431037",
+    "title": "과학교사학습공동체 네트워크 허브로서 진행자 모임 -여러 공동체의 상호 발전을 이끄는 협력적 탐구",
+    "authors": "백선영, 심수연",
+    "year": 2026,
+    "journal": "한국과학교육학회지",
+    "vol": "46",
+    "issue": "6",
+    "fp": "893",
+    "lp": "908",
+    "doi": "",
+    "cites": 0,
+    "evidence": "KCI OpenAPI 저자 심수연, 소속 서울대학교, 영문명 Soo-Yean Shim"
+   }
+  ],
+  "kang-hunsik": [
+   {
+    "art": "ART003415223",
+    "title": "화학 탐구 강좌에서 초등 예비교사의 인포그래픽 생성 과정의 특징",
+    "authors": "유지연, 강훈식",
+    "year": 2026,
+    "journal": "대한화학회지",
+    "vol": "70",
+    "issue": "6",
+    "fp": "430",
+    "lp": "441",
+    "doi": "",
+    "cites": 0,
+    "evidence": "KCI OpenAPI 저자 강훈식, 소속 서울교육대학교, 영문명 Kang, Hunsik"
+   }
+  ],
+  "yoon-jihyun": [
+   {
+    "art": "ART003426039",
+    "title": "학생 정신건강 지원 정책의 성과 및 개선 방향에 대한 전문가 인식 분석: A 교육청 사례를 중심으로",
+    "authors": "이영희, 윤지현, 윤정현",
+    "year": 2026,
+    "journal": "아시아태평양융합연구교류논문지",
+    "vol": "12",
+    "issue": "12",
+    "fp": "633",
+    "lp": "648",
+    "doi": "10.47116/apjcri.2026.12.37",
+    "cites": 0,
+    "evidence": "KCI OpenAPI 저자 윤지현, 소속 단국대학교, 영문명 Yoon, Jihyun"
+   }
+  ]
+ },
+ "kciExcluded": {},
+ "openalexRefresh": {},
+ "intlNew": {
+  "ha-minsu": [
+   {
+    "title": "DISTRACTOR SELECTIONS, CONFIDENCE JUDGMENTS, AND REASONING PROCESSES AMONG FILIPINO PRE-SERVICE SCIENCE TEACHERS",
+    "authors": "Chelcea Mae Lagmay Darang, Sarah Meilani Fadillah, Rico Aquino Reyes, Joshua Joye Odon Caguioa, Minsu Ha",
+    "year": 2026,
+    "venue": "Journal of Baltic Science Education, 25(6), 1004",
+    "doi": "10.33225/jbse/26.25.1004",
+    "cites": 0,
+    "work": "https://openalex.org/W7253696476"
+   },
+   {
+    "title": "Development of Education for Sustainable Development-Oriented Virtual Learning Media to Enhance Students’ Numeracy Literacy and Science Motivation",
+    "authors": "Anita Anita, Fenny Roshayanti, Ary Susatyo Nugroho, Minsu Ha",
+    "year": 2026,
+    "venue": "Jurnal IPA & Pembelajaran IPA, 10(4), 1097–1112",
+    "doi": "10.24815/jipi.v10i4.3811",
+    "cites": 0,
+    "work": "https://openalex.org/W7255069817"
+   }
+  ],
+  "shim-jimin": [
+   {
+    "title": "Structural-interfacial co-stabilization of high-nickel cathodes enabled by a multifunctional covalent binder network",
+    "authors": "Yeong Hun Jeong, Jimin Shim",
+    "year": 2026,
+    "venue": "Chemical Engineering Journal, 549, 182444",
+    "doi": "10.1016/j.cej.2026.182444",
+    "cites": 0,
+    "work": "https://openalex.org/W7214533998"
+   }
+  ],
+  "kwon-seungryong": [
+   {
+    "title": "Recent Progress in Soft‐Material‐Enabled Self‐Powered Sensors: Electrochemical Principles and Operating Strategies",
+    "authors": "Jeongse Yun, Sieun Kim, Seung‐Ryong Kwon",
+    "year": 2026,
+    "venue": "Advanced Materials Technologies, e71589",
+    "doi": "10.1002/admt.71589",
+    "cites": 0,
+    "work": "https://openalex.org/W7255217613"
+   }
+  ]
+ },
+ "intlExcluded": {},
+ "statusText": "2027-01-01 월간 갱신: 18명 KCI 국내 논문 피인용을 KCI OpenAPI 저자 검색 결과(논문 번호 기준)로 재확인하고 소속·영문 이름이 맞는 새 논문을 보완, OpenAlex 피인용은 월간 자동 갱신, ORCID 연결 새 논문 후보 대조"
+}

@@ -8,7 +8,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003347519",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "2015 개정 교육과정 물리학 II 교과서의 트랜지스터에 관한 내용 분석",
@@ -19,7 +19,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002843713",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "전기 회로에 대한 물 회로 비유 모형의 비교 분석",
@@ -30,7 +30,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002843722",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "대학 물리학 교재에 제시된 반도체와 다이오드의 원리에 관한 내용 분석",
@@ -41,7 +41,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002787917",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "스마트폰 보호 필름을 이용한 빛의 편광 실험",
@@ -52,7 +52,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002502297",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "굴절률에 대한 과학교사들의 인식",
@@ -63,6 +63,6 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002292382",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   }
 ];

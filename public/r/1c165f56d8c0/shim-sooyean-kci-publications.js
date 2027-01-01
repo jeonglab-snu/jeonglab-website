@@ -8,8 +8,19 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003397045",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02",
+    "citationCheckedAt": "2027-01-01",
     "published": "2026-10"
+  },
+  {
+    "title": "과학교사학습공동체 네트워크 허브로서 진행자 모임 -여러 공동체의 상호 발전을 이끄는 협력적 탐구",
+    "authors": "백선영, 심수연",
+    "year": 2026,
+    "venue": "한국과학교육학회지, 46(6), 893–908",
+    "doi": "",
+    "citations": 0,
+    "citationDatabase": "KCI",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003431037",
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "실제 데이터 탐구 지도를 위한 전문적 학습 기회 -교사들의 협력적 문제 해결 과정을 중심으로-",
@@ -20,7 +31,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308809",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02",
+    "citationCheckedAt": "2027-01-01",
     "published": "2026-02"
   },
   {
@@ -32,7 +43,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003236542",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02",
+    "citationCheckedAt": "2027-01-01",
     "published": "2025-08"
   },
   {
@@ -44,7 +55,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003288166",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02",
+    "citationCheckedAt": "2027-01-01",
     "published": "2025-12"
   },
   {
@@ -56,7 +67,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003288200",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02",
+    "citationCheckedAt": "2027-01-01",
     "published": "2025-12"
   },
   {
@@ -68,7 +79,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003199342",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02",
+    "citationCheckedAt": "2027-01-01",
     "published": "2025-04"
   },
   {
@@ -80,7 +91,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003165883",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02",
+    "citationCheckedAt": "2027-01-01",
     "published": "2024-12"
   },
   {
@@ -92,7 +103,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003151206",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02",
+    "citationCheckedAt": "2027-01-01",
     "published": "2024-12"
   },
   {
@@ -104,7 +115,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003133383",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02",
+    "citationCheckedAt": "2027-01-01",
     "published": "2024-10"
   },
   {
@@ -116,7 +127,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003078651",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02",
+    "citationCheckedAt": "2027-01-01",
     "published": "2024-04"
   },
   {
@@ -128,7 +139,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003151215",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02",
+    "citationCheckedAt": "2027-01-01",
     "published": "2024-12"
   },
   {
@@ -140,7 +151,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003012715",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02",
+    "citationCheckedAt": "2027-01-01",
     "published": "2023-10"
   }
 ];

@@ -8,7 +8,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003401920",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "published": "2026-10"
   },
   {
@@ -20,7 +20,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003401894",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "published": "2026-10"
   },
   {
@@ -32,7 +32,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003401895",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "published": "2026-10"
   },
   {
@@ -44,7 +44,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375274",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "published": "2026-08"
   },
   {
@@ -56,7 +56,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003262564",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "published": "2025-10"
   },
   {
@@ -68,8 +68,20 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003179704",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "published": "2025-02"
+  },
+  {
+    "title": "강산과 강염기의 중화 반응에서 BTB 지시약 색 변화 관찰의 한계점 분석 및 개선 방안 제안",
+    "authors": "김세진, 정대홍",
+    "year": 2024,
+    "venue": "현장과학교육, 18(3), 227–237",
+    "doi": "10.15737/ssj.18.3.202408.227",
+    "citations": 1,
+    "citationDatabase": "KCI",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115987",
+    "citationCheckedAt": "2027-01-01",
+    "published": "2024-08"
   },
   {
     "title": "기체압력 센서를 이용한 화학 반응 속도 측정의 개선 방안 연구",
@@ -80,7 +92,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115982",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "published": "2024-08"
   },
   {
@@ -92,7 +104,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115986",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "published": "2024-08"
   },
   {
@@ -104,7 +116,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003163734",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "published": "2024-12"
   },
   {
@@ -116,7 +128,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003163700",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "published": "2024-12"
   },
   {
@@ -128,20 +140,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003135922",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "published": "2024-10"
-  },
-  {
-    "title": "강산과 강염기의 중화 반응에서 BTB 지시약 색 변화 관찰의 한계점 분석 및 개선 방안 제안",
-    "authors": "김세진, 정대홍",
-    "year": 2024,
-    "venue": "현장과학교육, 18(3), 227–237",
-    "doi": "10.15737/ssj.18.3.202408.227",
-    "citations": 1,
-    "citationDatabase": "KCI",
-    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115987",
-    "citationCheckedAt": "2026-12-16",
-    "published": "2024-08"
   },
   {
     "title": "입자 거동에 대한 미시적 관점과 과정적 관점에서의 교과서 설명 분석 -샤를 법칙을 중심으로-",
@@ -152,8 +152,20 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003150565",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "published": "2024-12"
+  },
+  {
+    "title": "AI 융합교육이 학습자의 인공지능 가치 인식에 미치는 영향 – 방송미디어 분야 특성화고 학생 사례 중심으로",
+    "authors": "박정범, 정대홍",
+    "year": 2023,
+    "venue": "인공지능연구 논문지, 4(2), 15–29",
+    "doi": "10.52618/aied.2023.4.2.2",
+    "citations": 1,
+    "citationDatabase": "KCI",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003059155",
+    "citationCheckedAt": "2027-01-01",
+    "published": "2023-08"
   },
   {
     "title": "끓는점 오름에 대한 실증적 고찰",
@@ -164,7 +176,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938598",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "published": "2023-02"
   },
   {
@@ -176,20 +188,8 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003041194",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "published": "2023-12"
-  },
-  {
-    "title": "AI 융합교육이 학습자의 인공지능 가치 인식에 미치는 영향 – 방송미디어 분야 특성화고 학생 사례 중심으로",
-    "authors": "박정범, 정대홍",
-    "year": 2023,
-    "venue": "인공지능연구 논문지, 4(2), 15–29",
-    "doi": "10.52618/aied.2023.4.2.2",
-    "citations": 1,
-    "citationDatabase": "KCI",
-    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003059155",
-    "citationCheckedAt": "2026-12-16",
-    "published": "2023-08"
   },
   {
     "title": "데이터 기반 과학 탐구 사례 연구",
@@ -200,7 +200,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 17,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002846680",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "published": "2022-05"
   },
   {
@@ -212,7 +212,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002875675",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "published": "2022-08"
   }
 ];

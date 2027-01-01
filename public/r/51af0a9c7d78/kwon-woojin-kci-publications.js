@@ -8,7 +8,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003223303",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "한국 과학과 교육과정 내 천문학 내용 분석",
@@ -19,7 +19,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003039238",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "V2V 통신을 이용한 상대 차량 상태 추정 알고리즘 개발",
@@ -30,7 +30,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002853385",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "최근 천문학 연구 키워드와 천체 분야 교육과정 내용 요소 비교 분석",
@@ -41,7 +41,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002840439",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Calibration of Saturation Absorption Imaging of Ultracold Atom Clouds",
@@ -52,6 +52,6 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001722779",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   }
 ];

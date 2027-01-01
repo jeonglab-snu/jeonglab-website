@@ -8,7 +8,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002204932",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "고등학교 학생들의 유전학 및 분자생물학 개념에 대한 이해도 조사",
@@ -19,7 +19,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002098900",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "일반계 고등학생을 위한 생명공학 예비 과학자 체험 진로 프로그램의 개발 및 적용",
@@ -30,7 +30,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 13,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001920075",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "구강 상피 세포 DNA를 사용한 고등학교 분자생물학 실험 수업 모듈의 개발",
@@ -41,7 +41,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 17,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001594289",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "인간의 구강상피세포를 사용한 뉴클레오솜 DNA 사다리 관찰 실험의 개발",
@@ -52,7 +52,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 6,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001578157",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "효소의 구조와 활성화 개념 학습을 위한 고등학교 생물 수업 모듈의 개발 및 적용-미국 국립생물정보센터(National Center for Biotechnology Information) 데이터베이스 활용을 중심으로",
@@ -63,7 +63,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 6,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001411240",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Phosphorylation of Mcm2 Protein by Cdc7 Kinase Is Not Essential for the Initiation of DNA Replication in Fission Yeast",
@@ -74,7 +74,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001247237",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Depletion of the Pre-RC Proteins Induces Chk1/Chk2 Independent Checkpoint Responses and Apoptotic Cell Death in HeLa Cells",
@@ -85,7 +85,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001106928",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Biochemical Properties of the Minichromosomal Maintenance Complex after the Phosphorylation byCdc7 Kinase",
@@ -96,7 +96,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001102631",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중학교 과학 교과서 생명의 연속성 관련 단원의 개념 수준과 구성 체제 분석",

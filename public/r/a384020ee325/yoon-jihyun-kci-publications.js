@@ -8,7 +8,18 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003392840",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
+  },
+  {
+    "title": "학생 정신건강 지원 정책의 성과 및 개선 방향에 대한 전문가 인식 분석: A 교육청 사례를 중심으로",
+    "authors": "이영희, 윤지현, 윤정현",
+    "year": 2026,
+    "venue": "아시아태평양융합연구교류논문지, 12(12), 633–648",
+    "doi": "10.47116/apjcri.2026.12.37",
+    "citations": 0,
+    "citationDatabase": "KCI",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003426039",
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "대학 과학 교양 수업에서 지역사회 문제 해결 중심 활동이 학생의 STS 인식에 미친 효과 분석",
@@ -19,7 +30,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003170600",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "2022 개정 초등학교 교육과정 성취기준에 나타난 생태전환교육 관련 생태소양 요소 분포 분석",
@@ -30,7 +41,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003158962",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등 화학 예비 교사를 대상으로 한 원격 제어 ‘산-염기 적정’ 실험 활동의 개발과 효과 탐색",
@@ -41,7 +52,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003061112",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "지역사회 연계 교육의 실천 과정에서 나타난 마을교육공동체 구성원의 인식 조사 연구 : 마을결합혁신학교 사례를 중심으로",
@@ -52,7 +63,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003142279",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "학생 선택 특성화 교육과정 운영 분석 및 현장 인식 조사 : 세종시 교과중점학교 사례를 중심으로",
@@ -63,7 +74,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003092561",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "AI 활용 역량 강화 교육 프로그램이 중등 과학 예비교사들의 AI 이해, AI 효능감 및 AI 활용에 대한 인식 개선에 미친 효과 분석",
@@ -74,7 +85,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 17,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002959336",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "2015 개정 교육과정에 따른 ‘과학사 교과서’의 과학의 본성(NOS) 반영 정도 분석",
@@ -85,7 +96,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002886981",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "고교학점제 운영 과정에서 고교 교사들이 겪은 어려움에 대한 인식과 역할 내용 탐색",
@@ -96,7 +107,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 18,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002900909",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "대학 수학 기초능력평가 도구 개발 및 비교과 프로그램의 적용 효과",
@@ -107,7 +118,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 6,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002864861",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초·중등 컴퓨터 비전공 현장교사들을 대상으로 한 AI 교육내용 및 방법에 관한 탐색 연구",
@@ -118,7 +129,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 23,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002863788",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "A Study on the Development of Arduino-Electrochemical Cell and the Exploration of Educational Possibilities from the Perspective of Learning by Making",
@@ -129,7 +140,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002717286",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학 개념 기반 메이커 교육 활동에 대한 탐색 연구 -대학생들을 대상으로-",
@@ -140,7 +151,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 8,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002784165",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "교원능력개발평가 제도에 대한 학생 및 학부모의 인식 FGI 조사",
@@ -151,7 +162,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002698140",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "저경력 생활과학교실 강사들이 수업 계획 및 운영 과정에서 겪고 있는 어려움에 대한 인식 연구",
@@ -162,7 +173,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002765738",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등 과학 예비교사들의 실험 설계 역량 함양을 위한 메이커 교육 기반 실험 설계 프로그램 개발 및 효과 탐색",
@@ -184,7 +195,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 9,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002677720",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Exploring the Types and Processes of Prototype in Undergraduate Students’ Chemistry Laboratory",
@@ -195,7 +206,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002551988",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학 수업에서 공감 요소의 분석: 일반적 공감 요소와의 비교를 중심으로",
@@ -206,7 +217,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002593561",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "교육주체 및 국내·외 교육전문가의 FGI를 통한 미래교육 방향 탐색",
@@ -217,7 +228,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 25,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002600686",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초·중등 교사들의 인식에 기반한 메이커 교육운영 현황에 대한 기초 탐색 연구",
@@ -228,7 +239,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 11,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002610515",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "교육 개혁의 방향에 관한 학생·학부모·교원 및 교육정책전문가들의 인식 조사 연구",
@@ -239,7 +250,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 9,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002525067",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "디자인 사고 기반 메이커 교육 프로그램이 초등학생의 창의적 문제해결력에 미치는 영향",
@@ -250,7 +261,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 34,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002441922",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "아두이노를 활용한 디자인씽킹 기반의 중학생 메이커 교육 프로그램 개발 및 적용",
@@ -261,7 +272,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 36,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002450190",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중학생을 위한 디자인 씽킹 기반 메이커 교육 프로그램의 효과 검증",
@@ -272,7 +283,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 29,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002470416",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "거꾸로 교실을 적용한 일반화학실험 강좌의 효과 및 가능성 탐색 연구",
@@ -283,7 +294,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002325892",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "공감 중심 디자인적 사고 프로그램 적용을 통한 초등 과학영재학생의 집단 창의성 함양 연구",
@@ -294,7 +305,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 13,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002366026",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "대학교 전공 계열별 교수자들의 학습 평가 목적에 대한 인식과 수업유형에 따른 평가 방법 활용 현황",
@@ -305,7 +316,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 17,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002358133",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "메이커 역량 모델 개발 및초·중등 교육 현장에서의 메이커 교육 방안 탐색",
@@ -316,7 +327,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 29,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002403225",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "미래교육 관련 연구 메타분석을 통한 미래교육의 방향",
@@ -327,7 +338,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 89,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002397933",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학생들의 집단 창의성 개발 전략으로서 디자인 씽킹 기반 문제 해결 프로그램의 가능성 탐색",
@@ -338,7 +349,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 25,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002353952",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "학생 주도 프로젝트형 교육 활동에 대한 인식 분석: 경기도 중등교사를 중심으로",
@@ -349,7 +360,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 10,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002375979",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학기술의 사회적 쟁점에서 시민 참여에 대한 대학생들의 인식과 실천 역량에 대한 분석",
@@ -360,7 +371,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002260297",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등 과학 예비교사들의 PCK 요소 개발을 위한 교육실습에서의 경험 요소에 대한 사례 분석 연구",
@@ -371,7 +382,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 11,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002196204",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "2015 개정 교육과정에서 통합과학과 과학탐구실험 교과에 관해 고등학교 과학 교사들이 기대하는 부분과 우려하는 부분에 대한 분석",
@@ -382,7 +393,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 20,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002113334",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학문화 활동에서 과학기술자의 사회적 역할 강화를 위한 실태 조사 및 제도적 개선 방안 연구",
@@ -393,7 +404,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002150601",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "자기주도적 학습을 위한초등 과학 디지털교과서의 개선 방안 연구",
@@ -404,7 +415,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002182195",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등 과학 영재들의 집단 창의성을 돕기 위한 전략으로서 디자인적사고 프로그램의 가능성 탐색",
@@ -415,7 +426,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 18,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002127084",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 과학영재의 집단 창의성 발현을 돕는 전략으로써 디자인적 사고의 가능성 탐색",
@@ -426,7 +437,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 11,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002131875",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학 교육에서 초・중등학생의 집단 창의성 함양을 위한 디자인적 사고프로세스의 제안 및 타당성 검토 연구",
@@ -437,7 +448,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 58,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002012410",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학기술자의 사회적 역할과 과학 영재 교육의 방향",
@@ -448,7 +459,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002022524",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "교육봉사 교과에서 예비교사들의 수업 실행을 돕기 위한 방안으로 코티칭 전략의 가능성 및 유용성 탐색을 위한 사례 연구",
@@ -459,7 +470,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 18,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002004156",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "시민 참여 중심의 과학기술과 사회의 관계에 대한 중등 과학 예비교사들의 인식 분석",
@@ -470,7 +481,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 9,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002047153",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등 과학 예비교사의 인식에 기반한 교육봉사활동 교과의 운영 실태 분석: 수업 실행을 중심으로",
@@ -481,7 +492,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 21,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001975474",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학생의 창의성 계발을 위한 방안으로서 아이디어 생성 및 검토 단계에 창의적 사고 기법을 도입한 문제 해결 프로그램의 가능성 탐색",
@@ -492,7 +503,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 8,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001969444",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학 영재들의 학습양식에 따른 소집단 구성이 언어적 상호작용에 미치는 영향 탐색",
@@ -503,7 +514,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001897004",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학적 사례에 기반한 역발상적 사고 기법의 유형화",
@@ -514,7 +525,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001926791",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "멘토링이 중등 과학 예비교사들의 교과교육학 지식 함양에 미치는 영향과 멘토링 운영 방안 고찰",
@@ -525,7 +536,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001931774",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "역량 중심의 과학 영재 교육을 위한 과학자의 핵심 역량 모델 개발 및 타당화",
@@ -536,7 +547,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 33,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001903788",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "집단 창의성 교육을 위한 방안으로서 과학 교육에 디자인적 사고의 도입과 속성 탐색",
@@ -547,7 +558,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 34,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001872900",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "관찰․추천제에서 교사의 관찰 평가를 돕기 위한 루브릭의 개발",
@@ -558,7 +569,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001768956",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "역발상적 사고 기법의 가능성 탐색: 대학생들의 아이디어 생성 과정의 특징을 중심으로",
@@ -569,7 +580,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001763663",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "예비과학교사에게 필요한 과학교육학 이론에 대한 과학교육 연구자들의 의견과 중등과학교사임용시험의 연관성",
@@ -580,7 +591,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 16,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001780276",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등과학교사임용시험 문항에 나타난 과학교육학 이론의 분석",
@@ -591,7 +602,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 25,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001780271",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "토의를 강조한 소집단 활동이 과학고 학생의 탐구 과정에 미치는 영향과 학습양식․사고양식 간의 관계에 대한 사례 연구",
@@ -602,7 +613,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 8,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001798661",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학 영재의 역량 탐색 및 역량 사전의 개발",
@@ -613,7 +624,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 17,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001680419",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "교원능력개발평가에서 과학 교사의 수업 능력 평가를 위한 이해당사자 기반의 평가 관점 분석",
@@ -624,7 +635,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001729242",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "멘토링을 통한 초등 예비교사의 과학 PCK의 특징 및 멘토링에 대한 인식 고찰",
@@ -635,7 +646,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 12,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001641570",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "예비 교사의 세미나 발표에 대한 인식 및 발표 능력 발달 사례",
@@ -646,7 +657,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001704753",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 예비 교사들이 과학 수업 시연 계획 및 실행에서 고려하는 교과교육학지식 요소",
@@ -657,7 +668,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 46,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001478435",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 예비 교사의 구성주의적 과학 평가관에 대한 연구",
@@ -668,6 +679,6 @@ window.KCI_PUBLICATIONS = [
     "citations": 6,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001427446",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   }
 ];

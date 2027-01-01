@@ -8,7 +8,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003176924",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "기호 회귀를 활용한 수학적 모델링 기반 물리 수업이 메타 모델링 지식에 미치는 영향 탐색",
@@ -19,7 +19,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003205452",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Exploring the Lived Experience of Graduate Students in an Introductory AI Course",
@@ -30,7 +30,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003163975",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Physics Education and Symbolic Regression",
@@ -41,7 +41,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003104568",
-    "citationCheckedAt": "2026-12-17"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "인공지능 융합교육을 위한 데이터 기반 교육자료 개발: 감쇠진동을 중심으로",
@@ -52,7 +52,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 18,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002723818",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Population Balancing with Species Switching",
@@ -63,7 +63,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001896102",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Dynamic Model for Failures in Biological Systems: Criticality and Resonance",
@@ -74,7 +74,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001035445",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "The Generation of an Efficient Binary Template by Synthesizing Patterns in a Class",
@@ -85,6 +85,6 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001088699",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   }
 ];

@@ -84,6 +84,18 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationUrl": "https://openalex.org/W7162294271"
   },
   {
+    "title": "Structural-interfacial co-stabilization of high-nickel cathodes enabled by a multifunctional covalent binder network",
+    "authors": "Yeong Hun Jeong, Jimin Shim",
+    "year": 2026,
+    "venue": "Chemical Engineering Journal, 549, 182444",
+    "doi": "10.1016/j.cej.2026.182444",
+    "citations": 0,
+    "url": "https://doi.org/10.1016/j.cej.2026.182444",
+    "citationDatabase": "OpenAlex",
+    "citationUrl": "https://openalex.org/W7214533998",
+    "citationCheckedAt": "2027-01-01"
+  },
+  {
     "title": "Fluorine‐Free Binder Strategies for High‐Nickel Cathodes: Toward PFAS‐Free Lithium‐Ion Batteries",
     "authors": "Woohyeon Shin, Da‐Sol Kwon, Minsol Kim, Jiwon Woo, Hun‐Gi Jung, Joona Bang, Jimin Shim, Jung‐Keun Yoo",
     "year": 2025,

@@ -8,7 +8,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333148",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학교사교육에서 추구해야 할 ‘교사를 위한 과학 연구’에 대한 비판적 고찰 -RET에 담긴 ‘연구’의 의미를 중심으로-",
@@ -19,7 +19,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003218015",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학교육에서 추구해야 할 ‘진정한 이해’에 대한 비판적 고찰: 이해중심 교육과정에 담긴 ‘이해’의 의미를 중심으로",
@@ -30,7 +30,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003217993",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학수업에서 추구해야 할 ‘본질적 질문’에 대한 비판적 고찰 -이해중심 교육과정에 담긴 ‘질문’의 의미를 중심으로-",
@@ -41,7 +41,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003236550",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "2015 개정 교육과정 물리학Ⅰ 교과서에 제시된 `전기와 자기' 영역의 내용 체계 분석: 『The Evolution of Physics』의 내용 체계와 비교를 중심으로",
@@ -52,7 +52,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003091319",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "고등학교 양자역학 내용 체계 정립을 위한 기초 연구 1: 『The Evolution of Physics』를 중심으로",
@@ -63,7 +63,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003121261",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "『The Evolution of Physics (1938)』 에 제시된 ‘전기와 자기’ 영역의 내용 체계 분석",
@@ -74,7 +74,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002983292",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학교과내용학과 과학교육학의 본질 탐구 -‘본질적-총체적’ 관점과 실천전통을 중심으로-",
@@ -85,7 +85,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002884458",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "새로운 물리교수법 강의를 통한 예비물리교사들의 ‘좋은’ 과학수업관련 인식의 변화",
@@ -96,7 +96,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002698181",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "학문, 교과, 교과내용, 교과교육 간 관계에 대한 비판적 고찰 -과학교육을 중심으로-",
@@ -107,7 +107,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 8,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002678185",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "현대물리학 교재의 광전효과 단원에서 빛의 세기에 관한 설명방식과 교육적 함의",
@@ -118,7 +118,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002584360",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Learning from an Expert Teacher: Feynman’s Teaching of Gravitation as an Examplar",
@@ -129,7 +129,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002465888",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "물리교육학이란 무엇인가?: 새로운 물리교육론 강의에 나타난 예비교사들의 인식변화를 중심으로",
@@ -140,7 +140,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002493642",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "새로운 일반물리학 교재 개발의 가능성과 방향: Leon Cooper 일반물리학 교재의 ‘원자의 구조’단원 특징을 중심으로",
@@ -151,7 +151,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002489147",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "좋은 과학수업을 위한 예비교사의 도전 -수업 주제의 의미화 과정을 중심으로-",
@@ -162,7 +162,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002383159",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "공통맥락 형성의 관점에서 살펴본 마찰력에 대한 소집단 토론의 특징",
@@ -173,7 +173,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002223351",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "대학생들의 다중극 전개에 대한 이해의 어려움과 이에 대한 해소 방안 : 1차원 전하 분포를 중심으로",
@@ -184,7 +184,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002130453",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "모델기반관점을 통해 살펴본 학부생들의 전자기학 학습의 어려움 분석 : 정전기학 영역을 중심으로",
@@ -195,7 +195,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002110295",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "실험교육의 현상학적 이해: 밀리컨 기름방울 실험과 홀 효과 실험을 중심으로",
@@ -206,7 +206,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002130462",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "일반물리학 교재에 나타난 마찰력 관련 서술의 특징: 요철설과 응착설을 중심으로",
@@ -217,7 +217,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001988649",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "해석학과 과학교육 : 개념변화이론에의 함의를 중심으로",
@@ -228,7 +228,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 16,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001970522",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "대학 일반물리학 교재에 대한 반성과 전망: '원자의 구조' 단원을 중심으로",
@@ -239,7 +239,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001879148",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "물리 문제 해결의 새로운 접근: House Model의 개발을 중심으로",
@@ -250,7 +250,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001792213",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학교 자기장 수업에서 한 교사가 경험한 딜레마에 관한 고찰",
@@ -261,7 +261,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001748293",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "융합형 과학교과서 ‘우주의 기원’단원의 내용기술의 특징: 반성적 / 도구적 유형을 중심으로",
@@ -272,7 +272,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 6,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001719763",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "한 과학 교사가 뉴턴 제1법칙을 가르치면서 경험하는 딜레마: 객관주의와 구성주의의 이분법적 사고",
@@ -283,7 +283,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001668751",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "An Analysis of Reflective Thinking of Pre-Service Science Teachers during a Science Methodology Course",
@@ -294,7 +294,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001613537",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Comparison of Difficulties Experienced by Undergraduate and Graduate Student in Learning Lagrange's Equation in Mechanics Courses",
@@ -305,7 +305,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001537342",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "각운동량 보존법칙을 이용한 `회전하는 좌표계에서의 여러 가지 운동 예들’에 대한 일관된 설명",
@@ -316,7 +316,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001553135",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "주간보고서에 나타난 전공역학 수강생들의 마찰력에 대한 어려움과 그 어려움의 원인 구조",
@@ -327,7 +327,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 8,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001587643",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "교사용 지도자료가 과학교사의 수업에 미친 영향: <7학년 과학 탐구수업 지도자료> 사례를 중심으로",
@@ -338,7 +338,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001526025",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "대학 전공 역학의 ‘일차원 상의 운동’ 학습과정에서 학생들이 경험하는 어려움: 어려움의 원인과 해소방안을 중심으로",
@@ -349,7 +349,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001512563",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "학생이 물리학습에서 지각하는 어려움에 대한 새로운 이해: DSDM을 이용한 라그랑지 방정식 학습 사례를 중심으로",
@@ -360,7 +360,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001512542",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Emerging Role of Primary Leader in Group Interaction with Mechanics Problems During Upper-level Mechanics Course",
@@ -371,7 +371,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001345690",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학 교사의 교수내용지식과 실천적 지식에 관한 연구 관점 고찰",
@@ -382,7 +382,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 55,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001328934",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "대학 전공 역학 과정에서 학생이 경험하는 Curl 이해의 어려움과 그 원인구조",
@@ -393,7 +393,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001313338",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "생애사적 접근을 통한 과학교사의 교수실행 변화과정에 관한 사례연구",
@@ -404,7 +404,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 17,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001319554",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "전공역학강의에서 주간보고서를 활용한 조별 토론의 과정과 이에 대한 학생들의 반응",
@@ -415,7 +415,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001391158",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학 교사 전문성 연구의 방법론적 고찰",
@@ -426,7 +426,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 43,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001266131",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "예비 과학 교사들의 고등학교 과학반 지도 경험에 관한 내러티브 탐구: 예비 교사들이 형성하는 지식의 종류와 특징",
@@ -448,7 +448,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001271349",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "통합적 정신모형 이론에 기반한 4M 순환학습 수업모형의 효과: 고등학생의 원운동 관련 기초 개념과 정신모형의 발달 측면에서",
@@ -459,7 +459,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001260728",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학 수업에 대한 반성적 사고의 개념적 정의와 유형: 예비 과학교사를 중심으로",
@@ -470,7 +470,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 57,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001054885",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "뉴턴 역학 학습에서 대학생이 경험하는 어려움의 특징 (I) : 어려움의 내용, 원인, 해소 방안을 중심으로",
@@ -481,7 +481,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 15,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001075060",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "대학생이 패러데이 법칙과 관련된 문제를 풀 때 겪는 어려움에 대한 분석",
@@ -492,7 +492,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 12,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001075061",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "왜 학생들은 물리학을 어려워하는가?: 지식 신념틀을 이용한 물리학습의 어려움에 대한 구조적 분석을 향하여",
@@ -503,7 +503,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 29,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001043791",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "'운동센서와 Mindstorm Robot을 이용한 중고등학교 기초 역학 실험",
@@ -514,7 +514,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000985838",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학수업 후 변하는 것과 변하지 않는 것: 정신모형 이론을 중심으로 한 고등학생의 원운동 학습사례 분석",
@@ -525,7 +525,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001026545",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "광학분야에서 학생 개념의 상황 의존성 ; 시각과 거울상을 중심으로",
@@ -536,7 +536,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 33,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001015685",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "정신모형 수업이 원운동 정신모형 변화에 미치는 효과",
@@ -558,7 +558,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 37,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001112589",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "인지갈등과 개념변화의 필요조건과 충분조건",
@@ -569,6 +569,6 @@ window.KCI_PUBLICATIONS = [
     "citations": 43,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000999333",
-    "citationCheckedAt": "2026-12-23"
+    "citationCheckedAt": "2027-01-01"
   }
 ];

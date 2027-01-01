@@ -8,7 +8,7 @@ OpenAlex 피인용·스냅샷은 매월 GitHub Actions(scripts/portfolio/update-
 openalexRefresh 는 보통 비워 둔다. 끝나면 node scripts/portfolio/check.mjs 로 검사한다.
 
 입력 (scripts/review/portfolio/runs/<날짜>/):
-  kci-citations-<날짜>.json   {"ART000…": 피인용수}  KCI 개별 서지 페이지에서 읽은 값 (KCI API 미사용)
+  kci-citations-<날짜>.json   {"ART000…": 피인용수}  KCI OpenAPI 저자 검색 결과(Actions, kci-search/)에서 논문 번호로 읽은 값
   update-input-<날짜>.json    {"checkedAt", "kciArtFix", "kciNew", "kciExcluded", "openalexRefresh",
                                "intlNew", "intlExcluded", "statusText"(선택)}  형식은 2026-12-02 회차 파일 참고
 하는 일: dist/*-publications.js 의 KCI·해외 목록 갱신 → data/researchers.json 동기화 →
@@ -21,11 +21,11 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-# 본 목록 폴더만 고친다(별도 목록 = researchers.json 에 yearFrom 이 있는 폴더). 별도 목록의 공유 연구자는
+# 본 목록 폴더만 고친다(별도 목록 = researchers.json 에 yearFrom 이 있거나 career: true 인 폴더, lib.mjs isSubset 과 같음). 별도 목록의 공유 연구자는
 # 반영 뒤 node scripts/portfolio/sync-subset.mjs 로 맞추고, 별도 목록에만 있는 연구자는 별도 목록 폴더를 직접 고친다.
 import json as _json
 _found = [p.parent.parent for p in (ROOT / "public/r").glob("*/data/researchers.json")
-          if _json.loads(p.read_text(encoding="utf-8")).get("yearFrom") is None]
+          if (lambda d: d.get("yearFrom") is None and d.get("career") is not True)(_json.loads(p.read_text(encoding="utf-8")))]
 if len(_found) != 1:
     sys.exit(f"public/r/ 아래 본 포트폴리오 폴더를 하나로 특정하지 못했다 ({len(_found)}개).")
 DIST = _found[0]
@@ -38,7 +38,7 @@ for k in ("kciArtFix", "kciNew", "openalexRefresh", "intlNew"):
     inp.setdefault(k, {})
 log = []
 
-KCI_FILE = {"son-mi-hyun": "son-kci-publications.js",
+KCI_FILE = {"jeong-dae-hong": "kci-publications.js", "son-mi-hyun": "son-kci-publications.js",
             "lee-gyeong-geon": "lee-kci-publications.js", "park-chulkyu": "park-kci-publications.js",
             "hyesun-you": "hyesun-kci-publications.js"}
 INTL_FILE = {"lee-gyeong-geon": "lee-international-publications.js", "park-chulkyu": "park-international-publications.js",
@@ -77,6 +77,12 @@ recs = {r["slug"]: r for r in data["researchers"]}
 for slug, rec in recs.items():
     path = DIST / KCI_FILE.get(slug, f"{slug}-kci-publications.js")
     text, blocks = read_blocks(path)
+    if "KCI_PUBLICATIONS" not in blocks:  # 빈 목록(window.KCI_PUBLICATIONS = [];)
+        if not inp["kciNew"].get(slug):
+            log.append(f"{slug}: KCI 목록 비어 있음")
+            continue
+        text = re.sub(r"window\.KCI_PUBLICATIONS\s*=\s*\[\s*\];", "window.KCI_PUBLICATIONS = [\n];", text)
+        blocks["KCI_PUBLICATIONS"] = []
     arr = blocks["KCI_PUBLICATIONS"]
     changed = 0
     fix = inp["kciArtFix"].get(slug)
@@ -163,6 +169,12 @@ for slug in recs:
                         "doi": n["doi"], "citations": n["cites"], "url": f"https://doi.org/{n['doi']}",
                         "citationDatabase": "OpenAlex", "citationUrl": n["work"], "citationCheckedAt": DATE})
             log.append(f"{slug}: 신규 해외 논문 추가 {n['doi']} (ORCID 연결 OpenAlex 기록)")
+            # data/researchers.json 에도 함께 싣는다(check.mjs 목록·데이터 일치)
+            pubs = recs[slug].setdefault("publications", [])
+            if not any((j.get("doi") or "").lower() == n["doi"].lower() for j in pubs):
+                pubs.append({"title": n["title"], "authors": n["authors"], "year": n["year"], "venue": n["venue"],
+                             "doi": n["doi"], "kind": "해외 학술논문", "citationCount": n["cites"],
+                             "citationDatabase": "OpenAlex", "citationUrl": n["work"], "citationCheckedAt": DATE})
         arr.sort(key=lambda p: -int(p.get("year") or 0))
     write_blocks(path, text, blocks)
     for j in recs[slug].get("publications", []):
@@ -195,7 +207,8 @@ for slug, rec in recs.items():
     card = m.group(1)
     n = len(rec["kciPublications"])
     card = re.sub(r"KCI 논문 \d+건 (확인|보완)", lambda x: f"KCI 논문 {n}건 {x.group(1)}", card, count=1)
-    card = card.replace(f'datetime="{PREV}">{PREV_DOT}', f'datetime="{DATE}">{DOT}')
+    # 이번 회차에 모든 연구자의 KCI 피인용을 다시 확인하므로, 카드의 확인일이 어느 회차 날짜이든 새 날짜로 바꾼다.
+    card = re.sub(r'(자료 확인·반영일 <time datetime=")\d{4}-\d{2}-\d{2}(">)\d{4}\.\d{2}\.\d{2}', rf'\g<1>{DATE}\g<2>{DOT}', card)
     index = index[:m.start(1)] + card + index[m.end(1):]
 (DIST / "index.html").write_text(index, encoding="utf-8")
 
@@ -203,9 +216,9 @@ for slug in recs:
     path = DIST / "researchers" / slug / "index.html"
     html = path.read_text(encoding="utf-8")
     html = html.replace(RESERVED, SCHEDULED).replace(HONEST, SCHEDULED)
-    html = html.replace(f'<div class="update-date"><time datetime="{PREV}">{PREV_DOT}', f'<div class="update-date"><time datetime="{DATE}">{DOT}')
-    html = html.replace(f"KCI 피인용 수는 {PREV_DOT} 확인값", f"KCI 피인용 수는 {DOT} 확인값")
-    html = html.replace(f"KCI 피인용 수와 OpenAlex 피인용 수는 {PREV_DOT} 확인값", f"KCI 피인용 수와 OpenAlex 피인용 수는 {DOT} 확인값")
+    html = re.sub(r'<div class="update-date"><time datetime="\d{4}-\d{2}-\d{2}">\d{4}\.\d{2}\.\d{2}', f'<div class="update-date"><time datetime="{DATE}">{DOT}', html)
+    html = re.sub(r"KCI 피인용 수는 \d{4}\.\d{2}\.\d{2} 확인값", f"KCI 피인용 수는 {DOT} 확인값", html)
+    html = re.sub(r"KCI 피인용 수와 OpenAlex 피인용 수는 \d{4}\.\d{2}\.\d{2} 확인값", f"KCI 피인용 수와 OpenAlex 피인용 수는 {DOT} 확인값", html)
     path.write_text(html, encoding="utf-8")
     if PREV in re.sub(r"<p class=\"patent-caveat\">.*?</p>", "", html) and 'update-date' in html:
         log.append(f"{slug}: 상세 페이지에 이전 회차 날짜 {PREV}가 남음(이번에 재확인하지 않은 항목일 수 있음) — 확인")

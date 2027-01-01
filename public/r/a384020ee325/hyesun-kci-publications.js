@@ -8,6 +8,6 @@ window.KCI_PUBLICATIONS = [
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002179463",
     "citations": 0,
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   }
 ];

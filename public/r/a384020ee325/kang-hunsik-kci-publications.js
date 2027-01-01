@@ -8,7 +8,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003354525",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학교 3학년 과학영재수업 설계와 실행의 실천적 특징 - 지도교사 심층 면담을 중심으로 -",
@@ -19,7 +19,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003329144",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학생의 언어 창의성이 창의적 문제해결력에 미치는 영향",
@@ -30,7 +30,18 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003320453",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
+  },
+  {
+    "title": "화학 탐구 강좌에서 초등 예비교사의 인포그래픽 생성 과정의 특징",
+    "authors": "유지연, 강훈식",
+    "year": 2026,
+    "venue": "대한화학회지, 70(6), 430–441",
+    "doi": "",
+    "citations": 0,
+    "citationDatabase": "KCI",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003415223",
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "2015 개정 교육과정 초등학교 5학년 과학 검정 교과서의 과학적 창의성 특징 분석",
@@ -41,7 +52,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003196027",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "‘초등과학탐구교육’ 강좌가 초등 예비교사의 과학 탐구 교수 지향에 미치는 영향과 관련 경험 요인",
@@ -52,7 +63,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003275121",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "유아 교사의 유아 창의성 교육에 대한 인식이 교수창의성에 미치는 영향",
@@ -63,7 +74,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003189523",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 과학 수업에서 인포그래픽 구성 활동이 초등학생의 창의성에 미치는 효과 및 활동에 대한 인식",
@@ -74,7 +85,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003196025",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 과학영재교육 지도 교사의 진로교육 실행에 영향을 미치는 경험 요인",
@@ -85,7 +96,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003199350",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "‘과학 전시전 기획’ 탐방 프로그램에 대한 초등 과학영재 학생의 인식에 영향을 미친 학습 경험 탐색",
@@ -96,7 +107,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003078828",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "교육대학교 교수가 경험한 연구 열정에 영향을 미치는 환경 요인: 공동 자문화기술지 연구",
@@ -107,7 +118,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003099100",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 예비교사가 과학 탐구 관련 강좌에서 만든 인포그래픽의 특성 분석",
@@ -118,7 +129,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003128679",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 일반 학생과 과학영재 학생의 과학 탐구 학습 지향과 불일치 상황에 대한 대처 전략의 관계 비교",
@@ -129,7 +140,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003078644",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 일반 학생과 과학영재 학생의 인공지능에 대한 태도와 윤리의식 수준 및 관계 비교",
@@ -140,7 +151,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003080852",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 일반 학생과 과학영재 학생의 인공지능에 대한 태도와 이미지 비교",
@@ -151,7 +162,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003069903",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "교육대학 부설 과학영재교육원 프로그램이 초등 과학영재 학생의 과학 학업 열정에 미치는 영향",
@@ -162,7 +173,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002942432",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "영재교육종합데이터베이스(GED)의 초등 과학영재교육 프로그램에 포함된 인포그래픽의 특성 분석",
@@ -173,7 +184,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002964643",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 과학영재 학생의 과학 학업 열정 및 과학 긍정 경험과 과학적 창의성의 관계",
@@ -184,7 +195,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002989358",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 과학영재 학생의 과학 학업 열정 향상을 위한 학습 경험 탐색",
@@ -195,7 +206,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002964658",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 예비교사의 과학 PCK에 대한 학업 열정 수준과 영향 요인 탐색",
@@ -206,7 +217,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 8,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938689",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 일반 학생과 과학영재 학생이 만든 과학티콘의 특성 비교",
@@ -217,7 +228,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002959333",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "담화 맥락을 고려한 예비과학교사의 발문 반성 과정에서 나타나는 특징",
@@ -228,7 +239,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002924714",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "예비과학교사의 교육실습 과학수업에서의 발문에 대한 반성 분석",
@@ -239,7 +250,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 11,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002820786",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "우리나라 학생의 과학긍정경험 추이 및 하락 원인 분석",
@@ -250,7 +261,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 16,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002839837",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초⋅중⋅고등학생들의 과학 정의적 성취가 낮은 원인에 대한 질적 연구",
@@ -261,7 +272,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 24,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002862164",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 과학영재 학생의 과학티콘 유형 및 과학티콘 만들기에 대한 인식 분석",
@@ -272,7 +283,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002862163",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 예비교사와 현직교사의 과학 PCK에 대한 학업 열정 수준 비교",
@@ -283,7 +294,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 11,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002903612",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 일반 학생과 과학영재 학생의 과학 학업 열정과 과학 긍정 경험의 관계",
@@ -294,7 +305,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002924919",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학교 교사의 과학 PCK에 대한 학업 열정 수준 및 영향 요인 탐색",
@@ -305,7 +316,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 8,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002874673",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학습자의 창의성 함양을 위한 다학문적 통합프로그램의 현장 적합성 사례 연구",
@@ -316,7 +327,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002819140",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "2015 개정 교육과정에 따른 초등학교 교과서의 창의성 요소분석: 과학과, 영어과, 미술과, 음악과를 중심으로",
@@ -327,7 +338,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002682149",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학적 창의성 관점에서 살펴본 영재교육종합 데이터베이스(GED)의 초등 과학영재교육 프로그램 특징 분석",
@@ -338,7 +349,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002722348",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 과학영재 학생의 과학긍정경험 향상을 위한 교수-학습 경험 탐색",
@@ -349,7 +360,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 10,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002717336",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 과학영재 학생의 자유탐구 보고서의 시각화 자료 활용 실태 분석- 인포그래픽을 중심으로 -",
@@ -360,7 +371,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 12,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002722387",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 일반 학생과 과학영재 학생의 과학 학업적 열정 비교",
@@ -371,7 +382,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 8,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002782853",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "PCK에 근거한 초등학교 교사의 과학영재수업과 발명영재수업 구성과 실천의 특징 비교",
@@ -382,7 +393,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002618826",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "고등학생의 과학긍정경험 향상을 위한 교수학습 및평가 개선 방안에 대한 질적 탐구",
@@ -393,7 +404,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 11,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002609870",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 과학영재학생들의 자유탐구 산출물 특성 분석",
@@ -404,7 +415,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002590926",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학교 과학 수업에서 과학영재 학생의 행동 특성이 일반 학생에게 미치는 영향에 대한 교사의 인식",
@@ -415,7 +426,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002618837",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학생과 중학생의 과학긍정경험 향상 요인에 대한 질적 탐구",
@@ -426,7 +437,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 18,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002590887",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학생의 유머 감각과 창의성, 과학 유머 창의성, 과학 유머 만들기의 교육적 효과에 대한 인식의 관계",
@@ -437,7 +448,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002651629",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "PCK에 근거한 초등교사 임용후보자 선정경쟁시험의 과학과 문항 분석",
@@ -448,7 +459,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 14,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002523093",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학선도학교 사업이 학생의 과학긍정경험에 미치는 영향및 관련 교육과정 요소에 대한 교사의 인식",
@@ -459,7 +470,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 15,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002465222",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 과학영재 학생과 일반 학생의 과학 동시 특성 및 과학 동시 쓰기에 대한 인식 비교",
@@ -470,7 +481,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002440024",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 일반 및 과학영재 학생의 과학 유머 유형과 창의성 수준, 과학 유머 만들기의 교육적 효과에 대한 인식 비교",
@@ -481,7 +492,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002487178",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학생의 통합 창의성, 과학 유머 창의성, 과학 유머 만들기의 교육적 효과에 대한 인식의 관계",
@@ -492,7 +503,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002470682",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "학생들의 과학긍정경험에 영향을 주는 과학교육 선도학교 특성에 대한 질적 탐구",
@@ -503,7 +514,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002498325",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "학생들의 과학긍정경험에 영향을 주는 과학중점학교의 특성에 대한 질적 탐구",
@@ -514,7 +525,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 16,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002503043",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "구성주의적 수행평가 워크숍에 참여한 예비 화학교사의 수행평가 과제 개발 과정에서 고려된 교과교육학 지식(PCK) 구성 요소 및 연계의 특징",
@@ -525,7 +536,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002383170",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등 예비 화학교사의 해결자⋅청취자 활동을 통한 지필평가 문항 제작 과정에서 언어적 행동 및 상호작용",
@@ -536,7 +547,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002403216",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 과학영재학생들이 만든 과학 유머의 유형 및 과학 유머 만들기에 대한 인식 분석",
@@ -547,7 +558,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002376847",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학 긍정경험 구성 변인 간의 구조방정식 모형에 관한 연구",
@@ -558,7 +569,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 23,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002243006",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학관련 사회쟁점(SSI) 토론 수업에서 스마트 기기의 활용 방식과 수업의 특징",
@@ -569,7 +580,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 16,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002282260",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학관련 정의적 영역 검사도구에 대한 조사 연구",
@@ -580,7 +591,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 21,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002214803",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학긍정경험 지표 검사를 위한 도구 개발 연구",
@@ -591,7 +602,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 70,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002223354",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "발성 사고법을 이용한 예비 화학 교사의 지필평가 문항 제작 과정의 특징 분석",
@@ -602,7 +613,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002223292",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등 예비 화학교사의 수행평가 개발 과정에서 나타나는 교과교육학 지식(PCK) 요소의 특징",
@@ -613,7 +624,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002223350",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "해결자⋅청취자 활동이 예비 화학교사의 지필평가 문항 제작 과정에서 고려된 교과교육학 지식(PCK) 구성 요소 사이의 상호작용에 미치는 영향",
@@ -624,7 +635,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002242986",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "2009 개정 교육과정에 따른 초등학교 과학 교과서의 글과 삽화에 나타난 성역할 고정관념 실태 분석",
@@ -635,7 +646,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002170676",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "기초공통개념으로서 에너지에 대한 3∼9학년 학생들의 문항 반응 분석",
@@ -646,7 +657,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 12,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002187036",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "용해와 용액 개념에 대한 학습발달과정 조사",
@@ -657,7 +668,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 11,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002107263",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등 예비 화학교사의 지필평가 문항 제작 과정에서 고려된 교과교육학 지식(PCK) 구성 요소 사이의 상호작용",
@@ -668,7 +679,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 16,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002164399",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등 과학교사의 과학 평가 실태와 지향",
@@ -679,7 +690,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 24,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002027671",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 과학영재 학생과 일반 학생의 과학상상화 특성 및 과학상상화 그리기에 대한 인식 비교",
@@ -690,7 +701,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 9,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002047587",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학교 교사의 과학 평가 전문성에 대한 자가진단 내용 분석",
@@ -701,7 +712,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 10,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001995737",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학생의 창의적 환경, 통합 창의성, 학습 기술 사이의 인과구조 분석",
@@ -712,7 +723,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002262972",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "2009 개정 교육과정에 따른 초등학교 3~4학년 과학 교과용 도서 실험본의 ‘기초탐구’ 단원의 효과에 대한 초등학교 교사의 인식",
@@ -723,7 +734,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 8,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001856071",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "짝 활동이 초등학생의 과학상상화 특성 및 과학상상화에 대한 인식에 미치는 영향",
@@ -734,7 +745,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001872913",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 과학 영재 학생들의 과학 영재 수업에 대한 반성의 특징",
@@ -745,7 +756,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001876757",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학생의 과학 상상화 특성 및 과학 상상화 그리기에 대한 인식",
@@ -756,7 +767,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001856082",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "멘토링을 통한 코티칭 과학영재수업에 대한초임 과학영재교육 담당교사의 반성의 특징",
@@ -767,7 +778,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001815807",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "멘토링을 통한 코티칭이 초임 과학영재교육 담당교사들의 교과교육학지식에 미치는 영향",
@@ -778,7 +789,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 6,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001797753",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "불일치 상황의 활용을 통한 초등 과학영재학생들의 과학에 대한 인식론적 신념 분석",
@@ -789,7 +800,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001763514",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등 초임 과학영재교육 담당교사의 코티칭 과정에서 나타나는 과학 수업 반성의 특징 분석",
@@ -800,7 +811,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 15,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001763588",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 과학영재교육 담당교사의 과학영재수업에 대한 반성의 특징",
@@ -811,7 +822,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001826610",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학교 교사들에 의해 제기된 2007 개정 교육과정에 따른 초등학교 3∼4학년 과학 교과서의 문제점 분석",
@@ -822,7 +833,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001748265",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학 수업에서 불일치 상황에의 대처 전략 유형 조사를 통한 초등학생들의 인식론적 신념 분석",
@@ -833,7 +844,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001708771",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "멘토링을 통한 초임 과학영재교육 담당교사들의 PCK 측면에서의 수업 전문성 변화에 대한 사례연구",
@@ -844,7 +855,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 16,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001708779",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등 과학영재교육에서 초임 교사의 수업 전문성 제고 전략으로써의 멘토링 적용 사례연구",
@@ -855,7 +866,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 13,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001655854",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 과학영재교육에서 코티칭 과학수업이 학생들의 개념 적용 능력과 수업에 대한 인식에 미치는 효과",
@@ -866,7 +877,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001675141",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "코티칭을 통한 초임 과학영재교육 담당교사의 수업 전문성 변화에 관한 사례연구",
@@ -877,7 +888,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 10,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001675148",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "포화 용액 개념 학습에서 비유 표현 방식과 언어적 학습 양식에 따른 비유 사용 수업의 효과",
@@ -888,7 +899,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 6,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001655911",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학영재교육에서 비유 만들기 활동의 활용에 대한 초등학교 교사들의 인식",
@@ -899,7 +910,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001534681",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학영재교육에서 초임 교사들의 PCK 측면에서의 수업 전문성에 대한 사례연구",
@@ -910,7 +921,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 32,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001612977",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등 과학영재교육 담당교사의 전문성 향상을 위한 멘토링 프로그램에 대한 교사들의 요구 분석",
@@ -921,7 +932,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001599926",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 과학영재교육에서 포화용액 개념에 대한 소집단 비유 만들기의 효과",
@@ -932,7 +943,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001559197",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 과학영재수업에서 코티칭의 활용에 대한 사례 연구",
@@ -943,7 +954,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 13,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001549965",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "포화 용액 개념에 대해 초등학교 교사와 일반 학생 및 과학영재 학생들이 만든 비유의 특성 비교",
@@ -954,7 +965,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 8,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001586005",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "교육실습이 초등 예비교사들의 과학 교수에 대한 자기 이미지에 미치는 영향",
@@ -965,7 +976,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 17,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001441549",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등 예비교사들의 과학 교수에 대한 자기 이미지와 이미지 형성에 영향을 미치는 요인",
@@ -976,7 +987,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 25,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001422736",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학교 5학년 과학영재와 일반 학생들의 포화 용액 개념에 대한 비유 만들기 과정의 유형과 비유 만들기에 대한 인식",
@@ -987,7 +998,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 9,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001449553",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학생들의 과학 수업에 대한 이미지와 이미지 형성에 영향을 미치는 요인",
@@ -998,7 +1009,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 11,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001459519",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학생의 학습접근양식에 따른 비유 만들기 특성, 대응 관계 이해도, 대응 오류, 비유 만들기에 대한 인식",
@@ -1009,7 +1020,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 12,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001473560",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "교육실습이 중등 예비교사들의 순환학습에 대한 인식에 미치는 영향",
@@ -1020,7 +1031,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001356642",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "다중표상학습에서 학생들의 장독립성ㆍ장의존성에 따른 동화상의 효과: 연계 오류와 개념 이해를 중심으로",
@@ -1031,7 +1042,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001337762",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중학생들의 과학 그래프 작성 과정에서의 오류 유형 분석",
@@ -1042,7 +1053,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 15,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001337766",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초 ․ 중등 예비교사들의 과학과 협동학습에 대한 인식과 교육요구",
@@ -1053,7 +1064,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001524297",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학교 3～4학년 차세대 과학 교과용 도서의 실험본에 대한 교사와 학생 및 학부모들의 인식",
@@ -1064,7 +1075,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 10,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001324646",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "포화 용액 개념에 대해 초등 과학 영재와 일반 학생들이 만든 비유의 특성과 대응 관계 이해도 및 대응 오류",
@@ -1075,7 +1086,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 20,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001374566",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "다중 표상을 활용한 보일과 샤를의 법칙 개념 학습에서 유발되는 학생들의 연계 오류의 원인 탐색",
@@ -1086,7 +1097,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 10,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001524572",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "다중 표상을 활용한 화학 개념 학습에서 학생들의 연계 오류 감소를 위한 처방적인 교수 전략의 효과",
@@ -1097,7 +1108,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 6,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001287338",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "다중 표상을 활용한 화학 개념 학습에서 학생들의 장독립성-장의존성에 따른 연계 오류 분석",
@@ -1108,7 +1119,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 9,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001271354",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "비유를 사용한 반응 속도 개념 학습에서 유발되는 대응 오류에 대한 분석과 비유 표현 방식에 따른 비교",
@@ -1119,7 +1130,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 8,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001260318",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "제7차 초등학교 3~6학년 과학 교과서에 제시된 외적 표상들의 활용 실태 분석",
@@ -1130,7 +1141,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 20,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001265116",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등교사의 과학 교수에 대한 자기 이미지 조사",
@@ -1141,7 +1152,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 15,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001271353",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "대안가설이 도입된 인지갈등 전략에서 인지갈등 및 상황흥미와 학습 과정 변인이 개념변화에 미치는 영향",
@@ -1152,7 +1163,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 7,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001065126",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "밀도 학습에서 인식론적 신념이 개념변화 과정에 미치는 영향",
@@ -1163,7 +1174,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001199120",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "변칙사례 및 대안가설에 의해 유발된 인지갈등과 비인지적 변인이 개념변화에 미치는 영향",
@@ -1174,7 +1185,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001038465",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "소집단 토론과 시각적 학습 양식이 그리기와 쓰기를 활용한 다중 표상 학습에 미치는 영향: 화학 개념을 중심으로",
@@ -1185,7 +1196,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 6,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001054883",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "인지갈등과 비인지적 변인이 개념변화에 미치는 영향 및 변칙사례에 의해 유발된 상황 흥미의 근원",
@@ -1196,7 +1207,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 10,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001054882",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "제7차 중학교 1학년 과학 교과서의 물질 단원에서 외적 표상들의 활용 실태 분석",
@@ -1207,7 +1218,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 15,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001069780",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "주단위 보고서를 활용한 질문 촉진 수업에서 상호동료교수 전략 및 장독립성-장의존성의 영향",
@@ -1218,7 +1229,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001043026",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중학교 3학년 과학 교과서에서 원자 및 분자 개념을 표상한 시각자료의 기호학적 분석",
@@ -1229,7 +1240,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 16,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001091866",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중학교 화학에 적용한 해결자 ·청취자 활동에서 의사소통 불안 수준에 따른 소집단 구성의 효과",
@@ -1240,7 +1251,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001207538",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "현행 예비 화학교사 교육과정이 예비 과학교사의 과학교사로서의 자기 이미지에 미치는 영향",
@@ -1251,7 +1262,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 14,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001046846",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "그리기를 활용한 다중 표상 학습에서 언어적 정보 형태와 언어적 학습 양식의 영향",
@@ -1262,7 +1273,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001041671",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "다중 표상 학습에 적용한 그리기에서 학생들의 정신 모형을 그리는 시기 및 장의존성ㆍ장독립성에 따른 효과",
@@ -1273,7 +1284,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001112445",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "다중 표상 학습에 적용한 그리기와 쓰기에서시각적 정보의 형태에 따른 교수 효과",
@@ -1284,7 +1295,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 11,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001112636",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "변칙 사례의 제시 방법이 개념 변화 과정에 미치는 영향- 인지적, 정의적, 동기적 측면을 고려하여 -",
@@ -1295,7 +1306,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001163047",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "변칙사례에 의한 인지적 반응 유형에 따른 정의적 반응 및 학생들이 제시하는 효과적인 개념변화 교수-학습 전략",
@@ -1306,7 +1317,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001113040",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "외적 표상들 간의 연계와 통합을 촉진하는 방안으로서의 그리기에 미치는 상황 흥미, 주의집중, 인지적 노력의 영향",
@@ -1317,7 +1328,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001112825",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중학교 과학 수업에서 학생 질문을 촉진하는 방안으로서의주단위 보고서의 효과",
@@ -1328,7 +1339,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 10,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001112687",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "플로지스톤설에서 산소설로의 개념 변화 과정에서 변칙 사례와 대안 가설에 대한 과학자들과 학생들의 반응 비교",
@@ -1339,7 +1350,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001113094",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "물질의 입자성에 대한 학습에서 소집단 그림 그리기의 효과",
@@ -1350,7 +1361,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 8,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001112776",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "물질의 입자적 성질에 대한 다중 표상 학습에서 외적 표상들 간의 연계와 통합을 촉진시키는 방안으로서의 그리기와 쓰기",
@@ -1361,7 +1372,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 15,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001112632",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "계획과 검토 단계를 강조한 문제 해결 전략의 효과",
@@ -1372,7 +1383,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001114131",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "수리 문제와 개념 문제 사이의 유도 효과",
@@ -1383,7 +1394,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001113125",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "해결자·청취자 활동을 이용한 화학 문제 해결에서 소집단 구성 방법에 따른 효과",
@@ -1394,7 +1405,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001112860",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "문제 해결 전략을 사용하는 해결자？청취자 활동에서 내？외향성에 따른 소집단 구성의 효과",
@@ -1405,7 +1416,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000921756",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "해결자·청취자 활동에서의 언어적 상호작용: 성취도에 의한 소집단별 특성 비교",
@@ -1416,6 +1427,6 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000909212",
     "citationDatabase": "KCI",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   }
 ];

@@ -91,6 +91,18 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "published": "2026-07-07"
   },
   {
+    "title": "Structural-interfacial co-stabilization of high-nickel cathodes enabled by a multifunctional covalent binder network",
+    "authors": "Yeong Hun Jeong, Jimin Shim",
+    "year": 2026,
+    "venue": "Chemical Engineering Journal, 549, 182444",
+    "doi": "10.1016/j.cej.2026.182444",
+    "citations": 0,
+    "url": "https://doi.org/10.1016/j.cej.2026.182444",
+    "citationDatabase": "OpenAlex",
+    "citationUrl": "https://openalex.org/W7214533998",
+    "citationCheckedAt": "2027-01-01"
+  },
+  {
     "title": "A Tough, Adhesive, and Protective Binder Shield for Stabilizing High‐Nickel Cathodes in Lithium‐Ion Batteries",
     "authors": "Yeong Hun Jeong, Gwangbin Won, Seunghyeon Kim, Min Seo Jo, Sinyoung Seo, Daun Jeong, Jimin Shim",
     "year": 2025,

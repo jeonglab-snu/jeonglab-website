@@ -84,6 +84,18 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationUrl": "https://openalex.org/W7161061346"
   },
   {
+    "title": "Recent Progress in Soft‐Material‐Enabled Self‐Powered Sensors: Electrochemical Principles and Operating Strategies",
+    "authors": "Jeongse Yun, Sieun Kim, Seung‐Ryong Kwon",
+    "year": 2026,
+    "venue": "Advanced Materials Technologies, e71589",
+    "doi": "10.1002/admt.71589",
+    "citations": 0,
+    "url": "https://doi.org/10.1002/admt.71589",
+    "citationDatabase": "OpenAlex",
+    "citationUrl": "https://openalex.org/W7255217613",
+    "citationCheckedAt": "2027-01-01"
+  },
+  {
     "title": "Enhanced electrochemical performance of FeSe2@rGO composites as anode materials for Lithium-ion batteries",
     "authors": "Joon Ha Moon, Seunghui Lee, Honggyu Seong, Geongil Kim, Youngho Jin, Chaeweon Lee, Byeong Hwi Ahn, June Young Jang, Seung-Ryong Kwon, Jaewon Choi",
     "year": 2025,

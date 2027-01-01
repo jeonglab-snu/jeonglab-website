@@ -8,7 +8,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003304225",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "고등학교 화학 교과서와 대학 일반화학 교재의 엔트로피 개념 서술 및 탐구 활동 비교: 2009·2022 개정 교육과정을 중심으로",
@@ -19,7 +19,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003327817",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학 고도영재 선별의 가능성 탐색: 행동특성 평정 척도 개발을 중심으로",
@@ -30,7 +30,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003334272",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학탐구대회 지도 경험으로 살펴본 초등교사의 개방형 과학 탐구 전문성과 지원 요구",
@@ -41,7 +41,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003328248",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "교육대학교 대학원생의 생성형 AI 활용 양상과 사용 빈도 영향 요인 – G 교육대학교 사례를 중심으로 –",
@@ -52,7 +52,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376709",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "구성주의 과학 수업 분석을 위한 AI 기반 RTOP 자동 채점 시스템의 개발 및 적용 가능성 탐색",
@@ -63,7 +63,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003393302",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "대학수학능력시험에서 화학 선택의 역설",
@@ -74,7 +74,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003370361",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등교사의 개방형 과학탐구 지도 전문성 발달과정에 대한 근거이론적 접근",
@@ -85,7 +85,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003355939",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "화학 관련 직업의 화학 지식 중요도에 대한 대학생의 인식 분석",
@@ -96,7 +96,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003335013",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "2022 개정 교육과정의 초등학교 3, 4학년군 과학 교과서 탐구 활동 분석 – 물질 영역을 중심으로 –",
@@ -107,7 +107,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003275122",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "논의기반 초등 과학탐구수업이 초등학생의 과학 관련 태도에 미치는 영향",
@@ -118,7 +118,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003237373",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "논의기반 초등 과학탐구수업이 초등학생의 과학탐구 능력에 미치는 영향",
@@ -129,7 +129,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003244577",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "논의기반 탐구 수업 실행과 동료 평가를 포함한 학습 경험이 예비 화학 교사의 과학 탐구 교수효능감에 미치는 영향",
@@ -140,7 +140,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/mobile/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003255192",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "예비 과학 교사의 학년에 따른 과학 교수 효능감 조사: 사범대학 교육과정을 중심으로",
@@ -151,7 +151,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003201772",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "전보 초임 과학고등학교 교사의 적응과 전문성 형성에 대한 근거이론 연구",
@@ -162,7 +162,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003241570",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중등학교 학생들의 화학에 대한 태도 연구",
@@ -173,7 +173,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003179706",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "2015 개정 교육과정에 따른 고등학교 과학탐구실험 수행평가 분석",
@@ -184,7 +184,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003133385",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "2020~2024학년도 중등화학교사 임용시험의 교과내용학 출제 문항 분석",
@@ -195,7 +195,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003163740",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "논의기반 탐구(ABI) 과학수업에서 What-If 활동이 과학 고등학교 학생들의 논의에 미치는 영향",
@@ -206,7 +206,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003133407",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "대학수학능력시험 화학 I 문항 분석을 위한 3차원 분석틀 개발과 화학 I 문항 분석",
@@ -217,7 +217,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003050871",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "사범대학교 과학계열 신입생들의 과학 탐구 역량 조사 : 일반화학 실험 수행을 중심으로",
@@ -228,7 +228,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003128681",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "학교현장실습학기제에 참여한 예비과학교사의 수업 전문성 발달에 관한 근거이론적 접근",
@@ -239,7 +239,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 6,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003099152",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학 텍스트 의미지도 읽기 전략이 고등학생의 추론적 이해에 미치는 영향",
@@ -250,7 +250,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003006774",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학고 첨단 장비를 활용한 화학 실험 활동이 이공계 진로 희망 일반계 고등학교 학생들의 과학에 대한 정의적 특성 함양에 미치는 영향",
@@ -261,7 +261,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002977025",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중학교 과학 수업에서 학생주도평가가 성취정서와 과학개념이해에 미치는 영향",
@@ -272,7 +272,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002993841",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학 읽기 자료를 이용한 협력적 문제해결 중심 과학 수업이 초등학교 학생들의 과학 읽기 능력에 미치는 영향",
@@ -283,7 +283,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002903606",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "COVID-19 상황에서 온라인 비대면 수업에 대한 초등교사의 인식- 과학교과를 중심으로 -",
@@ -294,7 +294,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 13,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002783078",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "협력적 문제해결 중심 교수모델(CoProC)을 적용한 과학 수업이 공업계열 특성화고 학생들의 인성 역량과 과학의 정의적 특성에 미치는 영향",
@@ -305,7 +305,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 6,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002785360",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "협력적 문제해결 중심(CoProC) 과학 교수 전략이 초등학생의 인성역량에 미치는 영향",
@@ -316,7 +316,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002801482",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "협력적 문제해결 중심(CoProC) 교수모델이 중등 과학 교사의 인성 교육에 대한 인식과 인성 중심 수업 실행 수준에 미치는 영향 분석",
@@ -327,7 +327,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002731513",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "협력적 멘토링 과정에서 나타나는 초임중등과학교사의 교수실행 문제점",
@@ -338,6 +338,6 @@ window.KCI_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002027598",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   }
 ];

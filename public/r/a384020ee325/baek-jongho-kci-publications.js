@@ -8,7 +8,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003370373",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "국가수준 학업성취도 평가 결과에 기초한 2015 개정 교육과정 시기 중학생들의 과학 성취 및 정의적 특성 추이 분석",
@@ -19,7 +19,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333159",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "국가수준 학업성취도 평가 결과에서 나타난 ‘물질의 입자성’에 대한 중학생들의 이해 분석",
@@ -30,7 +30,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003354564",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "컴퓨터 기반 평가 체제의 프로세스 데이터를 활용한 학생 문항 해결 특성 분석 사례 연구",
@@ -41,7 +41,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/mobile/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308829",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "소통과 자기 반성을 강조한 자기주도적 과학 탐구 수업에서 예비 과학 교사의 학습에 대한 인식론적 관점 변화",
@@ -52,7 +52,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003260410",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "이론망 개념을 활용한 참탐구 분석 사례 제시: 예비 화학교사의 반응 속도 측정 실험 분석",
@@ -63,7 +63,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003262515",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "초등학교 6학년 학생들의 ‘산과 염기’, ‘여러 가지 기체’에 대한 학업 성취 특성 분석: 학업성취도 평가 결과를 중심으로",
@@ -74,7 +74,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/mobile/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003210253",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "탐구 기반 교수학습 맥락에 따른 예비 화학교사의 탐구에 대한 인식 및 신념 분석",
@@ -85,7 +85,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003210252",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "과학 교과의 학생 평가에서 ChatGPT의 활용 가능성 및 교사 인식 탐색",
@@ -96,7 +96,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 15,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003058587",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "컴퓨터 기반 평가와 지필평가 간 학생 응답 특성 탐색 -컴퓨터 기반 국가수준 학업성취도 평가 병행 시행 결과를 중심으로-",
@@ -107,7 +107,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002939718",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "기초 탐구 기반의 초등 과학과 교수ㆍ학습 자료 개발",
@@ -118,7 +118,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002846687",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "물질의 성질 및 물질의 변화 영역에서 중학생들의 학업성취 특성 분석 : 2009 개정 교육과정 시기 국가수준 학업성취도 평가 결과를 중심으로",
@@ -129,7 +129,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002924727",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "기체의 확산 실험의 목표와 활용 도구의 변화 과정 탐색: 도구와 이론 간의 상호 연관을 중심으로",
@@ -140,7 +140,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002717108",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "중학생의 화학 반응식 및 작성 과정에 대한 이해 특성 탐색",
@@ -151,7 +151,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002802477",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "문제의 구성을 강조한 프로그램에서 나타난 탐구 문제와 과학적 추론의 관련성 탐색 -삼투 현상 탐구 활동을 중심으로-",
@@ -162,7 +162,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002568171",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "2015 개정 교육과정‘과학탐구실험’운영 실태 조사",
@@ -173,7 +173,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 42,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002523258",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "문제기반학습(Problem-Based learning) 프로그램에서 과학사 및 과학철학 기반 융합 문제를 해결한 이공계열과 인문사회계열 대학생들의 사례연구",
@@ -184,7 +184,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002503041",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "학교의 변화를 마주한 과학 교사들의 인식과 수업 실천에서 나타난 도전과 변화",
@@ -195,7 +195,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 10,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002302902",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "대학생들의 융합형 문제 해결 활동에서 문제발견 및 과학기술 분야 활용 양상 분석",
@@ -206,7 +206,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002187067",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "순수한 원소 불꽃색 관찰을 위한 불꽃 반응 실험 방법 개선 - 물질의 용해도를 고려하여 -",
@@ -217,7 +217,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002164691",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "문제 해결 중심 탐구실험에서 예비 화학교사들이 경험한 어려움에 대한 연구",
@@ -228,7 +228,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 15,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002030406",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "예비 과학교사의 탐구지도 경험에 관한 사례연구: 탐구의 인식과 실천 사이의 딜레마 해소를 중심으로",
@@ -239,7 +239,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 32,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002027603",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "탐구 실험을 활용한 과학교사 논변 과제 개발과정에서 드러난 쟁점 및 수정 효과: 기체에 대한 샤를의 법칙 실험 사례",
@@ -250,7 +250,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001872898",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "보일의 법칙과 샤를의 법칙 정량 실험에 모두 사용 가능한 빨대 기구 개발 -학교 현장에 적용 가능한 실험 제안-",
@@ -261,7 +261,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001635675",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "HCl(aq) + Mg(s) 반응의 반응속도 정량 측정 방법 개선 -조작의 편이성과 재현성을 고려하여-",
@@ -272,7 +272,7 @@ window.KCI_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001508694",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "분자확산에 대한 이론적 고찰과 탐구실험을 통한 예비교사의 개념변화",
@@ -283,6 +283,6 @@ window.KCI_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "KCI",
     "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001422734",
-    "citationCheckedAt": "2026-12-02"
+    "citationCheckedAt": "2027-01-01"
   }
 ];

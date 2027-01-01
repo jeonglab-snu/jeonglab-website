@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-25",
+ "asOf": "2027-01-01",
  "yearFrom": 2022,
  "dateFrom": "2022-03-01",
  "pair": "../51af0a9c7d78/",
@@ -35,7 +35,7 @@
      "citationCount": 1,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003223303",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003223303",
      "published": "2025-06"
     },
@@ -49,7 +49,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003039238",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003039238",
      "published": "2023-12"
     },
@@ -63,7 +63,7 @@
      "citationCount": 3,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002840439",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002840439",
      "published": "2022-04"
     }
@@ -1045,7 +1045,7 @@
      "published": "2022-12-01"
     }
    ],
-   "lastUpdatedAt": "2026-12-17",
+   "lastUpdatedAt": "2027-01-01",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=권우진",
     "orcid": "https://orcid.org/0000-0003-4022-4132"
@@ -1087,7 +1087,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003322864",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003322864",
      "published": "2026-03"
     },
@@ -1101,7 +1101,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387598",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387598",
      "published": "2026-09"
     },
@@ -1115,9 +1115,22 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003329140",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003329140",
      "published": "2026-04"
+    },
+    {
+     "title": "Effects of flood frequency and bank types on plant species composition in riparian wetlands",
+     "authors": "Kun Woo Kim, Jae Geun Kim",
+     "year": 2025,
+     "venue": "Journal of Ecology and Environment, 49(4), 349–358",
+     "doi": "10.5141/jee.25.088",
+     "kind": "국내 학술논문",
+     "citationCount": 0,
+     "citationDatabase": "KCI",
+     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003290590",
+     "citationCheckedAt": "2027-01-01",
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003290590"
     },
     {
      "title": "교체실험 시리즈를 이용한식물의 상호작용에 대한 실험 프로그램 개발",
@@ -1129,7 +1142,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003292846",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003292846",
      "published": "2025-12"
     },
@@ -1143,7 +1156,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003223552",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003223552",
      "published": "2025-06"
     },
@@ -1157,7 +1170,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003122569",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003122569",
      "published": "2024-09"
     },
@@ -1171,7 +1184,7 @@
      "citationCount": 2,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003069806",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003069806",
      "published": "2024-03"
     },
@@ -1185,7 +1198,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003069809",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003069809",
      "published": "2024-03"
     },
@@ -1199,7 +1212,7 @@
      "citationCount": 1,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003070952",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003070952",
      "published": "2024-03"
     },
@@ -1213,7 +1226,7 @@
      "citationCount": 4,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003006422",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003006422",
      "published": "2023-09"
     },
@@ -1227,7 +1240,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002873141",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002873141",
      "published": "2022-09"
     },
@@ -1241,7 +1254,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002857159",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002857159",
      "published": "2022-06"
     },
@@ -1255,7 +1268,7 @@
      "citationCount": 4,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002830612",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002830612",
      "published": "2022-03"
     }
@@ -1327,6 +1340,18 @@
      "published": "2026-01-29"
     },
     {
+     "title": "Effect of the urban environment on the growth and reproduction of creeping woodsorrel, Oxalis corniculata L.",
+     "authors": "Sujin Park, SiHun Lee, Jae Geun Kim",
+     "year": 2026,
+     "venue": "Urban Ecosystems, 29(5), 283",
+     "doi": "10.1007/s11252-026-02146-6",
+     "kind": "해외 학술논문",
+     "citationCount": 0,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W7220673843",
+     "citationCheckedAt": "2027-01-01"
+    },
+    {
      "title": "Environmental and growth variation of Peucedanum japonicum in coastal areas of South Korea",
      "authors": "Hyeon Jeong Lee, Jae Geun Kim",
      "year": 2026,
@@ -1365,6 +1390,18 @@
      "citationCheckedAt": "2027-01-01",
      "published": "2026-11-30",
      "publishedOnline": true
+    },
+    {
+     "title": "Two newly reported pollinator species of Dasyhelea (Diptera: Ceratopogonidae) from flowers of Aristolochia contorta Bunge in Korea",
+     "authors": "Woo Jun Bang, Jun-Ho Lee, Si-Hyun Park, Jae Geun Kim, Hangah Lim, Sang-Gyu Kim, Hyojoong Kim, Heung Sik Lee, Seunggwan Shin",
+     "year": 2026,
+     "venue": "Journal of Asia-Pacific Entomology, 29(2), 102565",
+     "doi": "10.1016/j.aspen.2026.102565",
+     "kind": "해외 학술논문",
+     "citationCount": 1,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W7160623607",
+     "citationCheckedAt": "2027-01-01"
     },
     {
      "title": "Understanding Ecological Literacy Development Types in Elementary Students",
@@ -1614,7 +1651,7 @@
      "published": "2022-09"
     }
    ],
-   "lastUpdatedAt": "2026-12-17",
+   "lastUpdatedAt": "2027-01-01",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=김재근",
     "orcid": "https://orcid.org/0000-0002-9181-8830"
@@ -1651,18 +1688,18 @@
    },
    "kciPublications": [
     {
-     "title": "물의 냉각에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
-     "authors": "정상곤, 김진영",
+     "title": "Recent advances on MOF-based colorimetric sensors",
+     "authors": "",
      "year": 2025,
-     "venue": "현장과학교육, 19(1), 47–58",
-     "doi": "10.15737/ssj.19.1.202502.47",
+     "venue": "Bulletin of the Korean Chemical Society, 46(10), 918–939",
+     "doi": "10.1002/bkcs.70066",
      "kind": "국내 학술논문",
-     "citationCount": 2,
+     "citationCount": 0,
      "citationDatabase": "KCI",
-     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003179717",
-     "citationCheckedAt": "2026-12-16",
-     "published": "2025-02",
-     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003179717"
+     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003256030",
+     "citationCheckedAt": "2027-01-01",
+     "published": "2025-10",
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003256030"
     },
     {
      "title": "금속의 산화 환원 반응에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
@@ -1674,23 +1711,23 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003292798",
-     "citationCheckedAt": "2026-12-16",
+     "citationCheckedAt": "2027-01-01",
      "published": "2025-12",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003292798"
     },
     {
-     "title": "Recent advances on MOF-based colorimetric sensors",
-     "authors": "",
+     "title": "물의 냉각에 대한 교과서 설명과 실험 관찰 사이의 불일치 분석 및 개선 방안 제안",
+     "authors": "정상곤, 김진영",
      "year": 2025,
-     "venue": "Bulletin of the Korean Chemical Society, 46(10), 918–939",
-     "doi": "10.1002/bkcs.70066",
+     "venue": "현장과학교육, 19(1), 47–58",
+     "doi": "10.15737/ssj.19.1.202502.47",
      "kind": "국내 학술논문",
-     "citationCount": 0,
+     "citationCount": 2,
      "citationDatabase": "KCI",
-     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003256030",
-     "citationCheckedAt": "2026-12-16",
-     "published": "2025-10",
-     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003256030"
+     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003179717",
+     "citationCheckedAt": "2027-01-01",
+     "published": "2025-02",
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003179717"
     }
    ],
    "publications": [
@@ -1813,7 +1850,7 @@
      "published": "2022-05-17"
     }
    ],
-   "lastUpdatedAt": "2026-12-16"
+   "lastUpdatedAt": "2027-01-01"
   },
   {
    "slug": "noh-taehee",
@@ -1844,7 +1881,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333155",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333155",
      "published": "2026-04"
     },
@@ -1858,7 +1895,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003397049",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003397049",
      "published": "2026-10"
     },
@@ -1872,7 +1909,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003329141",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003329141",
      "published": "2026-04"
     },
@@ -1886,7 +1923,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003354546",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003354546",
      "published": "2026-06"
     },
@@ -1900,7 +1937,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003403467",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003403467",
      "published": "2026-10"
     },
@@ -1914,7 +1951,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003354572",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003354572",
      "published": "2026-06"
     },
@@ -1928,7 +1965,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333162",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333162",
      "published": "2026-04"
     },
@@ -1942,7 +1979,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333150",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333150",
      "published": "2026-04"
     },
@@ -1956,7 +1993,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308797",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308797",
      "published": "2026-02"
     },
@@ -1970,7 +2007,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308840",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308840",
      "published": "2026-02"
     },
@@ -1984,7 +2021,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375362",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375362",
      "published": "2026-08"
     },
@@ -1998,7 +2035,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375299",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375299",
      "published": "2026-08"
     },
@@ -2012,7 +2049,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003327814",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003327814",
      "published": "2026-04"
     },
@@ -2026,7 +2063,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003397050",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003397050",
      "published": "2026-10"
     },
@@ -2040,7 +2077,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003288173",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003288173",
      "published": "2025-12"
     },
@@ -2054,7 +2091,7 @@
      "citationCount": 1,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003210249",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003210249",
      "published": "2025-06"
     },
@@ -2068,7 +2105,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003236566",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003236566",
      "published": "2025-08"
     },
@@ -2082,7 +2119,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003189436",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003189436",
      "published": "2025-03"
     },
@@ -2096,7 +2133,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003288175",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003288175",
      "published": "2025-12"
     },
@@ -2110,7 +2147,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003248844",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003248844",
      "published": "2025-09"
     },
@@ -2124,7 +2161,7 @@
      "citationCount": 1,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003218190",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003218190",
      "published": "2025-06"
     },
@@ -2138,7 +2175,7 @@
      "citationCount": 1,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003218168",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003218168",
      "published": "2025-06"
     },
@@ -2152,7 +2189,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003288184",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003288184",
      "published": "2025-12"
     },
@@ -2166,7 +2203,7 @@
      "citationCount": 3,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003133845",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003133845",
      "published": "2024-10"
     },
@@ -2180,7 +2217,7 @@
      "citationCount": 2,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003133374",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003133374",
      "published": "2024-10"
     },
@@ -2194,7 +2231,7 @@
      "citationCount": 1,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003078646",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003078646",
      "published": "2024-04"
     },
@@ -2208,7 +2245,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003133871",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003133871",
      "published": "2024-10"
     },
@@ -2222,7 +2259,7 @@
      "citationCount": 2,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003133393",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003133393",
      "published": "2024-10"
     },
@@ -2236,7 +2273,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003128683",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003128683",
      "published": "2024-10"
     },
@@ -2250,7 +2287,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003071480",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003071480",
      "published": "2024-04"
     },
@@ -2264,7 +2301,7 @@
      "citationCount": 4,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938695",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938695",
      "published": "2023-02"
     },
@@ -2278,7 +2315,7 @@
      "citationCount": 3,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003037591",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003037591",
      "published": "2023-12"
     },
@@ -2292,7 +2329,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002993850",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002993850",
      "published": "2023-08"
     },
@@ -2306,7 +2343,7 @@
      "citationCount": 2,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002971859",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002971859",
      "published": "2023-06"
     },
@@ -2320,7 +2357,7 @@
      "citationCount": 1,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003006763",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003006763",
      "published": "2023-10"
     },
@@ -2334,7 +2371,7 @@
      "citationCount": 4,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002959350",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002959350",
      "published": "2023-04"
     },
@@ -2348,7 +2385,7 @@
      "citationCount": 3,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002959390",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002959390",
      "published": "2023-04"
     },
@@ -2362,7 +2399,7 @@
      "citationCount": 2,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002845218",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002845218",
      "published": "2022-05"
     },
@@ -2376,7 +2413,7 @@
      "citationCount": 3,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002888572",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002888572",
      "published": "2022-10"
     },
@@ -2390,7 +2427,7 @@
      "citationCount": 7,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002923107",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002923107",
      "published": "2022-12"
     },
@@ -2404,7 +2441,7 @@
      "citationCount": 3,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002924714",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002924714",
      "published": "2022-12"
     },
@@ -2418,7 +2455,7 @@
      "citationCount": 4,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002896147",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002896147",
      "published": "2022-10"
     },
@@ -2432,7 +2469,7 @@
      "citationCount": 3,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002829197",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002829197",
      "published": "2022-04"
     },
@@ -2446,13 +2483,13 @@
      "citationCount": 8,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002884446",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002884446",
      "published": "2022-08"
     }
    ],
    "publications": [],
-   "lastUpdatedAt": "2026-12-25",
+   "lastUpdatedAt": "2027-01-01",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=노태희"
    },
@@ -2563,7 +2600,7 @@
      "published": "2022-06-03"
     }
    ],
-   "lastUpdatedAt": "2026-12-17",
+   "lastUpdatedAt": "2027-01-01",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=류은진",
     "orcid": "https://orcid.org/0000-0003-4511-117X"
@@ -2604,7 +2641,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003402004",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003402004",
      "published": "2026-10"
     },
@@ -2618,7 +2655,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003321589",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003321589",
      "published": "2026-03"
     },
@@ -2632,7 +2669,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003358723",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003358723",
      "published": "2026-06"
     },
@@ -2646,7 +2683,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003402009",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003402009",
      "published": "2026-10"
     },
@@ -2660,7 +2697,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003415386",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003415386",
      "published": "2026-11"
     },
@@ -2674,7 +2711,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003402003",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003402003",
      "published": "2026-10"
     },
@@ -2688,7 +2725,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003293229",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003293229",
      "published": "2025-12"
     },
@@ -2702,7 +2739,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003263325",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003263325",
      "published": "2025-10"
     },
@@ -2716,7 +2753,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003263324",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003263324",
      "published": "2025-10"
     },
@@ -2730,7 +2767,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003262566",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003262566",
      "published": "2025-10"
     },
@@ -2744,7 +2781,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003262563",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003262563",
      "published": "2025-10"
     },
@@ -2758,7 +2795,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003201106",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003201106",
      "published": "2025-04"
     },
@@ -2772,7 +2809,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115999",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115999",
      "published": "2024-08"
     },
@@ -2786,7 +2823,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003145563",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003145563",
      "published": "2024-12"
     },
@@ -2800,7 +2837,7 @@
      "citationCount": 1,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003145507",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003145507",
      "published": "2024-12"
     },
@@ -2814,7 +2851,7 @@
      "citationCount": 2,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003099481",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003099481",
      "published": "2024-06"
     },
@@ -2828,7 +2865,7 @@
      "citationCount": 4,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003059049",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003059049",
      "published": "2024-02"
     },
@@ -2842,7 +2879,7 @@
      "citationCount": 1,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003135618",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003135618",
      "published": "2024-10"
     },
@@ -2856,7 +2893,7 @@
      "citationCount": 1,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003099484",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003099484",
      "published": "2024-06"
     },
@@ -2870,7 +2907,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002957087",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002957087",
      "published": "2023-04"
     },
@@ -2884,9 +2921,22 @@
      "citationCount": 3,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938605",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938605",
      "published": "2023-02"
+    },
+    {
+     "title": "이어도 해양과학기지 관측 자료를 활용한 인공위성 고도계 해수면고도 검증",
+     "authors": "우혜진, 박경애, 정광영, 권석재, 오현주",
+     "year": 2023,
+     "venue": "대한원격탐사학회지, 39(5), 467–479",
+     "doi": "10.7780/kjrs.2023.39.5.1.1",
+     "kind": "국내 학술논문",
+     "citationCount": 0,
+     "citationDatabase": "KCI",
+     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014630",
+     "citationCheckedAt": "2027-01-01",
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014630"
     },
     {
      "title": "인공위성 Sentinel-2 자료를 이용한 경기만 수중 탁도 산출",
@@ -2898,7 +2948,7 @@
      "citationCount": 3,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014915",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014915",
      "published": "2023-10"
     },
@@ -2912,7 +2962,7 @@
      "citationCount": 5,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014463",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014463",
      "published": "2023-10"
     },
@@ -2926,7 +2976,7 @@
      "citationCount": 3,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938070",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938070",
      "published": "2023-02"
     },
@@ -2940,7 +2990,7 @@
      "citationCount": 1,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014914",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014914",
      "published": "2023-10"
     },
@@ -2954,7 +3004,7 @@
      "citationCount": 5,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014462",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014462",
      "published": "2023-10"
     },
@@ -2968,7 +3018,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938069",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938069",
      "published": "2023-02"
     },
@@ -2982,7 +3032,7 @@
      "citationCount": 15,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002894763",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002894763",
      "published": "2022-10"
     },
@@ -2996,7 +3046,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002920351",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002920351",
      "published": "2022-12"
     },
@@ -3010,7 +3060,7 @@
      "citationCount": 1,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002894317",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002894317",
      "published": "2022-10"
     },
@@ -3024,7 +3074,7 @@
      "citationCount": 12,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002846686",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002846686",
      "published": "2022-05"
     },
@@ -3038,7 +3088,7 @@
      "citationCount": 7,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002894765",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002894765",
      "published": "2022-10"
     },
@@ -3052,7 +3102,7 @@
      "citationCount": 2,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002894318",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002894318",
      "published": "2022-10"
     }
@@ -3189,7 +3239,7 @@
      "published": "2022-03-22"
     }
    ],
-   "lastUpdatedAt": "2026-12-17",
+   "lastUpdatedAt": "2027-01-01",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=박경애",
     "orcid": "https://orcid.org/0000-0001-8899-7201"
@@ -3235,7 +3285,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003298980",
-     "citationCheckedAt": "2026-12-16",
+     "citationCheckedAt": "2027-01-01",
      "published": "2026-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003298980"
     }
@@ -3541,7 +3591,7 @@
      "published": "2022-06-17"
     }
    ],
-   "lastUpdatedAt": "2026-12-16"
+   "lastUpdatedAt": "2027-01-01"
   },
   {
    "slug": "seo-kiweon",
@@ -3572,7 +3622,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003180308",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003180308",
      "published": "2025-03"
     },
@@ -3586,7 +3636,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003135620",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003135620",
      "published": "2024-10"
     }
@@ -3905,7 +3955,7 @@
      "published": "2022-04-22"
     }
    ],
-   "lastUpdatedAt": "2026-12-17",
+   "lastUpdatedAt": "2027-01-01",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=서기원",
     "orcid": "https://orcid.org/0000-0001-5523-4996"
@@ -3946,7 +3996,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003347519",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003347519",
      "published": "2026-06"
     },
@@ -3960,7 +4010,7 @@
      "citationCount": 1,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002843713",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002843713",
      "published": "2022-05"
     },
@@ -3974,7 +4024,7 @@
      "citationCount": 2,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002843722",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002843722",
      "published": "2022-05"
     }
@@ -4034,7 +4084,7 @@
      "published": "2022-07-04"
     }
    ],
-   "lastUpdatedAt": "2026-12-17",
+   "lastUpdatedAt": "2027-01-01",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=석효준",
     "orcid": "https://orcid.org/0000-0001-5541-2166"
@@ -4080,9 +4130,22 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003397045",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2026-10",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003397045"
+    },
+    {
+     "title": "과학교사학습공동체 네트워크 허브로서 진행자 모임 -여러 공동체의 상호 발전을 이끄는 협력적 탐구",
+     "authors": "백선영, 심수연",
+     "year": 2026,
+     "venue": "한국과학교육학회지, 46(6), 893–908",
+     "doi": "",
+     "kind": "국내 학술논문",
+     "citationCount": 0,
+     "citationDatabase": "KCI",
+     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003431037",
+     "citationCheckedAt": "2027-01-01",
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003431037"
     },
     {
      "title": "실제 데이터 탐구 지도를 위한 전문적 학습 기회 -교사들의 협력적 문제 해결 과정을 중심으로-",
@@ -4094,7 +4157,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308809",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2026-02",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308809"
     },
@@ -4108,7 +4171,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003236542",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2025-08",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003236542"
     },
@@ -4122,7 +4185,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003288166",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2025-12",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003288166"
     },
@@ -4136,7 +4199,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003288200",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2025-12",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003288200"
     },
@@ -4150,7 +4213,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003199342",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2025-04",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003199342"
     },
@@ -4164,7 +4227,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003165883",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2024-12",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003165883"
     },
@@ -4178,7 +4241,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003151206",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2024-12",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003151206"
     },
@@ -4192,7 +4255,7 @@
      "citationCount": 2,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003133383",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2024-10",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003133383"
     },
@@ -4206,7 +4269,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003078651",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2024-04",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003078651"
     },
@@ -4220,7 +4283,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003151215",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2024-12",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003151215"
     },
@@ -4234,7 +4297,7 @@
      "citationCount": 4,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003012715",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2023-10",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003012715"
     }
@@ -4319,7 +4382,7 @@
      "published": "2022-05"
     }
    ],
-   "lastUpdatedAt": "2026-12-02"
+   "lastUpdatedAt": "2027-01-01"
   },
   {
    "slug": "shim-jimin",
@@ -4436,6 +4499,18 @@
      "citationUrl": "https://openalex.org/W7162294271",
      "citationCheckedAt": "2027-01-01",
      "published": "2026-07-07"
+    },
+    {
+     "title": "Structural-interfacial co-stabilization of high-nickel cathodes enabled by a multifunctional covalent binder network",
+     "authors": "Yeong Hun Jeong, Jimin Shim",
+     "year": 2026,
+     "venue": "Chemical Engineering Journal, 549, 182444",
+     "doi": "10.1016/j.cej.2026.182444",
+     "kind": "해외 학술논문",
+     "citationCount": 0,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W7214533998",
+     "citationCheckedAt": "2027-01-01"
     },
     {
      "title": "A Tough, Adhesive, and Protective Binder Shield for Stabilizing High‐Nickel Cathodes in Lithium‐Ion Batteries",
@@ -4620,7 +4695,7 @@
      "published": "2022-10-26"
     }
    ],
-   "lastUpdatedAt": "2026-12-16"
+   "lastUpdatedAt": "2027-01-01"
   },
   {
    "slug": "yu-junhua",
@@ -4652,7 +4727,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003340751",
-     "citationCheckedAt": "2026-12-23",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003340751",
      "published": "2026-05"
     }
@@ -4698,7 +4773,7 @@
      "published": "2022-07-14"
     }
    ],
-   "lastUpdatedAt": "2026-12-24",
+   "lastUpdatedAt": "2027-01-01",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=유준화",
     "orcid": "https://orcid.org/0000-0002-9353-9843"
@@ -4739,7 +4814,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003319197",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003319197",
      "published": "2026-03"
     },
@@ -4753,7 +4828,7 @@
      "citationCount": 3,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003092078",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003092078",
      "published": "2024-06"
     },
@@ -4767,7 +4842,7 @@
      "citationCount": 3,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014465",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014465",
      "published": "2023-10"
     },
@@ -4781,7 +4856,7 @@
      "citationCount": 9,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002880561",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002880561",
      "published": "2022-09"
     }
@@ -4814,7 +4889,7 @@
      "published": "2022-09-13"
     }
    ],
-   "lastUpdatedAt": "2026-12-25",
+   "lastUpdatedAt": "2027-01-01",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=유준희"
    },
@@ -4854,7 +4929,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333148",
-     "citationCheckedAt": "2026-12-23",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333148",
      "published": "2026-04"
     },
@@ -4868,7 +4943,7 @@
      "citationCount": 2,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003218015",
-     "citationCheckedAt": "2026-12-23",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003218015",
      "published": "2025-06"
     },
@@ -4882,7 +4957,7 @@
      "citationCount": 4,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003217993",
-     "citationCheckedAt": "2026-12-23",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003217993",
      "published": "2025-06"
     },
@@ -4896,7 +4971,7 @@
      "citationCount": 3,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003236550",
-     "citationCheckedAt": "2026-12-23",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003236550",
      "published": "2025-08"
     },
@@ -4910,7 +4985,7 @@
      "citationCount": 2,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003091319",
-     "citationCheckedAt": "2026-12-23",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003091319",
      "published": "2024-06"
     },
@@ -4924,7 +4999,7 @@
      "citationCount": 2,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003121261",
-     "citationCheckedAt": "2026-12-23",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003121261",
      "published": "2024-09"
     },
@@ -4938,7 +5013,7 @@
      "citationCount": 5,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002983292",
-     "citationCheckedAt": "2026-12-23",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002983292",
      "published": "2023-07"
     },
@@ -4952,13 +5027,13 @@
      "citationCount": 9,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002884458",
-     "citationCheckedAt": "2026-12-23",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002884458",
      "published": "2022-08"
     }
    ],
    "publications": [],
-   "lastUpdatedAt": "2026-12-24",
+   "lastUpdatedAt": "2027-01-01",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=이경호"
    },
@@ -5017,7 +5092,7 @@
      "published": "2023-01"
     }
    ],
-   "lastUpdatedAt": "2026-12-17",
+   "lastUpdatedAt": "2027-01-01",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=이준규"
    },
@@ -5061,7 +5136,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003401920",
-     "citationCheckedAt": "2026-12-16",
+     "citationCheckedAt": "2027-01-01",
      "published": "2026-10",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003401920"
     },
@@ -5075,7 +5150,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003401894",
-     "citationCheckedAt": "2026-12-16",
+     "citationCheckedAt": "2027-01-01",
      "published": "2026-10",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003401894"
     },
@@ -5089,7 +5164,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003401895",
-     "citationCheckedAt": "2026-12-16",
+     "citationCheckedAt": "2027-01-01",
      "published": "2026-10",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003401895"
     },
@@ -5103,7 +5178,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375274",
-     "citationCheckedAt": "2026-12-16",
+     "citationCheckedAt": "2027-01-01",
      "published": "2026-08",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375274"
     },
@@ -5117,7 +5192,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003262564",
-     "citationCheckedAt": "2026-12-16",
+     "citationCheckedAt": "2027-01-01",
      "published": "2025-10",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003262564"
     },
@@ -5131,9 +5206,23 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003179704",
-     "citationCheckedAt": "2026-12-16",
+     "citationCheckedAt": "2027-01-01",
      "published": "2025-02",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003179704"
+    },
+    {
+     "title": "강산과 강염기의 중화 반응에서 BTB 지시약 색 변화 관찰의 한계점 분석 및 개선 방안 제안",
+     "authors": "김세진, 정대홍",
+     "year": 2024,
+     "venue": "현장과학교육, 18(3), 227–237",
+     "doi": "10.15737/ssj.18.3.202408.227",
+     "kind": "국내 학술논문",
+     "citationCount": 1,
+     "citationDatabase": "KCI",
+     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115987",
+     "citationCheckedAt": "2027-01-01",
+     "published": "2024-08",
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115987"
     },
     {
      "title": "기체압력 센서를 이용한 화학 반응 속도 측정의 개선 방안 연구",
@@ -5145,7 +5234,7 @@
      "citationCount": 1,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115982",
-     "citationCheckedAt": "2026-12-16",
+     "citationCheckedAt": "2027-01-01",
      "published": "2024-08",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115982"
     },
@@ -5159,7 +5248,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115986",
-     "citationCheckedAt": "2026-12-16",
+     "citationCheckedAt": "2027-01-01",
      "published": "2024-08",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115986"
     },
@@ -5173,7 +5262,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003163734",
-     "citationCheckedAt": "2026-12-16",
+     "citationCheckedAt": "2027-01-01",
      "published": "2024-12",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003163734"
     },
@@ -5187,7 +5276,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003163700",
-     "citationCheckedAt": "2026-12-16",
+     "citationCheckedAt": "2027-01-01",
      "published": "2024-12",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003163700"
     },
@@ -5201,23 +5290,9 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003135922",
-     "citationCheckedAt": "2026-12-16",
+     "citationCheckedAt": "2027-01-01",
      "published": "2024-10",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003135922"
-    },
-    {
-     "title": "강산과 강염기의 중화 반응에서 BTB 지시약 색 변화 관찰의 한계점 분석 및 개선 방안 제안",
-     "authors": "김세진, 정대홍",
-     "year": 2024,
-     "venue": "현장과학교육, 18(3), 227–237",
-     "doi": "10.15737/ssj.18.3.202408.227",
-     "kind": "국내 학술논문",
-     "citationCount": 1,
-     "citationDatabase": "KCI",
-     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115987",
-     "citationCheckedAt": "2026-12-16",
-     "published": "2024-08",
-     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115987"
     },
     {
      "title": "입자 거동에 대한 미시적 관점과 과정적 관점에서의 교과서 설명 분석 -샤를 법칙을 중심으로-",
@@ -5229,9 +5304,23 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003150565",
-     "citationCheckedAt": "2026-12-16",
+     "citationCheckedAt": "2027-01-01",
      "published": "2024-12",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003150565"
+    },
+    {
+     "title": "AI 융합교육이 학습자의 인공지능 가치 인식에 미치는 영향 – 방송미디어 분야 특성화고 학생 사례 중심으로",
+     "authors": "박정범, 정대홍",
+     "year": 2023,
+     "venue": "인공지능연구 논문지, 4(2), 15–29",
+     "doi": "10.52618/aied.2023.4.2.2",
+     "kind": "국내 학술논문",
+     "citationCount": 1,
+     "citationDatabase": "KCI",
+     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003059155",
+     "citationCheckedAt": "2027-01-01",
+     "published": "2023-08",
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003059155"
     },
     {
      "title": "끓는점 오름에 대한 실증적 고찰",
@@ -5243,7 +5332,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938598",
-     "citationCheckedAt": "2026-12-16",
+     "citationCheckedAt": "2027-01-01",
      "published": "2023-02",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938598"
     },
@@ -5257,23 +5346,9 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003041194",
-     "citationCheckedAt": "2026-12-16",
+     "citationCheckedAt": "2027-01-01",
      "published": "2023-12",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003041194"
-    },
-    {
-     "title": "AI 융합교육이 학습자의 인공지능 가치 인식에 미치는 영향 – 방송미디어 분야 특성화고 학생 사례 중심으로",
-     "authors": "박정범, 정대홍",
-     "year": 2023,
-     "venue": "인공지능연구 논문지, 4(2), 15–29",
-     "doi": "10.52618/aied.2023.4.2.2",
-     "kind": "국내 학술논문",
-     "citationCount": 1,
-     "citationDatabase": "KCI",
-     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003059155",
-     "citationCheckedAt": "2026-12-16",
-     "published": "2023-08",
-     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003059155"
     },
     {
      "title": "데이터 기반 과학 탐구 사례 연구",
@@ -5285,7 +5360,7 @@
      "citationCount": 17,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002846680",
-     "citationCheckedAt": "2026-12-16",
+     "citationCheckedAt": "2027-01-01",
      "published": "2022-05",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002846680"
     },
@@ -5299,7 +5374,7 @@
      "citationCount": 5,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002875675",
-     "citationCheckedAt": "2026-12-16",
+     "citationCheckedAt": "2027-01-01",
      "published": "2022-08",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002875675"
     }
@@ -5570,7 +5645,7 @@
      "published": "2022-05-24"
     }
    ],
-   "lastUpdatedAt": "2026-12-16"
+   "lastUpdatedAt": "2027-01-01"
   },
   {
    "slug": "jo-duseong",
@@ -5602,7 +5677,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003372686",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003372686",
      "published": "2026-08"
     }
@@ -5856,7 +5931,7 @@
      "published": "2022-06"
     }
    ],
-   "lastUpdatedAt": "2026-12-17",
+   "lastUpdatedAt": "2027-01-01",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=조두성",
     "orcid": "https://orcid.org/0000-0002-7794-1277"
@@ -5898,7 +5973,7 @@
      "citationCount": 1,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003176924",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003176924",
      "published": "2025-02"
     },
@@ -5912,7 +5987,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003205452",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003205452",
      "published": "2025-05"
     },
@@ -5926,7 +6001,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003163975",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003163975",
      "published": "2024-12"
     },
@@ -5940,7 +6015,7 @@
      "citationCount": 1,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003104568",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003104568",
      "published": "2024-07"
     }
@@ -6116,7 +6191,7 @@
      "published": "2022-07"
     }
    ],
-   "lastUpdatedAt": "2026-12-17",
+   "lastUpdatedAt": "2027-01-01",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=조정효",
     "orcid": "https://orcid.org/0000-0002-1284-9488"
@@ -6157,7 +6232,7 @@
      "citationCount": 4,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003078642",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003078642",
      "published": "2024-04"
     },
@@ -6171,7 +6246,7 @@
      "citationCount": 5,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938599",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938599",
      "published": "2023-02"
     },
@@ -6185,7 +6260,7 @@
      "citationCount": 8,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002965417",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002965417",
      "published": "2023-05"
     },
@@ -6199,7 +6274,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003044947",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003044947",
      "published": "2023-03"
     }
@@ -6454,7 +6529,7 @@
      "published": "2022-03"
     }
    ],
-   "lastUpdatedAt": "2026-12-17",
+   "lastUpdatedAt": "2027-01-01",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=채승철",
     "orcid": "https://orcid.org/0000-0002-0913-027X"
@@ -6496,7 +6571,7 @@
      "citationCount": 4,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003271095",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003271095",
      "published": "2025-12"
     }
@@ -6802,7 +6877,7 @@
      "published": "2022-10"
     }
    ],
-   "lastUpdatedAt": "2026-12-17",
+   "lastUpdatedAt": "2027-01-01",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=최변각",
     "orcid": "https://orcid.org/0000-0003-1899-2864"
@@ -6848,7 +6923,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003360687",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2026-06",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003360687"
     },
@@ -6862,7 +6937,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003356480",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2026-06",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003356480"
     },
@@ -6876,7 +6951,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003386950",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2026-09",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003386950"
     },
@@ -6890,7 +6965,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003393793",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2026-09",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003393793"
     },
@@ -6904,9 +6979,22 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003393795",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2026-09",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003393795"
+    },
+    {
+     "title": "영재학교에 지원한 중학생의 영재성 인식과 수학·과학 정체성: 네 사례에 대한 질적 다중사례연구",
+     "authors": "공진주, 하민수",
+     "year": 2026,
+     "venue": "영재교육연구, 36(4), 581–602",
+     "doi": "",
+     "kind": "국내 학술논문",
+     "citationCount": 0,
+     "citationDatabase": "KCI",
+     "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003425150",
+     "citationCheckedAt": "2027-01-01",
+     "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003425150"
     },
     {
      "title": "예비 교사의 인식과 경험에 기반한 교원양성기관의 통합과학 교육과정 개선 방향",
@@ -6918,7 +7006,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308817",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2026-02",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308817"
     },
@@ -6932,7 +7020,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003361715",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2026-06",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003361715"
     },
@@ -6946,7 +7034,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375288",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2026-08",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375288"
     },
@@ -6960,7 +7048,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308783",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2026-02",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308783"
     },
@@ -6974,7 +7062,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003374711",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2026-08",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003374711"
     },
@@ -6988,7 +7076,7 @@
      "citationCount": 5,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003073250",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2024-04",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003073250"
     },
@@ -7002,7 +7090,7 @@
      "citationCount": 3,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003138825",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2024-11",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003138825"
     },
@@ -7016,7 +7104,7 @@
      "citationCount": 1,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003036385",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2023-12",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003036385"
     },
@@ -7030,7 +7118,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003036396",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2023-12",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003036396"
     },
@@ -7044,7 +7132,7 @@
      "citationCount": 2,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014459",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2023-10",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014459"
     },
@@ -7058,7 +7146,7 @@
      "citationCount": 21,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002950041",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2023-03",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002950041"
     },
@@ -7072,7 +7160,7 @@
      "citationCount": 1,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002995682",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2023-08",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002995682"
     },
@@ -7086,7 +7174,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002923674",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2022-12",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002923674"
     },
@@ -7100,7 +7188,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002923657",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2022-12",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002923657"
     },
@@ -7114,7 +7202,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002885620",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2022-09",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002885620"
     },
@@ -7128,7 +7216,7 @@
      "citationCount": 1,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002855858",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2022-06",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002855858"
     },
@@ -7142,7 +7230,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002885608",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2022-09",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002885608"
     },
@@ -7156,7 +7244,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002835079",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2022-04",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002835079"
     },
@@ -7170,7 +7258,7 @@
      "citationCount": 2,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002860393",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2022-06",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002860393"
     },
@@ -7184,7 +7272,7 @@
      "citationCount": 4,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002830614",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2022-03",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002830614"
     },
@@ -7198,12 +7286,36 @@
      "citationCount": 10,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002846678",
-     "citationCheckedAt": "2026-12-02",
+     "citationCheckedAt": "2027-01-01",
      "published": "2022-05",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002846678"
     }
    ],
    "publications": [
+    {
+     "title": "Development of Education for Sustainable Development-Oriented Virtual Learning Media to Enhance Students’ Numeracy Literacy and Science Motivation",
+     "authors": "Anita Anita, Fenny Roshayanti, Ary Susatyo Nugroho, Minsu Ha",
+     "year": 2026,
+     "venue": "Jurnal IPA & Pembelajaran IPA, 10(4), 1097–1112",
+     "doi": "10.24815/jipi.v10i4.3811",
+     "kind": "해외 학술논문",
+     "citationCount": 0,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W7255069817",
+     "citationCheckedAt": "2027-01-01"
+    },
+    {
+     "title": "DISTRACTOR SELECTIONS, CONFIDENCE JUDGMENTS, AND REASONING PROCESSES AMONG FILIPINO PRE-SERVICE SCIENCE TEACHERS",
+     "authors": "Chelcea Mae Lagmay Darang, Sarah Meilani Fadillah, Rico Aquino Reyes, Joshua Joye Odon Caguioa, Minsu Ha",
+     "year": 2026,
+     "venue": "Journal of Baltic Science Education, 25(6), 1004",
+     "doi": "10.33225/jbse/26.25.1004",
+     "kind": "해외 학술논문",
+     "citationCount": 0,
+     "citationDatabase": "OpenAlex",
+     "citationUrl": "https://openalex.org/W7253696476",
+     "citationCheckedAt": "2027-01-01"
+    },
     {
      "title": "THE IMPACT OF REDUCED EDUCATIONAL TIME ON PERFORMANCE, CONFIDENCE, AND METACOGNITIVE ACCURACY IN LOWER SECONDARY GENETICS LEARNING",
      "authors": "Chelcea Mae Lagmay Darang, Kiyoung Lee, Minsu Ha",
@@ -7517,7 +7629,7 @@
      "published": "2022-06"
     }
    ],
-   "lastUpdatedAt": "2026-12-02"
+   "lastUpdatedAt": "2027-01-01"
   },
   {
    "slug": "martin-sonya",
@@ -7549,7 +7661,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003285563",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003285563",
      "published": "2025-12"
     },
@@ -7563,7 +7675,7 @@
      "citationCount": 0,
      "citationDatabase": "KCI",
      "citationUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003260749",
-     "citationCheckedAt": "2026-12-17",
+     "citationCheckedAt": "2027-01-01",
      "recordUrl": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003260749",
      "published": "2025-10"
     }
@@ -7871,7 +7983,7 @@
      "published": "2022-03"
     }
    ],
-   "lastUpdatedAt": "2026-12-17",
+   "lastUpdatedAt": "2027-01-01",
    "searchLinks": {
     "kci": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci?searchCondition=KYWD&searchKeyword=Sonya Martin",
     "orcid": "https://orcid.org/0000-0002-5124-6436"

@@ -65,6 +65,18 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "published": "2026-01-29"
   },
   {
+    "title": "Effect of the urban environment on the growth and reproduction of creeping woodsorrel, Oxalis corniculata L.",
+    "authors": "Sujin Park, SiHun Lee, Jae Geun Kim",
+    "year": 2026,
+    "venue": "Urban Ecosystems, 29(5), 283",
+    "doi": "10.1007/s11252-026-02146-6",
+    "citations": 0,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1007/s11252-026-02146-6",
+    "citationCheckedAt": "2027-01-01",
+    "citationUrl": "https://openalex.org/W7220673843"
+  },
+  {
     "title": "Environmental and growth variation of Peucedanum japonicum in coastal areas of South Korea",
     "authors": "Hyeon Jeong Lee, Jae Geun Kim",
     "year": 2026,
@@ -103,6 +115,18 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationUrl": "https://openalex.org/W7241608312",
     "published": "2026-11-30",
     "publishedOnline": true
+  },
+  {
+    "title": "Two newly reported pollinator species of Dasyhelea (Diptera: Ceratopogonidae) from flowers of Aristolochia contorta Bunge in Korea",
+    "authors": "Woo Jun Bang, Jun-Ho Lee, Si-Hyun Park, Jae Geun Kim, Hangah Lim, Sang-Gyu Kim, Hyojoong Kim, Heung Sik Lee, Seunggwan Shin",
+    "year": 2026,
+    "venue": "Journal of Asia-Pacific Entomology, 29(2), 102565",
+    "doi": "10.1016/j.aspen.2026.102565",
+    "citations": 1,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1016/j.aspen.2026.102565",
+    "citationCheckedAt": "2027-01-01",
+    "citationUrl": "https://openalex.org/W7160623607"
   },
   {
     "title": "Understanding Ecological Literacy Development Types in Elementary Students",

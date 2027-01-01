@@ -1,0 +1,41 @@
+jeong-dae-hong: KCI 77건 (피인용 변경 0건)
+ha-minsu: KCI 개별 페이지 없음, 기존 값 유지 — 복잡한 문제해결에서 중등 예비교사들의 복잡도, 난이도, 재미, 문제해결의
+ha-minsu: KCI 개별 페이지 없음, 기존 값 유지 — 질병과 관련된 생명과학개념에 대한 예비과학교사들의 개념 분석
+ha-minsu: KCI 개별 페이지 없음, 기존 값 유지 — 고등학생의 자기 주도적 과학탐구연구에서 나타난 어려움 탐색
+ha-minsu: KCI 개별 페이지 없음, 기존 값 유지 — 과학 규범에 관한 인식 측정 도구 개발 및 예비 과학교사 대상 적용
+ha-minsu: KCI 개별 페이지 없음, 기존 값 유지 — 다문화 가정 학생들의 과학 학습 동기 수준 및 구조 분석
+ha-minsu: 신규 KCI 논문 추가 ART003425150 — 영재학교에 지원한 중학생의 영재성 인식과 수학·과학 정체성: 네 사례에 대한 질적 다중사례 (근거: KCI OpenAPI 저자 하민수, 소속 서울대학교, 영문명 Minsu Ha)
+ha-minsu: KCI 144건 (피인용 변경 0건)
+shim-sooyean: 신규 KCI 논문 추가 ART003431037 — 과학교사학습공동체 네트워크 허브로서 진행자 모임 -여러 공동체의 상호 발전을 이끄는 협력적 (근거: KCI OpenAPI 저자 심수연, 소속 서울대학교, 영문명 Soo-Yean Shim)
+shim-sooyean: KCI 17건 (피인용 변경 0건)
+son-mi-hyun: KCI 29건 (피인용 변경 0건)
+lee-gyeong-geon: KCI 19건 (피인용 변경 0건)
+park-chulkyu: KCI 14건 (피인용 변경 0건)
+hyesun-you: KCI 1건 (피인용 변경 0건)
+baek-jongho: KCI 26건 (피인용 변경 0건)
+park-jihun: KCI 31건 (피인용 변경 0건)
+kim-hyunjung: KCI 개별 페이지 없음, 기존 값 유지 — 수행평가에 대한 고등학생의 인식: 화학 교사의 수행평가를 중심으로
+kim-hyunjung: KCI 개별 페이지 없음, 기존 값 유지 — 컴퓨터 기반 과학 탐구 프로그램을 활용한 화학 수업이 과학 긍정경험, 과
+kim-hyunjung: KCI 개별 페이지 없음, 기존 값 유지 — PISA 2018 과학 영역에서 나타난 교육맥락변인 특성과 영향력 분석
+kim-hyunjung: KCI 개별 페이지 없음, 기존 값 유지 — 시뮬레이션 기반 과학 탐구 프로그램의 개발 및 현장 적용 가능성 탐색
+kim-hyunjung: KCI 개별 페이지 없음, 기존 값 유지 — 한국과 에스토니아의 과학 교육과정 비교 연구: 화학 영역을 중심으로
+kim-hyunjung: KCI 개별 페이지 없음, 기존 값 유지 — 중학교 2학년 학생들의 과학 교과 역량에 대한 인식
+kim-hyunjung: KCI 개별 페이지 없음, 기존 값 유지 — 과학 교육과정의 탐구 내용 및 요소 국제 비교: 싱가포르, 에스토니아, 
+kim-hyunjung: KCI 개별 페이지 없음, 기존 값 유지 — 통합과학 실행에 대한 과학 교사의 인식
+kim-hyunjung: KCI 32건 (피인용 변경 0건)
+kim-minhwan: KCI 37건 (피인용 변경 0건)
+kang-hunsik: 신규 KCI 논문 추가 ART003415223 — 화학 탐구 강좌에서 초등 예비교사의 인포그래픽 생성 과정의 특징 (근거: KCI OpenAPI 저자 강훈식, 소속 서울교육대학교, 영문명 Kang, Hunsik)
+kang-hunsik: KCI 130건 (피인용 변경 0건)
+song-nayoon: KCI 28건 (피인용 변경 0건)
+yoon-jihyun: KCI 개별 페이지 없음, 기존 값 유지 — 중등 과학 예비교사들의 실험 설계 역량 함양을 위한 메이커 교육 기반 실
+yoon-jihyun: 신규 KCI 논문 추가 ART003426039 — 학생 정신건강 지원 정책의 성과 및 개선 방향에 대한 전문가 인식 분석: A 교육청 사례를 (근거: KCI OpenAPI 저자 윤지현, 소속 단국대학교, 영문명 Yoon, Jihyun)
+yoon-jihyun: KCI 62건 (피인용 변경 0건)
+kim-jinyeong: KCI 3건 (피인용 변경 0건)
+shim-jimin: KCI 목록 비어 있음
+park-jinkyoon: KCI 2건 (피인용 변경 0건)
+kwon-seungryong: KCI 목록 비어 있음
+ha-minsu: 신규 해외 논문 추가 10.33225/jbse/26.25.1004 (ORCID 연결 OpenAlex 기록)
+ha-minsu: 신규 해외 논문 추가 10.24815/jipi.v10i4.3811 (ORCID 연결 OpenAlex 기록)
+shim-jimin: 신규 해외 논문 추가 10.1016/j.cej.2026.182444 (ORCID 연결 OpenAlex 기록)
+kwon-seungryong: 신규 해외 논문 추가 10.1002/admt.71589 (ORCID 연결 OpenAlex 기록)
+kwon-seungryong: 상세 페이지에 이전 회차 날짜 2026-12-17가 남음(이번에 재확인하지 않은 항목일 수 있음) — 확인

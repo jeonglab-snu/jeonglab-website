@@ -318,3 +318,496 @@ excluded:
     art: ART002360460
     reason: "본인 확인 대기(중고령 근로자 문해력)"
     decided: "2026-12-24"
+  # 2027-01-01 월간 갱신: OpenAlex 후보·KCI 저자 검색에서 본인이 아니거나 연구논문이 아닌 기록
+  - researcher: yu-junhua
+    doi: 10.1016/j.cej.2025.159771
+    reason: 소속 중국 취저우 인민병원(Wenzhou 의대 부속) — 서울대 화학교육과 Junhua Yu와 다른 연구자
+    decided: '2027-01-01'
+  - researcher: kwon-woojin
+    title: Grain Growth Revealed by Multi-wavelength Analysis of Non-axisymmetric Substructures in the Protostellar Disk WL 17
+    reason: 한국천문학회보 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: kwon-woojin
+    title: BISTROs and Varying Magnetic Fields with Density in Serpens Main
+    reason: 한국천문학회보 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: kwon-woojin
+    title: Two distinct types of dust polarization in the disk and its vicinity around the protostar TMC-1A
+    reason: 한국천문학회보 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: kwon-woojin
+    title: 'BISTRO: B-fields In STar-forming Region Observations'
+    reason: 한국천문학회보 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: kwon-woojin
+    title: Kinematics of the Envelope and Two Bipolar Jets in L1157
+    reason: 한국천문학회보 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: kwon-woojin
+    title: Warm Dust and Gas of Massive YSOs Revealed by Herschel PACS Spectroscopy
+    reason: 한국천문학회보 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: kwon-woojin
+    title: Morphology and Luminosity Bias of Galaxy Clustering
+    reason: 한국천문학회보 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.22251/jlcci.2021.21.20.769
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.37060/kjee.28.2.1
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.37060/kjee.28.1.1
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.37060/kjee.27.3.2
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.7472/jksii.2020.21.3.133
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.22251/jlcci.2020.20.9.273
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.37409/rsse.27.1.119
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.3892/ijmm.2019.4162
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.18230/tjye.2019.27.1.49
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.24159/joec.2019.25.5.503
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    title: Trend and Item Analysis on the Secondary Teacher Certification Examination
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.15857/ksep.2018.27.3.209
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.26873/svr-24742-2017
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.22251/jlcci.2017.17.14.567
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.22471/crisis.2016.1.1.01
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.21509/kjys.2016.02.23.2.1
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    title: 'Developing Teaching & Learning Program on the ‘Role of Corporation’: Based on the “Co - construction of Economic Knowledge”'
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.1039/c5nr01145k
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.1038/srep07665
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.1038/srep06906
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.1149/2.0201414jes
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.1016/j.nanoen.2014.08.020
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.15719/geba.15.4.201408.425
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.1021/nn500278q
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.2174/1385272811317130009
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.1007/s12274-013-0313-y
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.1021/am302197y
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.1039/c3tc31649a
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.9797/tsiss.2012.8.1.016
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.3350/kjhep.2012.18.1.1
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.1371/journal.pone.0028959
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.5050/ksnve.2011.21.3.206
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: kim-jaegeun
+    doi: 10.1109/tasc.2010.2091931
+    reason: 소속·분야 불일치(경제·사회교육, 전산, 전지 재료, 의학 등) — 생태학 김재근과 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.22251/jlcci.2021.21.20.721
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.22251/jlcci.2021.21.19.297
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.20496/cpew.2021.8.1.25
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.47294/ksbda.21.5.10
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.14816/sky.2020.31.3.213
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.22251/jlcci.2020.20.15.1153
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.22251/jlcci.2021.21.2.195
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.22251/jlcci.2021.21.2.47
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.13049/kfwa.2019.24.4.9
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.47294/ksbda.20.3.10
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.14774/jkiid.2019.28.2.049
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.22251/jlcci.2019.19.5.629
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.22284/qr.2019.20.2.137
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.22251/jlcci.2018.18.10.415
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.23844/kjcp.2017.11.29.4.893
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.15692/kjfl.13.3.8
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.1111/nhs.12315
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.14373/jkda.2016.22.4.272
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.17555/jvc.2016.04.33.2.102
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.14774/jkiid.2015.24.3.079
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.24211/tjkte.2015.32.2.93
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.5509/201487129
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.14774/jkiid.2014.23.1.114
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.5762/kais.2014.15.1.344
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.7466/jkhma.2012.30.4.059
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.5805/ksci.2012.14.2.222
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.5805/ksci.2011.13.6.917
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: park-kyungae
+    doi: 10.1080/09512748.2011.566349
+    reason: 소속·분야 불일치(상담·디자인·영양·패션 등) — 위성 해양학 박경애와 다른 연구자(통산판 작성 때 소속 대조로 제외)
+    decided: '2027-01-01'
+  - researcher: yoo-junhee
+    doi: 10.20697/jasj.60.11_663
+    reason: 일본음향학회지 초역(번역 요약) — 연구논문 아님
+    decided: '2027-01-01'
+  - researcher: lee-joonkyu
+    doi: 10.3390/jcm8091419
+    reason: 소속·분야 불일치(임상의학·토목) — 동명이인
+    decided: '2027-01-01'
+  - researcher: lee-joonkyu
+    doi: 10.7843/kgs.2014.30.12.41
+    reason: 소속·분야 불일치(임상의학·토목) — 동명이인
+    decided: '2027-01-01'
+  - researcher: chae-seungchul
+    title: Random circuit breaker network model for unipolar resistance switching (Advanced Materials (2008) 20 (1154))
+    reason: 이미 실린 Advanced Materials 20(6) 2008 논문과 같은 논문(OpenAlex 연도·호 표기 오류)
+    decided: '2027-01-01'
+  - researcher: choi-byeongak
+    title: 'Oxygen Isotope Measurements of the Reduced CV3 Chondrite Thiel Mountains 07007 Using a NanoSIMS: Implication to the Nebula Oxygen Isotope'
+    reason: 운석학회(Meteoritical Society) 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: choi-byeongak
+    title: Northwest Africa 6693, a Near-Ultramafic Achondrite with Low (0.6 × Chondritic) Mg/Si, Na-Feldspar, Ni-Rich Fo50 Olivine and Low ∆17O
+    reason: 운석학회(Meteoritical Society) 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: choi-byeongak
+    title: Oxygen Isotope Exchange of Chondrules with Absorbed Oxygen During Brief Melting
+    reason: 운석학회(Meteoritical Society) 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: choi-byeongak
+    title: Bulk oxygen isotope compositions of equilibrated ordinary chondrite falls using CO2 laser-BrF5 fluorination technique
+    reason: 운석학회(Meteoritical Society) 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: choi-byeongak
+    title: Oxygen Isotopic Compositions and Degree of Alteration of CR Chondrites
+    reason: 운석학회(Meteoritical Society) 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: choi-byeongak
+    title: Oxygen-Isotopic Composition of Magnetite in the DOM 03238 CO3.1 Chondrite
+    reason: 운석학회(Meteoritical Society) 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: choi-byeongak
+    title: Macro-Chondrules in Ghubara L5 Chondrite
+    reason: 운석학회(Meteoritical Society) 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: choi-byeongak
+    title: Antarctic Meteorites Recovered from Thiel Mountains, West Antarctica by the First Korea Expedition for Antarctic Meteorites
+    reason: 운석학회(Meteoritical Society) 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: choi-byeongak
+    title: Experiments on oxygen isotope exchanges between silicate melt and O-2 gas during brief melting using Co-2 laser and their implications to oxygen isotopic heterogeneity
+    reason: 운석학회(Meteoritical Society) 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: choi-byeongak
+    title: Extreme Oxygen Isotopic Heterogeneity in a Chondrule Olivine Phenocryst
+    reason: 운석학회(Meteoritical Society) 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: choi-byeongak
+    title: Oxygen Isotopic Composition of Magnetite in the Ningqiang Carbonaceous Chondrite
+    reason: 운석학회(Meteoritical Society) 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: choi-byeongak
+    title: 'Metasomatism and Metamorphism in the CV3 Asteroid: Formation of Pure Fayalite, Diopside-hedenbergite Pyroxenes, Andradite and Magnetite in Kaba and Mokoia'
+    reason: 운석학회(Meteoritical Society) 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: choi-byeongak
+    title: 'Episodic Accretion of Solar Nebula: Meteoritic Clues'
+    reason: 운석학회(Meteoritical Society) 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: choi-byeongak
+    title: In Situ Measurement of Oxygen Isotope Compositions of Magnetite in the Allende CV3 Chondrite
+    reason: 운석학회(Meteoritical Society) 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: choi-byeongak
+    title: Role of C During the Formation of IAB-IIICD Iron Meteorites
+    reason: 운석학회(Meteoritical Society) 학회 발표 초록 — 연구논문 아님(통산판 작성 때도 제외)
+    decided: '2027-01-01'
+  - researcher: kim-chanjong
+    doi: 10.18208/ksdc.2024.30.2.65
+    reason: 소속·분야 불일치(홍익대 디자인 / 이비인후과) — 동명이인
+    decided: '2027-01-01'
+  - researcher: kim-chanjong
+    title: Expression of Ga1ectin-3 and Its Diagnostic Utility as PreoperativeDiagnostic Marker for Thyroid Nodule
+    reason: 소속·분야 불일치(홍익대 디자인 / 이비인후과) — 동명이인
+    decided: '2027-01-01'
+  - researcher: yu-jaehoon
+    doi: 10.4149/av_2011_03_235
+    reason: 소속 중국 농업생물 연구소, 분야(식물 바이러스) 불일치 — 동명이인
+    decided: '2027-01-01'
+  - researcher: baek-jongho
+    art: ART003353846
+    reason: 서울대 교육학(상담) 소속 동명이인 — 한국교육과정평가원 과학교육 백종호와 분야 불일치
+    decided: '2027-01-01'
+  - researcher: baek-jongho
+    art: ART003292164
+    reason: 서울대 교육학(상담) 소속 동명이인 — 한국교육과정평가원 과학교육 백종호와 분야 불일치
+    decided: '2027-01-01'
+  - researcher: baek-jongho
+    art: ART003262113
+    reason: 서울대 교육학(상담) 소속 동명이인 — 한국교육과정평가원 과학교육 백종호와 분야 불일치
+    decided: '2027-01-01'
+  - researcher: baek-jongho
+    art: ART003228813
+    reason: 서울대 교육학(상담) 소속 동명이인 — 한국교육과정평가원 과학교육 백종호와 분야 불일치
+    decided: '2027-01-01'
+  - researcher: park-jihun
+    art: ART003222126
+    reason: 부산대 공학(항공·자기공학) 소속 동명이인 — 과학교육 박지훈과 분야 불일치
+    decided: '2027-01-01'
+  - researcher: park-jihun
+    art: ART003181311
+    reason: 부산대 공학(항공·자기공학) 소속 동명이인 — 과학교육 박지훈과 분야 불일치
+    decided: '2027-01-01'
+  - researcher: park-jihun
+    art: ART003291477
+    reason: 부산대 공학(항공·자기공학) 소속 동명이인 — 과학교육 박지훈과 분야 불일치
+    decided: '2027-01-01'
+  - researcher: kim-hyunjung
+    art: ART003310110
+    reason: 공주대 동양학과·식품의약품안전평가원 소속 동명이인 — 화학교육 김현정과 분야 불일치
+    decided: '2027-01-01'
+  - researcher: kim-hyunjung
+    art: ART003334815
+    reason: 공주대 동양학과·식품의약품안전평가원 소속 동명이인 — 화학교육 김현정과 분야 불일치
+    decided: '2027-01-01'
+  - researcher: kim-hyunjung
+    art: ART003311794
+    reason: 공주대 동양학과·식품의약품안전평가원 소속 동명이인 — 화학교육 김현정과 분야 불일치
+    decided: '2027-01-01'
+  - researcher: kim-hyunjung
+    art: ART003424838
+    reason: 공주대 동양학과·식품의약품안전평가원 소속 동명이인 — 화학교육 김현정과 분야 불일치
+    decided: '2027-01-01'
+  - researcher: kim-hyunjung
+    art: ART003173389
+    reason: 공주대 동양학과·식품의약품안전평가원 소속 동명이인 — 화학교육 김현정과 분야 불일치
+    decided: '2027-01-01'
+  - researcher: kim-hyunjung
+    art: ART003253700
+    reason: 공주대 동양학과·식품의약품안전평가원 소속 동명이인 — 화학교육 김현정과 분야 불일치
+    decided: '2027-01-01'
+  - researcher: kim-hyunjung
+    art: ART003223086
+    reason: 공주대 동양학과·식품의약품안전평가원 소속 동명이인 — 화학교육 김현정과 분야 불일치
+    decided: '2027-01-01'
+  - researcher: kim-jinyeong
+    art: ART003194476
+    reason: 서울대 다른 학과(행정·법·한문학·과학철학·항공) 소속 동명이인
+    decided: '2027-01-01'
+  - researcher: kim-jinyeong
+    art: ART003275115
+    reason: 서울대 다른 학과(행정·법·한문학·과학철학·항공) 소속 동명이인
+    decided: '2027-01-01'
+  - researcher: kim-jinyeong
+    art: ART003293699
+    reason: 서울대 다른 학과(행정·법·한문학·과학철학·항공) 소속 동명이인
+    decided: '2027-01-01'
+  - researcher: kim-jinyeong
+    art: ART003229322
+    reason: 서울대 다른 학과(행정·법·한문학·과학철학·항공) 소속 동명이인
+    decided: '2027-01-01'
+  - researcher: kim-jinyeong
+    art: ART003193031
+    reason: 서울대 다른 학과(행정·법·한문학·과학철학·항공) 소속 동명이인
+    decided: '2027-01-01'
+  - researcher: shim-jimin
+    art: ART003402279
+    reason: 서울대 농경제·지역시스템공학 소속 동명이인
+    decided: '2027-01-01'
+  - researcher: shim-jimin
+    art: ART003192952
+    reason: 서울대 농경제·지역시스템공학 소속 동명이인
+    decided: '2027-01-01'
+  - researcher: shim-jimin
+    art: ART003315991
+    reason: 서울대 농경제·지역시스템공학 소속 동명이인
+    decided: '2027-01-01'
+  - researcher: shim-jimin
+    art: ART003315988
+    reason: 서울대 농경제·지역시스템공학 소속 동명이인
+    decided: '2027-01-01'
+  - researcher: kwon-woojin
+    art: ART003029654
+    reason: 서울대 기계공학(자율주행) 소속 동명이인 — 천문학 권우진과 분야 불일치
+    decided: '2027-01-01'
+  - researcher: lee-gyoungho
+    art: ART003327071
+    reason: 서울대 사회교육(법교육)·의학 소속 동명이인 — 물리교육 이경호와 분야 불일치
+    decided: '2027-01-01'
+  - researcher: lee-gyoungho
+    art: ART003334629
+    reason: 서울대 사회교육(법교육)·의학 소속 동명이인 — 물리교육 이경호와 분야 불일치
+    decided: '2027-01-01'
+  - researcher: lee-gyoungho
+    art: ART003198146
+    reason: 서울대 사회교육(법교육)·의학 소속 동명이인 — 물리교육 이경호와 분야 불일치
+    decided: '2027-01-01'
+  - researcher: lee-gyoungho
+    art: ART003078232
+    reason: 서울대 사회교육(법교육)·의학 소속 동명이인 — 물리교육 이경호와 분야 불일치
+    decided: '2027-01-01'
+  - researcher: lee-gyoungho
+    art: ART003191157
+    reason: 서울대 사회교육(법교육)·의학 소속 동명이인 — 물리교육 이경호와 분야 불일치
+    decided: '2027-01-01'
+  - researcher: lee-gyoungho
+    art: ART003293820
+    reason: 서울대 사회교육(법교육)·의학 소속 동명이인 — 물리교육 이경호와 분야 불일치
+    decided: '2027-01-01'
+  - researcher: lee-gyoungho
+    art: ART003360093
+    reason: 서울대 사회교육(법교육)·의학 소속 동명이인 — 물리교육 이경호와 분야 불일치
+    decided: '2027-01-01'
+  - researcher: lee-gyoungho
+    art: ART002822496
+    reason: 서울대 사회교육(법교육)·의학 소속 동명이인 — 물리교육 이경호와 분야 불일치
+    decided: '2027-01-01'

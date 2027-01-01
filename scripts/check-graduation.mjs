@@ -26,6 +26,14 @@ try {
   process.exit(0);
 }
 
+// 이미 학력에 S-Space 주소가 있는 재학생의 논문은 다시 찾아져야 합니다. 하나도 안 나오면 조회가 잘못된 것입니다.
+const known = students.flatMap((p) => p.data.degrees ?? []).map((g) => g.url).filter((u) => u?.includes('s-space.snu.ac.kr'));
+if (known.length && !known.some((u) => theses.some((t) => t.url === u))) {
+  console.error(`S-Space 조회 실패: 이미 확인된 학위논문(${known.join(', ')})이 결과에 없습니다 (찾은 논문 ${theses.length}편).`);
+  out('grads', 0); out('error', 1);
+  process.exit(0);
+}
+
 const notes = [];
 for (const p of students) {
   const d = p.data;

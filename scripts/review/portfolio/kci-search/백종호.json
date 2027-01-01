@@ -1,0 +1,3352 @@
+{
+ "name": "백종호",
+ "checkedAt": "2027-01-01",
+ "total": 92,
+ "records": [
+  {
+   "id": "ART001612712",
+   "title": "율촌 산업단지 조성공사가 해역의 수질에 미치는 영향",
+   "title_en": "Water Quality Monitering of Near Sea by Construction of Yul-chon Industrial Complex",
+   "journal": "한국환경기술학회지",
+   "year": 2011,
+   "volume": "12",
+   "issue": "4",
+   "fpage": "276",
+   "lpage": "282",
+   "biblio": "12(4), 276–282",
+   "doi": "",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "순천대학교",
+     "english": ""
+    },
+    {
+     "name": "라덕관",
+     "affiliation": "순천대학교",
+     "english": "Ra， Deog Gwan"
+    },
+    {
+     "name": "이경동",
+     "affiliation": "순천대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001612712"
+  },
+  {
+   "id": "ART001515610",
+   "title": "메모리공유 기반의 DVB-T/T-DMB 통합 TS의 역다중화기",
+   "title_en": "Integral TS Demultiplexer of Memory Sharing based DVB-T/T-DMB Receiver",
+   "journal": "지능정보논문지",
+   "year": 2010,
+   "volume": "10",
+   "issue": "6",
+   "fpage": "17",
+   "lpage": "22",
+   "biblio": "10(6), 17–22",
+   "doi": "",
+   "authors": [
+    {
+     "name": "권기원",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "이진우",
+     "affiliation": "(주)동아엘텍",
+     "english": ""
+    },
+    {
+     "name": "강민구",
+     "affiliation": "한신대학교",
+     "english": "Min-goo Kang"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001515610"
+  },
+  {
+   "id": "ART001500968",
+   "title": "차세대 유럽형 디지털 케이블 방송 표준 DVB-C2 시스템 성능평가",
+   "title_en": "Performance Evaluation of DVB-C2 - The Standard for Next Generation Digital Cable Broadcasting",
+   "journal": "한국통신학회논문지",
+   "year": 2010,
+   "volume": "35",
+   "issue": "11",
+   "fpage": "1588",
+   "lpage": "1595",
+   "biblio": "35(11), 1588–1595",
+   "doi": "",
+   "authors": [
+    {
+     "name": "임형묵",
+     "affiliation": "세종대학교 정보토신공학과",
+     "english": ""
+    },
+    {
+     "name": "윤재선",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "송형규",
+     "affiliation": "세종대학교",
+     "english": "Song, Hyoung Kyu"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "KETI 모바일연구센터",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001500968"
+  },
+  {
+   "id": "ART000965897",
+   "title": "OFDM 시스템의 위상잡음 감쇄기법",
+   "title_en": "A Phase Noise Reduction Scheme for OFDM Systems",
+   "journal": "한국통신학회논문지",
+   "year": 2005,
+   "volume": "30",
+   "issue": "6",
+   "fpage": "465",
+   "lpage": "473",
+   "biblio": "30(6), 465–473",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박경원",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "전원기",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "양원영",
+     "affiliation": "중앙대학교",
+     "english": ""
+    },
+    {
+     "name": "조용수",
+     "affiliation": "중앙대학교",
+     "english": "ChoYongSoo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000965897"
+  },
+  {
+   "id": "ART001096072",
+   "title": "조합화학과 QSAR를 이용한 SrO-B₂O₃-P₂O5 3원계 청색형광체 개발",
+   "title_en": "Screening of SrO-B₂O₃-P₂O5 Ternary System by Combinatorial Chemistry and QSAR",
+   "journal": "한국세라믹학회지",
+   "year": 2005,
+   "volume": "42",
+   "issue": "6",
+   "fpage": "47",
+   "lpage": "62",
+   "biblio": "42(6), 47–62",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유정곤",
+     "affiliation": "순천대",
+     "english": ""
+    },
+    {
+     "name": "손기선",
+     "affiliation": "순천대학교",
+     "english": "Kee-Sun Sohn"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "순천대",
+     "english": ""
+    },
+    {
+     "name": "조상호",
+     "affiliation": "순천대",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001096072"
+  },
+  {
+   "id": "ART002056661",
+   "title": "25 Mbps 무선 ATM 모뎀 설계- OFDM 방식-",
+   "title_en": "Not Attached",
+   "journal": "Telecommunications Review",
+   "year": 1998,
+   "volume": "8",
+   "issue": "4",
+   "fpage": "620",
+   "lpage": "634",
+   "biblio": "8(4), 620–634",
+   "doi": "",
+   "authors": [
+    {
+     "name": "전원기",
+     "affiliation": "중앙대학교",
+     "english": ""
+    },
+    {
+     "name": "조용수",
+     "affiliation": "중앙대학교",
+     "english": "ChoYongSoo"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "조진웅",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "동용배",
+     "affiliation": "전자부품종합기술연구소",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002056661"
+  },
+  {
+   "id": "ART001337094",
+   "title": "A Composite LMMSE Channel Estimator for Spectrum-Efficient OFDM Transmit Diversity",
+   "title_en": "A Composite LMMSE Channel Estimator for Spectrum-Efficient OFDM Transmit Diversity",
+   "journal": "KSII Transactions on Internet and Information Systems",
+   "year": 2008,
+   "volume": "2",
+   "issue": "4",
+   "fpage": "209",
+   "lpage": "221",
+   "biblio": "2(4), 209–221",
+   "doi": "",
+   "authors": [
+    {
+     "name": "서정욱",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "전원기",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "조민호",
+     "affiliation": "고려대학교",
+     "english": ""
+    },
+    {
+     "name": "김동구",
+     "affiliation": "연세대학교",
+     "english": "Dong Ku Kim"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001337094"
+  },
+  {
+   "id": "ART001047689",
+   "title": "A Differential SFBC-OFDM for a DMB System with multiple Antennas",
+   "title_en": "A Differential SFBC-OFDM for a DMB System with multiple Antennas",
+   "journal": "한국통신학회논문지",
+   "year": 2007,
+   "volume": "32",
+   "issue": "2",
+   "fpage": "195",
+   "lpage": "201",
+   "biblio": "32(2), 195–201",
+   "doi": "",
+   "authors": [
+    {
+     "name": "우경수",
+     "affiliation": "중앙대학교",
+     "english": ""
+    },
+    {
+     "name": "이규인",
+     "affiliation": "중앙대학교",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "중앙대학교",
+     "english": ""
+    },
+    {
+     "name": "박경원",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "양원영",
+     "affiliation": "중앙대학교",
+     "english": ""
+    },
+    {
+     "name": "조용수",
+     "affiliation": "중앙대학교",
+     "english": "ChoYongSoo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001047689"
+  },
+  {
+   "id": "ART001310335",
+   "title": "옥내 환경에서 무선 전송을 위한 동기식 디지털 이중화 방식",
+   "title_en": "A Synchronous Digital Duplexing Technique for Wireless Transmission in Indoor Environments",
+   "journal": "한국통신학회논문지C",
+   "year": 2008,
+   "volume": "33",
+   "issue": "12",
+   "fpage": "971",
+   "lpage": "982",
+   "biblio": "33(12), 971–982",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박창환",
+     "affiliation": "중앙대학교",
+     "english": ""
+    },
+    {
+     "name": "고요한",
+     "affiliation": "중앙대학교",
+     "english": ""
+    },
+    {
+     "name": "박경원",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "전원기",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "이석필",
+     "affiliation": "전자부품연구원",
+     "english": "Lee SeokPil"
+    },
+    {
+     "name": "조용수",
+     "affiliation": "중앙대학교",
+     "english": "ChoYongSoo"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001310335"
+  },
+  {
+   "id": "ART002404361",
+   "title": "Curing Behaviours and Adhesion Performance of Thermal Cured Acrylic PSAs Synthesized by UV-polymerization",
+   "title_en": "Curing Behaviours and Adhesion Performance of Thermal Cured Acrylic PSAs Synthesized by UV-polymerization",
+   "journal": "접착 및 계면",
+   "year": 2018,
+   "volume": "19",
+   "issue": "2",
+   "fpage": "74",
+   "lpage": "82",
+   "biblio": "19(2), 74–82",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Hung-Cuong Nguyen",
+     "affiliation": "Seoul National University",
+     "english": ""
+    },
+    {
+     "name": "이승우",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "박지원",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "김현중",
+     "affiliation": "서울대학교",
+     "english": "Kim, HyunJoong"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002404361"
+  },
+  {
+   "id": "ART001340666",
+   "title": "동기식 디지털 이중화 시스템을 위한 그룹핑 기법",
+   "title_en": "A Grouping Technique for Synchronous Digital Duplexing Systems",
+   "journal": "한국통신학회논문지C",
+   "year": 2009,
+   "volume": "34",
+   "issue": "4",
+   "fpage": "341",
+   "lpage": "348",
+   "biblio": "34(4), 341–348",
+   "doi": "",
+   "authors": [
+    {
+     "name": "고요한",
+     "affiliation": "중앙대학교",
+     "english": ""
+    },
+    {
+     "name": "박창환",
+     "affiliation": "중앙대학교",
+     "english": ""
+    },
+    {
+     "name": "박경원",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "전원기",
+     "affiliation": "중앙대학교",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "이석필",
+     "affiliation": "전자부품연구원",
+     "english": "Lee SeokPil"
+    },
+    {
+     "name": "조용수",
+     "affiliation": "중앙대학교",
+     "english": "ChoYongSoo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001340666"
+  },
+  {
+   "id": "ART001568378",
+   "title": "MISO 전송 모드에서 Iterative Demapping and Decoding을 사용하는 DVB-T2 수신기의 성능분석",
+   "title_en": "Performance Evaluation of a DVB-T2 Receiver with Iterative Demapping and Decoding in MISO Transmission Mode",
+   "journal": "인터넷정보학회논문지",
+   "year": 2011,
+   "volume": "12",
+   "issue": "3",
+   "fpage": "111",
+   "lpage": "117",
+   "biblio": "12(3), 111–117",
+   "doi": "",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "서정욱",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "강민구",
+     "affiliation": "한신대학교",
+     "english": "Min-goo Kang"
+    },
+    {
+     "name": "전은성",
+     "affiliation": "연세대학교",
+     "english": ""
+    },
+    {
+     "name": "김동구",
+     "affiliation": "연세대학교",
+     "english": "Dong Ku Kim"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001568378"
+  },
+  {
+   "id": "ART001648222",
+   "title": "Optimal Compensation of Dual Carrier Frequency Offsets for MISO-mode DVB-T2",
+   "title_en": "Optimal Compensation of Dual Carrier Frequency Offsets for MISO-mode DVB-T2",
+   "journal": "KSII Transactions on Internet and Information Systems",
+   "year": 2012,
+   "volume": "6",
+   "issue": "2",
+   "fpage": "610",
+   "lpage": "628",
+   "biblio": "6(2), 610–628",
+   "doi": "",
+   "authors": [
+    {
+     "name": "전은성",
+     "affiliation": "연세대학교",
+     "english": ""
+    },
+    {
+     "name": "서정욱",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "양장훈",
+     "affiliation": "한독미디어대학원대학교",
+     "english": "Yang, Janghoon"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": ""
+    },
+    {
+     "name": "김동구",
+     "affiliation": "연세대학교",
+     "english": "Dong Ku Kim"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001648222"
+  },
+  {
+   "id": "ART001648268",
+   "title": "Iterative Detection and ICI Cancellation for MISO-mode DVB-T2 System with Dual Carrier Frequency Offsets",
+   "title_en": "Iterative Detection and ICI Cancellation for MISO-mode DVB-T2 System with Dual Carrier Frequency Offsets",
+   "journal": "KSII Transactions on Internet and Information Systems",
+   "year": 2012,
+   "volume": "6",
+   "issue": "2",
+   "fpage": "702",
+   "lpage": "721",
+   "biblio": "6(2), 702–721",
+   "doi": "",
+   "authors": [
+    {
+     "name": "전은성",
+     "affiliation": "연세대학교",
+     "english": ""
+    },
+    {
+     "name": "서정욱",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "양장훈",
+     "affiliation": "한독미디어대학원대학교",
+     "english": "Yang, Janghoon"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": ""
+    },
+    {
+     "name": "김동구",
+     "affiliation": "연세대학교",
+     "english": "Dong Ku Kim"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 2,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001648268"
+  },
+  {
+   "id": "ART001122900",
+   "title": "고속 레일레이 페이딩 채널에서 STBC-OFDM의 간섭 분석 및 보상",
+   "title_en": "The Analysis and Compensation of Interferences for STBC-OFDM in a Fast Rayleigh Fading Channel",
+   "journal": "Telecommunications Review",
+   "year": 2004,
+   "volume": "14",
+   "issue": "2",
+   "fpage": "327",
+   "lpage": "345",
+   "biblio": "14(2), 327–345",
+   "doi": "",
+   "authors": [
+    {
+     "name": "전원기",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "서경학",
+     "affiliation": "전자부품연구원",
+     "english": "Seo Kyeung Hak"
+    },
+    {
+     "name": "조용수",
+     "affiliation": "중앙대학교",
+     "english": "ChoYongSoo"
+    },
+    {
+     "name": "위정욱",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "서정욱",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001122900"
+  },
+  {
+   "id": "ART001408931",
+   "title": "OFDM 기반의 디지털 이중화 시스템을 위한 자원 관리 기법",
+   "title_en": "A Resource Management Technique for OFDM-based Digital Duplex Systems",
+   "journal": "한국통신학회논문지C",
+   "year": 2009,
+   "volume": "34",
+   "issue": "12",
+   "fpage": "1131",
+   "lpage": "1137",
+   "biblio": "34(12), 1131–1137",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박창환",
+     "affiliation": "중앙대학교",
+     "english": ""
+    },
+    {
+     "name": "김무철",
+     "affiliation": "중앙대학교",
+     "english": ""
+    },
+    {
+     "name": "고요한",
+     "affiliation": "중앙대학교",
+     "english": ""
+    },
+    {
+     "name": "박경원",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "전원기",
+     "affiliation": "중앙대학교",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "이석필",
+     "affiliation": "전자부품연구원",
+     "english": "Lee SeokPil"
+    },
+    {
+     "name": "조용수",
+     "affiliation": "중앙대학교",
+     "english": "ChoYongSoo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001408931"
+  },
+  {
+   "id": "ART001373641",
+   "title": "SDD 기반 OFDMA 시스템을 위한 간섭 완화 기법",
+   "title_en": "Mitigation Techniques for OFDMA Systems Based on SDD",
+   "journal": "한국통신학회논문지C",
+   "year": 2009,
+   "volume": "34",
+   "issue": "8",
+   "fpage": "742",
+   "lpage": "749",
+   "biblio": "34(8), 742–749",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박창환",
+     "affiliation": "중앙대학교",
+     "english": ""
+    },
+    {
+     "name": "고요한",
+     "affiliation": "중앙대학교",
+     "english": ""
+    },
+    {
+     "name": "김무철",
+     "affiliation": "중앙대학교",
+     "english": ""
+    },
+    {
+     "name": "박경원",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "전원기",
+     "affiliation": "중앙대학교",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "이석필",
+     "affiliation": "전자부품연구원",
+     "english": "Lee SeokPil"
+    },
+    {
+     "name": "조용수",
+     "affiliation": "중앙대학교",
+     "english": "ChoYongSoo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001373641"
+  },
+  {
+   "id": "ART001634212",
+   "title": "Nuclear Image Analysis Study of Neuroendocrine Tumors",
+   "title_en": "Nuclear Image Analysis Study of Neuroendocrine Tumors",
+   "journal": "Journal of Pathology and Translational Medicine",
+   "year": 2012,
+   "volume": "46",
+   "issue": "1",
+   "fpage": "38",
+   "lpage": "41",
+   "biblio": "46(1), 38–41",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박미자",
+     "affiliation": "을지대학교",
+     "english": ""
+    },
+    {
+     "name": "이혜경",
+     "affiliation": "을지대학교",
+     "english": ""
+    },
+    {
+     "name": "백태화",
+     "affiliation": "을지대학교",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "을지대학교",
+     "english": ""
+    },
+    {
+     "name": "손현진",
+     "affiliation": "을지대학교",
+     "english": ""
+    },
+    {
+     "name": "강동욱",
+     "affiliation": "을지대학교",
+     "english": "Dong Wook Kang"
+    },
+    {
+     "name": "김주헌",
+     "affiliation": "을지대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001634212"
+  },
+  {
+   "id": "ART001068552",
+   "title": "인천국제공항 안개사례를 통한 경제적 재해 규모분석",
+   "title_en": "Analysis of the Economic Disaster Scale for Fog Case occurred at the Incheon International Airport",
+   "journal": "한국항공운항학회지",
+   "year": 2007,
+   "volume": "15",
+   "issue": "2",
+   "fpage": "39",
+   "lpage": "47",
+   "biblio": "15(2), 39–47",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박종길",
+     "affiliation": "인제대학교",
+     "english": "Jong Kil Park"
+    },
+    {
+     "name": "정우식",
+     "affiliation": "인제대학교",
+     "english": "Woo-Sik Jung"
+    },
+    {
+     "name": "이중우",
+     "affiliation": "인제대학교",
+     "english": "Lee,Joong-Woo"
+    },
+    {
+     "name": "최효진",
+     "affiliation": "인제대학교",
+     "english": "Choi Hyo-jin"
+    },
+    {
+     "name": "권태순",
+     "affiliation": "인제대학교",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "인제대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001068552"
+  },
+  {
+   "id": "ART000901093",
+   "title": "난소의 성숙낭성기형종에서 발생한 편평세포암종: 6증례의 p53 단백 및 p21WAF1/CIP1 발현과 임상 및 병리 고찰",
+   "title_en": "Squamous Cell Carcinoma Arising in Mature Cystic Teratoma of the Ovary: a Report of Six Cases and Immunohistochemistry of the p53 Protein and p21WAF1/CIP1",
+   "journal": "Journal of Pathology and Translational Medicine",
+   "year": 2003,
+   "volume": "37",
+   "issue": "5",
+   "fpage": "316",
+   "lpage": "319",
+   "biblio": "37(5), 316–319",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김경희",
+     "affiliation": "을지대학교",
+     "english": "Kyung-Hee Kim"
+    },
+    {
+     "name": "서광선",
+     "affiliation": "충남대학교",
+     "english": ""
+    },
+    {
+     "name": "김주헌",
+     "affiliation": "을지대학교",
+     "english": "Joo Heon Kim"
+    },
+    {
+     "name": "강동욱",
+     "affiliation": "을지대학교",
+     "english": "Dong Wook Kang"
+    },
+    {
+     "name": "김동훈",
+     "affiliation": "을지대학교",
+     "english": ""
+    },
+    {
+     "name": "김성호",
+     "affiliation": "을지대학교",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "을지대학교",
+     "english": ""
+    },
+    {
+     "name": "박미자",
+     "affiliation": "을지대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000901093"
+  },
+  {
+   "id": "ART003364400",
+   "title": "생식계열 세포 유전자 치료에 대한 윤리적 고찰: 가톨릭 교회의 윤리적 관점을 중심으로",
+   "title_en": "Ethical Considerations on Germline Gene Therapy: Focusing on the Ethical Perspectives of the Catholic Church",
+   "journal": "인격주의 생명윤리",
+   "year": 2026,
+   "volume": "16",
+   "issue": "2",
+   "fpage": "121",
+   "lpage": "154",
+   "biblio": "16(2), 121–154",
+   "doi": "",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "독립연구자",
+     "english": "JONG HO, BAEK"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003364400"
+  },
+  {
+   "id": "ART003370373",
+   "title": "2015 개정 교육과정 시기 중학생들의 화학 성취 특성에 대한 상세 분석: 국가수준 학업성취도 평가 구성형 문항을 중심으로",
+   "title_en": "Analysis on the Characteristics of Academic Achievement of Middle School Students About Chemistry: Focusing on the Results of Constructed-Response Item in the National Assessment of Educational Achievement (NAEA)",
+   "journal": "대한화학회지",
+   "year": 2026,
+   "volume": "70",
+   "issue": "4",
+   "fpage": "240",
+   "lpage": "255",
+   "biblio": "70(4), 240–255",
+   "doi": "10.5012/jkcs.2026.70.4.240",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "최원호",
+     "affiliation": "국립순천대학교",
+     "english": "Wonho Choi"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003370373"
+  },
+  {
+   "id": "ART003354564",
+   "title": "국가수준 학업성취도 평가 결과에서 나타난 ‘물질의 입자성’에 대한 중학생들의 이해 분석",
+   "title_en": "Analysis of the Middle-school Students’ Understanding about the Particle Nature of Matter based on the results of National Assessment of Educational Achievement",
+   "journal": "한국과학교육학회지",
+   "year": 2026,
+   "volume": "46",
+   "issue": "3",
+   "fpage": "511",
+   "lpage": "521",
+   "biblio": "46(3), 511–521",
+   "doi": "",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Baek Jongho"
+    },
+    {
+     "name": "최원호",
+     "affiliation": "국립순천대학교",
+     "english": "Choi, Won Ho"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003354564"
+  },
+  {
+   "id": "ART003261143",
+   "title": "인간 생식계열 세포 유전자 편집의 윤리원칙에 대한 연구 -인간 존엄성을 중심으로-",
+   "title_en": "A Study on the Ethical Principle of Human  Germline Genome Editing-Centering on human dignity-",
+   "journal": "가톨릭철학",
+   "year": 2025,
+   "volume": "",
+   "issue": "45",
+   "fpage": "161",
+   "lpage": "200",
+   "biblio": "161–200",
+   "doi": "",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "가톨릭대학교",
+     "english": "Jong Ho Baek"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003261143"
+  },
+  {
+   "id": "ART003368176",
+   "title": "에이전트 기반 제조실행시스템을 위한 분산형 심층강화학습 기반 동적 라우팅",
+   "title_en": "Distributed Deep Reinforcement Learning-based Dynamic Routing for Agent-based Manufacturing Execution Systems",
+   "journal": "대한산업공학회지",
+   "year": 2026,
+   "volume": "52",
+   "issue": "4",
+   "fpage": "291",
+   "lpage": "302",
+   "biblio": "52(4), 291–302",
+   "doi": "",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "국립한밭대학교",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "신문수",
+     "affiliation": "국립한밭대학교",
+     "english": "Shin Moonsoo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003368176"
+  },
+  {
+   "id": "ART003262515",
+   "title": "이론망 개념을 활용한 참탐구 분석 사례 제시: 예비 화학교사의 반응 속도 측정 실험 분석",
+   "title_en": "Suggest of analysis case for authentic inquiry using the concept of theory-network: Analysis of pre-service chemistry teachers’ cases about measuring reaction rate experiment",
+   "journal": "현장과학교육",
+   "year": 2025,
+   "volume": "19",
+   "issue": "5",
+   "fpage": "338",
+   "lpage": "355",
+   "biblio": "19(5), 338–355",
+   "doi": "10.15737/ssj.19.5.202510.338",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jongho Baek"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003262515"
+  },
+  {
+   "id": "ART003210253",
+   "title": "초등학교 6학년 학생들의 ‘산과 염기’, ‘여러 가지 기체’에 대한 학업 성취 특성 분석: 학업성취도 평가 결과를 중심으로",
+   "title_en": "Analysis on the Characteristics of Academic Achievement of 6th Grade Students About ‘acid and base’, and ‘various gases’: Focusing on the Results of the Customized Assessment of Educational Achievement(CAEA)",
+   "journal": "대한화학회지",
+   "year": 2025,
+   "volume": "69",
+   "issue": "3",
+   "fpage": "145",
+   "lpage": "156",
+   "biblio": "69(3), 145–156",
+   "doi": "10.5012/jkcs.2025.69.3.145",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jongho Baek"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003210253"
+  },
+  {
+   "id": "ART003057553",
+   "title": "클라우드 기반 O2O 소독 서비스 시스템 설계 및 구현",
+   "title_en": "Design and Implementation on Cloud-based System for O2O Disinfection Services",
+   "journal": "인터넷정보학회논문지",
+   "year": 2024,
+   "volume": "25",
+   "issue": "1",
+   "fpage": "39",
+   "lpage": "48",
+   "biblio": "25(1), 39–48",
+   "doi": "10.7472/jksii.2024.25.1.39",
+   "authors": [
+    {
+     "name": "장예진",
+     "affiliation": "서울여자대학교",
+     "english": "Ye-jin Jang"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Jong-ho Paik"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003057553"
+  },
+  {
+   "id": "ART003333988",
+   "title": "Design and Implementation of a Low-Latency MAVLink-Based UAV Control System for Remote Safety Inspection in Industrial Plants",
+   "title_en": "Design and Implementation of a Low-Latency MAVLink-Based UAV Control System for Remote Safety Inspection in Industrial Plants",
+   "journal": "인터넷정보학회논문지",
+   "year": 2026,
+   "volume": "27",
+   "issue": "2",
+   "fpage": "1",
+   "lpage": "11",
+   "biblio": "27(2), 1–11",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박서연",
+     "affiliation": "Major in Software Fusion, Department of Computer, Seoul  Women’s University, Korea",
+     "english": "Seo Yeon Park"
+    },
+    {
+     "name": "정다운",
+     "affiliation": "Major in Software Fusion, Department of Computer, Seoul  Women’s University, Korea",
+     "english": "Da Woon Jeong"
+    },
+    {
+     "name": "정충환",
+     "affiliation": "Major in Software Fusion, Department of Computer, Seoul  Women’s University, Korea",
+     "english": "Choong Hwan Jung"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333988"
+  },
+  {
+   "id": "ART003210252",
+   "title": "탐구 기반 교수학습 맥락에 따른 예비 화학교사의 탐구에 대한 인식 및 신념 분석",
+   "title_en": "Analysis of Pre-Service Chemistry Teachers' Perceptions and Beliefs About Inquiry in the Context of Inquiry-Based Teaching and Learning",
+   "journal": "대한화학회지",
+   "year": 2025,
+   "volume": "69",
+   "issue": "3",
+   "fpage": "127",
+   "lpage": "144",
+   "biblio": "69(3), 127–144",
+   "doi": "10.5012/jkcs.2025.69.3.127",
+   "authors": [
+    {
+     "name": "이종혁",
+     "affiliation": "서울대학교",
+     "english": "Jong-Hyeok Lee"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "Korea Institute for Curriculum and Evaluation",
+     "english": "Jongho Baek"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003210252"
+  },
+  {
+   "id": "ART002939718",
+   "title": "컴퓨터 기반 평가와 지필평가 간 학생 응답 특성 탐색 -컴퓨터 기반 국가수준 학업성취도 평가 병행 시행 결과를 중심으로-",
+   "title_en": "Exploring Differences of Student Response Characteristics between Computer-Based and Paper-Based Tests: Based on the Results of Computer-Based NAEA and Paper-Based NAEA",
+   "journal": "한국과학교육학회지",
+   "year": 2023,
+   "volume": "43",
+   "issue": "1",
+   "fpage": "17",
+   "lpage": "28",
+   "biblio": "43(1), 17–28",
+   "doi": "",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "이재봉",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jaebong Lee"
+    },
+    {
+     "name": "구자옥",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jaok Ku"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002939718"
+  },
+  {
+   "id": "ART003353846",
+   "title": "지속성 애도장애(Prolonged Grief Disorder)와 지속성 복합 사별 장애(Persistent Complex Bereavement Disorder)에 대한 연구 동향 분석(2014-2025): 키워드 네트워크 분석을 중심으로",
+   "title_en": "Research Trends on Prolonged Grief Disorder and Persistent Complex Bereavement Disorder (2014–2025): A Keyword Network Analysis",
+   "journal": "정서·행동장애연구",
+   "year": 2026,
+   "volume": "42",
+   "issue": "2",
+   "fpage": "505",
+   "lpage": "538",
+   "biblio": "42(2), 505–538",
+   "doi": "",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "서울대학교 교육학과 석사",
+     "english": "Baek, Jongho"
+    },
+    {
+     "name": "태현주",
+     "affiliation": "서울대학교 교육학과 석사",
+     "english": "Tae, Hyun Joo"
+    },
+    {
+     "name": "윤혜주*",
+     "affiliation": "서울대학교 교육학과 석사",
+     "english": "Yoon, Hye Joo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003353846"
+  },
+  {
+   "id": "ART003333159",
+   "title": "국가수준 학업성취도 평가 결과에 기초한 2015 개정 교육과정 시기 중학생들의 과학 성취 및 정의적 특성 추이 분석",
+   "title_en": "Trends in Middle School Science Achievement and Affective Characteristics: Evidence from the National Assessment Educational Achievement (NAEA) under the 2015 Revised National Curriculum",
+   "journal": "한국과학교육학회지",
+   "year": 2026,
+   "volume": "46",
+   "issue": "2",
+   "fpage": "379",
+   "lpage": "388",
+   "biblio": "46(2), 379–388",
+   "doi": "",
+   "authors": [
+    {
+     "name": "곽혜정",
+     "affiliation": "한국교육과정평가원",
+     "english": "Hyejung Kwak"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Baek Jongho"
+    },
+    {
+     "name": "심현표",
+     "affiliation": "한국교육과정평가원",
+     "english": "Hyeon-Pyo Shim"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333159"
+  },
+  {
+   "id": "ART003173821",
+   "title": "고등학교 태권도선수가 지각하는 지도자 신뢰, 자기관리, 인지된 경기력 간의 구조적 관계",
+   "title_en": "Structural Relationships among High School Taekwondo Players’ Perceived Trust in Leaders, Self-management, and Perceived Performance",
+   "journal": "한국체육학회지",
+   "year": 2025,
+   "volume": "64",
+   "issue": "1",
+   "fpage": "187",
+   "lpage": "198",
+   "biblio": "64(1), 187–198",
+   "doi": "",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "경희대학교",
+     "english": "Baek, Jong-Ho"
+    },
+    {
+     "name": "김로한",
+     "affiliation": "경희대학교",
+     "english": "Kim, Ro-Han"
+    },
+    {
+     "name": "김태형",
+     "affiliation": "경희대학교",
+     "english": "Kim, Tai-Hyung"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003173821"
+  },
+  {
+   "id": "ART003260410",
+   "title": "소통과 자기 반성을 강조한 자기주도적 과학 탐구 수업에서 예비 과학 교사의 학습에 대한 인식론적 관점 변화",
+   "title_en": "Changes of Pre-service Science Teachers’ Epistemological Perspectives on Learning in Self-Directed Science Inquiry Classes Emphasizing Communication and Self-Reflection",
+   "journal": "한국과학교육학회지",
+   "year": 2025,
+   "volume": "45",
+   "issue": "5",
+   "fpage": "539",
+   "lpage": "549",
+   "biblio": "45(5), 539–549",
+   "doi": "10.14697/jkase.2025.45.5.539",
+   "authors": [
+    {
+     "name": "조설아",
+     "affiliation": "삼호고등학교",
+     "english": "Seola Jo"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "최원호",
+     "affiliation": "국립순천대학교",
+     "english": "Wonho Choi"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003260410"
+  },
+  {
+   "id": "ART003308829",
+   "title": "컴퓨터 기반 평가 체제의 프로세스 데이터를 활용한 학생 문항 해결 특성 분석 사례 연구",
+   "title_en": "A Case Study on Analyzing Students’ Item-Solving Characteristics Using Process Data from a Computer-Based Test System",
+   "journal": "한국과학교육학회지",
+   "year": 2026,
+   "volume": "46",
+   "issue": "1",
+   "fpage": "187",
+   "lpage": "200",
+   "biblio": "46(1), 187–200",
+   "doi": "",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "심현표",
+     "affiliation": "한국교육과정평가원",
+     "english": "Hyeon-Pyo Shim"
+    },
+    {
+     "name": "곽혜정",
+     "affiliation": "한국과학교육평가원",
+     "english": "Hyejung Kwak"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308829"
+  },
+  {
+   "id": "ART003058587",
+   "title": "과학 교과의 학생 평가에서 ChatGPT의 활용 가능성 및 교사 인식 탐색",
+   "title_en": "Exploration on the Feasibility of Utilization and Teacher Perceptions of Using ChatGPT for Student Assessment in Science",
+   "journal": "한국과학교육학회지",
+   "year": 2024,
+   "volume": "44",
+   "issue": "1",
+   "fpage": "119",
+   "lpage": "130",
+   "biblio": "44(1), 119–130",
+   "doi": "10.14697/jkase.2024.44.1.119",
+   "authors": [
+    {
+     "name": "이동원",
+     "affiliation": "한국교육과정평가원",
+     "english": "Dongwon Lee"
+    },
+    {
+     "name": "심현표",
+     "affiliation": "한국교육과정평가원",
+     "english": "Hyeon-Pyo Shim"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jongho Baek"
+    }
+   ],
+   "citations_kci": 15,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003058587"
+  },
+  {
+   "id": "ART003292164",
+   "title": "자립준비청년의 정서 분기점에 대한 합의적 질적 연구",
+   "title_en": "A Consensual Qualitative Research on Emotional Branching Point of the Youth Transitioning Out of Foster Care",
+   "journal": "상담학연구",
+   "year": 2025,
+   "volume": "26",
+   "issue": "6",
+   "fpage": "377",
+   "lpage": "406",
+   "biblio": "26(6), 377–406",
+   "doi": "10.15703/kjc.26.6.202512.377",
+   "authors": [
+    {
+     "name": "최서연",
+     "affiliation": "서울대학교",
+     "english": "Seoyeon Choi"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울대학교",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "송윤주",
+     "affiliation": "서울대학교",
+     "english": "Yoonjoo Song"
+    },
+    {
+     "name": "김창대",
+     "affiliation": "서울대학교",
+     "english": "Changdai Kim"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003292164"
+  },
+  {
+   "id": "ART003262113",
+   "title": "자립준비청년의 사회적 지지와 주관적 안녕감의 관계: 공정한 세상에 대한 믿음과 적응적 인지적 정서조절전략의 매개효과",
+   "title_en": "The Relationship of Social Support and Subjective Well-being among Youth Transitioning Out of Foster Care: The Mediating Effects of Belief in a Just World and Adaptive Emotion Regulation Strategies",
+   "journal": "상담학연구",
+   "year": 2025,
+   "volume": "26",
+   "issue": "5",
+   "fpage": "181",
+   "lpage": "201",
+   "biblio": "26(5), 181–201",
+   "doi": "10.15703/kjc.26.5.202510.181",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "서울대학교",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "최서연",
+     "affiliation": "서울대학교",
+     "english": "Seoyeon Choi"
+    },
+    {
+     "name": "송윤주",
+     "affiliation": "서울대학교",
+     "english": "Yoonjoo Song"
+    },
+    {
+     "name": "김동일",
+     "affiliation": "서울대학교",
+     "english": "Dongil Kim"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003262113"
+  },
+  {
+   "id": "ART003228813",
+   "title": "청소년의 애착외상이 신체화 경험에 미치는 영향: 스트레스와 불안의 순차적 매개효과",
+   "title_en": "Attachment Trauma and Adolescents’ Experiences of Somatization: Sequential Mediation of Stress and Anxiety",
+   "journal": "청소년학연구",
+   "year": 2025,
+   "volume": "32",
+   "issue": "7",
+   "fpage": "107",
+   "lpage": "129",
+   "biblio": "32(7), 107–129",
+   "doi": "10.21509/kjys.2025.07.32.7.107",
+   "authors": [
+    {
+     "name": "송윤주",
+     "affiliation": "서울대학교 대학원 교육학",
+     "english": "Song, Yoon Joo"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울대학교",
+     "english": "BAEK JONGHO"
+    },
+    {
+     "name": "김동일",
+     "affiliation": "서울대학교",
+     "english": "Kim,  Dongil"
+    },
+    {
+     "name": "최서연",
+     "affiliation": "서울대학교",
+     "english": "Choi seo yeon"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003228813"
+  },
+  {
+   "id": "ART002937270",
+   "title": "급속 충전 정보를 활용한 버스 차량 충전 전력 분배 기법",
+   "title_en": "Distribution Technique of Bus Charging Power Using Rapid Charging Information",
+   "journal": "인터넷정보학회논문지",
+   "year": 2023,
+   "volume": "24",
+   "issue": "1",
+   "fpage": "87",
+   "lpage": "97",
+   "biblio": "24(1), 87–97",
+   "doi": "",
+   "authors": [
+    {
+     "name": "장태욱",
+     "affiliation": "서울여자대학교",
+     "english": "Tae Uk Chang"
+    },
+    {
+     "name": "조유민",
+     "affiliation": "서울여자대학교",
+     "english": "JOYUMIN"
+    },
+    {
+     "name": "신지인",
+     "affiliation": "서울여자대학교",
+     "english": "Ji-in Shin"
+    },
+    {
+     "name": "박지숙",
+     "affiliation": "서울여자대학교",
+     "english": "Jisook Park"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002937270"
+  },
+  {
+   "id": "ART003286111",
+   "title": "제주공항 이중도플러 라이다 바람장 산출 및 다중센서를 이용한 정확도 평가",
+   "title_en": "Retrieval of Dual-Doppler Lidar Wind Fields at Jeju International Airport with Multi-Sensor Evaluation",
+   "journal": "한국전자파학회 논문지",
+   "year": 2025,
+   "volume": "36",
+   "issue": "12",
+   "fpage": "1211",
+   "lpage": "1223",
+   "biblio": "36(12), 1211–1223",
+   "doi": "10.5515/kjkiees.2025.36.12.1211",
+   "authors": [],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003286111"
+  },
+  {
+   "id": "ART002097305",
+   "title": "소형 기지국의 안테나 배열을 이용한 전송 다이버시티 기법",
+   "title_en": "Transmission Diversity Scheme Using Antenna Array of Small Cell",
+   "journal": "한국통신학회논문지",
+   "year": 2016,
+   "volume": "41",
+   "issue": "3",
+   "fpage": "301",
+   "lpage": "303",
+   "biblio": "41(3), 301–303",
+   "doi": "",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002097305"
+  },
+  {
+   "id": "ART002717108",
+   "title": "기체의 확산 실험의 목표와 활용 도구의 변화 과정 탐색: 도구와 이론 간의 상호 연관을 중심으로",
+   "title_en": "Exploring the change of experimental purpose and tools used in experiments for diffusion of gas: Focusing on the relation between the tools and theories",
+   "journal": "학습자중심교과교육연구",
+   "year": 2021,
+   "volume": "21",
+   "issue": "9",
+   "fpage": "845",
+   "lpage": "864",
+   "biblio": "21(9), 845–864",
+   "doi": "",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jongho Baek"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002717108"
+  },
+  {
+   "id": "ART002568171",
+   "title": "문제의 구성을 강조한 프로그램에서 나타난 탐구 문제와 과학적 추론의 관련성 탐색 -삼투 현상 탐구 활동을 중심으로-",
+   "title_en": "Exploring the Relationships between Inquiry Problems and Scientific Reasoning in the Program Emphasized Construction of Problem: Focus on Inquiry About Osmosis",
+   "journal": "한국과학교육학회지",
+   "year": 2020,
+   "volume": "40",
+   "issue": "1",
+   "fpage": "77",
+   "lpage": "87",
+   "biblio": "40(1), 77–87",
+   "doi": "10.14697/jkase.2020.40.1.77",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jongho Baek"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002568171"
+  },
+  {
+   "id": "ART002187067",
+   "title": "대학생들의 융합형 문제 해결 활동에서 문제발견 및 과학기술 분야 활용 양상 분석",
+   "title_en": "An Analysis on the Characteristics of Problem-Finding and the Aspects of Using Science and Technology of Undergraduate Students’ Convergence Problem Solving Activity",
+   "journal": "한국과학교육학회지",
+   "year": 2016,
+   "volume": "36",
+   "issue": "6",
+   "fpage": "869",
+   "lpage": "876",
+   "biblio": "36(6), 869–876",
+   "doi": "10.14697/jkase.2016.36.6.0867",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jongho Baek"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002187067"
+  },
+  {
+   "id": "ART002802477",
+   "title": "중학생의 화학 반응식 및 작성 과정에 대한 이해 특성 탐색",
+   "title_en": "The Characteristics of Middle School Students’ Understanding about Chemical Equations and Balancing Process of Chemical Equations",
+   "journal": "현장과학교육",
+   "year": 2021,
+   "volume": "15",
+   "issue": "5",
+   "fpage": "468",
+   "lpage": "485",
+   "biblio": "15(5), 468–485",
+   "doi": "10.15737/ssj.15.5.202112.468",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jongho Baek"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002802477"
+  },
+  {
+   "id": "ART002027603",
+   "title": "예비 과학교사의 탐구지도 경험에 관한 사례연구: 탐구의 인식과 실천 사이의 딜레마 해소를 중심으로",
+   "title_en": "A Case Study on the Inquiry Guidance Experiences of Pre-Service Science Teachers : Resolving the Dilemmas between Cognition and Practice of Inquiry",
+   "journal": "한국과학교육학회지",
+   "year": 2015,
+   "volume": "35",
+   "issue": "4",
+   "fpage": "573",
+   "lpage": "584",
+   "biblio": "35(4), 573–584",
+   "doi": "10.14697/jkase.2015.35.4.0573",
+   "authors": [
+    {
+     "name": "조성민",
+     "affiliation": "서울대학교",
+     "english": "Seong-Min Cho"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울대학교",
+     "english": "Jongho Baek"
+    }
+   ],
+   "citations_kci": 32,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002027603"
+  },
+  {
+   "id": "ART001508694",
+   "title": "HCl(aq) + Mg(s) 반응의 반응속도 정량 측정 방법 개선 -조작의 편이성과 재현성을 고려하여-",
+   "title_en": "Improvement of Quantitative Detection Method of Reaction Rate Between HCl(aq) and Mg(s) - for Simplicity of Manipulation and Reproducibility -",
+   "journal": "현장과학교육",
+   "year": 2010,
+   "volume": "4",
+   "issue": "2",
+   "fpage": "74",
+   "lpage": "79",
+   "biblio": "4(2), 74–79",
+   "doi": "10.15737/ssj.4.2.201008.74",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "서울대학교",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001508694"
+  },
+  {
+   "id": "ART002266449",
+   "title": "계층 부호화된 UHD 콘텐츠의 MMT PI 기반 장면구성 정보 설계 및 구현",
+   "title_en": "Design and Implementation of MMT PI-based Scene Composition Information for Hierarchically Encoded UHD Contents",
+   "journal": "방송공학회 논문지",
+   "year": 2017,
+   "volume": "22",
+   "issue": "5",
+   "fpage": "560",
+   "lpage": "569",
+   "biblio": "22(5), 560–569",
+   "doi": "10.5909/jbe.2017.22.5.560",
+   "authors": [
+    {
+     "name": "홍선영",
+     "affiliation": "서울여자대학교",
+     "english": "HONGSUNYOUNG"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002266449"
+  },
+  {
+   "id": "ART002503041",
+   "title": "문제기반학습(Problem-Based learning) 프로그램에서 과학사 및 과학철학 기반 융합 문제를 해결한 이공계열과 인문사회계열 대학생들의 사례연구",
+   "title_en": "A Case Study of Undergraduate Students majoring in Science/Engineering and Humanities/Social Sciences who Solved the Convergence Problem based on History and Philosophy of Science in Problem-Based Learning Program",
+   "journal": "한국과학교육학회지",
+   "year": 2019,
+   "volume": "39",
+   "issue": "4",
+   "fpage": "499",
+   "lpage": "510",
+   "biblio": "39(4), 499–510",
+   "doi": "10.14697/jkase.2019.39.4.499",
+   "authors": [
+    {
+     "name": "이종혁",
+     "affiliation": "서울대학교",
+     "english": "Jong-Hyeok Lee"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jongho Baek"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002503041"
+  },
+  {
+   "id": "ART002924727",
+   "title": "물질의 성질 및 물질의 변화 영역에서 중학생들의 학업성취 특성 분석 : 2009 개정 교육과정 시기 국가수준 학업성취도 평가 결과를 중심으로",
+   "title_en": "Analysis on the Characteristics of Academic Achievement About ‘properties of matter’ and ‘change of matter’: Focusing on the Results of the National Assessment of Educational Achievement (NAEA) in the 2009 Revised Curriculum",
+   "journal": "대한화학회지",
+   "year": 2022,
+   "volume": "66",
+   "issue": "6",
+   "fpage": "493",
+   "lpage": "508",
+   "biblio": "66(6), 493–508",
+   "doi": "",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "최원호",
+     "affiliation": "순천대학교",
+     "english": "Wonho Choi"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002924727"
+  },
+  {
+   "id": "ART001958815",
+   "title": "이 기종 망에서의 UHD 비디오 전송을 위한 MMT 기반 방송 시스템 설계",
+   "title_en": "Design of MMT-based Broadcasting System for UHD Video Streaming over Heterogeneous Networks",
+   "journal": "방송공학회 논문지",
+   "year": 2015,
+   "volume": "20",
+   "issue": "1",
+   "fpage": "16",
+   "lpage": "25",
+   "biblio": "20(1), 16–25",
+   "doi": "10.5909/jbe.2015.20.1.16",
+   "authors": [
+    {
+     "name": "손예진",
+     "affiliation": "서울여자대학교",
+     "english": ""
+    },
+    {
+     "name": "조민주",
+     "affiliation": "서울여자대학교",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 12,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001958815"
+  },
+  {
+   "id": "ART002266459",
+   "title": "MMT 기반 계층 부호화된 UHD 콘텐츠의 안정적인 수신을 위한 수신 버퍼 모델 설계 및 구현",
+   "title_en": "Design and Implementation of Receiver’s Buffer Model for Stably Receiving a Hierarchically Encoded UHD Content Based on MMT",
+   "journal": "방송공학회 논문지",
+   "year": 2017,
+   "volume": "22",
+   "issue": "5",
+   "fpage": "570",
+   "lpage": "578",
+   "biblio": "22(5), 570–578",
+   "doi": "10.5909/jbe.2017.22.5.570",
+   "authors": [
+    {
+     "name": "송슬기",
+     "affiliation": "서울여자대학교",
+     "english": "SongSeulki"
+    },
+    {
+     "name": "방정호",
+     "affiliation": "서울여자대학교",
+     "english": "Bang, Jong Ho"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002266459"
+  },
+  {
+   "id": "ART002009258",
+   "title": "이기종망 환경에서의 지상파 UHD 방송을 위한 MMT 기반 서비스 시그널링 구조 설계",
+   "title_en": "Design of Service Signaling Structure based on MMT for Terrestrial UHD Broadcasting Systems in Heterogeneous Network",
+   "journal": "한국위성정보통신학회논문지",
+   "year": 2015,
+   "volume": "10",
+   "issue": "2",
+   "fpage": "54",
+   "lpage": "59",
+   "biblio": "10(2), 54–59",
+   "doi": "",
+   "authors": [
+    {
+     "name": "서민재",
+     "affiliation": "서울여자대학교",
+     "english": "Minjae Seo"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002009258"
+  },
+  {
+   "id": "ART002127086",
+   "title": "과학탐구와 디자인 융합교육 프로그램 개발: 부력의 원리와수영복 만들기",
+   "title_en": "Development of Convergence Education Program for Scientific Inquiry and Design: Buoyancy Principles and Swimsuit Design",
+   "journal": "현장과학교육",
+   "year": 2016,
+   "volume": "10",
+   "issue": "2",
+   "fpage": "182",
+   "lpage": "194",
+   "biblio": "10(2), 182–194",
+   "doi": "10.15737/ssj.10.2.201606.182",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "서울대학교",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "조영환",
+     "affiliation": "서울대학교",
+     "english": "Cho, Young Hoan"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002127086"
+  },
+  {
+   "id": "ART002325406",
+   "title": "Design of 8K Broadcasting System based on MMT over Heterogeneous Networks",
+   "title_en": "Design of 8K Broadcasting System based on MMT over Heterogeneous Networks",
+   "journal": "KSII Transactions on Internet and Information Systems",
+   "year": 2017,
+   "volume": "11",
+   "issue": "8",
+   "fpage": "4077",
+   "lpage": "4091",
+   "biblio": "11(8), 4077–4091",
+   "doi": "10.3837/tiis.2017.08.018",
+   "authors": [
+    {
+     "name": "손예진",
+     "affiliation": "서울여자대학교",
+     "english": ""
+    },
+    {
+     "name": "조민주",
+     "affiliation": "서울여자대학교",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 1,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002325406"
+  },
+  {
+   "id": "ART001950458",
+   "title": "이기종망에서 계층 부호화된 UHD 방송을 위한 서비스아키텍처 구현",
+   "title_en": "Implementation of Service Architecture for Hierarchical UHD Broadcasting over Heterogeneous Networks",
+   "journal": "한국위성정보통신학회논문지",
+   "year": 2014,
+   "volume": "9",
+   "issue": "4",
+   "fpage": "38",
+   "lpage": "41",
+   "biblio": "9(4), 38–41",
+   "doi": "",
+   "authors": [
+    {
+     "name": "서민재",
+     "affiliation": "서울여자대학교",
+     "english": "Minjae Seo"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001950458"
+  },
+  {
+   "id": "ART001872898",
+   "title": "탐구 실험을 활용한 과학교사 논변 과제 개발과정에서 드러난 쟁점 및 수정 효과: 기체에 대한 샤를의 법칙 실험 사례",
+   "title_en": "Issues and Effects in Developing Inquiry-Based Argumentation Task for Science Teachers: A Case of Charles’ Law Experiment",
+   "journal": "한국과학교육학회지",
+   "year": 2014,
+   "volume": "34",
+   "issue": "2",
+   "fpage": "79",
+   "lpage": "92",
+   "biblio": "34(2), 79–92",
+   "doi": "10.14697/jkase.2014.34.2.0079",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "서울대학교",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "황세영",
+     "affiliation": "서울대학교",
+     "english": "Seyoung Hwang"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001872898"
+  },
+  {
+   "id": "ART001750503",
+   "title": "임베디드 소프트웨어의 인터페이스 결함허용성 향상 기법",
+   "title_en": "A Method for Improving Interface Fault Tolerance in the Embedded Software",
+   "journal": "인터넷정보학회논문지",
+   "year": 2013,
+   "volume": "14",
+   "issue": "1",
+   "fpage": "31",
+   "lpage": "39",
+   "biblio": "14(1), 31–39",
+   "doi": "10.7472/jksii.2013.14.31",
+   "authors": [
+    {
+     "name": "최인화",
+     "affiliation": "서울여자대학교",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    },
+    {
+     "name": "황준",
+     "affiliation": "서울여자대학교",
+     "english": "Hwang， Jun"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001750503"
+  },
+  {
+   "id": "ART001359011",
+   "title": "국방연구개발 전략 수립을 위한 R&D거버넌스 연구",
+   "title_en": "A Study on Strategic R&D Governance for Defense Sector",
+   "journal": "기술혁신연구",
+   "year": 2009,
+   "volume": "17",
+   "issue": "1",
+   "fpage": "149",
+   "lpage": "178",
+   "biblio": "17(1), 149–178",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이주성",
+     "affiliation": "연세대학교",
+     "english": "Joosung Lee"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "연세대학교",
+     "english": "Jong-Ho Baek"
+    },
+    {
+     "name": "남미영",
+     "affiliation": "연세대학교",
+     "english": "Mi-Young Nam"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001359011"
+  },
+  {
+   "id": "ART001635675",
+   "title": "보일의 법칙과 샤를의 법칙 정량 실험에 모두 사용 가능한 빨대 기구 개발 -학교 현장에 적용 가능한 실험 제안-",
+   "title_en": "A Development of a Straw Apparatus Usable for Both Boyle's Law and Charles' Law Quantitative Experiments -A Suggestion of a Suitable Experiment for Secondary School-",
+   "journal": "현장과학교육",
+   "year": 2012,
+   "volume": "6",
+   "issue": "1",
+   "fpage": "41",
+   "lpage": "49",
+   "biblio": "6(1), 41–49",
+   "doi": "10.15737/ssj.6.1.201202.41",
+   "authors": [
+    {
+     "name": "안지훈",
+     "affiliation": "서울대학교",
+     "english": "Jihoon Ahn"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울대학교",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "김미숙",
+     "affiliation": "서울대학교",
+     "english": "Misook Kim"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001635675"
+  },
+  {
+   "id": "ART001857220",
+   "title": "무선 네트워크 자원 효율 향상을 위한 비디오 픽처 기반 오류 제어 기법",
+   "title_en": "A Video Pictures-based Error Control Method for Improving Resources Efficiency over Wireless Networks",
+   "journal": "한국항행학회논문지",
+   "year": 2014,
+   "volume": "18",
+   "issue": "1",
+   "fpage": "67",
+   "lpage": "73",
+   "biblio": "18(1), 67–73",
+   "doi": "10.12673/jkoni.2014.18.1.67",
+   "authors": [
+    {
+     "name": "손예진",
+     "affiliation": "서울여자대학교",
+     "english": ""
+    },
+    {
+     "name": "이웅재",
+     "affiliation": "서울여자대학교",
+     "english": "Woongjae Lee"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001857220"
+  },
+  {
+   "id": "ART002435825",
+   "title": "지상파 UHD 콘텐츠 전송 스케줄러 설계 및 구현",
+   "title_en": "Design and Implementation of Transmission Scheduler for Terrestrial UHD Contents",
+   "journal": "방송공학회 논문지",
+   "year": 2019,
+   "volume": "24",
+   "issue": "1",
+   "fpage": "118",
+   "lpage": "131",
+   "biblio": "24(1), 118–131",
+   "doi": "10.5909/jbe.2019.24.1.118",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    },
+    {
+     "name": "서민재",
+     "affiliation": "서울여자대학교",
+     "english": "Minjae Seo"
+    },
+    {
+     "name": "유경아",
+     "affiliation": "서울여자대학교",
+     "english": "Kyung-A Yu"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002435825"
+  },
+  {
+   "id": "ART002443491",
+   "title": "Implementation Method for DASH-based Free-viewpoint Video Streaming System",
+   "title_en": "Implementation Method for DASH-based Free-viewpoint Video Streaming System",
+   "journal": "인터넷정보학회논문지",
+   "year": 2019,
+   "volume": "20",
+   "issue": "1",
+   "fpage": "47",
+   "lpage": "55",
+   "biblio": "20(1), 47–55",
+   "doi": "10.7472/jksii.2019.20.1.47",
+   "authors": [
+    {
+     "name": "서민재",
+     "affiliation": "서울여자대학교",
+     "english": "Minjae Seo"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002443491"
+  },
+  {
+   "id": "ART002501007",
+   "title": "An Asynchronous-Driven Node.js Based Intermediary-free Direct Deal Distribution Platform Converged with Cloud Service",
+   "title_en": "An Asynchronous-Driven Node.js Based Intermediary-free Direct Deal Distribution Platform Converged with Cloud Service",
+   "journal": "KSII Transactions on Internet and Information Systems",
+   "year": 2019,
+   "volume": "13",
+   "issue": "8",
+   "fpage": "4212",
+   "lpage": "4226",
+   "biblio": "13(8), 4212–4226",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이송연",
+     "affiliation": "서울여자대학교",
+     "english": "LEE SONG YEON"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002501007"
+  },
+  {
+   "id": "ART002320290",
+   "title": "Design and Implementation of Customized Protocol and Smartphone App for the All-in-One Sensor Device",
+   "title_en": "Design and Implementation of Customized Protocol and Smartphone App for the All-in-One Sensor Device",
+   "journal": "인터넷정보학회논문지",
+   "year": 2018,
+   "volume": "19",
+   "issue": "1",
+   "fpage": "19",
+   "lpage": "26",
+   "biblio": "19(1), 19–26",
+   "doi": "10.7472/jksii.2018.19.1.19",
+   "authors": [
+    {
+     "name": "방정호",
+     "affiliation": "서울여자대학교",
+     "english": "Bang, Jong Ho"
+    },
+    {
+     "name": "이송연",
+     "affiliation": "서울여자대학교",
+     "english": "LEE SONG YEON"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002320290"
+  },
+  {
+   "id": "ART001659578",
+   "title": "CAP 기반 ATSC Mobile DTV 재난방송 시스템 설계 및 구현",
+   "title_en": "Design and Implementation on CAP-based Emergency Alert Broadcasting System for ATSC Mobile DTV",
+   "journal": "한국항행학회논문지",
+   "year": 2012,
+   "volume": "16",
+   "issue": "2",
+   "fpage": "287",
+   "lpage": "296",
+   "biblio": "16(2), 287–296",
+   "doi": "",
+   "authors": [
+    {
+     "name": "조민주",
+     "affiliation": "서울여자대학교",
+     "english": ""
+    },
+    {
+     "name": "최인화",
+     "affiliation": "서울여자대학교",
+     "english": ""
+    },
+    {
+     "name": "황준",
+     "affiliation": "서울여자대학교",
+     "english": "Hwang， Jun"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001659578"
+  },
+  {
+   "id": "ART002816936",
+   "title": "Design and Implementation of a Service Platform that Recommends the Optimal Shortest Distance as a Patrol Route",
+   "title_en": "Design and Implementation of a Service Platform that Recommends the Optimal Shortest Distance as a Patrol Route",
+   "journal": "인터넷정보학회논문지",
+   "year": 2022,
+   "volume": "23",
+   "issue": "1",
+   "fpage": "1",
+   "lpage": "9",
+   "biblio": "23(1), 1–9",
+   "doi": "",
+   "authors": [
+    {
+     "name": "조유민",
+     "affiliation": "서울여자대학교",
+     "english": "JOYUMIN"
+    },
+    {
+     "name": "장예진",
+     "affiliation": "서울여자대학교",
+     "english": "Ye-jin Jang"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002816936"
+  },
+  {
+   "id": "ART001664594",
+   "title": "방송 수신 소프트웨어의 사용자 요구 품질 향상이 가능한 예외상황 테스트케이스 자동생성 기법",
+   "title_en": "Automatic Generation Method of Exceptional Test Cases for improving User Requirement Quality on Broadcast Receiver Software",
+   "journal": "방송공학회 논문지",
+   "year": 2012,
+   "volume": "17",
+   "issue": "3",
+   "fpage": "529",
+   "lpage": "539",
+   "biblio": "17(3), 529–539",
+   "doi": "10.5909/jbe.2012.17.3.529",
+   "authors": [
+    {
+     "name": "최인화",
+     "affiliation": "서울여자대학교",
+     "english": ""
+    },
+    {
+     "name": "조민주",
+     "affiliation": "서울여자대학교",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    },
+    {
+     "name": "황준",
+     "affiliation": "서울여자대학교",
+     "english": "Hwang， Jun"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001664594"
+  },
+  {
+   "id": "ART001422734",
+   "title": "분자확산에 대한 이론적 고찰과 탐구실험을 통한 예비교사의 개념변화",
+   "title_en": "Theoretical Investigation on Molecular Diffusion and Conceptual Change of Preservice Teachers by Inquiry Experiment",
+   "journal": "한국과학교육학회지",
+   "year": 2010,
+   "volume": "30",
+   "issue": "1",
+   "fpage": "80",
+   "lpage": "93",
+   "biblio": "30(1), 80–93",
+   "doi": "",
+   "authors": [
+    {
+     "name": "성숙경",
+     "affiliation": "서울경일고등학교",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울대학교",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001422734"
+  },
+  {
+   "id": "ART001728753",
+   "title": "멀티모드 이동 방송용 EWS(Emergency Warning System) 송ㆍ수신 시스템 설계 및 구",
+   "title_en": "Design and Implementation of the Multi-Mode Mobile Broadcasting EWS Encoding and Decoding Systems",
+   "journal": "한국통신학회논문지C",
+   "year": 2012,
+   "volume": "37",
+   "issue": "12",
+   "fpage": "1281",
+   "lpage": "1288",
+   "biblio": "37(12), 1281–1288",
+   "doi": "",
+   "authors": [
+    {
+     "name": "권기원",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "박용석",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "박세호",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001728753"
+  },
+  {
+   "id": "ART002030406",
+   "title": "문제 해결 중심 탐구실험에서 예비 화학교사들이 경험한 어려움에 대한 연구",
+   "title_en": "An Investigation on Pre-service Chemistry Teachers’ Difficulties in Practice of Inquiry-based Experiment",
+   "journal": "대한화학회지",
+   "year": 2015,
+   "volume": "59",
+   "issue": "5",
+   "fpage": "434",
+   "lpage": "444",
+   "biblio": "59(5), 434–444",
+   "doi": "10.5012/jkcs.2015.59.5.434",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "서울대학교",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "최취임",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "Dae Hong Jeong"
+    }
+   ],
+   "citations_kci": 15,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002030406"
+  },
+  {
+   "id": "ART002520063",
+   "title": "Design and Satisfaction Analysis of Embedded IoT Course",
+   "title_en": "Design and Satisfaction Analysis of Embedded IoT Course",
+   "journal": "인터넷정보학회논문지",
+   "year": 2019,
+   "volume": "20",
+   "issue": "5",
+   "fpage": "19",
+   "lpage": "26",
+   "biblio": "20(5), 19–26",
+   "doi": "10.7472/jksii.2019.20.5.19",
+   "authors": [
+    {
+     "name": "홍준기",
+     "affiliation": "영산대학교",
+     "english": "Jun-Ki Hong"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    },
+    {
+     "name": "강민구",
+     "affiliation": "한신대학교",
+     "english": "Min-goo Kang"
+    },
+    {
+     "name": "홍성찬",
+     "affiliation": "한신대학교",
+     "english": "Hong, Sung Chan"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002520063"
+  },
+  {
+   "id": "ART002557312",
+   "title": "재활용수의 선택적 자동공급이 가능한 플라스틱류 양변기 소비자 선호도에 관한 연구",
+   "title_en": "A Study on Consumer Preference for Plastic Toilet Seats with Selective Automatic Supply of Recycled Water",
+   "journal": "산업진흥연구",
+   "year": 2020,
+   "volume": "5",
+   "issue": "1",
+   "fpage": "13",
+   "lpage": "20",
+   "biblio": "5(1), 13–20",
+   "doi": "10.21186/ipr.2020.5.1.013",
+   "authors": [
+    {
+     "name": "최태월",
+     "affiliation": "한국기술교육대학교",
+     "english": "Choi Tae Wol"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "(주)엠에스테크",
+     "english": "Jong-Ho Baeg"
+    },
+    {
+     "name": "배상목",
+     "affiliation": "혜전대학교",
+     "english": "Sangmok Bae"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002557312"
+  },
+  {
+   "id": "ART002164691",
+   "title": "순수한 원소 불꽃색 관찰을 위한 불꽃 반응 실험 방법 개선 - 물질의 용해도를 고려하여 -",
+   "title_en": "Improvement of the Flame Reaction Experiment for Observation of Pure Element Flame Color - Considering the Solubility of Materials -",
+   "journal": "현장과학교육",
+   "year": 2016,
+   "volume": "10",
+   "issue": "3",
+   "fpage": "236",
+   "lpage": "244",
+   "biblio": "10(3), 236–244",
+   "doi": "10.15737/ssj.10.3.201610.236",
+   "authors": [
+    {
+     "name": "정신영",
+     "affiliation": "서울대학교",
+     "english": "Jeong Sinyoung"
+    },
+    {
+     "name": "조유진",
+     "affiliation": "서울대학교",
+     "english": "Yoojin Cho"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울대학교",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002164691"
+  },
+  {
+   "id": "ART002245330",
+   "title": "하이브리드 망 환경에서 부가데이터 서비스를 위한 Mobile MMT 기반 데이터 송수신 구조 설계",
+   "title_en": "Design of Transmission / Receiver Structure for an Additional Data Service based on Mobile MMT in Hybrid Network Environment",
+   "journal": "한국위성정보통신학회논문지",
+   "year": 2017,
+   "volume": "12",
+   "issue": "2",
+   "fpage": "94",
+   "lpage": "98",
+   "biblio": "12(2), 94–98",
+   "doi": "",
+   "authors": [
+    {
+     "name": "송슬기",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "류영수",
+     "affiliation": "전자부품연구원",
+     "english": "Young Su Ryu"
+    },
+    {
+     "name": "박경원",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    },
+    {
+     "name": "권기원",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002245330"
+  },
+  {
+   "id": "ART002643363",
+   "title": "Improved Slow Charge Scheme for non-communication Electric Vehiclesby Predicting Charge Demand",
+   "title_en": "Improved Slow Charge Scheme for non-communication Electric Vehiclesby Predicting Charge Demand",
+   "journal": "인터넷정보학회논문지",
+   "year": 2020,
+   "volume": "21",
+   "issue": "5",
+   "fpage": "39",
+   "lpage": "48",
+   "biblio": "21(5), 39–48",
+   "doi": "10.7472/jksii.2020.21.5.39",
+   "authors": [
+    {
+     "name": "장태욱",
+     "affiliation": "서울여자대학교",
+     "english": "Tae Uk Chang"
+    },
+    {
+     "name": "류영수",
+     "affiliation": "전자부품연구원",
+     "english": "Young Su Ryu"
+    },
+    {
+     "name": "권기원",
+     "affiliation": "한국전자기술연구원",
+     "english": "Kwon KiWon"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002643363"
+  },
+  {
+   "id": "ART001702055",
+   "title": "Non-DASH 클라이언트상에서 DASH 서비스 제공 가능한 Smart AP 설계",
+   "title_en": "Design of Smart AP for DASH Service in Non-DASH Client",
+   "journal": "한국위성정보통신학회논문지",
+   "year": 2012,
+   "volume": "7",
+   "issue": "2",
+   "fpage": "47",
+   "lpage": "53",
+   "biblio": "7(2), 47–53",
+   "doi": "",
+   "authors": [
+    {
+     "name": "전성희",
+     "affiliation": "서울여자대학교",
+     "english": ""
+    },
+    {
+     "name": "조민주",
+     "affiliation": "서울여자대학교",
+     "english": ""
+    },
+    {
+     "name": "이웅재",
+     "affiliation": "서울여자대학교 정보미디어대학 미디어학부",
+     "english": "Woongjae Lee"
+    },
+    {
+     "name": "황준",
+     "affiliation": "서울여자대학교",
+     "english": "Hwang， Jun"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001702055"
+  },
+  {
+   "id": "ART002462363",
+   "title": "Design and Implementation of Intelligent IP Switch with Packet FEC for Ensuring Reliability of ATSC 3.0 Broadcast Streams",
+   "title_en": "Design and Implementation of Intelligent IP Switch with Packet FEC for Ensuring Reliability of ATSC 3.0 Broadcast Streams",
+   "journal": "인터넷정보학회논문지",
+   "year": 2019,
+   "volume": "20",
+   "issue": "2",
+   "fpage": "21",
+   "lpage": "27",
+   "biblio": "20(2), 21–27",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이송연",
+     "affiliation": "서울여자대학교",
+     "english": "LEE SONG YEON"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    },
+    {
+     "name": "단현석",
+     "affiliation": "(주)ATBIS",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002462363"
+  },
+  {
+   "id": "ART002302902",
+   "title": "학교의 변화를 마주한 과학 교사들의 인식과 수업 실천에서 나타난 도전과 변화",
+   "title_en": "Science Teachers’ Recognition of the Changing School Environment and Challenges for Teaching Practices",
+   "journal": "한국과학교육학회지",
+   "year": 2017,
+   "volume": "37",
+   "issue": "6",
+   "fpage": "937",
+   "lpage": "949",
+   "biblio": "37(6), 937–949",
+   "doi": "10.14697/jkase.2017.37.6.937",
+   "authors": [
+    {
+     "name": "지영래",
+     "affiliation": "서울대학교",
+     "english": "Youngrae Ji"
+    },
+    {
+     "name": "심현표",
+     "affiliation": "한국교육과정평가원",
+     "english": "Hyeon-Pyo Shim"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "박형용",
+     "affiliation": "서울대학교",
+     "english": "Park, Hyoung-yong"
+    }
+   ],
+   "citations_kci": 10,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002302902"
+  },
+  {
+   "id": "ART002523258",
+   "title": "2015 개정 교육과정‘과학탐구실험’운영 실태 조사",
+   "title_en": "An Investigation on the Implementation of the ‘Scientific Inquiry Experiment’ of the 2015 Revised Curriculum",
+   "journal": "한국과학교육학회지",
+   "year": 2019,
+   "volume": "39",
+   "issue": "5",
+   "fpage": "669",
+   "lpage": "679",
+   "biblio": "39(5), 669–679",
+   "doi": "10.14697/jkase.2019.39.5.669",
+   "authors": [
+    {
+     "name": "변태진",
+     "affiliation": "한국교육과정평가원",
+     "english": "Taejin Byun"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "심현표",
+     "affiliation": "한국교육과정평가원",
+     "english": "Hyeon-Pyo Shim"
+    },
+    {
+     "name": "이동원",
+     "affiliation": "한국교육과정평가원",
+     "english": "Dongwon Lee"
+    }
+   ],
+   "citations_kci": 42,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002523258"
+  },
+  {
+   "id": "ART001424815",
+   "title": "DSP 기반 DRM 수신기 구현",
+   "title_en": "An Implementation of the DSP-based Digital Radio Modiale Receiver",
+   "journal": "대한임베디드공학회논문지",
+   "year": 2008,
+   "volume": "3",
+   "issue": "4",
+   "fpage": "235",
+   "lpage": "243",
+   "biblio": "3(4), 235–243",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박경원",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "김성준",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "서정욱",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "권기원",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "박세호",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001424815"
+  },
+  {
+   "id": "ART002846687",
+   "title": "기초 탐구 기반의 초등 과학과 교수ㆍ학습 자료 개발",
+   "title_en": "Development of Teaching and Learning Materials for Elementary Science Based on Basic Inquiry",
+   "journal": "현장과학교육",
+   "year": 2022,
+   "volume": "16",
+   "issue": "2",
+   "fpage": "225",
+   "lpage": "241",
+   "biblio": "16(2), 225–241",
+   "doi": "10.15737/ssj.16.2.202205.225",
+   "authors": [
+    {
+     "name": "유은정",
+     "affiliation": "한국교육과정평가원",
+     "english": "Yu Eun-Jeong"
+    },
+    {
+     "name": "김성기",
+     "affiliation": "한국교육과정평가원",
+     "english": "Kim Sungki"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "동효관",
+     "affiliation": "한국교육과정평가원",
+     "english": "Hyokwan Dong"
+    },
+    {
+     "name": "이신영",
+     "affiliation": "한국교육과정평가원",
+     "english": "Shinyoung Lee"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002846687"
+  },
+  {
+   "id": "ART001930682",
+   "title": "차세대 지상파 4K UHD & HD 융합방송을 위한 전송 시스템 개발에 관한 연구",
+   "title_en": "A Study of Development of Transmission Systems for Next-generation Terrestrial 4K UHD & HD Convergence Broadcasting",
+   "journal": "방송공학회 논문지",
+   "year": 2014,
+   "volume": "19",
+   "issue": "6",
+   "fpage": "767",
+   "lpage": "788",
+   "biblio": "19(6), 767–788",
+   "doi": "10.5909/jbe.2014.19.6.767",
+   "authors": [
+    {
+     "name": "오종규",
+     "affiliation": "건국대학교",
+     "english": ""
+    },
+    {
+     "name": "원용주",
+     "affiliation": "건국대학교",
+     "english": ""
+    },
+    {
+     "name": "이진섭",
+     "affiliation": "건국대학교",
+     "english": "Jinseop Lee"
+    },
+    {
+     "name": "김용환",
+     "affiliation": "전자부품연구원",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    },
+    {
+     "name": "김준태",
+     "affiliation": "건국대학교",
+     "english": "Joon-Tae Kim"
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001930682"
+  },
+  {
+   "id": "ART002647238",
+   "title": "2015 개정 교육과정 ‘과학탐구실험’ 평가 도구 및 평가 현황 탐색",
+   "title_en": "An Investigation on the Assessment Tool and Status of Assessment in the ‘Scientific Inquiry Experiment’ of the 2015 Revised Curriculum",
+   "journal": "한국과학교육학회지",
+   "year": 2020,
+   "volume": "40",
+   "issue": "5",
+   "fpage": "515",
+   "lpage": "529",
+   "biblio": "40(5), 515–529",
+   "doi": "10.14697/jkase.2020.40.5.515",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "변태진",
+     "affiliation": "한국교육과정평가원",
+     "english": "Taejin Byun"
+    },
+    {
+     "name": "이동원",
+     "affiliation": "한국교육과정평가원",
+     "english": "Dongwon Lee"
+    },
+    {
+     "name": "심현표",
+     "affiliation": "한국교육과정평가원",
+     "english": "Hyeon-Pyo Shim"
+    }
+   ],
+   "citations_kci": 13,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002647238"
+  },
+  {
+   "id": "ART002705905",
+   "title": "Flexibility 도입을 위한 Propylene glycol 기반 폴리올, 우레탄 변성 에폭시 합성 및 특성 분석",
+   "title_en": "Synthesis and Characterization of Propylene Glycol based Polyol and Urethane modified Epoxy Monomer for Flexibility",
+   "journal": "접착 및 계면",
+   "year": 2021,
+   "volume": "22",
+   "issue": "1",
+   "fpage": "8",
+   "lpage": "13",
+   "biblio": "22(1), 8–13",
+   "doi": "10.17702/jai.2021.21.1.8",
+   "authors": [
+    {
+     "name": "전재희",
+     "affiliation": "한국화학연구원",
+     "english": "Jaehee Jeon"
+    },
+    {
+     "name": "황치원",
+     "affiliation": "한국화학연구원",
+     "english": "Chiwon Hwang"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "한국화학연구원",
+     "english": "Jong-ho back"
+    },
+    {
+     "name": "임충선",
+     "affiliation": "한국화학연구원",
+     "english": "Choong-Sun Lim"
+    },
+    {
+     "name": "서봉국",
+     "affiliation": "한국화학연구원",
+     "english": "Bongkuk Seo"
+    },
+    {
+     "name": "유영창",
+     "affiliation": "한국화학연구원",
+     "english": "Youngchang Yu"
+    },
+    {
+     "name": "이원주",
+     "affiliation": "한국화학연구원",
+     "english": "Wonjoo Lee"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002705905"
+  },
+  {
+   "id": "ART002797948",
+   "title": "Design and Implementation of Disinfection Service Platform based on MVC Pattern Using Web/App",
+   "title_en": "Design and Implementation of Disinfection Service Platform based on MVC Pattern Using Web/App",
+   "journal": "인터넷정보학회논문지",
+   "year": 2021,
+   "volume": "22",
+   "issue": "6",
+   "fpage": "41",
+   "lpage": "49",
+   "biblio": "22(6), 41–49",
+   "doi": "",
+   "authors": [
+    {
+     "name": "장예진",
+     "affiliation": "서울여자대학교",
+     "english": "Ye-jin Jang"
+    },
+    {
+     "name": "조유민",
+     "affiliation": "서울여자대학교",
+     "english": "JOYUMIN"
+    },
+    {
+     "name": "신지인",
+     "affiliation": "서울여자대학교",
+     "english": "Ji-in Shin"
+    },
+    {
+     "name": "장윤정",
+     "affiliation": "서울여자대학교",
+     "english": "Yun-jeong Jang"
+    },
+    {
+     "name": "정다운",
+     "affiliation": "ADR Labs",
+     "english": "Da-woon Jeong"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002797948"
+  },
+  {
+   "id": "ART002454454",
+   "title": "Design and Implementation of Distributed Charge Signal Processing Software for Smart Slow and Quick Electric Vehicle Charge",
+   "title_en": "Design and Implementation of Distributed Charge Signal Processing Software for Smart Slow and Quick Electric Vehicle Charge",
+   "journal": "KSII Transactions on Internet and Information Systems",
+   "year": 2019,
+   "volume": "13",
+   "issue": "3",
+   "fpage": "1674",
+   "lpage": "1688",
+   "biblio": "13(3), 1674–1688",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Tae Uk Chang",
+     "affiliation": "Seoul Women’s University",
+     "english": ""
+    },
+    {
+     "name": "Youngsu Ryu",
+     "affiliation": "Korea Electronics Technology Institute",
+     "english": ""
+    },
+    {
+     "name": "Seulki Song",
+     "affiliation": "Korea Electronics Technology Institute",
+     "english": ""
+    },
+    {
+     "name": "권기원",
+     "affiliation": "전자부품연구원",
+     "english": "Kwon KiWon"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울여자대학교",
+     "english": "Baik Jong Ho"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002454454"
+  },
+  {
+   "id": "ART002695259",
+   "title": "과학교육에서 탐구 관련 국외 연구 동향 -탐구의 인식과 관점, 전략과 지원, 교사 전문성의 관점에서-",
+   "title_en": "International Research Trends Related to Inquiry in Science Education: Perception and Perspective on Inquiry, Support and Strategy for Inquiry, and Teacher Professional Development for Inquiry",
+   "journal": "한국과학교육학회지",
+   "year": 2021,
+   "volume": "41",
+   "issue": "1",
+   "fpage": "33",
+   "lpage": "46",
+   "biblio": "41(1), 33–46",
+   "doi": "",
+   "authors": [
+    {
+     "name": "유은정",
+     "affiliation": "한국교육과정평가원",
+     "english": "Yu Eun-Jeong"
+    },
+    {
+     "name": "변태진",
+     "affiliation": "한국교육과정평가원",
+     "english": "Taejin Byun"
+    },
+    {
+     "name": "백종호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "심현표",
+     "affiliation": "한국교육과정평가원",
+     "english": "Hyeon-Pyo Shim"
+    },
+    {
+     "name": "유금복",
+     "affiliation": "한국교육과정평가원",
+     "english": "Kumbok Ryu"
+    },
+    {
+     "name": "이동원",
+     "affiliation": "한국교육과정평가원",
+     "english": "Dongwon Lee"
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002695259"
+  },
+  {
+   "id": "ART002401747",
+   "title": "Nondestructive Estimation of Lean Meat Yield of South Korean Pig Carcasses Using Machine Vision Technique",
+   "title_en": "Nondestructive Estimation of Lean Meat Yield of South Korean Pig Carcasses Using Machine Vision Technique",
+   "journal": "한국축산식품학회지",
+   "year": 2018,
+   "volume": "38",
+   "issue": "5",
+   "fpage": "1109",
+   "lpage": "1119",
+   "biblio": "38(5), 1109–1119",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Santosh Lohumi",
+     "affiliation": "충남대학교",
+     "english": ""
+    },
+    {
+     "name": "Collins Wakholi",
+     "affiliation": "충남대학교",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "축산물품질평가원",
+     "english": "Jong Ho Baek"
+    },
+    {
+     "name": "김병도",
+     "affiliation": "축산물품질평가원",
+     "english": "Byeoung Do Kim"
+    },
+    {
+     "name": "강세주",
+     "affiliation": "축산물품질평가원",
+     "english": "Sejoo Kang"
+    },
+    {
+     "name": "김학성",
+     "affiliation": "축산물품질평가원",
+     "english": "Hak Sung Kim"
+    },
+    {
+     "name": "윤영권",
+     "affiliation": "축산물품질평가원",
+     "english": "Yeongkwon Yun"
+    },
+    {
+     "name": "이왕열",
+     "affiliation": "축산물품질평가원",
+     "english": "Wang Yeol Lee"
+    },
+    {
+     "name": "윤성호",
+     "affiliation": "축산물품질평가원",
+     "english": "Sung Ho Yoon"
+    },
+    {
+     "name": "조병관",
+     "affiliation": "충남대학교",
+     "english": "Cho, Byoung Kwan"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 7,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002401747"
+  },
+  {
+   "id": "ART002476095",
+   "title": "Erratum to: Nondestructive Estimation of Lean Meat Yield of South Korean Pig Carcasses Using Machine Vision Technique",
+   "title_en": "Erratum to: Nondestructive Estimation of Lean Meat Yield of South Korean Pig Carcasses Using Machine Vision Technique",
+   "journal": "한국축산식품학회지",
+   "year": 2019,
+   "volume": "39",
+   "issue": "3",
+   "fpage": "520",
+   "lpage": "520",
+   "biblio": "39(3), 520",
+   "doi": "",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "축산물품질평가원",
+     "english": "Jong Ho Baek"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002476095"
+  }
+ ]
+}

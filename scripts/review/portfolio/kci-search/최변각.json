@@ -1,6 +1,6 @@
 {
  "name": "최변각",
- "checkedAt": "2026-12-17",
+ "checkedAt": "2027-01-01",
  "total": 9,
  "records": [
   {
@@ -67,6 +67,34 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001274996"
   },
   {
+   "id": "ART001340834",
+   "title": "제 1, 2차 대한민국 남극운석 탐사에 의해 수집된 O-콘드라이트의 변성온도",
+   "title_en": "Metamorpihic Temperatures of Equilibrated Ordinary Chondrites Revovered by the 1st and 2nd Korea Expedition for Antarctic Meteorites",
+   "journal": "지질학회지",
+   "year": 2009,
+   "volume": "45",
+   "issue": "2",
+   "fpage": "157",
+   "lpage": "171",
+   "biblio": "45(2), 157–171",
+   "doi": "",
+   "authors": [
+    {
+     "name": "한장미",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "최변각",
+     "affiliation": "서울대학교",
+     "english": "Byeon-Gak Choi"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001340834"
+  },
+  {
    "id": "ART001160016",
    "title": "두원운석의 희토류원소 존재도 및 지구화학적 의의",
    "title_en": "Abundance of Rara Earth Element in Duwon Meteorite and Its Geochemical Significance",
@@ -98,34 +126,6 @@
    "citations_kci": 2,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001160016"
-  },
-  {
-   "id": "ART001340834",
-   "title": "제 1, 2차 대한민국 남극운석 탐사에 의해 수집된 O-콘드라이트의 변성온도",
-   "title_en": "Metamorpihic Temperatures of Equilibrated Ordinary Chondrites Revovered by the 1st and 2nd Korea Expedition for Antarctic Meteorites",
-   "journal": "지질학회지",
-   "year": 2009,
-   "volume": "45",
-   "issue": "2",
-   "fpage": "157",
-   "lpage": "171",
-   "biblio": "45(2), 157–171",
-   "doi": "",
-   "authors": [
-    {
-     "name": "한장미",
-     "affiliation": "서울대학교",
-     "english": ""
-    },
-    {
-     "name": "최변각",
-     "affiliation": "서울대학교",
-     "english": "Byeon-Gak Choi"
-    }
-   ],
-   "citations_kci": 3,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001340834"
   },
   {
    "id": "ART001412632",

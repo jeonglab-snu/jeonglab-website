@@ -1,7 +1,7 @@
 {
  "name": "조정효",
- "checkedAt": "2026-12-17",
- "total": 109,
+ "checkedAt": "2027-01-01",
+ "total": 111,
  "records": [
   {
    "id": "ART001069585",
@@ -183,23 +183,6 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001126535"
   },
   {
-   "id": "ART003410829",
-   "title": "The Pharmacological Effects of Ethyl Acetate Fraction of  Amomum villosum var. xanthioides on Metabolic  Dysfunction-Associated Steatohepatitis via Regulation of  YAP/TAZ-SIRT6 Signaling Pathways",
-   "title_en": "The Pharmacological Effects of Ethyl Acetate Fraction of  Amomum villosum var. xanthioides on Metabolic  Dysfunction-Associated Steatohepatitis via Regulation of  YAP/TAZ-SIRT6 Signaling Pathways",
-   "journal": "대한한의학회지",
-   "year": 2026,
-   "volume": "47",
-   "issue": "4",
-   "fpage": "339",
-   "lpage": "363",
-   "biblio": "47(4), 339–363",
-   "doi": "",
-   "authors": [],
-   "citations_kci": 0,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410829"
-  },
-  {
    "id": "ART003131473",
    "title": "대사적 관점에서 肝主風에 관한 小考",
    "title_en": "A New Consideration of the ‘Liver governing the Wind’ from a Metabolic Viewpoint",
@@ -228,6 +211,23 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003131473"
   },
   {
+   "id": "ART003410829",
+   "title": "The Pharmacological Effects of Ethyl Acetate Fraction of  Amomum villosum var. xanthioides on Metabolic  Dysfunction-Associated Steatohepatitis via Regulation of  YAP/TAZ-SIRT6 Signaling Pathways",
+   "title_en": "The Pharmacological Effects of Ethyl Acetate Fraction of  Amomum villosum var. xanthioides on Metabolic  Dysfunction-Associated Steatohepatitis via Regulation of  YAP/TAZ-SIRT6 Signaling Pathways",
+   "journal": "대한한의학회지",
+   "year": 2026,
+   "volume": "47",
+   "issue": "4",
+   "fpage": "339",
+   "lpage": "363",
+   "biblio": "47(4), 339–363",
+   "doi": "",
+   "authors": [],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410829"
+  },
+  {
    "id": "ART003113175",
    "title": "한의원에서 등록된 사전연명의료의향서를 기반으로 대상자의 특성과 호스피스 이용의향 및 사전열람 허용여부와의 관계",
    "title_en": "The Characteristics of the Subject and Relationship between the Intention to Use Hospice and Allowance of Pre-accession based on the Advance Directives Registered by Korean Medicine Clinic",
@@ -243,6 +243,44 @@
    "citations_kci": 1,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003113175"
+  },
+  {
+   "id": "ART003419198",
+   "title": "Integrative Management of Progressive Cancer-Associated Upper-Extremity Deep Vein Thrombosis: A Case Report",
+   "title_en": "Integrative Management of Progressive Cancer-Associated Upper-Extremity Deep Vein Thrombosis: A Case Report",
+   "journal": "대한암한의학회지",
+   "year": 2026,
+   "volume": "31",
+   "issue": "1",
+   "fpage": "69",
+   "lpage": "78",
+   "biblio": "31(1), 69–78",
+   "doi": "",
+   "authors": [
+    {
+     "name": "백인욱",
+     "affiliation": "대전대학교 대학원 한의학과 간계내과학교실",
+     "english": "In-Wook Baek"
+    },
+    {
+     "name": "김수진",
+     "affiliation": "대전대학교 대학원 한의학과 간계내과학교실, 대전대학교 대전한방병원 동서암센터",
+     "english": "Soo-Jin Kim"
+    },
+    {
+     "name": "김형극",
+     "affiliation": "대전대학교 대전한방병원 동서암센터, QPS 미주리(QPS Missouri) 세포치료서비스부 루코팩 연구개발팀",
+     "english": "Hyeong-Geug Kim"
+    },
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교 대학원 한의학과 간계내과학교실, 대전대학교 대전한방병원 동서암센터",
+     "english": "Jung-Hyo Cho"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003419198"
   },
   {
    "id": "ART003336659",
@@ -397,87 +435,6 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003104568"
   },
   {
-   "id": "ART002873122",
-   "title": "담도 스텐트 시술 후 장천공 증례보고 및 장천공에 대한 고찰",
-   "title_en": "A case report of gastrointestinal perforation in patient after biliary stent insertion and the overview of gastrointestinal perforation",
-   "journal": "대한한의학회지",
-   "year": 2022,
-   "volume": "43",
-   "issue": "3",
-   "fpage": "195",
-   "lpage": "203",
-   "biblio": "43(3), 195–203",
-   "doi": "",
-   "authors": [
-    {
-     "name": "이가영",
-     "affiliation": "대전대학교 한의과대학 부속한방병원 내과",
-     "english": "Ga-young Lee"
-    },
-    {
-     "name": "박찬란",
-     "affiliation": "대전대학교 한의과대학 간계내과학교실",
-     "english": "Chan-ran Park"
-    },
-    {
-     "name": "조정효",
-     "affiliation": "대전대학교",
-     "english": "Junghyo Cho"
-    },
-    {
-     "name": "손창규",
-     "affiliation": "대전대학교 대전한방병원 간-면역연구센터",
-     "english": "Chang Gue Son"
-    },
-    {
-     "name": "이남헌",
-     "affiliation": "대전대학교",
-     "english": "Nam-Hun Lee"
-    }
-   ],
-   "citations_kci": 0,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002873122"
-  },
-  {
-   "id": "ART002890631",
-   "title": "한의학 腎 기능계에 관한 분자생리학적 고찰",
-   "title_en": "A Review on “Kidney” Functional System in Korean Medicine : From the Perspective of Molecular Physiology",
-   "journal": "동의생리병리학회지",
-   "year": 2022,
-   "volume": "36",
-   "issue": "5",
-   "fpage": "169",
-   "lpage": "174",
-   "biblio": "36(5), 169–174",
-   "doi": "10.15188/kjopp.2022.10.36.5.169",
-   "authors": [
-    {
-     "name": "박미소",
-     "affiliation": "대전대학교",
-     "english": "Miso S. Park"
-    },
-    {
-     "name": "조정효",
-     "affiliation": "대전대학교",
-     "english": "Jung-Hyo Cho"
-    },
-    {
-     "name": "허왕정",
-     "affiliation": "대전대학교",
-     "english": "Hur Wang Jung"
-    },
-    {
-     "name": "유호룡",
-     "affiliation": "대전대학교",
-     "english": "Yoo Ho Ryong"
-    }
-   ],
-   "citations_kci": 3,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002890631"
-  },
-  {
    "id": "ART003176924",
    "title": "과학교육을 위한 과학 불확실성의 분류틀 탐색 및 제안 -고등학교 과학탐구실험 교과 내용을 중심으로-",
    "title_en": "Developing a Classification Framework for Scientific Uncertainty in Science Education: Focused on High School Science Inquiry Experiments",
@@ -554,49 +511,6 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003163975"
   },
   {
-   "id": "ART003011786",
-   "title": "도파민 일주기 리듬 손상과 미병, 파킨슨병 전구기 증상의 연관성에 관한 고찰",
-   "title_en": "Mibyeong, Prodromal Parkinson's Disease, and Dopaminergic Circadian Rhythm Impairment",
-   "journal": "동의생리병리학회지",
-   "year": 2023,
-   "volume": "37",
-   "issue": "5",
-   "fpage": "139",
-   "lpage": "147",
-   "biblio": "37(5), 139–147",
-   "doi": "10.15188/kjopp.2023.10.37.5.139",
-   "authors": [
-    {
-     "name": "박미소",
-     "affiliation": "대전대학교",
-     "english": "Miso S. Park"
-    },
-    {
-     "name": "허왕정",
-     "affiliation": "대전대학교",
-     "english": "Hur Wang Jung"
-    },
-    {
-     "name": "조정효",
-     "affiliation": "대전대학교",
-     "english": "Jung-Hyo Cho"
-    },
-    {
-     "name": "박성일",
-     "affiliation": "박성일한의원",
-     "english": "Seong-il Park"
-    },
-    {
-     "name": "유호룡",
-     "affiliation": "대전대학교",
-     "english": "Yoo Ho Ryong"
-    }
-   ],
-   "citations_kci": 1,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003011786"
-  },
-  {
    "id": "ART002991991",
    "title": "멜라토닌 대사를 바탕으로 본 황제내경 소문 사기조신대론 제1장",
    "title_en": "A Review on Hwangjenaegyeong Somun Sagijosindaelon Chapter One Based on Melatonin Metabolism",
@@ -643,6 +557,49 @@
    "citations_kci": 0,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002991991"
+  },
+  {
+   "id": "ART003011786",
+   "title": "도파민 일주기 리듬 손상과 미병, 파킨슨병 전구기 증상의 연관성에 관한 고찰",
+   "title_en": "Mibyeong, Prodromal Parkinson's Disease, and Dopaminergic Circadian Rhythm Impairment",
+   "journal": "동의생리병리학회지",
+   "year": 2023,
+   "volume": "37",
+   "issue": "5",
+   "fpage": "139",
+   "lpage": "147",
+   "biblio": "37(5), 139–147",
+   "doi": "10.15188/kjopp.2023.10.37.5.139",
+   "authors": [
+    {
+     "name": "박미소",
+     "affiliation": "대전대학교",
+     "english": "Miso S. Park"
+    },
+    {
+     "name": "허왕정",
+     "affiliation": "대전대학교",
+     "english": "Hur Wang Jung"
+    },
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Jung-Hyo Cho"
+    },
+    {
+     "name": "박성일",
+     "affiliation": "박성일한의원",
+     "english": "Seong-il Park"
+    },
+    {
+     "name": "유호룡",
+     "affiliation": "대전대학교",
+     "english": "Yoo Ho Ryong"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003011786"
   },
   {
    "id": "ART003205452",
@@ -748,6 +705,23 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003007342"
   },
   {
+   "id": "ART003081061",
+   "title": "위암 환자의 한의 표준 임상경로(Clinical Pathway)개발 임상적용 관찰연구",
+   "title_en": "Development of a Standardized Clinical Pathway in Korean Patients with Gastric Cancer Clinical Application Observational Study",
+   "journal": "대한한의학회지",
+   "year": 2024,
+   "volume": "45",
+   "issue": "2",
+   "fpage": "74",
+   "lpage": "82",
+   "biblio": "45(2), 74–82",
+   "doi": "10.13048/jkm.24025",
+   "authors": [],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003081061"
+  },
+  {
    "id": "ART003147733",
    "title": "유방암 및 부인암 환자들의 의·한 협진 유효성 및 안전성 분석: 차트 리뷰 연구",
    "title_en": "Analysis of the Efficacy and Safety of Collaborative Treatment with Korean and Western Medicine for Breast and Gynecologic Cancer Patients: Chart Review Study",
@@ -794,23 +768,6 @@
    "citations_kci": 0,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003147733"
-  },
-  {
-   "id": "ART003081061",
-   "title": "위암 환자의 한의 표준 임상경로(Clinical Pathway)개발 임상적용 관찰연구",
-   "title_en": "Development of a Standardized Clinical Pathway in Korean Patients with Gastric Cancer Clinical Application Observational Study",
-   "journal": "대한한의학회지",
-   "year": 2024,
-   "volume": "45",
-   "issue": "2",
-   "fpage": "74",
-   "lpage": "82",
-   "biblio": "45(2), 74–82",
-   "doi": "10.13048/jkm.24025",
-   "authors": [],
-   "citations_kci": 1,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003081061"
   },
   {
    "id": "ART003297978",
@@ -1030,6 +987,84 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003026657"
   },
   {
+   "id": "ART003428974",
+   "title": "한의 임상실습에서 생성형 AI 활용 경험과 정보 신뢰 및 과의존에 대한 인식: 2개 독립 코호트의 실습 전후 설문조사",
+   "title_en": "Generative AI Use, Trust in AI-generated Information, and Concerns About Overreliance in Korean Medicine Clerkships: Pre- and Post- Course Surveys in Two Independent Cohorts",
+   "journal": "대한융합한의학회지",
+   "year": 2026,
+   "volume": "8",
+   "issue": "2",
+   "fpage": "43",
+   "lpage": "54",
+   "biblio": "8(2), 43–54",
+   "doi": "10.23051/ackm.2026.8.2.60685",
+   "authors": [
+    {
+     "name": "박미소",
+     "affiliation": "대전대학교",
+     "english": "Miso S. Park"
+    },
+    {
+     "name": "이지연",
+     "affiliation": "대전대학교",
+     "english": "Lee Ji Yeon"
+    },
+    {
+     "name": "이 혜림",
+     "affiliation": "대전대학교 한의과대학",
+     "english": "Hye Lim Lee"
+    },
+    {
+     "name": "김영일",
+     "affiliation": "대전대학교",
+     "english": "kim young il"
+    },
+    {
+     "name": "류 호룡",
+     "affiliation": "대전대학교 한의과대학",
+     "english": "Ho Ryong Yoo"
+    },
+    {
+     "name": "유화승",
+     "affiliation": "대전대학교",
+     "english": "HWASEUNG YOO"
+    },
+    {
+     "name": "이은정",
+     "affiliation": "대전대학교",
+     "english": "LEE EUN JUNG"
+    },
+    {
+     "name": "전주현",
+     "affiliation": "대전대학교",
+     "english": "Jeon, Ju-hyun"
+    },
+    {
+     "name": "정인철",
+     "affiliation": "대전대학교",
+     "english": "unknown"
+    },
+    {
+     "name": "정 현아",
+     "affiliation": "대전대학교 한의과대학",
+     "english": "Hyun A Jung"
+    },
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Cho, Jung Hyo"
+    },
+    {
+     "name": "최 정은",
+     "affiliation": "대전대학교 한의과대학",
+     "english": "Jung Eun Choi"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003428974"
+  },
+  {
    "id": "ART003279750",
    "title": "한의과대학 학생의 생성형 인공지능 활용 현황과 교육적 요구에 대한 탐색적 연구: 학년별 인식 차이를 중심으로",
    "title_en": "Generative AI Use and Educational Needs among Korean Medicine Students: An Exploratory Study on Perception Differences by Academic Year",
@@ -1240,6 +1275,39 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001365797"
   },
   {
+   "id": "ART001267509",
+   "title": "간질환의 경향분석과 한약을 이용한 약물개발 모델로서의 실리마린제제 고찰",
+   "title_en": "Review of Silymarin as a Model for Hepatotherapeutic Drug Development Using Herbal Resources",
+   "journal": "대한한의학회지",
+   "year": 2008,
+   "volume": "29",
+   "issue": "3",
+   "fpage": "124",
+   "lpage": "130",
+   "biblio": "29(3), 124–130",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박혜정",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Junghyo Cho"
+    },
+    {
+     "name": "손창규",
+     "affiliation": "대전대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001267509"
+  },
+  {
    "id": "ART001733743",
    "title": "청미래덩굴 뿌리 복용으로 발생한 독성간염환자 1예의 치료보고",
    "title_en": "A Case Report for a Toxic Liver Injury Caused by Voluntary Administration of Smilacis Chinae Radix",
@@ -1304,39 +1372,6 @@
    "citations_kci": 7,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001433853"
-  },
-  {
-   "id": "ART001267509",
-   "title": "간질환의 경향분석과 한약을 이용한 약물개발 모델로서의 실리마린제제 고찰",
-   "title_en": "Review of Silymarin as a Model for Hepatotherapeutic Drug Development Using Herbal Resources",
-   "journal": "대한한의학회지",
-   "year": 2008,
-   "volume": "29",
-   "issue": "3",
-   "fpage": "124",
-   "lpage": "130",
-   "biblio": "29(3), 124–130",
-   "doi": "",
-   "authors": [
-    {
-     "name": "박혜정",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "조정효",
-     "affiliation": "대전대학교",
-     "english": "Junghyo Cho"
-    },
-    {
-     "name": "손창규",
-     "affiliation": "대전대학교",
-     "english": ""
-    }
-   ],
-   "citations_kci": 1,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001267509"
   },
   {
    "id": "ART001378838",
@@ -1438,44 +1473,6 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001849373"
   },
   {
-   "id": "ART001284247",
-   "title": "68명의 기능성 소화불량증 환자에 대한 한의학적 변증분석",
-   "title_en": "Analytic Study of 68 Patients with Functional Dyspepsia According to Syndrome Differentiation",
-   "journal": "대한한방내과학회지",
-   "year": 2008,
-   "volume": "29",
-   "issue": "3",
-   "fpage": "574",
-   "lpage": "581",
-   "biblio": "29(3), 574–581",
-   "doi": "",
-   "authors": [
-    {
-     "name": "박양춘",
-     "affiliation": "대전대학교",
-     "english": "Yang-chun Park"
-    },
-    {
-     "name": "조정효",
-     "affiliation": "대전대학교",
-     "english": "Junghyo Cho"
-    },
-    {
-     "name": "최선미",
-     "affiliation": "한국한의학연구원",
-     "english": "SunMi Choi"
-    },
-    {
-     "name": "손창규",
-     "affiliation": "대전대학교",
-     "english": ""
-    }
-   ],
-   "citations_kci": 8,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001284247"
-  },
-  {
    "id": "ART001088699",
    "title": "The Generation of an Efficient Binary Template by Synthesizing Patterns in a Class",
    "title_en": "The Generation of an Efficient Binary Template by Synthesizing Patterns in a Class",
@@ -1507,44 +1504,6 @@
    "citations_kci": 0,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001088699"
-  },
-  {
-   "id": "ART001842667",
-   "title": "Long-term Survival of a Hepatocellular Carcinoma Patient Treated by Korean Medicine Combined with Western Therapy: a Case Report",
-   "title_en": "Long-term Survival of a Hepatocellular Carcinoma Patient Treated by Korean Medicine Combined with Western Therapy: a Case Report",
-   "journal": "대한한의학회지",
-   "year": 2013,
-   "volume": "34",
-   "issue": "4",
-   "fpage": "56",
-   "lpage": "62",
-   "biblio": "34(4), 56–62",
-   "doi": "10.13048/jkm.13027",
-   "authors": [
-    {
-     "name": "강지영",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "김준영",
-     "affiliation": "대전대학교",
-     "english": "Jun-Young Kim"
-    },
-    {
-     "name": "손창규",
-     "affiliation": "대전대학교",
-     "english": "Chang Gue Son"
-    },
-    {
-     "name": "조정효",
-     "affiliation": "대전대학교",
-     "english": "Junghyo Cho"
-    }
-   ],
-   "citations_kci": 0,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001842667"
   },
   {
    "id": "ART002176574",
@@ -1585,39 +1544,6 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002176574"
   },
   {
-   "id": "ART001392442",
-   "title": "New Drug Development using Korean Herbal Formulae: A model role study",
-   "title_en": "New Drug Development using Korean Herbal Formulae: A model role study",
-   "journal": "대한한의학회지",
-   "year": 2009,
-   "volume": "30",
-   "issue": "6",
-   "fpage": "96",
-   "lpage": "102",
-   "biblio": "30(6), 96–102",
-   "doi": "",
-   "authors": [
-    {
-     "name": "조정효",
-     "affiliation": "Daejeon University",
-     "english": "Junghyo Cho"
-    },
-    {
-     "name": "WANG JINGHUA",
-     "affiliation": "Daejeon University",
-     "english": "Jing-Hua Wang"
-    },
-    {
-     "name": "손창규",
-     "affiliation": "Daejeon University",
-     "english": "Chang Gue Son"
-    }
-   ],
-   "citations_kci": 1,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001392442"
-  },
-  {
    "id": "ART001366198",
    "title": "섬유근통(fibromyalgia)의 병태와 진단을 위한 임상 1례 보고",
    "title_en": "A Case Report of Symptomatic Character and Diagnosis of Fibromyalgia",
@@ -1656,255 +1582,60 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001366198"
   },
   {
-   "id": "ART001035445",
-   "title": "Dynamic Model for Failures in Biological Systems: Criticality and Resonance",
-   "title_en": "Dynamic Model for Failures in Biological Systems: Criticality and Resonance",
-   "journal": "Journal of the Korean Physical Society",
-   "year": 2007,
-   "volume": "50",
-   "issue": "1I",
-   "fpage": "127",
-   "lpage": "133",
-   "biblio": "50(1I), 127–133",
-   "doi": "",
-   "authors": [
-    {
-     "name": "최무영",
-     "affiliation": "서울대학교",
-     "english": "MooYoung CHOI"
-    },
-    {
-     "name": "윤병국",
-     "affiliation": "울산대학교",
-     "english": "Yoon， Byung-Gook"
-    },
-    {
-     "name": "조정효",
-     "affiliation": "아시아태평양이론물리센터",
-     "english": "Junghyo Jo"
-    },
-    {
-     "name": "최중재",
-     "affiliation": "계명대학교",
-     "english": "Choi, Jung Zae"
-    }
-   ],
-   "citations_kci": 0,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001035445"
-  },
-  {
-   "id": "ART001258249",
-   "title": "만성 피로를 주증으로 하는 성인 72명의 변증과 체질별 분석 연구",
-   "title_en": "Analytic Study for Syndrome-differentiation and Sasang-constitution in 72 Adults with Chronic Fatigue",
-   "journal": "대한한방내과학회지",
-   "year": 2007,
-   "volume": "28",
-   "issue": "4",
-   "fpage": "791",
-   "lpage": "796",
-   "biblio": "28(4), 791–796",
-   "doi": "",
-   "authors": [
-    {
-     "name": "조정효",
-     "affiliation": "대전대학교",
-     "english": "Junghyo Cho"
-    },
-    {
-     "name": "유사라",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "조종관",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "손창규",
-     "affiliation": "대전대학교",
-     "english": "Chang Gue Son"
-    }
-   ],
-   "citations_kci": 14,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001258249"
-  },
-  {
-   "id": "ART001334833",
-   "title": "Comfrey 등으로 발생한 독성 간손상 환자의 한방치료 1례",
-   "title_en": "A Case of Acute Liver Injury Caused by Comfrey And So On with Oriental Medicine",
-   "journal": "대한한방내과학회지",
-   "year": 2009,
-   "volume": "30",
-   "issue": "1",
-   "fpage": "249",
-   "lpage": "255",
-   "biblio": "30(1), 249–255",
-   "doi": "",
-   "authors": [
-    {
-     "name": "박봉기",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "정태영",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "조정효",
-     "affiliation": "대전대학교",
-     "english": "Junghyo Cho"
-    },
-    {
-     "name": "손창규",
-     "affiliation": "대전대학교",
-     "english": ""
-    }
-   ],
-   "citations_kci": 3,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001334833"
-  },
-  {
-   "id": "ART001378961",
-   "title": "한방병원에 내원한 간담도계 암 환자 312례의 임상 분석",
-   "title_en": "Clinical Analysis of 312 Patients with Hepatobiliary Cancer in Oriental Hospital",
+   "id": "ART001392442",
+   "title": "New Drug Development using Korean Herbal Formulae: A model role study",
+   "title_en": "New Drug Development using Korean Herbal Formulae: A model role study",
    "journal": "대한한의학회지",
    "year": 2009,
    "volume": "30",
-   "issue": "5",
-   "fpage": "163",
-   "lpage": "173",
-   "biblio": "30(5), 163–173",
+   "issue": "6",
+   "fpage": "96",
+   "lpage": "102",
+   "biblio": "30(6), 96–102",
    "doi": "",
    "authors": [
     {
-     "name": "정태영",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "박봉기",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
      "name": "조정효",
-     "affiliation": "대전대학교",
+     "affiliation": "Daejeon University",
      "english": "Junghyo Cho"
     },
     {
-     "name": "손창규",
-     "affiliation": "대전대학교",
-     "english": ""
-    }
-   ],
-   "citations_kci": 6,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001378961"
-  },
-  {
-   "id": "ART001281712",
-   "title": "사상체질의학을 포함한 체질론적 의학이론의 비교 연구",
-   "title_en": "A Comparative Study for World-wide Constitutional Theories including Sasang Constitutional Medicine",
-   "journal": "대한한의학회지",
-   "year": 2008,
-   "volume": "29",
-   "issue": "4",
-   "fpage": "161",
-   "lpage": "170",
-   "biblio": "29(4), 161–170",
-   "doi": "",
-   "authors": [
-    {
-     "name": "이종훈",
-     "affiliation": "대전대학교 한방병원 동서암센터",
-     "english": ""
-    },
-    {
-     "name": "조정효",
-     "affiliation": "대전대학교",
-     "english": "Junghyo Cho"
-    },
-    {
-     "name": "정광조",
-     "affiliation": "대전대학교",
-     "english": "Kwang-Jo Cheong"
+     "name": "WANG JINGHUA",
+     "affiliation": "Daejeon University",
+     "english": "Jing-Hua Wang"
     },
     {
      "name": "손창규",
-     "affiliation": "대전대학교",
-     "english": ""
-    }
-   ],
-   "citations_kci": 3,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001281712"
-  },
-  {
-   "id": "ART001149170",
-   "title": "56세된 여자의 하악 선양낭성암 환자 증례보고",
-   "title_en": "Adenoid Cystic Carcinoma of the Submandible in a 56-Year-Old Woman",
-   "journal": "대한한방내과학회지",
-   "year": 2005,
-   "volume": "26",
-   "issue": "4",
-   "fpage": "941",
-   "lpage": "945",
-   "biblio": "26(4), 941–945",
-   "doi": "",
-   "authors": [
-    {
-     "name": "박희용",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "조종관",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "손창규",
-     "affiliation": "대전대학교",
+     "affiliation": "Daejeon University",
      "english": "Chang Gue Son"
-    },
-    {
-     "name": "조정효",
-     "affiliation": "대전대학교",
-     "english": "Junghyo Cho"
     }
    ],
    "citations_kci": 1,
    "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001149170"
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001392442"
   },
   {
-   "id": "ART002128222",
-   "title": "Well-Managed Myelodysplastic Syndrome Patients Treated with Traditional Korean Medicine; Report of Two Cases",
-   "title_en": "Well-Managed Myelodysplastic Syndrome Patients Treated with Traditional Korean Medicine; Report of Two Cases",
-   "journal": "대한한방내과학회지",
-   "year": 2016,
-   "volume": "37",
-   "issue": "3",
-   "fpage": "539",
-   "lpage": "547",
-   "biblio": "37(3), 539–547",
-   "doi": "",
+   "id": "ART001842667",
+   "title": "Long-term Survival of a Hepatocellular Carcinoma Patient Treated by Korean Medicine Combined with Western Therapy: a Case Report",
+   "title_en": "Long-term Survival of a Hepatocellular Carcinoma Patient Treated by Korean Medicine Combined with Western Therapy: a Case Report",
+   "journal": "대한한의학회지",
+   "year": 2013,
+   "volume": "34",
+   "issue": "4",
+   "fpage": "56",
+   "lpage": "62",
+   "biblio": "34(4), 56–62",
+   "doi": "10.13048/jkm.13027",
    "authors": [
     {
-     "name": "김준영",
-     "affiliation": "대전대학교 부속 한방병원 간계내과학교실",
-     "english": "Jun-young Kim"
+     "name": "강지영",
+     "affiliation": "대전대학교",
+     "english": ""
     },
     {
-     "name": "정진용",
-     "affiliation": "대전대학교 부속 한방병원 간계내과학교실",
-     "english": "Jin-yong Joung"
+     "name": "김준영",
+     "affiliation": "대전대학교",
+     "english": "Jun-Young Kim"
     },
     {
      "name": "손창규",
@@ -1917,9 +1648,47 @@
      "english": "Junghyo Cho"
     }
    ],
-   "citations_kci": 2,
+   "citations_kci": 0,
    "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002128222"
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001842667"
+  },
+  {
+   "id": "ART001284247",
+   "title": "68명의 기능성 소화불량증 환자에 대한 한의학적 변증분석",
+   "title_en": "Analytic Study of 68 Patients with Functional Dyspepsia According to Syndrome Differentiation",
+   "journal": "대한한방내과학회지",
+   "year": 2008,
+   "volume": "29",
+   "issue": "3",
+   "fpage": "574",
+   "lpage": "581",
+   "biblio": "29(3), 574–581",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박양춘",
+     "affiliation": "대전대학교",
+     "english": "Yang-chun Park"
+    },
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Junghyo Cho"
+    },
+    {
+     "name": "최선미",
+     "affiliation": "한국한의학연구원",
+     "english": "SunMi Choi"
+    },
+    {
+     "name": "손창규",
+     "affiliation": "대전대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001284247"
   },
   {
    "id": "ART001981849",
@@ -1960,6 +1729,110 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001981849"
   },
   {
+   "id": "ART002128222",
+   "title": "Well-Managed Myelodysplastic Syndrome Patients Treated with Traditional Korean Medicine; Report of Two Cases",
+   "title_en": "Well-Managed Myelodysplastic Syndrome Patients Treated with Traditional Korean Medicine; Report of Two Cases",
+   "journal": "대한한방내과학회지",
+   "year": 2016,
+   "volume": "37",
+   "issue": "3",
+   "fpage": "539",
+   "lpage": "547",
+   "biblio": "37(3), 539–547",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김준영",
+     "affiliation": "대전대학교 부속 한방병원 간계내과학교실",
+     "english": "Jun-young Kim"
+    },
+    {
+     "name": "정진용",
+     "affiliation": "대전대학교 부속 한방병원 간계내과학교실",
+     "english": "Jin-yong Joung"
+    },
+    {
+     "name": "손창규",
+     "affiliation": "대전대학교",
+     "english": "Chang Gue Son"
+    },
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Junghyo Cho"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002128222"
+  },
+  {
+   "id": "ART001378961",
+   "title": "한방병원에 내원한 간담도계 암 환자 312례의 임상 분석",
+   "title_en": "Clinical Analysis of 312 Patients with Hepatobiliary Cancer in Oriental Hospital",
+   "journal": "대한한의학회지",
+   "year": 2009,
+   "volume": "30",
+   "issue": "5",
+   "fpage": "163",
+   "lpage": "173",
+   "biblio": "30(5), 163–173",
+   "doi": "",
+   "authors": [
+    {
+     "name": "정태영",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "박봉기",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Junghyo Cho"
+    },
+    {
+     "name": "손창규",
+     "affiliation": "대전대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001378961"
+  },
+  {
+   "id": "ART001606061",
+   "title": "Effect of Group Psychotherapy for Promotion of Hope on Positive Emotion in Cancer Patients",
+   "title_en": "Effect of Group Psychotherapy for Promotion of Hope on Positive Emotion in Cancer Patients",
+   "journal": "대한한의학회지",
+   "year": 2011,
+   "volume": "32",
+   "issue": "6",
+   "fpage": "95",
+   "lpage": "102",
+   "biblio": "32(6), 95–102",
+   "doi": "",
+   "authors": [
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Junghyo Cho"
+    },
+    {
+     "name": "Kyoung-Suk Seo",
+     "affiliation": "Daejeon University",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001606061"
+  },
+  {
    "id": "ART001594151",
    "title": "하지 통증을 주요 증상으로 한 부자 중독 환자에 대한 증례 보고",
    "title_en": "A Case Report of Severe Melosalgia with Aconiti Tuber Toxicity",
@@ -1998,16 +1871,130 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001594151"
   },
   {
-   "id": "ART001606061",
-   "title": "Effect of Group Psychotherapy for Promotion of Hope on Positive Emotion in Cancer Patients",
-   "title_en": "Effect of Group Psychotherapy for Promotion of Hope on Positive Emotion in Cancer Patients",
+   "id": "ART001334833",
+   "title": "Comfrey 등으로 발생한 독성 간손상 환자의 한방치료 1례",
+   "title_en": "A Case of Acute Liver Injury Caused by Comfrey And So On with Oriental Medicine",
+   "journal": "대한한방내과학회지",
+   "year": 2009,
+   "volume": "30",
+   "issue": "1",
+   "fpage": "249",
+   "lpage": "255",
+   "biblio": "30(1), 249–255",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박봉기",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "정태영",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Junghyo Cho"
+    },
+    {
+     "name": "손창규",
+     "affiliation": "대전대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001334833"
+  },
+  {
+   "id": "ART001035445",
+   "title": "Dynamic Model for Failures in Biological Systems: Criticality and Resonance",
+   "title_en": "Dynamic Model for Failures in Biological Systems: Criticality and Resonance",
+   "journal": "Journal of the Korean Physical Society",
+   "year": 2007,
+   "volume": "50",
+   "issue": "1I",
+   "fpage": "127",
+   "lpage": "133",
+   "biblio": "50(1I), 127–133",
+   "doi": "",
+   "authors": [
+    {
+     "name": "최무영",
+     "affiliation": "서울대학교",
+     "english": "MooYoung CHOI"
+    },
+    {
+     "name": "윤병국",
+     "affiliation": "울산대학교",
+     "english": "Yoon， Byung-Gook"
+    },
+    {
+     "name": "조정효",
+     "affiliation": "아시아태평양이론물리센터",
+     "english": "Junghyo Jo"
+    },
+    {
+     "name": "최중재",
+     "affiliation": "계명대학교",
+     "english": "Choi, Jung Zae"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001035445"
+  },
+  {
+   "id": "ART001281712",
+   "title": "사상체질의학을 포함한 체질론적 의학이론의 비교 연구",
+   "title_en": "A Comparative Study for World-wide Constitutional Theories including Sasang Constitutional Medicine",
    "journal": "대한한의학회지",
-   "year": 2011,
-   "volume": "32",
-   "issue": "6",
-   "fpage": "95",
-   "lpage": "102",
-   "biblio": "32(6), 95–102",
+   "year": 2008,
+   "volume": "29",
+   "issue": "4",
+   "fpage": "161",
+   "lpage": "170",
+   "biblio": "29(4), 161–170",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이종훈",
+     "affiliation": "대전대학교 한방병원 동서암센터",
+     "english": ""
+    },
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Junghyo Cho"
+    },
+    {
+     "name": "정광조",
+     "affiliation": "대전대학교",
+     "english": "Kwang-Jo Cheong"
+    },
+    {
+     "name": "손창규",
+     "affiliation": "대전대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001281712"
+  },
+  {
+   "id": "ART001258249",
+   "title": "만성 피로를 주증으로 하는 성인 72명의 변증과 체질별 분석 연구",
+   "title_en": "Analytic Study for Syndrome-differentiation and Sasang-constitution in 72 Adults with Chronic Fatigue",
+   "journal": "대한한방내과학회지",
+   "year": 2007,
+   "volume": "28",
+   "issue": "4",
+   "fpage": "791",
+   "lpage": "796",
+   "biblio": "28(4), 791–796",
    "doi": "",
    "authors": [
     {
@@ -2016,14 +2003,62 @@
      "english": "Junghyo Cho"
     },
     {
-     "name": "Kyoung-Suk Seo",
-     "affiliation": "Daejeon University",
+     "name": "유사라",
+     "affiliation": "대전대학교",
      "english": ""
+    },
+    {
+     "name": "조종관",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "손창규",
+     "affiliation": "대전대학교",
+     "english": "Chang Gue Son"
+    }
+   ],
+   "citations_kci": 14,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001258249"
+  },
+  {
+   "id": "ART001149170",
+   "title": "56세된 여자의 하악 선양낭성암 환자 증례보고",
+   "title_en": "Adenoid Cystic Carcinoma of the Submandible in a 56-Year-Old Woman",
+   "journal": "대한한방내과학회지",
+   "year": 2005,
+   "volume": "26",
+   "issue": "4",
+   "fpage": "941",
+   "lpage": "945",
+   "biblio": "26(4), 941–945",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박희용",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "조종관",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "손창규",
+     "affiliation": "대전대학교",
+     "english": "Chang Gue Son"
+    },
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Junghyo Cho"
     }
    ],
    "citations_kci": 1,
    "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001606061"
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001149170"
   },
   {
    "id": "ART002723818",
@@ -2057,39 +2092,6 @@
    "citations_kci": 18,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002723818"
-  },
-  {
-   "id": "ART001309272",
-   "title": "만성피로증후군의 한의학적 병태분석",
-   "title_en": "Study on Chronic Fatigue Syndrome from Oriental Medicine Point of View",
-   "journal": "대한한방내과학회지",
-   "year": 2008,
-   "volume": "29",
-   "issue": "4",
-   "fpage": "962",
-   "lpage": "969",
-   "biblio": "29(4), 962–969",
-   "doi": "",
-   "authors": [
-    {
-     "name": "곽경규",
-     "affiliation": "대전대학교 한의과대학",
-     "english": "Kyung-kyu Kwak"
-    },
-    {
-     "name": "조정효",
-     "affiliation": "대전대학교",
-     "english": "Junghyo Cho"
-    },
-    {
-     "name": "손창규",
-     "affiliation": "대전대학교",
-     "english": ""
-    }
-   ],
-   "citations_kci": 14,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001309272"
   },
   {
    "id": "ART002230032",
@@ -2135,42 +2137,37 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002230032"
   },
   {
-   "id": "ART002394739",
-   "title": "호스피스⋅완화의료 발전사와 한의학 참여의 필요성",
-   "title_en": "Study of the Developmental History on Hospice⋅Palliative Care and Need for Korean Medicine",
+   "id": "ART001309272",
+   "title": "만성피로증후군의 한의학적 병태분석",
+   "title_en": "Study on Chronic Fatigue Syndrome from Oriental Medicine Point of View",
    "journal": "대한한방내과학회지",
-   "year": 2018,
-   "volume": "39",
+   "year": 2008,
+   "volume": "29",
    "issue": "4",
-   "fpage": "662",
-   "lpage": "675",
-   "biblio": "39(4), 662–675",
+   "fpage": "962",
+   "lpage": "969",
+   "biblio": "29(4), 962–969",
    "doi": "",
    "authors": [
     {
-     "name": "윤해창",
-     "affiliation": "대전대학교 한의과대학 내과학교실",
-     "english": ""
-    },
-    {
-     "name": "손창규",
-     "affiliation": "대전대학교",
-     "english": "Chang Gue Son"
-    },
-    {
-     "name": "이남헌",
-     "affiliation": "대전대학교",
-     "english": "Nam-Hun Lee"
+     "name": "곽경규",
+     "affiliation": "대전대학교 한의과대학",
+     "english": "Kyung-kyu Kwak"
     },
     {
      "name": "조정효",
      "affiliation": "대전대학교",
      "english": "Junghyo Cho"
+    },
+    {
+     "name": "손창규",
+     "affiliation": "대전대학교",
+     "english": ""
     }
    ],
-   "citations_kci": 2,
+   "citations_kci": 14,
    "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002394739"
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001309272"
   },
   {
    "id": "ART002739464",
@@ -2214,6 +2211,44 @@
    "citations_kci": 0,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002739464"
+  },
+  {
+   "id": "ART002394739",
+   "title": "호스피스⋅완화의료 발전사와 한의학 참여의 필요성",
+   "title_en": "Study of the Developmental History on Hospice⋅Palliative Care and Need for Korean Medicine",
+   "journal": "대한한방내과학회지",
+   "year": 2018,
+   "volume": "39",
+   "issue": "4",
+   "fpage": "662",
+   "lpage": "675",
+   "biblio": "39(4), 662–675",
+   "doi": "",
+   "authors": [
+    {
+     "name": "윤해창",
+     "affiliation": "대전대학교 한의과대학 내과학교실",
+     "english": ""
+    },
+    {
+     "name": "손창규",
+     "affiliation": "대전대학교",
+     "english": "Chang Gue Son"
+    },
+    {
+     "name": "이남헌",
+     "affiliation": "대전대학교",
+     "english": "Nam-Hun Lee"
+    },
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Junghyo Cho"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002394739"
   },
   {
    "id": "ART002609388",
@@ -2357,6 +2392,23 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001109415"
   },
   {
+   "id": "ART002654522",
+   "title": "Case Report for Severe Hepatitis A Treated in a Korean Hospital",
+   "title_en": "Case Report for Severe Hepatitis A Treated in a Korean Hospital",
+   "journal": "대한한의학회지",
+   "year": 2020,
+   "volume": "41",
+   "issue": "4",
+   "fpage": "100",
+   "lpage": "105",
+   "biblio": "41(4), 100–105",
+   "doi": "",
+   "authors": [],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002654522"
+  },
+  {
    "id": "ART002739455",
    "title": "항암 치료 후 발생한 수족증후군에 대한 한의학적 치료의 효과에 대한 고찰",
    "title_en": "The Effect of Traditional Korean Medicine for Chemotherapy-Induced Hand-Foot Syndrome in Cancer Patients: Review",
@@ -2400,21 +2452,85 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002739455"
   },
   {
-   "id": "ART002654522",
-   "title": "Case Report for Severe Hepatitis A Treated in a Korean Hospital",
-   "title_en": "Case Report for Severe Hepatitis A Treated in a Korean Hospital",
-   "journal": "대한한의학회지",
-   "year": 2020,
-   "volume": "41",
-   "issue": "4",
-   "fpage": "100",
-   "lpage": "105",
-   "biblio": "41(4), 100–105",
-   "doi": "",
-   "authors": [],
-   "citations_kci": 1,
+   "id": "ART002890631",
+   "title": "한의학 腎 기능계에 관한 분자생리학적 고찰",
+   "title_en": "A Review on “Kidney” Functional System in Korean Medicine : From the Perspective of Molecular Physiology",
+   "journal": "동의생리병리학회지",
+   "year": 2022,
+   "volume": "36",
+   "issue": "5",
+   "fpage": "169",
+   "lpage": "174",
+   "biblio": "36(5), 169–174",
+   "doi": "10.15188/kjopp.2022.10.36.5.169",
+   "authors": [
+    {
+     "name": "박미소",
+     "affiliation": "대전대학교",
+     "english": "Miso S. Park"
+    },
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Jung-Hyo Cho"
+    },
+    {
+     "name": "허왕정",
+     "affiliation": "대전대학교",
+     "english": "Hur Wang Jung"
+    },
+    {
+     "name": "유호룡",
+     "affiliation": "대전대학교",
+     "english": "Yoo Ho Ryong"
+    }
+   ],
+   "citations_kci": 3,
    "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002654522"
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002890631"
+  },
+  {
+   "id": "ART002873122",
+   "title": "담도 스텐트 시술 후 장천공 증례보고 및 장천공에 대한 고찰",
+   "title_en": "A case report of gastrointestinal perforation in patient after biliary stent insertion and the overview of gastrointestinal perforation",
+   "journal": "대한한의학회지",
+   "year": 2022,
+   "volume": "43",
+   "issue": "3",
+   "fpage": "195",
+   "lpage": "203",
+   "biblio": "43(3), 195–203",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이가영",
+     "affiliation": "대전대학교 한의과대학 부속한방병원 내과",
+     "english": "Ga-young Lee"
+    },
+    {
+     "name": "박찬란",
+     "affiliation": "대전대학교 한의과대학 간계내과학교실",
+     "english": "Chan-ran Park"
+    },
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Junghyo Cho"
+    },
+    {
+     "name": "손창규",
+     "affiliation": "대전대학교 대전한방병원 간-면역연구센터",
+     "english": "Chang Gue Son"
+    },
+    {
+     "name": "이남헌",
+     "affiliation": "대전대학교",
+     "english": "Nam-Hun Lee"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002873122"
   },
   {
    "id": "ART002487860",
@@ -2458,6 +2574,49 @@
    "citations_kci": 4,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002487860"
+  },
+  {
+   "id": "ART001502583",
+   "title": "기능성 소화불량증 변증도구 개발 연구",
+   "title_en": "Development of Instrument of Pattern Identification for Functional Dyspepsia",
+   "journal": "동의생리병리학회지",
+   "year": 2010,
+   "volume": "24",
+   "issue": "6",
+   "fpage": "1094",
+   "lpage": "1098",
+   "biblio": "24(6), 1094–1098",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김증배",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "김진희",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "손창규",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "강위창",
+     "affiliation": "대전대학교",
+     "english": "Wee-chang Kang"
+    },
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Junghyo Cho"
+    }
+   ],
+   "citations_kci": 24,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001502583"
   },
   {
    "id": "ART001281629",
@@ -2546,49 +2705,6 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002672427"
   },
   {
-   "id": "ART001502583",
-   "title": "기능성 소화불량증 변증도구 개발 연구",
-   "title_en": "Development of Instrument of Pattern Identification for Functional Dyspepsia",
-   "journal": "동의생리병리학회지",
-   "year": 2010,
-   "volume": "24",
-   "issue": "6",
-   "fpage": "1094",
-   "lpage": "1098",
-   "biblio": "24(6), 1094–1098",
-   "doi": "",
-   "authors": [
-    {
-     "name": "김증배",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "김진희",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "손창규",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "강위창",
-     "affiliation": "대전대학교",
-     "english": "Wee-chang Kang"
-    },
-    {
-     "name": "조정효",
-     "affiliation": "대전대학교",
-     "english": "Junghyo Cho"
-    }
-   ],
-   "citations_kci": 24,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001502583"
-  },
-  {
    "id": "ART002394726",
    "title": "한방병원에 내원한 암환자 52명에 대한 NK cell Activity 특성 분석",
    "title_en": "Analysis of Natural Killer Cell Activity in 52 Cancer Patients at a Korean Medicine Hospital",
@@ -2640,6 +2756,49 @@
    "citations_kci": 0,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002394726"
+  },
+  {
+   "id": "ART002074897",
+   "title": "Acute Viral Hepatitis A with Cholestatic Hepatitis Treated with Traditional Korean Medicine : A Case Report",
+   "title_en": "Acute Viral Hepatitis A with Cholestatic Hepatitis Treated with Traditional Korean Medicine : A Case Report",
+   "journal": "대한한의학회지",
+   "year": 2015,
+   "volume": "36",
+   "issue": "4",
+   "fpage": "111",
+   "lpage": "118",
+   "biblio": "36(4), 111–118",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김준용",
+     "affiliation": "대전대학교 한의과대학",
+     "english": ""
+    },
+    {
+     "name": "Jin-Yong Joung",
+     "affiliation": "College of Korean Medicine, Daejeon University",
+     "english": ""
+    },
+    {
+     "name": "강지영",
+     "affiliation": "대전대학교부속한방병원",
+     "english": ""
+    },
+    {
+     "name": "손창규",
+     "affiliation": "대전대학교",
+     "english": "Chang Gue Son"
+    },
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Junghyo Cho"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002074897"
   },
   {
    "id": "ART001896102",
@@ -2781,32 +2940,37 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001190263"
   },
   {
-   "id": "ART002074897",
-   "title": "Acute Viral Hepatitis A with Cholestatic Hepatitis Treated with Traditional Korean Medicine : A Case Report",
-   "title_en": "Acute Viral Hepatitis A with Cholestatic Hepatitis Treated with Traditional Korean Medicine : A Case Report",
+   "id": "ART001193745",
+   "title": "Effects of Cirsium japonicumvar,ussuriense Extract on Tumor Immunity",
+   "title_en": "Effects of Cirsium japonicumvar,ussuriense Extract on Tumor Immunity",
    "journal": "대한한의학회지",
-   "year": 2015,
-   "volume": "36",
+   "year": 2006,
+   "volume": "27",
    "issue": "4",
-   "fpage": "111",
-   "lpage": "118",
-   "biblio": "36(4), 111–118",
+   "fpage": "30",
+   "lpage": "49",
+   "biblio": "27(4), 30–49",
    "doi": "",
    "authors": [
     {
-     "name": "김준용",
-     "affiliation": "대전대학교 한의과대학",
+     "name": "박미령",
+     "affiliation": "대전대학교",
      "english": ""
     },
     {
-     "name": "Jin-Yong Joung",
-     "affiliation": "College of Korean Medicine, Daejeon University",
+     "name": "이연월",
+     "affiliation": "대전대학교",
      "english": ""
     },
     {
-     "name": "강지영",
-     "affiliation": "대전대학교부속한방병원",
-     "english": ""
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Junghyo Cho"
+    },
+    {
+     "name": "유화승",
+     "affiliation": "대전대학교",
+     "english": "Hwa-seung Yoo"
     },
     {
      "name": "손창규",
@@ -2814,14 +2978,14 @@
      "english": "Chang Gue Son"
     },
     {
-     "name": "조정효",
+     "name": "조종관",
      "affiliation": "대전대학교",
-     "english": "Junghyo Cho"
+     "english": ""
     }
    ],
-   "citations_kci": 4,
+   "citations_kci": 0,
    "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002074897"
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001193745"
   },
   {
    "id": "ART001241933",
@@ -2978,54 +3142,6 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001045747"
   },
   {
-   "id": "ART001193745",
-   "title": "Effects of Cirsium japonicumvar,ussuriense Extract on Tumor Immunity",
-   "title_en": "Effects of Cirsium japonicumvar,ussuriense Extract on Tumor Immunity",
-   "journal": "대한한의학회지",
-   "year": 2006,
-   "volume": "27",
-   "issue": "4",
-   "fpage": "30",
-   "lpage": "49",
-   "biblio": "27(4), 30–49",
-   "doi": "",
-   "authors": [
-    {
-     "name": "박미령",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "이연월",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "조정효",
-     "affiliation": "대전대학교",
-     "english": "Junghyo Cho"
-    },
-    {
-     "name": "유화승",
-     "affiliation": "대전대학교",
-     "english": "Hwa-seung Yoo"
-    },
-    {
-     "name": "손창규",
-     "affiliation": "대전대학교",
-     "english": "Chang Gue Son"
-    },
-    {
-     "name": "조종관",
-     "affiliation": "대전대학교",
-     "english": ""
-    }
-   ],
-   "citations_kci": 0,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001193745"
-  },
-  {
    "id": "ART002039197",
    "title": "암 환자에 대한 구법의 치료와 메커니즘에 대한 최신 국내외 연구 현황",
    "title_en": "Trends in Treatment with and Mechanism of Moxibustion in Cancer Patients: A Review",
@@ -3079,6 +3195,54 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002039197"
   },
   {
+   "id": "ART001149756",
+   "title": "항암단으로 치료한 암환자 100례의 혈청 VFGF, bEGF 및 platelet 수치 변화",
+   "title_en": "Changes of Serum VEGF, bFGF levels and platelet counts in 100 Cancer Patients treated with Hang-Am-Dan",
+   "journal": "대한한방내과학회지",
+   "year": 2005,
+   "volume": "26",
+   "issue": "4",
+   "fpage": "753",
+   "lpage": "760",
+   "biblio": "26(4), 753–760",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이남헌",
+     "affiliation": "대전대학교",
+     "english": "Nam-Hun Lee"
+    },
+    {
+     "name": "윤담희",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "유화승",
+     "affiliation": "대전대학교",
+     "english": "Hwa-seung Yoo"
+    },
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Junghyo Cho"
+    },
+    {
+     "name": "손창규",
+     "affiliation": "대전대학교",
+     "english": "Chang Gue Son"
+    },
+    {
+     "name": "조종관",
+     "affiliation": "대전대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 13,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001149756"
+  },
+  {
    "id": "ART002605294",
    "title": "Super-resolution Convolutional Neural Network를 이용한 전산화단층상의 화질 평가",
    "title_en": "Image Quality Evaluation in Computed Tomography Using Super-resolution Convolutional Neural Network",
@@ -3127,32 +3291,32 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002605294"
   },
   {
-   "id": "ART001149756",
-   "title": "항암단으로 치료한 암환자 100례의 혈청 VFGF, bEGF 및 platelet 수치 변화",
-   "title_en": "Changes of Serum VEGF, bFGF levels and platelet counts in 100 Cancer Patients treated with Hang-Am-Dan",
-   "journal": "대한한방내과학회지",
-   "year": 2005,
-   "volume": "26",
-   "issue": "4",
-   "fpage": "753",
-   "lpage": "760",
-   "biblio": "26(4), 753–760",
+   "id": "ART001346425",
+   "title": "Four-week Repeated Dose Toxicity Test for Myelophil in SD Rats",
+   "title_en": "Four-week Repeated Dose Toxicity Test for Myelophil in SD Rats",
+   "journal": "대한한의학회지",
+   "year": 2009,
+   "volume": "30",
+   "issue": "3",
+   "fpage": "79",
+   "lpage": "85",
+   "biblio": "30(3), 79–85",
    "doi": "",
    "authors": [
     {
-     "name": "이남헌",
-     "affiliation": "대전대학교",
-     "english": "Nam-Hun Lee"
-    },
-    {
-     "name": "윤담희",
+     "name": "정종미",
      "affiliation": "대전대학교",
      "english": ""
     },
     {
-     "name": "유화승",
+     "name": "신장우",
      "affiliation": "대전대학교",
-     "english": "Hwa-seung Yoo"
+     "english": ""
+    },
+    {
+     "name": "손진영",
+     "affiliation": "대전대학교",
+     "english": ""
     },
     {
      "name": "조정효",
@@ -3160,19 +3324,29 @@
      "english": "Junghyo Cho"
     },
     {
-     "name": "손창규",
-     "affiliation": "대전대학교",
-     "english": "Chang Gue Son"
-    },
-    {
      "name": "조종관",
      "affiliation": "대전대학교",
+     "english": "Cho,Chong-Kwan"
+    },
+    {
+     "name": "손창규",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "성낙원",
+     "affiliation": "Safety Assessment Center",
+     "english": ""
+    },
+    {
+     "name": "서동석",
+     "affiliation": "Safety Assessment Center",
      "english": ""
     }
    ],
-   "citations_kci": 13,
+   "citations_kci": 0,
    "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001149756"
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001346425"
   },
   {
    "id": "ART001417417",
@@ -3269,64 +3443,6 @@
    "citations_kci": 0,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002622386"
-  },
-  {
-   "id": "ART001346425",
-   "title": "Four-week Repeated Dose Toxicity Test for Myelophil in SD Rats",
-   "title_en": "Four-week Repeated Dose Toxicity Test for Myelophil in SD Rats",
-   "journal": "대한한의학회지",
-   "year": 2009,
-   "volume": "30",
-   "issue": "3",
-   "fpage": "79",
-   "lpage": "85",
-   "biblio": "30(3), 79–85",
-   "doi": "",
-   "authors": [
-    {
-     "name": "정종미",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "신장우",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "손진영",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "조정효",
-     "affiliation": "대전대학교",
-     "english": "Junghyo Cho"
-    },
-    {
-     "name": "조종관",
-     "affiliation": "대전대학교",
-     "english": "Cho,Chong-Kwan"
-    },
-    {
-     "name": "손창규",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "성낙원",
-     "affiliation": "Safety Assessment Center",
-     "english": ""
-    },
-    {
-     "name": "서동석",
-     "affiliation": "Safety Assessment Center",
-     "english": ""
-    }
-   ],
-   "citations_kci": 0,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001346425"
   },
   {
    "id": "ART001897042",
@@ -3435,54 +3551,6 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001260103"
   },
   {
-   "id": "ART001308699",
-   "title": "암 환자의 한약-양약 상호작용에 대한 고찰",
-   "title_en": "Study about Herb-Drug Interaction for Cancer Patients",
-   "journal": "대한한방내과학회지",
-   "year": 2008,
-   "volume": "29",
-   "issue": "4",
-   "fpage": "887",
-   "lpage": "903",
-   "biblio": "29(4), 887–903",
-   "doi": "",
-   "authors": [
-    {
-     "name": "방선휘",
-     "affiliation": "대전대학교 둔산한방병원 동서암센터",
-     "english": ""
-    },
-    {
-     "name": "한성수",
-     "affiliation": "대전대학교부속한방병원",
-     "english": ""
-    },
-    {
-     "name": "조정효",
-     "affiliation": "대전대학교",
-     "english": "Junghyo Cho"
-    },
-    {
-     "name": "이연월",
-     "affiliation": "대전대학교 둔산 한방병원",
-     "english": ""
-    },
-    {
-     "name": "조종관",
-     "affiliation": "대전대학교",
-     "english": "Cho,Chong-Kwan"
-    },
-    {
-     "name": "유화승",
-     "affiliation": "대전대학교",
-     "english": ""
-    }
-   ],
-   "citations_kci": 3,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001308699"
-  },
-  {
    "id": "ART002146838",
    "title": "Combination Therapy of Gefitinib and Korean Herbal Medicines Could be a Beneficial Option for Patients with Non-Small-Cell Lung Cancer",
    "title_en": "Combination Therapy of Gefitinib and Korean Herbal Medicines Could be a Beneficial Option for Patients with Non-Small-Cell Lung Cancer",
@@ -3539,6 +3607,54 @@
    "citations_kci": 3,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002146838"
+  },
+  {
+   "id": "ART001308699",
+   "title": "암 환자의 한약-양약 상호작용에 대한 고찰",
+   "title_en": "Study about Herb-Drug Interaction for Cancer Patients",
+   "journal": "대한한방내과학회지",
+   "year": 2008,
+   "volume": "29",
+   "issue": "4",
+   "fpage": "887",
+   "lpage": "903",
+   "biblio": "29(4), 887–903",
+   "doi": "",
+   "authors": [
+    {
+     "name": "방선휘",
+     "affiliation": "대전대학교 둔산한방병원 동서암센터",
+     "english": ""
+    },
+    {
+     "name": "한성수",
+     "affiliation": "대전대학교부속한방병원",
+     "english": ""
+    },
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Junghyo Cho"
+    },
+    {
+     "name": "이연월",
+     "affiliation": "대전대학교 둔산 한방병원",
+     "english": ""
+    },
+    {
+     "name": "조종관",
+     "affiliation": "대전대학교",
+     "english": "Cho,Chong-Kwan"
+    },
+    {
+     "name": "유화승",
+     "affiliation": "대전대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001308699"
   },
   {
    "id": "ART001497919",
@@ -3879,64 +3995,6 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001149273"
   },
   {
-   "id": "ART001034481",
-   "title": "Effects of Saenghyul-dan(SHD)on the Myelosuppression Induced by 5-Fluorouracil",
-   "title_en": "Effects of Saenghyul-dan(SHD)on the Myelosuppression Induced by 5-Fluorouracil",
-   "journal": "대한한의학회지",
-   "year": 2006,
-   "volume": "27",
-   "issue": "4",
-   "fpage": "66",
-   "lpage": "77",
-   "biblio": "27(4), 66–77",
-   "doi": "",
-   "authors": [
-    {
-     "name": "이기준",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "손창규",
-     "affiliation": "대전대학교",
-     "english": "Chang Gue Son"
-    },
-    {
-     "name": "이연월",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "조정효",
-     "affiliation": "대전대학교",
-     "english": "Junghyo Cho"
-    },
-    {
-     "name": "이남현",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "윤담희",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "유화승",
-     "affiliation": "대전대학교",
-     "english": "Hwa-seung Yoo"
-    },
-    {
-     "name": "조종관",
-     "affiliation": "대전대학교",
-     "english": ""
-    }
-   ],
-   "citations_kci": 0,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001034481"
-  },
-  {
    "id": "ART000856894",
    "title": "각종 암환자 69례에 대한 항전이 및 재발억제 효과",
    "title_en": "The Effects of HangAmDan(HAD) on Anti-Metastasis and Preventing Relapses, Administered to 69 Cancer Patients",
@@ -3998,6 +4056,64 @@
    "citations_kci": 12,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000856894"
+  },
+  {
+   "id": "ART001034481",
+   "title": "Effects of Saenghyul-dan(SHD)on the Myelosuppression Induced by 5-Fluorouracil",
+   "title_en": "Effects of Saenghyul-dan(SHD)on the Myelosuppression Induced by 5-Fluorouracil",
+   "journal": "대한한의학회지",
+   "year": 2006,
+   "volume": "27",
+   "issue": "4",
+   "fpage": "66",
+   "lpage": "77",
+   "biblio": "27(4), 66–77",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이기준",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "손창규",
+     "affiliation": "대전대학교",
+     "english": "Chang Gue Son"
+    },
+    {
+     "name": "이연월",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Junghyo Cho"
+    },
+    {
+     "name": "이남현",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "윤담희",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "유화승",
+     "affiliation": "대전대학교",
+     "english": "Hwa-seung Yoo"
+    },
+    {
+     "name": "조종관",
+     "affiliation": "대전대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001034481"
   },
   {
    "id": "ART002374875",
@@ -4194,69 +4310,6 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001149757"
   },
   {
-   "id": "ART001149811",
-   "title": "Poloxamer-407로 유발시킨 고지혈증에 대한 청간탕의 효과",
-   "title_en": "Lipid-lowering Effect of Chunggantang in Poloxamer-407 induced Hyperlipidemia Model in Rat",
-   "journal": "대한한방내과학회지",
-   "year": 2005,
-   "volume": "26",
-   "issue": "4",
-   "fpage": "820",
-   "lpage": "827",
-   "biblio": "26(4), 820–827",
-   "doi": "",
-   "authors": [
-    {
-     "name": "박종학",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "조정효",
-     "affiliation": "대전대학교",
-     "english": "Junghyo Cho"
-    },
-    {
-     "name": "신장우",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "이연월",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "유화승",
-     "affiliation": "대전대학교",
-     "english": "Hwa-seung Yoo"
-    },
-    {
-     "name": "이남헌",
-     "affiliation": "대전대학교",
-     "english": "Nam-Hun Lee"
-    },
-    {
-     "name": "윤담희",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "조종관",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
-     "name": "손창규",
-     "affiliation": "대전대학교",
-     "english": "Chang Gue Son"
-    }
-   ],
-   "citations_kci": 0,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001149811"
-  },
-  {
    "id": "ART000856817",
    "title": "췌장전이를 동반한 담도암환자 1례에 대한 보고",
    "title_en": "A case of cholangiocarcinoma patient with pancreas metastasis",
@@ -4323,6 +4376,69 @@
    "citations_kci": 4,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000856817"
+  },
+  {
+   "id": "ART001149811",
+   "title": "Poloxamer-407로 유발시킨 고지혈증에 대한 청간탕의 효과",
+   "title_en": "Lipid-lowering Effect of Chunggantang in Poloxamer-407 induced Hyperlipidemia Model in Rat",
+   "journal": "대한한방내과학회지",
+   "year": 2005,
+   "volume": "26",
+   "issue": "4",
+   "fpage": "820",
+   "lpage": "827",
+   "biblio": "26(4), 820–827",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박종학",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "조정효",
+     "affiliation": "대전대학교",
+     "english": "Junghyo Cho"
+    },
+    {
+     "name": "신장우",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "이연월",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "유화승",
+     "affiliation": "대전대학교",
+     "english": "Hwa-seung Yoo"
+    },
+    {
+     "name": "이남헌",
+     "affiliation": "대전대학교",
+     "english": "Nam-Hun Lee"
+    },
+    {
+     "name": "윤담희",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "조종관",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
+     "name": "손창규",
+     "affiliation": "대전대학교",
+     "english": "Chang Gue Son"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001149811"
   },
   {
    "id": "ART001093020",
@@ -4441,42 +4557,62 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001123517"
   },
   {
-   "id": "ART000979435",
-   "title": "진행성 위암 환자 증례를 통한 한양방 병용치료의 효용성 연구",
-   "title_en": "Study of Efficiency of the East-west Medical Combined Treatment of Advanced Gastric Cancer in Patients Case",
+   "id": "ART001222540",
+   "title": "인진오령산의 알콜성 간염에 미치는 영향",
+   "title_en": "Effects of Injinoryung-San on Alcoholic Hepatitis",
    "journal": "동의생리병리학회지",
-   "year": 2005,
-   "volume": "19",
-   "issue": "6",
-   "fpage": "1681",
-   "lpage": "1684",
-   "biblio": "19(6), 1681–1684",
+   "year": 2008,
+   "volume": "22",
+   "issue": "1",
+   "fpage": "204",
+   "lpage": "208",
+   "biblio": "22(1), 204–208",
    "doi": "",
    "authors": [
     {
-     "name": "윤담희",
-     "affiliation": "대전대학교",
+     "name": "홍수현",
+     "affiliation": "동의대학교",
+     "english": "Su-Hyun Hong"
+    },
+    {
+     "name": "권오순",
+     "affiliation": "동의대학교",
      "english": ""
     },
     {
-     "name": "이남헌",
-     "affiliation": "대전대학교",
-     "english": "Nam-Hun Lee"
-    },
-    {
-     "name": "심재철",
-     "affiliation": "대전대학교",
+     "name": "김상현",
+     "affiliation": "동의대학교",
      "english": ""
     },
     {
-     "name": "채은영",
-     "affiliation": "대전대학교",
+     "name": "김효진",
+     "affiliation": "동의대학교",
      "english": ""
     },
     {
-     "name": "유화승",
-     "affiliation": "대전대학교",
-     "english": "Hwa-seung Yoo"
+     "name": "김기탁",
+     "affiliation": "동의대학교",
+     "english": ""
+    },
+    {
+     "name": "박상은",
+     "affiliation": "단국대학교",
+     "english": ""
+    },
+    {
+     "name": "김원일",
+     "affiliation": "동의대학교",
+     "english": "Won Ill Kim"
+    },
+    {
+     "name": "홍상훈",
+     "affiliation": "동의대학교",
+     "english": "Sang-hun Hong"
+    },
+    {
+     "name": "강창완",
+     "affiliation": "동의대학교",
+     "english": "Changwan Kang"
     },
     {
      "name": "조정효",
@@ -4484,24 +4620,24 @@
      "english": "Junghyo Cho"
     },
     {
-     "name": "이연월",
-     "affiliation": "대전대학교",
-     "english": ""
-    },
-    {
      "name": "손창규",
      "affiliation": "대전대학교",
      "english": "Chang Gue Son"
     },
     {
-     "name": "조종관",
-     "affiliation": "대전대학교",
+     "name": "윤우상",
+     "affiliation": "한약마을",
+     "english": ""
+    },
+    {
+     "name": "김경남",
+     "affiliation": "한약마을",
      "english": ""
     }
    ],
-   "citations_kci": 4,
+   "citations_kci": 7,
    "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000979435"
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001222540"
   },
   {
    "id": "ART001032736",
@@ -4630,62 +4766,42 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001034479"
   },
   {
-   "id": "ART001222540",
-   "title": "인진오령산의 알콜성 간염에 미치는 영향",
-   "title_en": "Effects of Injinoryung-San on Alcoholic Hepatitis",
+   "id": "ART000979435",
+   "title": "진행성 위암 환자 증례를 통한 한양방 병용치료의 효용성 연구",
+   "title_en": "Study of Efficiency of the East-west Medical Combined Treatment of Advanced Gastric Cancer in Patients Case",
    "journal": "동의생리병리학회지",
-   "year": 2008,
-   "volume": "22",
-   "issue": "1",
-   "fpage": "204",
-   "lpage": "208",
-   "biblio": "22(1), 204–208",
+   "year": 2005,
+   "volume": "19",
+   "issue": "6",
+   "fpage": "1681",
+   "lpage": "1684",
+   "biblio": "19(6), 1681–1684",
    "doi": "",
    "authors": [
     {
-     "name": "홍수현",
-     "affiliation": "동의대학교",
-     "english": "Su-Hyun Hong"
-    },
-    {
-     "name": "권오순",
-     "affiliation": "동의대학교",
+     "name": "윤담희",
+     "affiliation": "대전대학교",
      "english": ""
     },
     {
-     "name": "김상현",
-     "affiliation": "동의대학교",
+     "name": "이남헌",
+     "affiliation": "대전대학교",
+     "english": "Nam-Hun Lee"
+    },
+    {
+     "name": "심재철",
+     "affiliation": "대전대학교",
      "english": ""
     },
     {
-     "name": "김효진",
-     "affiliation": "동의대학교",
+     "name": "채은영",
+     "affiliation": "대전대학교",
      "english": ""
     },
     {
-     "name": "김기탁",
-     "affiliation": "동의대학교",
-     "english": ""
-    },
-    {
-     "name": "박상은",
-     "affiliation": "단국대학교",
-     "english": ""
-    },
-    {
-     "name": "김원일",
-     "affiliation": "동의대학교",
-     "english": "Won Ill Kim"
-    },
-    {
-     "name": "홍상훈",
-     "affiliation": "동의대학교",
-     "english": "Sang-hun Hong"
-    },
-    {
-     "name": "강창완",
-     "affiliation": "동의대학교",
-     "english": "Changwan Kang"
+     "name": "유화승",
+     "affiliation": "대전대학교",
+     "english": "Hwa-seung Yoo"
     },
     {
      "name": "조정효",
@@ -4693,24 +4809,24 @@
      "english": "Junghyo Cho"
     },
     {
+     "name": "이연월",
+     "affiliation": "대전대학교",
+     "english": ""
+    },
+    {
      "name": "손창규",
      "affiliation": "대전대학교",
      "english": "Chang Gue Son"
     },
     {
-     "name": "윤우상",
-     "affiliation": "한약마을",
-     "english": ""
-    },
-    {
-     "name": "김경남",
-     "affiliation": "한약마을",
+     "name": "조종관",
+     "affiliation": "대전대학교",
      "english": ""
     }
    ],
-   "citations_kci": 7,
+   "citations_kci": 4,
    "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001222540"
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000979435"
   },
   {
    "id": "ART002766236",

@@ -1,0 +1,7179 @@
+{
+ "name": "하민수",
+ "checkedAt": "2027-01-01",
+ "total": 200,
+ "records": [
+  {
+   "id": "ART001451276",
+   "title": "공동주택 시멘트 액체방수 공사의 현장분석을 통한 작업조 기반 품셈에 관한 연구",
+   "title_en": "A Study on the Work Crew Based for the Estimation from Construction Analysis of Cement Liquid Waterproofing in Apartment House",
+   "journal": "한국건축시공학회지",
+   "year": 2010,
+   "volume": "10",
+   "issue": "3",
+   "fpage": "121",
+   "lpage": "128",
+   "biblio": "10(3), 121–128",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하기주",
+     "affiliation": "경일대학교",
+     "english": "Ha, Gee-Joo"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "사)건설기술정책연구원",
+     "english": ""
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001451276"
+  },
+  {
+   "id": "ART001733153",
+   "title": "녹차음료 섭취 시기가 회복기 혈중지질성분 및 지질대사에 미치는 영향",
+   "title_en": "Effects of Supplement Time of Green Tea Beverage on Blood Lipid and Lipid Metabolism",
+   "journal": "한국체육과학회지",
+   "year": 2012,
+   "volume": "21",
+   "issue": "6",
+   "fpage": "1599",
+   "lpage": "1607",
+   "biblio": "21(6), 1599–1607",
+   "doi": "",
+   "authors": [
+    {
+     "name": "지치환",
+     "affiliation": "한서대학교",
+     "english": "Chi-Hwan Ji"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "가천대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001733153"
+  },
+  {
+   "id": "ART001941549",
+   "title": "싸이클론 기법을 활용한 공동주택 시멘트 액체방수 공사의 생산성 분석에 관한 연구",
+   "title_en": "A Study on the Productivity Analysis of Cement Liquid Waterproofing for Apartment House Using Cyclone Simulation",
+   "journal": "대한건축학회연합논문집",
+   "year": 2014,
+   "volume": "16",
+   "issue": "6",
+   "fpage": "197",
+   "lpage": "204",
+   "biblio": "16(6), 197–204",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "사단법인 건설기술정책연구원",
+     "english": ""
+    },
+    {
+     "name": "하기주",
+     "affiliation": "경일대학교",
+     "english": "Ha, Gee-Joo"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001941549"
+  },
+  {
+   "id": "ART002161790",
+   "title": "언어 네트워크 분석법을 활용한 초등학교 및 중학교 과학영재들의‘과학적’의 의미에 대한 인식 비교",
+   "title_en": "The Comparison of Science Gifted Elementary and Middle School Students' Understanding of ‘Scientificness’",
+   "journal": "과학영재교육",
+   "year": 2012,
+   "volume": "4",
+   "issue": "1",
+   "fpage": "29",
+   "lpage": "42",
+   "biblio": "4(1), 29–42",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "오히이오주립대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 16,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002161790"
+  },
+  {
+   "id": "ART001564699",
+   "title": "Cr-Mo강의 수소확산 특성에 관한 유한요소해석",
+   "title_en": "The Finite Element Analysis on the Characteristics of the Hydrogen Diffusion for the Cr-Mo Steels",
+   "journal": "한국기계항공기술학회지",
+   "year": 2011,
+   "volume": "13",
+   "issue": "2",
+   "fpage": "115",
+   "lpage": "122",
+   "biblio": "13(2), 115–122",
+   "doi": "10.17958/ksmt.13.2.201106.115",
+   "authors": [
+    {
+     "name": "이휘원",
+     "affiliation": "경기과학기술대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "경기과학기술대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001564699"
+  },
+  {
+   "id": "ART001095026",
+   "title": "고전적층이론을 이용한 섬유금속적층판의 열 기계적 거동 연구",
+   "title_en": "Study on the Thermo-mechanical Behaviors of Fiber Metal Laminates Using the Classical Lamination Theory",
+   "journal": "대한기계학회논문집 A",
+   "year": 2004,
+   "volume": "28",
+   "issue": "4",
+   "fpage": "394",
+   "lpage": "401",
+   "biblio": "28(4), 394–401",
+   "doi": "",
+   "authors": [
+    {
+     "name": "최흥섭",
+     "affiliation": "대한항공",
+     "english": ""
+    },
+    {
+     "name": "노희석",
+     "affiliation": "대한항공",
+     "english": ""
+    },
+    {
+     "name": "강길호",
+     "affiliation": "한국항공대학교",
+     "english": "Gilho Kang"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "경기공업대학",
+     "english": ""
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001095026"
+  },
+  {
+   "id": "ART002055242",
+   "title": "국부적 적층분리결함을 갖는 섬유금속적층판의 기계적 거동 특성",
+   "title_en": "Mechanical Behavior of Fiber Metal Laminates with Local Delamination Defects",
+   "journal": "항공우주시스템공학회지",
+   "year": 2007,
+   "volume": "1",
+   "issue": "1",
+   "fpage": "25",
+   "lpage": "35",
+   "biblio": "1(1), 25–35",
+   "doi": "",
+   "authors": [
+    {
+     "name": "최흥섭",
+     "affiliation": "대한항공",
+     "english": ""
+    },
+    {
+     "name": "최형집",
+     "affiliation": "국민대학교",
+     "english": ""
+    },
+    {
+     "name": "최원종",
+     "affiliation": "한국항공대학교",
+     "english": "CHOI WON JONG"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "경기공업대학",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002055242"
+  },
+  {
+   "id": "ART002231363",
+   "title": "작업조 기반 모델을 적용한 공동주택 골조공사의 현장 노무비 비교분석",
+   "title_en": "Comparative Analysis on the Labor Cost of Apartment House Frame work using Work Crew Based Model",
+   "journal": "대한건축학회연합논문집",
+   "year": 2017,
+   "volume": "19",
+   "issue": "3",
+   "fpage": "141",
+   "lpage": "148",
+   "biblio": "19(3), 141–148",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "사단법인 건설기술정책연구원",
+     "english": ""
+    },
+    {
+     "name": "이동렬",
+     "affiliation": "경일대학교",
+     "english": "Dong-Ryul Yi"
+    },
+    {
+     "name": "하기주",
+     "affiliation": "경일대학교",
+     "english": "Ha, Gee-Joo"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002231363"
+  },
+  {
+   "id": "ART001721938",
+   "title": "공동주택 주동형태별 거푸집공사의 현장 투입인력 비교분석",
+   "title_en": "Comparative Analysis on the Manpower of Form Work in Apartment House Residential-building Forms",
+   "journal": "대한건축학회연합논문집",
+   "year": 2012,
+   "volume": "14",
+   "issue": "4",
+   "fpage": "245",
+   "lpage": "252",
+   "biblio": "14(4), 245–252",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하기주",
+     "affiliation": "경일대학교",
+     "english": "Ha, Gee-Joo"
+    },
+    {
+     "name": "최민권",
+     "affiliation": "계명대학교",
+     "english": "CHOE MIN KWON"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "사단법인 건설기술정책연구원",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001721938"
+  },
+  {
+   "id": "ART002535688",
+   "title": "건설기능인력의 업무환경 및 생산성 분석을 통한 기능인력의 효율적인 관리방안에 관한 연구",
+   "title_en": "A Study on the Effective Management Methods of Craftsmen through Job Environment and Productivity Analysis of Construction Craft Workers",
+   "journal": "대한건축학회논문집 구조계",
+   "year": 2019,
+   "volume": "35",
+   "issue": "12",
+   "fpage": "173",
+   "lpage": "180",
+   "biblio": "35(12), 173–180",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하기주",
+     "affiliation": "경일대학교",
+     "english": "Ha, Gee-Joo"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "사단법인 건설기술정책연구원",
+     "english": ""
+    },
+    {
+     "name": "이동렬",
+     "affiliation": "경일대학교",
+     "english": "Dong-Ryul Yi"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002535688"
+  },
+  {
+   "id": "ART001741214",
+   "title": "복합재를 이용한 헬리컬 로터와 풍력터빈 나무 설계 및 구조해석",
+   "title_en": "Design and stress analysis of composite helical rotor and wind power tree",
+   "journal": "한국마린엔지니어링학회지",
+   "year": 2013,
+   "volume": "37",
+   "issue": "1",
+   "fpage": "59",
+   "lpage": "65",
+   "biblio": "37(1), 59–65",
+   "doi": "10.5916/jkosme.2013.37.1.59",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "동아대학교",
+     "english": ""
+    },
+    {
+     "name": "한경태",
+     "affiliation": "㈜디엔디이",
+     "english": ""
+    },
+    {
+     "name": "최경호",
+     "affiliation": "㈜디엔디이",
+     "english": ""
+    },
+    {
+     "name": "박영철",
+     "affiliation": "동아대학교",
+     "english": "PARK YOUNG CHUL"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001741214"
+  },
+  {
+   "id": "ART001741234",
+   "title": "주위 경관을 고려한 360 W급 풍력터빈나무 설계 및 유동해석",
+   "title_en": "Design and CFD study of 360 W class wind turbine tree in accordance with environmental scenery",
+   "journal": "한국마린엔지니어링학회지",
+   "year": 2013,
+   "volume": "37",
+   "issue": "1",
+   "fpage": "78",
+   "lpage": "84",
+   "biblio": "37(1), 78–84",
+   "doi": "10.5916/jkosme.2013.37.1.78",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "동아대학교",
+     "english": ""
+    },
+    {
+     "name": "정원혁",
+     "affiliation": "㈜디엔디이",
+     "english": ""
+    },
+    {
+     "name": "최낙준",
+     "affiliation": "(주)디엔디이",
+     "english": ""
+    },
+    {
+     "name": "박영철",
+     "affiliation": "동아대학교",
+     "english": "PARK YOUNG CHUL"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001741234"
+  },
+  {
+   "id": "ART001506137",
+   "title": "1/4차량 시험을 통한 상부 컨트롤 암의 내구성 평가",
+   "title_en": "Durability Assessment of a Control Arm Using 1/4 Car Test",
+   "journal": "한국기계가공학회지",
+   "year": 2010,
+   "volume": "9",
+   "issue": "6",
+   "fpage": "16",
+   "lpage": "20",
+   "biblio": "9(6), 16–20",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "동아대학교",
+     "english": ""
+    },
+    {
+     "name": "손환정",
+     "affiliation": "동아대학교",
+     "english": ""
+    },
+    {
+     "name": "김종규",
+     "affiliation": "동아대학교 대학원",
+     "english": ""
+    },
+    {
+     "name": "박영철",
+     "affiliation": "동아대학교",
+     "english": "PARK YOUNG CHUL"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001506137"
+  },
+  {
+   "id": "ART001445518",
+   "title": "비중격에서 기원한 기질화 혈종 1예",
+   "title_en": "A Case of Organizing Hematoma of the Nasal Septum",
+   "journal": "대한이비인후-두경부외과학회지",
+   "year": 2010,
+   "volume": "53",
+   "issue": "5",
+   "fpage": "324",
+   "lpage": "326",
+   "biblio": "53(5), 324–326",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강릉아산병원",
+     "english": ""
+    },
+    {
+     "name": "송용진",
+     "affiliation": "울산대학교",
+     "english": "Song Yong Jin"
+    },
+    {
+     "name": "한경열",
+     "affiliation": "울산대학교",
+     "english": ""
+    },
+    {
+     "name": "여남경",
+     "affiliation": "강릉아산병원",
+     "english": ""
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001445518"
+  },
+  {
+   "id": "ART001536432",
+   "title": "경추 전방 유합술 이후 발생한 경추 뼈 나사의 탈출을 현수 후두경을 이용하여 제거한 1예",
+   "title_en": "A Case of Suspension Laryngoscope Assisted Removal of Migrating Cervical Screw after Anterior Cervical Fusion",
+   "journal": "대한이비인후-두경부외과학회지",
+   "year": 2011,
+   "volume": "54",
+   "issue": "3",
+   "fpage": "217",
+   "lpage": "220",
+   "biblio": "54(3), 217–220",
+   "doi": "",
+   "authors": [
+    {
+     "name": "심병수",
+     "affiliation": "울산대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "울산대학교",
+     "english": ""
+    },
+    {
+     "name": "한경열",
+     "affiliation": "울산대학교",
+     "english": ""
+    },
+    {
+     "name": "송용진",
+     "affiliation": "울산대학교",
+     "english": "Song Yong Jin"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001536432"
+  },
+  {
+   "id": "ART002176347",
+   "title": "배합사료내 야콘, 생강 및 블루베리 첨가에 따른 조피볼락(Sebastes schlegeli) 치어의 성장, 혈액성상 및 Streptococcus iniae 감염에 미치는 영향",
+   "title_en": "Effect of Dietary Inclusion of Yacon, Ginger and Blueberry on Growth, Feed Utilization, Serum Chemistry and Challenge Test against Streptococcus iniae of Juvenile Rockfish Sebastes schlegeli",
+   "journal": "한국수산과학회지",
+   "year": 2016,
+   "volume": "49",
+   "issue": "6",
+   "fpage": "823",
+   "lpage": "829",
+   "biblio": "49(6), 823–829",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이기욱",
+     "affiliation": "한국해양대학교",
+     "english": "Ki Wook Lee"
+    },
+    {
+     "name": "김희성",
+     "affiliation": "한국해양대학교",
+     "english": "Hee-Sung KIM"
+    },
+    {
+     "name": "조성환",
+     "affiliation": "한국해양대학교",
+     "english": "Cho， Sung Hwoan"
+    },
+    {
+     "name": "박찬일",
+     "affiliation": "경상대학교",
+     "english": "Chan-Il Park"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "대한사료",
+     "english": ""
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002176347"
+  },
+  {
+   "id": "ART001317446",
+   "title": "다구찌기법을 이용한 선박용 커넥팅로드 예비성형체의 최적 설계",
+   "title_en": "Preform shape optimization of a shipping connecting-rod using Taguchi method",
+   "journal": "한국기계가공학회지",
+   "year": 2007,
+   "volume": "6",
+   "issue": "4",
+   "fpage": "44",
+   "lpage": "49",
+   "biblio": "6(4), 44–49",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박준홍",
+     "affiliation": "동아대",
+     "english": ""
+    },
+    {
+     "name": "강정호",
+     "affiliation": "동아대학교",
+     "english": "Jung-Ho Kang"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "동아대학교",
+     "english": ""
+    },
+    {
+     "name": "김승규",
+     "affiliation": "동아대학교",
+     "english": ""
+    },
+    {
+     "name": "최성규",
+     "affiliation": "㈜케이에스피",
+     "english": ""
+    },
+    {
+     "name": "백동규",
+     "affiliation": "(주)케이에스피(KSP)",
+     "english": ""
+    },
+    {
+     "name": "박영철",
+     "affiliation": "동아대학교",
+     "english": "PARK YOUNG CHUL"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001317446"
+  },
+  {
+   "id": "ART001449563",
+   "title": "양측 부비동에 발생한 진균구의 임상양상",
+   "title_en": "Clinical Features of Bilateral Paranasal Sinus Fungus Ball",
+   "journal": "Journal of Rhinology",
+   "year": 2010,
+   "volume": "17",
+   "issue": "1",
+   "fpage": "33",
+   "lpage": "36",
+   "biblio": "17(1), 33–36",
+   "doi": "",
+   "authors": [
+    {
+     "name": "심병수",
+     "affiliation": "강릉아산병원",
+     "english": ""
+    },
+    {
+     "name": "송용진",
+     "affiliation": "울산대학교",
+     "english": "Song Yong Jin"
+    },
+    {
+     "name": "한경열",
+     "affiliation": "울산대학교",
+     "english": ""
+    },
+    {
+     "name": "김진호",
+     "affiliation": "강릉아산병원",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강릉아산병원",
+     "english": ""
+    },
+    {
+     "name": "김종양",
+     "affiliation": "경찰병원",
+     "english": "Jong Yang Kim"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001449563"
+  },
+  {
+   "id": "ART001819964",
+   "title": "Intestinal Capillariasis Diagnosed by Endoscopic Biopsy",
+   "title_en": "Intestinal Capillariasis Diagnosed by Endoscopic Biopsy",
+   "journal": "Clinical Endoscopy",
+   "year": 2013,
+   "volume": "46",
+   "issue": "6",
+   "fpage": "675",
+   "lpage": "678",
+   "biblio": "46(6), 675–678",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "가천대학교 길병원 내과",
+     "english": ""
+    },
+    {
+     "name": "준동하",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "김정호",
+     "affiliation": "가천대학교",
+     "english": "Kim Jung Ho"
+    },
+    {
+     "name": "김윤재",
+     "affiliation": "가천대학교",
+     "english": "Kim. Yoon Jae"
+    },
+    {
+     "name": "권광안",
+     "affiliation": "가천대학교",
+     "english": "Kwon Kwang An"
+    },
+    {
+     "name": "박동균",
+     "affiliation": "가천대학교",
+     "english": "Park Dong Kyun"
+    },
+    {
+     "name": "구양서",
+     "affiliation": "가천대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001819964"
+  },
+  {
+   "id": "ART003393795",
+   "title": "생명 영역에서 의인화의 강도에 따른 예비 초등교사의 설명 적합성 판단과 판단 근거 유형",
+   "title_en": "Pre-service Elementary Teachers’ Appropriateness Judgments of Anthropomorphic Explanations in Life Science and Their Underlying Reasons",
+   "journal": "생물교육",
+   "year": 2026,
+   "volume": "54",
+   "issue": "3",
+   "fpage": "297",
+   "lpage": "308",
+   "biblio": "54(3), 297–308",
+   "doi": "10.15717/bioedu.2026.54.3.297",
+   "authors": [
+    {
+     "name": "김현주",
+     "affiliation": "서울대학교 미래혁신연구원",
+     "english": "HYUNJU KIM"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "서울대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003393795"
+  },
+  {
+   "id": "ART001672930",
+   "title": "Drug Reaction with Eosinophilia and Systemic Symptoms (DRESS) Syndrome Induced by Ethambutol and Rifampin",
+   "title_en": "Drug Reaction with Eosinophilia and Systemic Symptoms (DRESS) Syndrome Induced by Ethambutol and Rifampin",
+   "journal": "Infection and Chemotherapy",
+   "year": 2012,
+   "volume": "44",
+   "issue": "3",
+   "fpage": "197",
+   "lpage": "200",
+   "biblio": "44(3), 197–200",
+   "doi": "10.3947/ic.2012.44.3.197",
+   "authors": [
+    {
+     "name": "정을식",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "최병호",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "최현석",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "김병훈",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "신동수",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "박진선",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "이종록",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "서일혜",
+     "affiliation": "가천대학교",
+     "english": "Seo Yiel Hea"
+    },
+    {
+     "name": "박윤수",
+     "affiliation": "가천대학교",
+     "english": "PARK YOON SOO"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001672930"
+  },
+  {
+   "id": "ART003308783",
+   "title": "통합과학 교육과정의 통합적 지향과 실행의 간극 -실행 맥락에서 본 운영 제약 요인 분석-",
+   "title_en": "The Gap between the Integrative Orientation and Enactment of the High School Integrated Science Curriculum in Korea: A Contextual Analysis of Enactment Constraints",
+   "journal": "한국과학교육학회지",
+   "year": 2026,
+   "volume": "46",
+   "issue": "1",
+   "fpage": "17",
+   "lpage": "28",
+   "biblio": "46(1), 17–28",
+   "doi": "",
+   "authors": [
+    {
+     "name": "신선영",
+     "affiliation": "서울대학교",
+     "english": "Shin sunyoung"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "서울대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308783"
+  },
+  {
+   "id": "ART003393793",
+   "title": "본질주의적 편향 완화를 위한 인간 종내변이 활용 고등학교 생명과학 수업의 개발 및 적용",
+   "title_en": "Design and Implementation of a High School Biology Unit to Reduce Essentialist Bias Using Human Intraspecific Variation",
+   "journal": "생물교육",
+   "year": 2026,
+   "volume": "54",
+   "issue": "3",
+   "fpage": "269",
+   "lpage": "282",
+   "biblio": "54(3), 269–282",
+   "doi": "10.15717/bioedu.2026.54.3.269",
+   "authors": [
+    {
+     "name": "신선영",
+     "affiliation": "서울대학교",
+     "english": "Shin sunyoung"
+    },
+    {
+     "name": "윤재원",
+     "affiliation": "서울대학교",
+     "english": "Jaewon Yoon"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "서울대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003393793"
+  },
+  {
+   "id": "ART003386950",
+   "title": "동료 피드백 코딩 프레임워크 기반 자동 분류 최적 모델과 교실 환경 조건에 따른 활용 가능성 탐색",
+   "title_en": "Exploring an Optimal Automatic Classification Model Based on a Peer Feedback Coding Framework and Its Applicability Across Classroom Contexts",
+   "journal": "The SNU Journal of Education Research",
+   "year": 2026,
+   "volume": "35",
+   "issue": "3",
+   "fpage": "1",
+   "lpage": "21",
+   "biblio": "35(3), 1–21",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이상의",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "이서연",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "서울대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003386950"
+  },
+  {
+   "id": "ART003356480",
+   "title": "고등학생 탐구활동 발표 평가에서 평가자 위치성에 따른 자기·동료·교사·참관자 평가 비교",
+   "title_en": "A Comparison of Self, Peer, Teacher, and Observer Assessments according to Rater Positionality in High School Students’ Inquiry Activity Presentations",
+   "journal": "현장과학교육",
+   "year": 2026,
+   "volume": "20",
+   "issue": "3",
+   "fpage": "381",
+   "lpage": "400",
+   "biblio": "20(3), 381–400",
+   "doi": "10.15737/ssj.20.3.202606.381",
+   "authors": [
+    {
+     "name": "오지희",
+     "affiliation": "서울대학교 과학교육과",
+     "english": "Jihee Oh"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "서울대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003356480"
+  },
+  {
+   "id": "ART003374711",
+   "title": "현장과학교육 연구사례에 기반한 평가의 타당도 실천 지침 개발 및 적용",
+   "title_en": "Developing and Applying Practical Guidelines for Assessment Validity Based on Case Studies in Science Education Practice",
+   "journal": "현장과학교육",
+   "year": 2026,
+   "volume": "20",
+   "issue": "4",
+   "fpage": "471",
+   "lpage": "488",
+   "biblio": "20(4), 471–488",
+   "doi": "10.15737/ssj.20.4.202608.471",
+   "authors": [
+    {
+     "name": "강민수",
+     "affiliation": "서울대학교 과학교육과",
+     "english": "Minsu Kang"
+    },
+    {
+     "name": "김희선",
+     "affiliation": "송정중학교",
+     "english": "Heesun Kim"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "서울대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003374711"
+  },
+  {
+   "id": "ART003425150",
+   "title": "영재학교에 지원한 중학생의 영재성 인식과 수학·과학 정체성: 네 사례에 대한 질적 다중사례연구",
+   "title_en": "Giftedness Perceptions and Mathematics–Science Identity Narratives of Middle School Students Who Applied to Gifted Science High Schools: A Qualitative Multiple-Case Study",
+   "journal": "영재교육연구",
+   "year": 2026,
+   "volume": "36",
+   "issue": "4",
+   "fpage": "581",
+   "lpage": "602",
+   "biblio": "36(4), 581–602",
+   "doi": "",
+   "authors": [
+    {
+     "name": "공진주",
+     "affiliation": "서울대학교",
+     "english": "Jinju Kong"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "서울대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003425150"
+  },
+  {
+   "id": "ART003073250",
+   "title": "교양교육을 위한 인공지능 활용 서⋅논술형 평가 및 피드백 적용 사례－‘지속가능발전의 이해’ 기초교양 강좌를 중심으로",
+   "title_en": "Case of Application of Essay-type Evaluation and Feedback Using Artificial Intelligence for Liberal Arts Education: Focusing on the basic liberal arts course ‘Understanding Sustainable Development Goals’",
+   "journal": "교양교육연구",
+   "year": 2024,
+   "volume": "18",
+   "issue": "2",
+   "fpage": "11",
+   "lpage": "22",
+   "biblio": "18(2), 11–22",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "서울대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "신철균",
+     "affiliation": "강원대학교",
+     "english": "Shin Chol Kyun"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003073250"
+  },
+  {
+   "id": "ART003375288",
+   "title": "자기⋅동료평정을 활용한 고등학생 과학협력탐구의 규칙⋅역할⋅가치 인식 측정 도구 타당화와 문항 수준 분석",
+   "title_en": "Validation and Item-Level Analysis of an Instrument Measuring High School Students’ Perceptions of Rules, Roles, and Values in Collaborative Science Inquiry through Self and Peer Assessment",
+   "journal": "한국과학교육학회지",
+   "year": 2026,
+   "volume": "46",
+   "issue": "4",
+   "fpage": "611",
+   "lpage": "621",
+   "biblio": "46(4), 611–621",
+   "doi": "",
+   "authors": [
+    {
+     "name": "오지희",
+     "affiliation": "서울대학교 과학교육과",
+     "english": "Jihee Oh"
+    },
+    {
+     "name": "이서연",
+     "affiliation": "서울대학교",
+     "english": "LEE SEOYEON"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "서울대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375288"
+  },
+  {
+   "id": "ART001602878",
+   "title": "Helicobacter pylori 감염 여부에 대한 집합 세정맥 규칙적 배열의 유용성",
+   "title_en": "The Usefulness of the Regular Arrangement of Collecting Venules Pattern for the Determination of Helicobacter pylori Infection",
+   "journal": "대한소화기학회지",
+   "year": 2011,
+   "volume": "58",
+   "issue": "5",
+   "fpage": "252",
+   "lpage": "257",
+   "biblio": "58(5), 252–257",
+   "doi": "",
+   "authors": [
+    {
+     "name": "나선영",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "정준원",
+     "affiliation": "가천대학교",
+     "english": "Jun-Won Chung"
+    },
+    {
+     "name": "박현주",
+     "affiliation": "비에비스 나무병원",
+     "english": ""
+    },
+    {
+     "name": "김윤재",
+     "affiliation": "가천대학교",
+     "english": "Kim. Yoon Jae"
+    },
+    {
+     "name": "권광안",
+     "affiliation": "가천대학교",
+     "english": "Kwon Kwang An"
+    },
+    {
+     "name": "함기백",
+     "affiliation": "가천대학교",
+     "english": "KI - BAIK"
+    },
+    {
+     "name": "최덕주",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "정석후",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "김금하",
+     "affiliation": "나사렛 국제병원",
+     "english": ""
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001602878"
+  },
+  {
+   "id": "ART003138825",
+   "title": "수학 구성형 답안의 자동 채점 연구에 관한 체계적 문헌 고찰",
+   "title_en": "A Systematic Literature Review on Automated Scoring of Mathematical Constructed Responses",
+   "journal": "교육과정평가연구",
+   "year": 2024,
+   "volume": "27",
+   "issue": "4",
+   "fpage": "293",
+   "lpage": "324",
+   "biblio": "27(4), 293–324",
+   "doi": "10.29221/jce.2024.27.4.293",
+   "authors": [
+    {
+     "name": "김수훈",
+     "affiliation": "서울대학교",
+     "english": "Suhun Kim"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "서울대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003138825"
+  },
+  {
+   "id": "ART002950041",
+   "title": "국어과 읽기 영역 서술형 평가를 위한 비지도 기반 인공지능 채점 보조 프로그램(SAAI)의 성능과 활용도 탐색",
+   "title_en": "Exploring Performance and Utilization of Unsupervised Based ‘Scoring Assistant Using Artificial Intelligence(SAAI)’ Program for Descriptive Assessment in Korean Language Reading Competence",
+   "journal": "청람어문교육",
+   "year": 2023,
+   "volume": "",
+   "issue": "92",
+   "fpage": "7",
+   "lpage": "48",
+   "biblio": "7–48",
+   "doi": "10.26589/jockle..92.202303.7",
+   "authors": [
+    {
+     "name": "최진영",
+     "affiliation": "일산동고등학교",
+     "english": "Choi Jinyoung"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "서울대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 21,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002950041"
+  },
+  {
+   "id": "ART001596932",
+   "title": "유두주위게실이 내시경유두큰풍선확장술을 이용한 총담관 결석 치료에 미치는 영향",
+   "title_en": "The Effect of Periampullary Diverticulum on the Outcome of Bile Duct Stone Treatment with Endoscopic Papillary Large Balloon Dilation",
+   "journal": "대한소화기학회지",
+   "year": 2011,
+   "volume": "58",
+   "issue": "4",
+   "fpage": "201",
+   "lpage": "207",
+   "biblio": "58(4), 201–207",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이지원",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "김정호",
+     "affiliation": "길병원",
+     "english": "Kim Jung Ho"
+    },
+    {
+     "name": "김연석",
+     "affiliation": "가천대학교",
+     "english": "Kim Yeon Suk"
+    },
+    {
+     "name": "최현석",
+     "affiliation": "가천대학교",
+     "english": "Hyeon-Seok Choi"
+    },
+    {
+     "name": "김주승",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "정석후",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "구양서",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "김연수",
+     "affiliation": "가천대학교",
+     "english": "Kim Yun Soo"
+    },
+    {
+     "name": "김주현",
+     "affiliation": "가천대학교",
+     "english": "Kim Ju Hyun"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001596932"
+  },
+  {
+   "id": "ART001819893",
+   "title": "Meta-analysis: Sequential Therapy Is Superior to Conventional Therapy for Helicobacter pylori Infection in Korea",
+   "title_en": "Meta-analysis: Sequential Therapy Is Superior to Conventional Therapy for Helicobacter pylori Infection in Korea",
+   "journal": "대한소화기학회지",
+   "year": 2013,
+   "volume": "62",
+   "issue": "5",
+   "fpage": "267",
+   "lpage": "271",
+   "biblio": "62(5), 267–271",
+   "doi": "",
+   "authors": [
+    {
+     "name": "정준원",
+     "affiliation": "가천대학교",
+     "english": "Jun-Won Chung"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "가천의과학대학교 길병원 내과학교실",
+     "english": ""
+    },
+    {
+     "name": "윤성철",
+     "affiliation": "울산대학교",
+     "english": "Sung-Cheol Yun"
+    },
+    {
+     "name": "김정호",
+     "affiliation": "가천의과학대학교 가천대 길병원 내과학교실",
+     "english": ""
+    },
+    {
+     "name": "이종준",
+     "affiliation": "가천의과학대학교 가천대 길병원 내과학교실",
+     "english": ""
+    },
+    {
+     "name": "김윤재",
+     "affiliation": "가천대 길병원 내과",
+     "english": "Kim. Yoon Jae"
+    },
+    {
+     "name": "김경오",
+     "affiliation": "가천대 길병원 내과",
+     "english": "Kim Kyoung Oh"
+    },
+    {
+     "name": "권광안",
+     "affiliation": "가천대 길병원 내과",
+     "english": "Kwon Kwang An"
+    },
+    {
+     "name": "박동균",
+     "affiliation": "가천대학교",
+     "english": "Park Dong Kyun"
+    },
+    {
+     "name": "이동호",
+     "affiliation": "분당서울대학교병원",
+     "english": "Dong Ho Lee"
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001819893"
+  },
+  {
+   "id": "ART001713027",
+   "title": "만성 C형간염 환자에서 페그인터페론과 리바비린 병합요법의 치료 효과: 통합 분석",
+   "title_en": "Efficacy of Peginterferon and Ribavirin Combination Therapy of Chronic Hepatitis C: A Pooled Analysis",
+   "journal": "대한소화기학회지",
+   "year": 2012,
+   "volume": "60",
+   "issue": "5",
+   "fpage": "306",
+   "lpage": "314",
+   "biblio": "60(5), 306–314",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박수용",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "임민영",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "여인구",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "김주승",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "이지원",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "정영걸",
+     "affiliation": "가천대학교",
+     "english": "Jung Young Kul"
+    },
+    {
+     "name": "권오상",
+     "affiliation": "가천대학교",
+     "english": "Kwon Oh Sang"
+    },
+    {
+     "name": "김연수",
+     "affiliation": "가천대학교",
+     "english": "Kim Yun Soo"
+    },
+    {
+     "name": "최덕주",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "김주현",
+     "affiliation": "가천대학교",
+     "english": "Kim Ju Hyun"
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001713027"
+  },
+  {
+   "id": "ART001668324",
+   "title": "헬리코박터 파일로리의 3차 구제요법에서 리파부틴과 레보플록사신의 비교",
+   "title_en": "Comparison of Rifabutin- and Levofloxacin-based Third-line Rescue Therapies for Helicobacter pylori",
+   "journal": "대한소화기학회지",
+   "year": 2012,
+   "volume": "59",
+   "issue": "6",
+   "fpage": "401",
+   "lpage": "406",
+   "biblio": "59(6), 401–406",
+   "doi": "",
+   "authors": [
+    {
+     "name": "정명호",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "정준원",
+     "affiliation": "가천대학교",
+     "english": "Jun-Won Chung"
+    },
+    {
+     "name": "이상진",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "정석후",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "나선영",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "나병수",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "박성근",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "김윤재",
+     "affiliation": "가천대학교",
+     "english": "Kim. Yoon Jae"
+    },
+    {
+     "name": "권광안",
+     "affiliation": "가천대학교",
+     "english": "Kwon Kwang An"
+    },
+    {
+     "name": "고광일",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "조윤정",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "함기백",
+     "affiliation": "가천대학교",
+     "english": "KI - BAIK"
+    },
+    {
+     "name": "정훈용",
+     "affiliation": "울산대학교",
+     "english": "Hwoon-Yong Jung"
+    }
+   ],
+   "citations_kci": 11,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001668324"
+  },
+  {
+   "id": "ART001877193",
+   "title": "원인 미상 간세포암이 갖는 비알코올 지방간의 임상적 특징",
+   "title_en": "Clinical Features of Non-alcoholic Fatty Liver Disease in Cryptogenic Hepatocellular Carcinoma",
+   "journal": "대한소화기학회지",
+   "year": 2014,
+   "volume": "63",
+   "issue": "5",
+   "fpage": "292",
+   "lpage": "298",
+   "biblio": "63(5), 292–298",
+   "doi": "",
+   "authors": [
+    {
+     "name": "임민영",
+     "affiliation": "가천의과학대학교 내과학교실",
+     "english": ""
+    },
+    {
+     "name": "권오상",
+     "affiliation": "가천대학교",
+     "english": "Kwon Oh Sang"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "가천의과학대학교 길병원 내과학교실",
+     "english": ""
+    },
+    {
+     "name": "김주승",
+     "affiliation": "가천의과대 내과학",
+     "english": ""
+    },
+    {
+     "name": "고광일",
+     "affiliation": "가천의과학대학교",
+     "english": ""
+    },
+    {
+     "name": "김동규",
+     "affiliation": "가천의과대학교",
+     "english": ""
+    },
+    {
+     "name": "장필규",
+     "affiliation": "가천대학교 길병원 내과학교실",
+     "english": ""
+    },
+    {
+     "name": "한정윤",
+     "affiliation": "가천대학교 길병원 내과학교실",
+     "english": ""
+    },
+    {
+     "name": "박평화",
+     "affiliation": "가천대학교 길병원 내과학교실",
+     "english": ""
+    },
+    {
+     "name": "정영걸",
+     "affiliation": "가천대학교",
+     "english": "Jung Young Kul"
+    },
+    {
+     "name": "최덕주",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "김연수",
+     "affiliation": "가천대학교",
+     "english": "Kim Yun Soo"
+    },
+    {
+     "name": "김주현",
+     "affiliation": "가천대학교",
+     "english": "Kim Ju Hyun"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001877193"
+  },
+  {
+   "id": "ART003014459",
+   "title": "과학교사가 서술형 평가에서 겪는딜레마 경험 탐색",
+   "title_en": "A Study of the Dilemma Experience by Science Teachers in Constructed Responses Assessment",
+   "journal": "현장과학교육",
+   "year": 2023,
+   "volume": "17",
+   "issue": "4",
+   "fpage": "361",
+   "lpage": "375",
+   "biblio": "17(4), 361–375",
+   "doi": "10.15737/ssj.17.4.202310.361",
+   "authors": [
+    {
+     "name": "이성재",
+     "affiliation": "서울대학교",
+     "english": "Seongjae Lee"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "서울대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "박지선",
+     "affiliation": "이화여자대학교",
+     "english": "Jisun Park"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003014459"
+  },
+  {
+   "id": "ART001800016",
+   "title": "조기위암에서 내시경점막하박리술 후 국소 재발의 위험인자",
+   "title_en": "Risk Factors for Local Recurrence of Early Gastric Cancer after Endoscopic Submucosal Dissection",
+   "journal": "대한내과학회지",
+   "year": 2013,
+   "volume": "85",
+   "issue": "3",
+   "fpage": "285",
+   "lpage": "293",
+   "biblio": "85(3), 285–293",
+   "doi": "10.3904/kjm.2013.85.3.285",
+   "authors": [
+    {
+     "name": "김정호",
+     "affiliation": "가천대학교",
+     "english": "Kim Jeong Ho"
+    },
+    {
+     "name": "이정현",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "정준원",
+     "affiliation": "가천대학교",
+     "english": "Jun-Won Chung"
+    },
+    {
+     "name": "안정석",
+     "affiliation": "가천대학교",
+     "english": "Jungsuk An"
+    },
+    {
+     "name": "원인식",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "이지원",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "김주승",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "안홍대",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "박재찬",
+     "affiliation": "가천대학교",
+     "english": ""
+    },
+    {
+     "name": "김윤재",
+     "affiliation": "가천대학교",
+     "english": "Kim. Yoon Jae"
+    },
+    {
+     "name": "권광안",
+     "affiliation": "가천대학교",
+     "english": "Kwon Kwang An"
+    },
+    {
+     "name": "박동균",
+     "affiliation": "가천대학교",
+     "english": "Park Dong Kyun"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001800016"
+  },
+  {
+   "id": "ART003308817",
+   "title": "예비 교사의 인식과 경험에 기반한 교원양성기관의 통합과학 교육과정 개선 방향",
+   "title_en": "Directions for Improving Integrated Science Curriculum in Teacher Education Institutions Based on Pre-Service Teachers’ Perceptions and Experiences",
+   "journal": "한국과학교육학회지",
+   "year": 2026,
+   "volume": "46",
+   "issue": "1",
+   "fpage": "129",
+   "lpage": "141",
+   "biblio": "46(1), 129–141",
+   "doi": "",
+   "authors": [
+    {
+     "name": "신선영",
+     "affiliation": "서울대학교",
+     "english": "Shin sunyoung"
+    },
+    {
+     "name": "이서연",
+     "affiliation": "서울대학교",
+     "english": "LEE SEOYEON"
+    },
+    {
+     "name": "김지은",
+     "affiliation": "서울대학교",
+     "english": "Jieun Kim"
+    },
+    {
+     "name": "김준영",
+     "affiliation": "서울대학교",
+     "english": "Junyeong Kim"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "서울대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308817"
+  },
+  {
+   "id": "ART002995682",
+   "title": "논증 구조 기반 논증 평가 및 피드백에 관한 연구",
+   "title_en": "Research on Argumentation Assessment and Feedback Based on Argument Structure",
+   "journal": "현장과학교육",
+   "year": 2023,
+   "volume": "17",
+   "issue": "3",
+   "fpage": "296",
+   "lpage": "315",
+   "biblio": "17(3), 296–315",
+   "doi": "10.15737/ssj.17.3.202308.296",
+   "authors": [
+    {
+     "name": "백명주",
+     "affiliation": "서울대학교",
+     "english": "Myoung Joo Baek"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "서울대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002995682"
+  },
+  {
+   "id": "ART003361715",
+   "title": "이중언어 학습자를 위한 과학과 수학 기초학력 진단평가 도구의 개발 및 적용",
+   "title_en": "Development and Application of Diagnostic Assessment Tools for Basic Academic Skills in Science and Mathematics for Emergent Bilingual Learners",
+   "journal": "다문화교육연구",
+   "year": 2026,
+   "volume": "19",
+   "issue": "2",
+   "fpage": "29",
+   "lpage": "58",
+   "biblio": "19(2), 29–58",
+   "doi": "",
+   "authors": [
+    {
+     "name": "오지희",
+     "affiliation": "",
+     "english": "jihee_oh@snu.ac.kr"
+    },
+    {
+     "name": "김준영",
+     "affiliation": "서울대학교",
+     "english": "JunYeong Kim"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "서울대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "강민수",
+     "affiliation": "서울대",
+     "english": "Minsu Kang"
+    },
+    {
+     "name": "Chelcea Mae Lagmay Darang",
+     "affiliation": "강원대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003361715"
+  },
+  {
+   "id": "ART003360687",
+   "title": "Metacognitive Experiences in a Web-Based Cognitive Bias Learning Program: A Study of Collaborative Researchers in Science and Engineering",
+   "title_en": "Metacognitive Experiences in a Web-Based Cognitive Bias Learning Program: A Study of Collaborative Researchers in Science and Engineering",
+   "journal": "Brain, Digital, & Learning",
+   "year": 2026,
+   "volume": "16",
+   "issue": "2",
+   "fpage": "129",
+   "lpage": "145",
+   "biblio": "16(2), 129–145",
+   "doi": "",
+   "authors": [],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003360687"
+  },
+  {
+   "id": "ART003036385",
+   "title": "Development of an Unsupervised LearningBased Automated Evaluation System of Descriptive Assessment",
+   "title_en": "Development of an Unsupervised LearningBased Automated Evaluation System of Descriptive Assessment",
+   "journal": "Brain, Digital, & Learning",
+   "year": 2023,
+   "volume": "13",
+   "issue": "4",
+   "fpage": "339",
+   "lpage": "351",
+   "biblio": "13(4), 339–351",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "서울대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "최진선",
+     "affiliation": "부경대학교",
+     "english": "Jinseon Choi"
+    },
+    {
+     "name": "임다니엘",
+     "affiliation": "한국과학기술원",
+     "english": "Daniel Rim"
+    },
+    {
+     "name": "최성철",
+     "affiliation": "부경대학교",
+     "english": "Sungchul Choi"
+    },
+    {
+     "name": "주재걸",
+     "affiliation": "한국과학기술원",
+     "english": "Jaegul Choo"
+    },
+    {
+     "name": "신철균",
+     "affiliation": "강원대학교",
+     "english": "Shin Chol Kyun"
+    },
+    {
+     "name": "박지선",
+     "affiliation": "이화여자대학교",
+     "english": "Jisun Park"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003036385"
+  },
+  {
+   "id": "ART003036396",
+   "title": "Unveiling Argumentation Skill Profiles: Using Toulmin’s Argumentation Model on Senior High School Students' Responses to General Biology Open-Ended Questions",
+   "title_en": "Unveiling Argumentation Skill Profiles: Using Toulmin’s Argumentation Model on Senior High School Students' Responses to General Biology Open-Ended Questions",
+   "journal": "Brain, Digital, & Learning",
+   "year": 2023,
+   "volume": "13",
+   "issue": "4",
+   "fpage": "553",
+   "lpage": "571",
+   "biblio": "13(4), 553–571",
+   "doi": "",
+   "authors": [
+    {
+     "name": "Chelcea Mae Lagmay Darang",
+     "affiliation": "강원대학교",
+     "english": ""
+    },
+    {
+     "name": "파딜라 사라 메이라니",
+     "affiliation": "서울대학교",
+     "english": "Sarah Meilani Fadillah"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "서울대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003036396"
+  },
+  {
+   "id": "ART002242402",
+   "title": "The History of the Korean Science Curriculum and the Introduction of the Present 2015 Science Curriculum",
+   "title_en": "The History of the Korean Science Curriculum and the Introduction of the Present 2015 Science Curriculum",
+   "journal": "교과교육학연구",
+   "year": 2017,
+   "volume": "21",
+   "issue": "3",
+   "fpage": "171",
+   "lpage": "184",
+   "biblio": "21(3), 171–184",
+   "doi": "10.24231/rici.2017.21.3.171",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002242402"
+  },
+  {
+   "id": "ART002260300",
+   "title": "진화개념의 역사에 근거한 한국과 미국 대학생의 진화개념 수준 비교",
+   "title_en": "A Comparison between Korean and American College Students’ Evolution Concepts based on the History of Evolutionary Ideas",
+   "journal": "한국과학교육학회지",
+   "year": 2017,
+   "volume": "37",
+   "issue": "4",
+   "fpage": "659",
+   "lpage": "668",
+   "biblio": "37(4), 659–668",
+   "doi": "10.14697/jkase.2017.37.4.659",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002260300"
+  },
+  {
+   "id": "ART002189789",
+   "title": "예비과학교사들의 진화와 유전에 대한 중요성과 유용성에 대한 인식",
+   "title_en": "Pre-service Science Teachers’ Perceptions of Significance and Usefulness of Evolution and Genetics",
+   "journal": "과학교육연구지",
+   "year": 2016,
+   "volume": "40",
+   "issue": "3",
+   "fpage": "189",
+   "lpage": "202",
+   "biblio": "40(3), 189–202",
+   "doi": "10.21796/jse.2016.40.3.189",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002189789"
+  },
+  {
+   "id": "ART002127146",
+   "title": "예비생물교사와 현직생물교사의 진화 개념 비교 분석",
+   "title_en": "The Comparative Analysis of Evolution Conceptions in Pre- and In-Service Biology Teachers",
+   "journal": "생물교육",
+   "year": 2016,
+   "volume": "44",
+   "issue": "2",
+   "fpage": "277",
+   "lpage": "288",
+   "biblio": "44(2), 277–288",
+   "doi": "10.15717/bioedu.2016.44.2.277",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002127146"
+  },
+  {
+   "id": "ART002127148",
+   "title": "생태개념과 유전개념에 따른 예비과학교사의 진화개념 발달 탐색",
+   "title_en": "Exploring Development of Pre-Service Science Teachers’Natural Selection Concepts according to Ecology and Genetics Concepts",
+   "journal": "생물교육",
+   "year": 2016,
+   "volume": "44",
+   "issue": "2",
+   "fpage": "300",
+   "lpage": "311",
+   "biblio": "44(2), 300–311",
+   "doi": "10.15717/bioedu.2016.44.2.300",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002127148"
+  },
+  {
+   "id": "ART002127654",
+   "title": "과학사에 근거한 진화개념검사도구의 타당도 확인 및 맥락에 따른 진화개념 발달 탐색",
+   "title_en": "Examining the Validity of History-of-Science-Based Evolution Concept Assessment and Exploring Conceptual Progressions by Contexts",
+   "journal": "한국과학교육학회지",
+   "year": 2016,
+   "volume": "36",
+   "issue": "3",
+   "fpage": "509",
+   "lpage": "517",
+   "biblio": "36(3), 509–517",
+   "doi": "10.14697/jkase.2016.36.3.0509",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 11,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002127654"
+  },
+  {
+   "id": "ART002485605",
+   "title": "Biology Teachers’ Perception of Value of Biology Learning",
+   "title_en": "Biology Teachers’ Perception of Value of Biology Learning",
+   "journal": "Brain, Digital, & Learning",
+   "year": 2019,
+   "volume": "9",
+   "issue": "2",
+   "fpage": "1",
+   "lpage": "8",
+   "biblio": "9(2), 1–8",
+   "doi": "10.31216/bdl.2019.9.2.001",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002485605"
+  },
+  {
+   "id": "ART002291807",
+   "title": "용도 고안 문항을 활용한 기능적 고착 인지편향 측정도구 개발 및 타당화",
+   "title_en": "Developing and Validating the Instrument for Functional Fixedness Bias using Application Design Items",
+   "journal": "학습자중심교과교육연구",
+   "year": 2017,
+   "volume": "17",
+   "issue": "23",
+   "fpage": "819",
+   "lpage": "838",
+   "biblio": "17(23), 819–838",
+   "doi": "10.22251/jlcci.2017.17.23.819",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002291807"
+  },
+  {
+   "id": "ART000879355",
+   "title": "운동유형이 운동후 회복기 지방연소량에 미치는 영향",
+   "title_en": "",
+   "journal": "한국체육과학회지",
+   "year": 2002,
+   "volume": "11",
+   "issue": "1",
+   "fpage": "365",
+   "lpage": "374",
+   "biblio": "11(1), 365–374",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000879355"
+  },
+  {
+   "id": "ART001137551",
+   "title": "알부민 섭취가 환기역치 수준에서의 운동후 회복기 초과산소소비량에 미치는 영향",
+   "title_en": "The effect of albumin ingestion on excess post-exercise oxygen consumption after exercise in the level of ventilation threshold",
+   "journal": "운동과학",
+   "year": 2004,
+   "volume": "13",
+   "issue": "3",
+   "fpage": "301",
+   "lpage": "310",
+   "biblio": "13(3), 301–310",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001137551"
+  },
+  {
+   "id": "ART002273002",
+   "title": "미국 대학생과 비교한 한국 예비과학교사의 진화론의 실용성에 대한 인식과 진화 수용",
+   "title_en": "Korean Pre-Service Science Teachers’ Perception of Practical Value of Evolution and Evolution Acceptance compared with American College Students",
+   "journal": "생물교육",
+   "year": 2017,
+   "volume": "45",
+   "issue": "3",
+   "fpage": "427",
+   "lpage": "436",
+   "biblio": "45(3), 427–436",
+   "doi": "10.15717/bioedu.2017.45.3.427",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002273002"
+  },
+  {
+   "id": "ART002187102",
+   "title": "합리적 문제해결을 저해하는 인지편향과 과학교육을 통한 탈인지편향 방법 탐색",
+   "title_en": "Exploring Cognitive Biases Limiting Rational Problem Solving and Debiasing Methods Using Science Education",
+   "journal": "한국과학교육학회지",
+   "year": 2016,
+   "volume": "36",
+   "issue": "6",
+   "fpage": "935",
+   "lpage": "946",
+   "biblio": "36(6), 935–946",
+   "doi": "10.14697/jkase.2016.36.6.0935",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 29,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002187102"
+  },
+  {
+   "id": "ART002127643",
+   "title": "영어기반 컴퓨터자동채점모델과 기계번역을 활용한 서술형 한국어 응답 채점 - 자연선택개념평가 사례 -",
+   "title_en": "Scoring Korean Written Responses Using English - Based Automated Computer Scoring Models and Machine Translation: A Case of Natural Selection Concept Test",
+   "journal": "한국과학교육학회지",
+   "year": 2016,
+   "volume": "36",
+   "issue": "3",
+   "fpage": "389",
+   "lpage": "397",
+   "biblio": "36(3), 389–397",
+   "doi": "10.14697/jkase.2016.36.3.0389",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 11,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002127643"
+  },
+  {
+   "id": "ART002155035",
+   "title": "현직 생물교사의 종교성과 진화/창조 교육에 대한 태도 사이의 관계에서 과학의 본성 이해와 진화 수용의 매개 효과",
+   "title_en": "Mediating Effect of Understanding of Nature of Science and Acceptance of Evolution in the Relationship between In-service Biology Teachers’ Religiosity and the Attitude toward Teaching Evolution/Creation",
+   "journal": "생물교육",
+   "year": 2016,
+   "volume": "44",
+   "issue": "3",
+   "fpage": "427",
+   "lpage": "435",
+   "biblio": "44(3), 427–435",
+   "doi": "10.15717/bioedu.2016.44.3.427",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002155035"
+  },
+  {
+   "id": "ART002164392",
+   "title": "중국, 미국, 독일의 생물전공자와 비교한 한국 생물예비교사의 자연선택개념 이해 수준 분석",
+   "title_en": "Analyzing Korean Pre-service Biology Teachers’ Understanding of the Concept of Natural Selection in Comparison with Chinese, American, and German Biology Majors",
+   "journal": "한국과학교육학회지",
+   "year": 2016,
+   "volume": "36",
+   "issue": "5",
+   "fpage": "729",
+   "lpage": "737",
+   "biblio": "36(5), 729–737",
+   "doi": "10.14697/jkase.2016.36.5.0729",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002164392"
+  },
+  {
+   "id": "ART002285209",
+   "title": "21세기 과학적 소양에 맞춘 예비교사를 위한진화 수업 프로그램 개발",
+   "title_en": "The Development of an Evolution Education Program for Pre-service Biology Teachers based on Choi et al.(2011)’s 21st Century Scientific Literacy",
+   "journal": "제주대학교 교육과학연구",
+   "year": 2017,
+   "volume": "19",
+   "issue": "2",
+   "fpage": "169",
+   "lpage": "193",
+   "biblio": "19(2), 169–193",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002285209"
+  },
+  {
+   "id": "ART002308105",
+   "title": "중등 학생들의 세 가지 진화적 설명에 대한 수용 문항의 타당도 탐색 및 개념 군집 분석",
+   "title_en": "Exploring the Validity of Questionnaire Measuring Secondary Students’ Acceptance of Three Evolution Explanations and Analyzing Conceptual Cluster of Evolution",
+   "journal": "생물교육",
+   "year": 2017,
+   "volume": "45",
+   "issue": "4",
+   "fpage": "467",
+   "lpage": "476",
+   "biblio": "45(4), 467–476",
+   "doi": "10.15717/bioedu.2017.45.4.467",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002308105"
+  },
+  {
+   "id": "ART002855858",
+   "title": "과학 영재원 재학생의 과학적 추론 능력에 대한 연구",
+   "title_en": "A Study on The Scientific Reasoning Ability of Students Enrolled in The Gifted Education Center",
+   "journal": "Brain, Digital, & Learning",
+   "year": 2022,
+   "volume": "12",
+   "issue": "2",
+   "fpage": "243",
+   "lpage": "251",
+   "biblio": "12(2), 243–251",
+   "doi": "10.31216/bdl.20220016",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002855858"
+  },
+  {
+   "id": "ART001963172",
+   "title": "각도 오프셋의 퍼지보상을 통한 외바퀴 이동 로봇의 균형제어",
+   "title_en": "Balancing Control of a Single-wheel Mobile Robot by Compensation of a Fuzzified Balancing Angle",
+   "journal": "한국지능시스템학회 논문지",
+   "year": 2015,
+   "volume": "25",
+   "issue": "1",
+   "fpage": "1",
+   "lpage": "6",
+   "biblio": "25(1), 1–6",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "충남대학교",
+     "english": "Min Soo Ha"
+    },
+    {
+     "name": "정슬",
+     "affiliation": "충남대학교",
+     "english": "Seul Jung"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001963172"
+  },
+  {
+   "id": "ART002047148",
+   "title": "AAAS유전 문항과 라쉬 모델을 활용한 동형의 유전개념검사지 개발",
+   "title_en": "Development of two equivalent genetics concept assessments using AAAS genetics concept test items and Rasch model",
+   "journal": "현장과학교육",
+   "year": 2015,
+   "volume": "9",
+   "issue": "3",
+   "fpage": "165",
+   "lpage": "174",
+   "biblio": "9(3), 165–174",
+   "doi": "10.15737/ssj.9.3.201510.165",
+   "authors": [
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 9,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002047148"
+  },
+  {
+   "id": "ART001555240",
+   "title": "Development of an Effective Strategy to Teach Evolution",
+   "title_en": "Development of an Effective Strategy to Teach Evolution",
+   "journal": "한국과학교육학회지",
+   "year": 2011,
+   "volume": "31",
+   "issue": "3",
+   "fpage": "440",
+   "lpage": "454",
+   "biblio": "31(3), 440–454",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "State University of New York at Stony Brook",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "차희영",
+     "affiliation": "한국교원대학교",
+     "english": "Heeyoung Cha"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001555240"
+  },
+  {
+   "id": "ART001612961",
+   "title": "생물 예비교사들의 진화 이론의 실용성에 관한 인식",
+   "title_en": "Pre-service Biology Teachers' Understanding of the Real-World Application of Evolutionary Theory",
+   "journal": "한국과학교육학회지",
+   "year": 2011,
+   "volume": "31",
+   "issue": "8",
+   "fpage": "1186",
+   "lpage": "1198",
+   "biblio": "31(8), 1186–1198",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001612961"
+  },
+  {
+   "id": "ART001647642",
+   "title": "과학 동기의 요인 구조 및 성별과 선호 계열별 과학 동기 차이 분석",
+   "title_en": "Exploring the structure of science motivation components and differences in science motivationin terms of gender and preferred track",
+   "journal": "중등교육연구",
+   "year": 2012,
+   "volume": "60",
+   "issue": "1",
+   "fpage": "1",
+   "lpage": "20",
+   "biblio": "60(1), 1–20",
+   "doi": "10.25152/ser.2012.60.1.1",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "오하이오주립대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 17,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001647642"
+  },
+  {
+   "id": "ART001160763",
+   "title": "TV 만화와 아동 과학 도서에 의한 진화의 오개념 분석",
+   "title_en": "Analysis of Mis-conceptualizations regarding Evolution Originating from TV Animation and Science Books for Children",
+   "journal": "초등과학교육",
+   "year": 2006,
+   "volume": "25",
+   "issue": "4",
+   "fpage": "352",
+   "lpage": "362",
+   "biblio": "25(4), 352–362",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "차희영",
+     "affiliation": "한국교원대학교",
+     "english": "Heeyoung Cha"
+    }
+   ],
+   "citations_kci": 16,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001160763"
+  },
+  {
+   "id": "ART002860393",
+   "title": "이공계연구실 대학원생의 연구실 문화와 동료상호작용 탐색 - 중등학교에서의 개방형 탐구활동을 위한 함의 -",
+   "title_en": "Exploring Laboratory Culture and Peer Interaction Experience of Graduate Students in a Science Laboratory – Implications for Secondary School Open Inquiry Activities -",
+   "journal": "생물교육",
+   "year": 2022,
+   "volume": "50",
+   "issue": "2",
+   "fpage": "141",
+   "lpage": "154",
+   "biblio": "50(2), 141–154",
+   "doi": "10.15717/bioedu.2022.50.2.141",
+   "authors": [
+    {
+     "name": "박은주",
+     "affiliation": "강원대학교 교육연구소",
+     "english": "PARK EUN JU"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002860393"
+  },
+  {
+   "id": "ART001853619",
+   "title": "광합성 문제 해결에 대한 과잉 효능감과 과잉확신: 선다형과 서답형의 비교 연구",
+   "title_en": "Over-Efficacy in Problem Solving and Overconfidence of Knowledge on Photosynthesis: A Study of Comparison Between Multiple-Choice and Supply-Type Test Formats",
+   "journal": "한국과학교육학회지",
+   "year": 2014,
+   "volume": "34",
+   "issue": "1",
+   "fpage": "1",
+   "lpage": "9",
+   "biblio": "34(1), 1–9",
+   "doi": "10.14697/jkase.2014.34.1.0001",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "State University of New York at Stony Brook",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 12,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001853619"
+  },
+  {
+   "id": "ART002601839",
+   "title": "순환신경망을 적용한 초등학교 5학년 과학 서술형 평가 자동채점시스템 개발 및 활용 방안 모색",
+   "title_en": "The Development and Application of Automated Scoring System for Constructed-Response Assessment of 5th Grade Science in Elementary Schools Using Recurrent Neural Network",
+   "journal": "교육평가연구",
+   "year": 2020,
+   "volume": "33",
+   "issue": "2",
+   "fpage": "297",
+   "lpage": "321",
+   "biblio": "33(2), 297–321",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박세진",
+     "affiliation": "월포초등학교",
+     "english": "Park, Sejin"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 20,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002601839"
+  },
+  {
+   "id": "ART002039340",
+   "title": "AAAS 유전 개념 문항을 활용한 고등학생들의 유전 개념 확인 및 국제 비교",
+   "title_en": "Identifying High School Students’ Genetic Concepts and International Comparison usingAAAS Genetic Concept Assessment",
+   "journal": "생물교육",
+   "year": 2015,
+   "volume": "43",
+   "issue": "3",
+   "fpage": "218",
+   "lpage": "227",
+   "biblio": "43(3), 218–227",
+   "doi": "10.15717/bioedu.2015.43.3.218",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002039340"
+  },
+  {
+   "id": "ART000930432",
+   "title": "알부민, 초성포도산염 및 카르니틴 복합 투여가 환기역치 수준의 운동시 혈중 지질수준과 젖산 농도에 미치는 영향",
+   "title_en": "Effects of Albumin, Carnitine, and Pyruvate Ingestion on Blood Lipid Levels and Lactic Acid Concentration during Exercise of Ventilation Threshold",
+   "journal": "Physical Activity and Nutrition",
+   "year": 2004,
+   "volume": "8",
+   "issue": "2",
+   "fpage": "213",
+   "lpage": "219",
+   "biblio": "8(2), 213–219",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이용수",
+     "affiliation": "세종대학교",
+     "english": "Lee, Young Soo"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000930432"
+  },
+  {
+   "id": "ART001230989",
+   "title": "생물 오개념 논문의 분석을 통한 생물 오개념 편람의 제작",
+   "title_en": "Construction of Biological Misconception Handbook through Analysis of Biological Misconceptions Studied",
+   "journal": "교원교육",
+   "year": 2006,
+   "volume": "22",
+   "issue": "3",
+   "fpage": "249",
+   "lpage": "261",
+   "biblio": "22(3), 249–261",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "차희영",
+     "affiliation": "한국교원대학교",
+     "english": "Heeyoung Cha"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001230989"
+  },
+  {
+   "id": "ART001273800",
+   "title": "카르니틴 섭취량이 저강도 운동시 지방연소와 혈중 유리지방산 및 젖산 농도에 미치는 영향",
+   "title_en": "Effects of Different Dosages of Carnitine on Fat Oxidation, FFA, and Lactic Acid during Exercise of Low Intensity",
+   "journal": "Physical Activity and Nutrition",
+   "year": 2008,
+   "volume": "12",
+   "issue": "2",
+   "fpage": "105",
+   "lpage": "110",
+   "biblio": "12(2), 105–110",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    },
+    {
+     "name": "박석",
+     "affiliation": "상명대학교",
+     "english": "Sok Park"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001273800"
+  },
+  {
+   "id": "ART001329036",
+   "title": "중학교 과학 수업에 활용하기 좋은 조건을 고려한 생물 탐구 모듈의 개발",
+   "title_en": "Development of biology inquiry programs to consider conditions for application in middle school science",
+   "journal": "교원교육",
+   "year": 2009,
+   "volume": "25",
+   "issue": "1",
+   "fpage": "256",
+   "lpage": "274",
+   "biblio": "25(1), 256–274",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "차희영",
+     "affiliation": "한국교원대학교",
+     "english": "Heeyoung Cha"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001329036"
+  },
+  {
+   "id": "ART001599844",
+   "title": "생물 예비 교사의 선택형과 개방형 문항에서 나타난 자연선택 설명 분석",
+   "title_en": "The Analysis of Pre-Service Biology Teachers' Natural Selection Conceptions in Multiple-Choice and Open-Response Instruments",
+   "journal": "한국과학교육학회지",
+   "year": 2011,
+   "volume": "31",
+   "issue": "6",
+   "fpage": "887",
+   "lpage": "900",
+   "biblio": "31(6), 887–900",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001599844"
+  },
+  {
+   "id": "ART001589798",
+   "title": "중학생 대상의 광합성에 관한 선택형 평가 방식과 개방형 평가 방식에서 나타난 자아 효능감, 확신성, 지식의 관련성 분석",
+   "title_en": "Exploring the Interrelationships among Self-efficacy, the Degree of Certainty, and Knowledge of Photosynthesis in Multiple-choice and Open-response Assessments",
+   "journal": "중등교육연구",
+   "year": 2011,
+   "volume": "59",
+   "issue": "3",
+   "fpage": "617",
+   "lpage": "641",
+   "biblio": "59(3), 617–641",
+   "doi": "10.25152/ser.2011.59.3.617",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "State University of New York at Stony Brook",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001589798"
+  },
+  {
+   "id": "ART001655830",
+   "title": "기초과학과 응용과학의 융합에 관한 학생들의 이해와 관련된 변인 분석",
+   "title_en": "Exploring Variables Related to Students' Understanding of the Convergence of Basic and Applied Science",
+   "journal": "한국과학교육학회지",
+   "year": 2012,
+   "volume": "32",
+   "issue": "2",
+   "fpage": "320",
+   "lpage": "330",
+   "biblio": "32(2), 320–330",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 12,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001655830"
+  },
+  {
+   "id": "ART001044020",
+   "title": "진화 기작에 관한 설명의 질적 횡단 연구",
+   "title_en": "A Qualitative Cross-Sectional Study on Explanation about Evolution Mechanism",
+   "journal": "생물교육",
+   "year": 2007,
+   "volume": "35",
+   "issue": "1",
+   "fpage": "106",
+   "lpage": "116",
+   "biblio": "35(1), 106–116",
+   "doi": "10.15717/bioedu.2007.35.1.106",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "차희영",
+     "affiliation": "한국교원대학교",
+     "english": "Heeyoung Cha"
+    }
+   ],
+   "citations_kci": 24,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001044020"
+  },
+  {
+   "id": "ART002239385",
+   "title": "공업계 특성화고 학생의 진화 및 유전 개념 분석",
+   "title_en": "The Analysis of Technical High School Students’ Evolution and Genetics Conception",
+   "journal": "생물교육",
+   "year": 2017,
+   "volume": "45",
+   "issue": "2",
+   "fpage": "286",
+   "lpage": "294",
+   "biblio": "45(2), 286–294",
+   "doi": "10.15717/bioedu.2017.45.2.286",
+   "authors": [
+    {
+     "name": "이고은",
+     "affiliation": "충주공업고등학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002239385"
+  },
+  {
+   "id": "ART001815772",
+   "title": "Science Motivation Questionnaire Ⅱ(SMQⅡ) 번역본의 문항 반응, 일반화, 및 구조 타당도",
+   "title_en": "The item response, generalizability, and structural validity for the translation of Science Motivation Questionnaire Ⅱ(SMQⅡ)",
+   "journal": "학습자중심교과교육연구",
+   "year": 2013,
+   "volume": "13",
+   "issue": "5",
+   "fpage": "1",
+   "lpage": "18",
+   "biblio": "13(5), 1–18",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "뉴욕주립대학교 스토니브룩",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 17,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001815772"
+  },
+  {
+   "id": "ART001797598",
+   "title": "고등학생들의 생태 인식에 관한 두 가지 모델 검증: 친숙함의 효과와 생태-자연적 관점 경로",
+   "title_en": "Examining Two Causal Models Regarding High School Students' Ecological Perspective: The Role of Familiarity and Ecologistic-Naturalistic Path",
+   "journal": "한국과학교육학회지",
+   "year": 2013,
+   "volume": "33",
+   "issue": "5",
+   "fpage": "981",
+   "lpage": "994",
+   "biblio": "33(5), 981–994",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "State University of New York at Stony Brook",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001797598"
+  },
+  {
+   "id": "ART001691376",
+   "title": "언어 네트워크 분석법을 통한 중학교 과학영재들의 사실, 가설, 이론, 법칙과 과학적인 것의 의미에 대한 인식 조사",
+   "title_en": "Semantic Network Analysis of Science Gifted Middle School Students' Understanding of Fact, Hypothesis, Theory, Law, and Scientificness",
+   "journal": "한국과학교육학회지",
+   "year": 2012,
+   "volume": "32",
+   "issue": "5",
+   "fpage": "823",
+   "lpage": "840",
+   "biblio": "32(5), 823–840",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 78,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001691376"
+  },
+  {
+   "id": "ART002757213",
+   "title": "자기주도적 탐구 활동에 대한 과학 교사의 인식과 교수 학습 전략",
+   "title_en": "Science Teacher’s Perception of Self-directed Inquiry Activities and Teaching-learning Strategies",
+   "journal": "Brain, Digital, & Learning",
+   "year": 2021,
+   "volume": "11",
+   "issue": "3",
+   "fpage": "483",
+   "lpage": "504",
+   "biblio": "11(3), 483–504",
+   "doi": "10.31216/bdl.20210031",
+   "authors": [
+    {
+     "name": "최윤희",
+     "affiliation": "이화여자대학교",
+     "english": "Yunhee Choi"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002757213"
+  },
+  {
+   "id": "ART002798690",
+   "title": "메타정동(meta-affective)과 메타인지(meta-cognitive) 검사도구의 타당도 확인 및 우리나라 고등학교 학생의 집단유형분석",
+   "title_en": "A Study on the Validity of Meta-effective and Meta-cognitive Test Tool and Group Type Analysis of Korean High School Students",
+   "journal": "학습자중심교과교육연구",
+   "year": 2021,
+   "volume": "21",
+   "issue": "24",
+   "fpage": "101",
+   "lpage": "115",
+   "biblio": "21(24), 101–115",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박은주",
+     "affiliation": "강원대학교",
+     "english": "PARK EUN JU"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002798690"
+  },
+  {
+   "id": "ART002885620",
+   "title": "고등학교 학생의 자기조절 학습전략 유형 탐색",
+   "title_en": "A Case-study on the Self-regulated Learning Strategies of High School Students",
+   "journal": "Brain, Digital, & Learning",
+   "year": 2022,
+   "volume": "12",
+   "issue": "3",
+   "fpage": "461",
+   "lpage": "478",
+   "biblio": "12(3), 461–478",
+   "doi": "10.31216/bdl.20220028",
+   "authors": [
+    {
+     "name": "박은주",
+     "affiliation": "강원대학교 교육연구소",
+     "english": "PARK EUN JU"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002885620"
+  },
+  {
+   "id": "ART002187149",
+   "title": "선택형, 서술형, 면담 방법을 통한 생물 예비교사들의 자연선택개념 이해 비교분석",
+   "title_en": "The Comparative Study of Pre-Service Biology Teachers’Understanding of Natural Selection Concept in Multiple-Choice, Open-Ended and Interview Assessments",
+   "journal": "생물교육",
+   "year": 2016,
+   "volume": "44",
+   "issue": "4",
+   "fpage": "618",
+   "lpage": "632",
+   "biblio": "44(4), 618–632",
+   "doi": "10.15717/bioedu.2016.44.4.618",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002187149"
+  },
+  {
+   "id": "ART002073680",
+   "title": "중등학생들의 과학과 생물에서의 ‘실험’의 의미에 대한 인식구조 비교",
+   "title_en": "Comparing the Structure of Secondary School Students’ Perception of the Meaning of ‘Experiment’ in Science and Biology",
+   "journal": "한국과학교육학회지",
+   "year": 2015,
+   "volume": "35",
+   "issue": "6",
+   "fpage": "997",
+   "lpage": "1006",
+   "biblio": "35(6), 997–1006",
+   "doi": "10.14697/jkase.2015.35.6.0997",
+   "authors": [
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 27,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002073680"
+  },
+  {
+   "id": "ART002113348",
+   "title": "APA 기준에 근거한 과학교육 실험연구의 분석",
+   "title_en": "Analysis of the science education interventional study based on APA standards",
+   "journal": "학습자중심교과교육연구",
+   "year": 2016,
+   "volume": "16",
+   "issue": "5",
+   "fpage": "123",
+   "lpage": "141",
+   "biblio": "16(5), 123–141",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "김아름",
+     "affiliation": "전북대학교",
+     "english": ""
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002113348"
+  },
+  {
+   "id": "ART002143201",
+   "title": "관찰과 재현에 대한 예비 생물교사들의 가치지향점 - 객관성을 중심으로 -",
+   "title_en": "Pre - service Biology Teachers’ Value Orientation Related to Observation and Representation: Focus on Objectivity",
+   "journal": "한국과학교육학회지",
+   "year": 2016,
+   "volume": "36",
+   "issue": "4",
+   "fpage": "617",
+   "lpage": "628",
+   "biblio": "36(4), 617–628",
+   "doi": "10.14697/jkase.2016.36.4.0617",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002143201"
+  },
+  {
+   "id": "ART001232468",
+   "title": "울산 지역의 생태적 특성을 반영한 STS모듈의 개발 및 적용 효과",
+   "title_en": "The Development and Application Effects of STS Modules Focused on Ecological Trait of Ulsan",
+   "journal": "생물교육",
+   "year": 2008,
+   "volume": "36",
+   "issue": "1",
+   "fpage": "76",
+   "lpage": "84",
+   "biblio": "36(1), 76–84",
+   "doi": "10.15717/bioedu.2008.36.1.76",
+   "authors": [
+    {
+     "name": "강인지",
+     "affiliation": "울산문현고등학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "차희영",
+     "affiliation": "한국교원대학교",
+     "english": "Heeyoung Cha"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001232468"
+  },
+  {
+   "id": "ART001213923",
+   "title": "서킷 웨이트트레이닝이 골프 선수의 드라이버 샷 비거리에 미치는 영향",
+   "title_en": "The Effect of Circuit Weight Training on Driver Shot Fistance in Golfers",
+   "journal": "한국 스포츠 리서치",
+   "year": 2007,
+   "volume": "18",
+   "issue": "6",
+   "fpage": "309",
+   "lpage": "318",
+   "biblio": "18(6), 309–318",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김태현",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    },
+    {
+     "name": "권은택",
+     "affiliation": "세종대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 15,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001213923"
+  },
+  {
+   "id": "ART000989160",
+   "title": "운동유형이 회복기 대사변인과 EPOC에 미치는 영향",
+   "title_en": "Effects of Exercise Types on Recovery Metabolism and EPOC",
+   "journal": "한국 스포츠 리서치",
+   "year": 2003,
+   "volume": "14",
+   "issue": "5",
+   "fpage": "1735",
+   "lpage": "1748",
+   "biblio": "14(5), 1735–1748",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    },
+    {
+     "name": "이상현",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "이상호",
+     "affiliation": "세종대학교",
+     "english": "Sang Ho Lee"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000989160"
+  },
+  {
+   "id": "ART002608735",
+   "title": "예비 생물교사들의 생물 이미지의 객관성 인식 - 이미지 재현 방식을 중심으로 -",
+   "title_en": "Pre-service Biology Teacher's Perception of Objectivity in Biological Images: Focused on Way of Image Representation",
+   "journal": "생물교육",
+   "year": 2020,
+   "volume": "48",
+   "issue": "2",
+   "fpage": "215",
+   "lpage": "227",
+   "biblio": "48(2), 215–227",
+   "doi": "10.15717/bioedu.2020.48.2.215",
+   "authors": [
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "충북대학교",
+     "english": "SHIN SEIN"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002608735"
+  },
+  {
+   "id": "ART002674796",
+   "title": "과학중점고등학교 학생들의 직업가치관 유형 탐색 및 종단변화",
+   "title_en": "A Study on the Types of Career Values of Science Core School Students and their Longitudinal Change",
+   "journal": "과학교육연구지",
+   "year": 2020,
+   "volume": "44",
+   "issue": "3",
+   "fpage": "318",
+   "lpage": "330",
+   "biblio": "44(3), 318–330",
+   "doi": "10.21796/jse.2020.44.3.318",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "충북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002674796"
+  },
+  {
+   "id": "ART002923657",
+   "title": "Development and Application of Web-based Machine Learning Program for Automated Assessment Model Generation",
+   "title_en": "Development and Application of Web-based Machine Learning Program for Automated Assessment Model Generation",
+   "journal": "Brain, Digital, & Learning",
+   "year": 2022,
+   "volume": "12",
+   "issue": "4",
+   "fpage": "567",
+   "lpage": "578",
+   "biblio": "12(4), 567–578",
+   "doi": "10.31216/bdl.20220034",
+   "authors": [
+    {
+     "name": "최민석",
+     "affiliation": "한국과학기술원",
+     "english": "Minseok Choi"
+    },
+    {
+     "name": "주재걸",
+     "affiliation": "한국과학기술원",
+     "english": "Jaegul Choo"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002923657"
+  },
+  {
+   "id": "ART002350875",
+   "title": "인공지능에 대한 초등학생들의 이미지 탐색",
+   "title_en": "Exploring Elementary School Students’ Image of Artificial Intelligence",
+   "journal": "초등과학교육",
+   "year": 2018,
+   "volume": "37",
+   "issue": "2",
+   "fpage": "126",
+   "lpage": "146",
+   "biblio": "37(2), 126–146",
+   "doi": "10.15267/keses.2018.37.2.126",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 26,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002350875"
+  },
+  {
+   "id": "ART002403234",
+   "title": "과학교육의 재미에 대한 재발견 -재미의 의미와 가치를 중심으로-",
+   "title_en": "Rediscovering the Interest of Science Education: Focus on the Meaning and Value of Interest",
+   "journal": "한국과학교육학회지",
+   "year": 2018,
+   "volume": "38",
+   "issue": "5",
+   "fpage": "705",
+   "lpage": "720",
+   "biblio": "38(5), 705–720",
+   "doi": "10.14697/jkase.2018.38.5.705",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "충북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 21,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002403234"
+  },
+  {
+   "id": "ART002143201",
+   "title": "관찰과 재현에 대한 예비 생물교사들의 가치지향점 - 객관성을 중심으로 -",
+   "title_en": "Pre - service Biology Teachers’ Value Orientation Related to Observation and Representation: Focus on Objectivity",
+   "journal": "한국과학교육학회지",
+   "year": 2016,
+   "volume": "36",
+   "issue": "4",
+   "fpage": "617",
+   "lpage": "628",
+   "biblio": "36(4), 617–628",
+   "doi": "10.14697/jkase.2016.36.4.0617",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002143201"
+  },
+  {
+   "id": "ART002187149",
+   "title": "선택형, 서술형, 면담 방법을 통한 생물 예비교사들의 자연선택개념 이해 비교분석",
+   "title_en": "The Comparative Study of Pre-Service Biology Teachers’Understanding of Natural Selection Concept in Multiple-Choice, Open-Ended and Interview Assessments",
+   "journal": "생물교육",
+   "year": 2016,
+   "volume": "44",
+   "issue": "4",
+   "fpage": "618",
+   "lpage": "632",
+   "biblio": "44(4), 618–632",
+   "doi": "10.15717/bioedu.2016.44.4.618",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002187149"
+  },
+  {
+   "id": "ART002923657",
+   "title": "Development and Application of Web-based Machine Learning Program for Automated Assessment Model Generation",
+   "title_en": "Development and Application of Web-based Machine Learning Program for Automated Assessment Model Generation",
+   "journal": "Brain, Digital, & Learning",
+   "year": 2022,
+   "volume": "12",
+   "issue": "4",
+   "fpage": "567",
+   "lpage": "578",
+   "biblio": "12(4), 567–578",
+   "doi": "10.31216/bdl.20220034",
+   "authors": [
+    {
+     "name": "최민석",
+     "affiliation": "한국과학기술원",
+     "english": "Minseok Choi"
+    },
+    {
+     "name": "주재걸",
+     "affiliation": "한국과학기술원",
+     "english": "Jaegul Choo"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002923657"
+  },
+  {
+   "id": "ART001232468",
+   "title": "울산 지역의 생태적 특성을 반영한 STS모듈의 개발 및 적용 효과",
+   "title_en": "The Development and Application Effects of STS Modules Focused on Ecological Trait of Ulsan",
+   "journal": "생물교육",
+   "year": 2008,
+   "volume": "36",
+   "issue": "1",
+   "fpage": "76",
+   "lpage": "84",
+   "biblio": "36(1), 76–84",
+   "doi": "10.15717/bioedu.2008.36.1.76",
+   "authors": [
+    {
+     "name": "강인지",
+     "affiliation": "울산문현고등학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "차희영",
+     "affiliation": "한국교원대학교",
+     "english": "Heeyoung Cha"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001232468"
+  },
+  {
+   "id": "ART001213923",
+   "title": "서킷 웨이트트레이닝이 골프 선수의 드라이버 샷 비거리에 미치는 영향",
+   "title_en": "The Effect of Circuit Weight Training on Driver Shot Fistance in Golfers",
+   "journal": "한국 스포츠 리서치",
+   "year": 2007,
+   "volume": "18",
+   "issue": "6",
+   "fpage": "309",
+   "lpage": "318",
+   "biblio": "18(6), 309–318",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김태현",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    },
+    {
+     "name": "권은택",
+     "affiliation": "세종대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 15,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001213923"
+  },
+  {
+   "id": "ART001205482",
+   "title": "운동부하 방법에 따른 탈진적인 트레드밀 운동 중 탄수화물과 지방 연소의 비교",
+   "title_en": "The Comparison of Carbohydrate and Fat Oxidation during Exhaustion Treaemill Exercise by Exercise Protocols",
+   "journal": "한국 스포츠 리서치",
+   "year": 2003,
+   "volume": "14",
+   "issue": "1",
+   "fpage": "573",
+   "lpage": "581",
+   "biblio": "14(1), 573–581",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    },
+    {
+     "name": "이상현",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "이상호",
+     "affiliation": "세종대학교",
+     "english": "Sang Ho Lee"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001205482"
+  },
+  {
+   "id": "ART001263729",
+   "title": "4주간의 에어로빅스 운동의 노인 여성의 혈중 지질 성분과 골밀도에 미치는 영향",
+   "title_en": "EffectS of 4-weeks Aerobics Exercise on Blood Lipid Factors and Bone Mineral Density in Elder Women",
+   "journal": "한국체육과학회지",
+   "year": 2008,
+   "volume": "17",
+   "issue": "2",
+   "fpage": "703",
+   "lpage": "711",
+   "biblio": "17(2), 703–711",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    },
+    {
+     "name": "이상호",
+     "affiliation": "세종대학교",
+     "english": "sang ho lee"
+    },
+    {
+     "name": "김태영",
+     "affiliation": "한국외국어대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001263729"
+  },
+  {
+   "id": "ART001273409",
+   "title": "분류 과제 제시 형태에 따른 초등학생들의 잎 분류 행동 차이",
+   "title_en": "Difference in Elementary Student Behaviors according to the Material Types Provided as Classifying Leaves",
+   "journal": "초등과학교육",
+   "year": 2008,
+   "volume": "27",
+   "issue": "3",
+   "fpage": "287",
+   "lpage": "295",
+   "biblio": "27(3), 287–295",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이정경",
+     "affiliation": "수원서호초등학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "차희영",
+     "affiliation": "한국교원대학교",
+     "english": "Heeyoung Cha"
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001273409"
+  },
+  {
+   "id": "ART001113133",
+   "title": "설명대상에 따른 학생들의 진화 개념과 진화 개념 형성의 특성에 관한 횡단적 연구",
+   "title_en": "A Cross-Sectional Study of Students' Conceptions on Evolution and Characteristics of Concept Formation about It in Terms of the Subjects: Human, Animals and Plants",
+   "journal": "한국과학교육학회지",
+   "year": 2006,
+   "volume": "26",
+   "issue": "7",
+   "fpage": "813",
+   "lpage": "825",
+   "biblio": "26(7), 813–825",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "차희영",
+     "affiliation": "한국교원대학교",
+     "english": "Heeyoung Cha"
+    }
+   ],
+   "citations_kci": 22,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001113133"
+  },
+  {
+   "id": "ART002107265",
+   "title": "계열과 다른 대학 전공으로 진학한 고등학교 3학년 학생의 과학학습동기의 특성 탐색",
+   "title_en": "xploring the motivation for science learning of 3 rd year high school students who chose different college majors from their track",
+   "journal": "한국과학교육학회지",
+   "year": 2016,
+   "volume": "36",
+   "issue": "2",
+   "fpage": "317",
+   "lpage": "324",
+   "biblio": "36(2), 317–324",
+   "doi": "10.14697/jkase.2016.36.2.0317",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 15,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002107265"
+  },
+  {
+   "id": "ART002212120",
+   "title": "사회네트워크 분석을 통한 과학교육영역에서의 진로교육 연구동향: 국내 학술지를 중심으로",
+   "title_en": "Research Trends on Career Education in the Science Education Field from the Perspective of Social Network Analysis: Focusing on Domestic Journals",
+   "journal": "학습자중심교과교육연구",
+   "year": 2017,
+   "volume": "17",
+   "issue": "6",
+   "fpage": "293",
+   "lpage": "312",
+   "biblio": "17(6), 293–312",
+   "doi": "10.22251/jlcci.2017.17.6.293",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 18,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002212120"
+  },
+  {
+   "id": "ART002164692",
+   "title": "800만권의 책들을 과학교실로: Google Ngram Viewer로 배우는 빅데이터와 생물학의 역사",
+   "title_en": "8 million books meet in science class: Learning about big data and history of biology using Google Ngram Viewer",
+   "journal": "현장과학교육",
+   "year": 2016,
+   "volume": "10",
+   "issue": "3",
+   "fpage": "354",
+   "lpage": "364",
+   "biblio": "10(3), 354–364",
+   "doi": "10.15737/ssj.10.3.201610.354",
+   "authors": [
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002164692"
+  },
+  {
+   "id": "ART002283371",
+   "title": "고등학생들의 인공지능(AI)에 대한 개념인식과 정서 구조 탐색",
+   "title_en": "High School Students’ Perception of Artificial Intelligence: Focusing on Conceptual Understanding, Emotion and Risk Perception",
+   "journal": "학습자중심교과교육연구",
+   "year": 2017,
+   "volume": "17",
+   "issue": "21",
+   "fpage": "289",
+   "lpage": "312",
+   "biblio": "17(21), 289–312",
+   "doi": "10.22251/jlcci.2017.17.21.289",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 39,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002283371"
+  },
+  {
+   "id": "ART002403222",
+   "title": "과학적 사고의 걸림돌 동기기반추론 -과학기술 분야 학문후속세대들의 사례를 중심으로-",
+   "title_en": "Motivated Reasoning as Obstacle of Scientific Thinking: Focus on the Cases of Next-Generation Researchers in the Field of Science and Technology",
+   "journal": "한국과학교육학회지",
+   "year": 2018,
+   "volume": "38",
+   "issue": "5",
+   "fpage": "635",
+   "lpage": "647",
+   "biblio": "38(5), 635–647",
+   "doi": "10.14697/jkase.2018.38.5.635",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "충북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002403222"
+  },
+  {
+   "id": "ART002408717",
+   "title": "‘재미있는 과학수업’에 대한 교사와 학생의 인식 비교",
+   "title_en": "A comparative study of teacher and student's perception on ‘interesting science class’",
+   "journal": "학습자중심교과교육연구",
+   "year": 2018,
+   "volume": "18",
+   "issue": "22",
+   "fpage": "451",
+   "lpage": "476",
+   "biblio": "18(22), 451–476",
+   "doi": "10.22251/jlcci.2018.18.22.451",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "충북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002408717"
+  },
+  {
+   "id": "ART002432601",
+   "title": "복잡한 문제해결에 대한 복잡한 문제: 유형과 수준 그리고 과학교육 현장에서의 의미",
+   "title_en": "Complex Problems in Complex Problem Solving: Types, Levels, and Meaning in the Filed of Science Education",
+   "journal": "현장과학교육",
+   "year": 2018,
+   "volume": "12",
+   "issue": "4",
+   "fpage": "417",
+   "lpage": "436",
+   "biblio": "12(4), 417–436",
+   "doi": "10.15737/ssj.12.4.201812.417",
+   "authors": [
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": ""
+    },
+    {
+     "name": "신세인",
+     "affiliation": "충북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 9,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002432601"
+  },
+  {
+   "id": "ART002786414",
+   "title": "해외사례 분석을 통한 건축물 내진보강 지원 정책 및 제도 개선방안",
+   "title_en": "Improvement Plan of Policy and System for Seismic Retrofitting Support Based on Foreign Cases in Existing Buildings",
+   "journal": "대한건축학회연합논문집",
+   "year": 2021,
+   "volume": "23",
+   "issue": "6",
+   "fpage": "177",
+   "lpage": "184",
+   "biblio": "23(6), 177–184",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이동렬",
+     "affiliation": "경일대학교",
+     "english": "Dong-Ryul Yi"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "(사)건설기술정책연구원",
+     "english": "Ha， Min-Su"
+    },
+    {
+     "name": "하기주",
+     "affiliation": "경일대학교",
+     "english": "Ha, Gee-Joo"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002786414"
+  },
+  {
+   "id": "ART002705720",
+   "title": "생명과학 수업 중 재미 경험에 대한 현상학적 해석- 고등학교 수업을 중심으로 -",
+   "title_en": "Phenomenological Interpretation of High School Students and Science Teachers’ Experience of Interest in Science Classroom - Focusing on The High School Classroom -",
+   "journal": "생물교육",
+   "year": 2021,
+   "volume": "49",
+   "issue": "1",
+   "fpage": "15",
+   "lpage": "28",
+   "biblio": "49(1), 15–28",
+   "doi": "10.15717/bioedu.2021.49.1.15",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "충북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002705720"
+  },
+  {
+   "id": "ART002830614",
+   "title": "중등 과학교육에서 학생의 인식적 행위주체성 측정 문항 개발",
+   "title_en": "Development of Items to Measure Secondary School Students’ Epistemic Agency in Science Education",
+   "journal": "생물교육",
+   "year": 2022,
+   "volume": "50",
+   "issue": "1",
+   "fpage": "81",
+   "lpage": "89",
+   "biblio": "50(1), 81–89",
+   "doi": "10.15717/bioedu.2022.50.1.81",
+   "authors": [
+    {
+     "name": "하희수",
+     "affiliation": "서울대학교 교육종합연구원",
+     "english": "Heesoo Ha"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002830614"
+  },
+  {
+   "id": "ART002523254",
+   "title": "고등학생들의 과학사, 과학, 역사 과목에 대한 관계인식 탐색 -2015 개정 과학과 교육과정 진로선택 과목 ‘과학사’를 중심으로-",
+   "title_en": "Exploring the High School Students’ Perception of Relationships among History of Science, Science, and History: Focus on ‘History of Science’ in the 2015 Revised Science Curriculum",
+   "journal": "한국과학교육학회지",
+   "year": 2019,
+   "volume": "39",
+   "issue": "5",
+   "fpage": "613",
+   "lpage": "624",
+   "biblio": "39(5), 613–624",
+   "doi": "10.14697/jkase.2019.39.5.613",
+   "authors": [
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "충북대학교",
+     "english": "SHIN SEIN"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002523254"
+  },
+  {
+   "id": "ART001878647",
+   "title": "고등학생들의 융합에 대한 태도 검사도구의 일반화 타당도 검정 및 집단간 차이 분석",
+   "title_en": "Difference Analysis Between Groups and the Generalizability of the Instrument for Measuring High School Students' Attitude Toward Convergence",
+   "journal": "학습자중심교과교육연구",
+   "year": 2014,
+   "volume": "14",
+   "issue": "5",
+   "fpage": "107",
+   "lpage": "124",
+   "biblio": "14(5), 107–124",
+   "doi": "",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "State University of New York at Stony Brook",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001878647"
+  },
+  {
+   "id": "ART001868313",
+   "title": "설계 및 제어 개선을 통한 외바퀴 로봇의 제어에 대한 실험적 연구",
+   "title_en": "Experimental Studies of Control of a One-wheel Robot by Modifying Design and Control Method",
+   "journal": "전자공학회논문지",
+   "year": 2014,
+   "volume": "51",
+   "issue": "4",
+   "fpage": "210",
+   "lpage": "218",
+   "biblio": "51(4), 210–218",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박준형",
+     "affiliation": "충남대학교",
+     "english": "Junhyeong Park"
+    },
+    {
+     "name": "정슬",
+     "affiliation": "충남대학교",
+     "english": "Seul Jung"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "충남대학교",
+     "english": "Min Soo Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001868313"
+  },
+  {
+   "id": "ART001797812",
+   "title": "교사들의 아이디어 융합 과정에서 나타나는 교역지대의 진화과정 탐색:자율적 학습공동체‘STEAM 교사 연구회’사례연구",
+   "title_en": "Exploring the Evolution Patterns of Trading Zones Appearing in the Convergence of Teachers’Ideas: The Case Study of a Learning Community of Teaching Volunteers‘ STEAM Teacher Community’",
+   "journal": "한국과학교육학회지",
+   "year": 2013,
+   "volume": "33",
+   "issue": "5",
+   "fpage": "1055",
+   "lpage": "1086",
+   "biblio": "33(5), 1055–1086",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "이태경",
+     "affiliation": "효정중학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "State University of New York at Stony Brook",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 31,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001797812"
+  },
+  {
+   "id": "ART002597181",
+   "title": "인공지능 기반 자동평가의 현재와 미래: 서술형 문항에 관한 문헌 고찰과 그 너머",
+   "title_en": "The Present and Future of AI-based Automated Evaluation: A Literature Review on Descriptive Assessment and Other Side",
+   "journal": "교육공학연구",
+   "year": 2020,
+   "volume": "36",
+   "issue": "2",
+   "fpage": "353",
+   "lpage": "382",
+   "biblio": "36(2), 353–382",
+   "doi": "10.17232/kset.36.2.353",
+   "authors": [
+    {
+     "name": "이경건",
+     "affiliation": "서울대학교",
+     "english": "Gyeong-Geon Lee"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 33,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002597181"
+  },
+  {
+   "id": "ART002557519",
+   "title": "과학기술 미래세대들의 나침반은 모두 같은 쪽을 향하고 있는가?: 과학중점고등학교 학생들의 계열별 직업 가치관 분석",
+   "title_en": "Are all the future generations in science-technology compasses pointing the same way?: Analysis of career values of students in science core school",
+   "journal": "학습자중심교과교육연구",
+   "year": 2020,
+   "volume": "20",
+   "issue": "3",
+   "fpage": "125",
+   "lpage": "146",
+   "biblio": "20(3), 125–146",
+   "doi": "10.22251/jlcci.2020.20.3.125",
+   "authors": [
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Jun-Ki Lee"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "충북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002557519"
+  },
+  {
+   "id": "ART002565273",
+   "title": "집단중심 추세모형을 적용한 과학고등학교 학생들의 통합 탐구 기능 변화 분석",
+   "title_en": "Analyzing the Change of Science High School Students’ Integrated Process Skills Using Group-based Trajectory Modeling",
+   "journal": "한국지구과학회지",
+   "year": 2020,
+   "volume": "41",
+   "issue": "1",
+   "fpage": "48",
+   "lpage": "60",
+   "biblio": "41(1), 48–60",
+   "doi": "10.5467/jkess.2020.41.1.48",
+   "authors": [
+    {
+     "name": "이기영",
+     "affiliation": "강원대학교",
+     "english": "Lee, Ki Young"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "박재용",
+     "affiliation": "서울교육대학교",
+     "english": "Park Jae Yong"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002565273"
+  },
+  {
+   "id": "ART002568166",
+   "title": "뉴미디어 콘텐츠에서 재현되는 과산화수소 분해 실험의 이미지 -시뮬라크르와 시뮬라시옹을 중심으로-",
+   "title_en": "Images of Decomposition of Hydrogen Peroxide Demonstration Represented in New Media Contents: Focusing on Simulacra and Simulation",
+   "journal": "한국과학교육학회지",
+   "year": 2020,
+   "volume": "40",
+   "issue": "1",
+   "fpage": "13",
+   "lpage": "28",
+   "biblio": "40(1), 13–28",
+   "doi": "10.14697/jkase.2020.40.1.13",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "충북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002568166"
+  },
+  {
+   "id": "ART002088757",
+   "title": "고등학생들을 위한 이공계 진로동기 검사도구 개발 및 타당화",
+   "title_en": "The Development and Validation of Instrument for Measuring High School Students’ STEM Career Motivation",
+   "journal": "한국과학교육학회지",
+   "year": 2016,
+   "volume": "36",
+   "issue": "1",
+   "fpage": "75",
+   "lpage": "86",
+   "biblio": "36(1), 75–86",
+   "doi": "10.14697/jkase.2016.36.1.0075",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 27,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002088757"
+  },
+  {
+   "id": "ART002731509",
+   "title": "생물개념평가의 자기모니터링에서 과신편향과 어려움-쉬움 효과 탐색",
+   "title_en": "Exploring the Effects of Overconfidence Bias and Hard-easy Effect in Self-monitoring of Biological Concept Test",
+   "journal": "Brain, Digital, & Learning",
+   "year": 2021,
+   "volume": "11",
+   "issue": "2",
+   "fpage": "307",
+   "lpage": "319",
+   "biblio": "11(2), 307–319",
+   "doi": "10.31216/bdl.20210020",
+   "authors": [],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002731509"
+  },
+  {
+   "id": "ART002731514",
+   "title": "과학연구자의 연구환경에서 인지편향적 요소를 진단하는 설문도구 개발",
+   "title_en": "Development of a Survey Tool to Diagnose Cognitive Biases in Science Researchers' Research Environment",
+   "journal": "Brain, Digital, & Learning",
+   "year": 2021,
+   "volume": "11",
+   "issue": "2",
+   "fpage": "393",
+   "lpage": "403",
+   "biblio": "11(2), 393–403",
+   "doi": "10.31216/bdl.20210025",
+   "authors": [],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002731514"
+  },
+  {
+   "id": "ART001283104",
+   "title": "세균과 바이러스에 대한 학생들의 감성",
+   "title_en": "Students’ Emotion about Bacteria and Virusy",
+   "journal": "생물교육",
+   "year": 2008,
+   "volume": "36",
+   "issue": "3",
+   "fpage": "302",
+   "lpage": "313",
+   "biblio": "36(3), 302–313",
+   "doi": "10.15717/bioedu.2008.36.3.302",
+   "authors": [
+    {
+     "name": "이지선",
+     "affiliation": "송산고등학교",
+     "english": "Jisun Lee"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "차희영",
+     "affiliation": "한국교원대학교",
+     "english": "Heeyoung Cha"
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001283104"
+  },
+  {
+   "id": "ART001196440",
+   "title": "저항운동과 유산소운동이 에너지 대사물질, 호르몬과 운동후 초과산소소비량(EPOC)에 미치는 영향",
+   "title_en": "Effect of Resistance Training and Aerobic Training on Energy Metabolites, Hormone and Excess Post-Exercise Oxygen Consumption",
+   "journal": "한국체육학회지",
+   "year": 2002,
+   "volume": "41",
+   "issue": "1",
+   "fpage": "333",
+   "lpage": "344",
+   "biblio": "41(1), 333–344",
+   "doi": "",
+   "authors": [
+    {
+     "name": "오유성",
+     "affiliation": "강원관광대학",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    },
+    {
+     "name": "조준용",
+     "affiliation": "한국체육대학교",
+     "english": "Joon-Yong Cho"
+    }
+   ],
+   "citations_kci": 13,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001196440"
+  },
+  {
+   "id": "ART002677740",
+   "title": "생명과학 분야 학문후속세대의 조언으로부터 본 과학자에게 필요한 핵심역량",
+   "title_en": "Researchers’ core competencies inferred from advices of next-generation researchers in biology",
+   "journal": "학습자중심교과교육연구",
+   "year": 2021,
+   "volume": "21",
+   "issue": "1",
+   "fpage": "1407",
+   "lpage": "1426",
+   "biblio": "21(1), 1407–1426",
+   "doi": "10.22251/jlcci.2021.21.1.1407",
+   "authors": [
+    {
+     "name": "하희수",
+     "affiliation": "서울대학교",
+     "english": "Heesoo Ha"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002677740"
+  },
+  {
+   "id": "ART000985800",
+   "title": "HMB투여가 고강도 운동 후 혈중 피로 요인에 미치는 영향",
+   "title_en": "The Effects of HMB Supplementation on Blood Fatigue Factors after High Intensity Exercise",
+   "journal": "한국 스포츠 리서치",
+   "year": 2003,
+   "volume": "14",
+   "issue": "4",
+   "fpage": "1459",
+   "lpage": "1466",
+   "biblio": "14(4), 1459–1466",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이상호",
+     "affiliation": "세종대학교",
+     "english": "sang ho lee"
+    },
+    {
+     "name": "이수영",
+     "affiliation": "동서울대학",
+     "english": ""
+    },
+    {
+     "name": "이상현",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000985800"
+  },
+  {
+   "id": "ART001075671",
+   "title": "단기간 단전호흡 훈련이 동적 폐기능에 미치는 영향",
+   "title_en": "",
+   "journal": "한국체육과학회지",
+   "year": 2007,
+   "volume": "16",
+   "issue": "3",
+   "fpage": "559",
+   "lpage": "565",
+   "biblio": "16(3), 559–565",
+   "doi": "",
+   "authors": [
+    {
+     "name": "지치환",
+     "affiliation": "한서대학교",
+     "english": "Chi-Hwan Ji"
+    },
+    {
+     "name": "심태일",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001075671"
+  },
+  {
+   "id": "ART000909758",
+   "title": "정궤도 잠수와 역궤도 잠수시 1차 잠수와 재 잠수사이 휴식시간이 체내 질소 포화율에 미치는 영향",
+   "title_en": "The effects of rest between first re-diving in forward profile and \nreverse profile diving on nitrogen saturation rate",
+   "journal": "한국체육학회지",
+   "year": 2003,
+   "volume": "42",
+   "issue": "5",
+   "fpage": "747",
+   "lpage": "754",
+   "biblio": "42(5), 747–754",
+   "doi": "",
+   "authors": [
+    {
+     "name": "한상철",
+     "affiliation": "인천대학교",
+     "english": "Han， Sang-Chul"
+    },
+    {
+     "name": "안재범",
+     "affiliation": "인천대학교",
+     "english": ""
+    },
+    {
+     "name": "이상호",
+     "affiliation": "세종대학교",
+     "english": "sang ho lee"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000909758"
+  },
+  {
+   "id": "ART002078615",
+   "title": "커뮤니티 매핑을 활용한 집단지성 기반 생태교육에 대한 사례연구: 무주 푸른꿈 고등학교의 ‘반딧불이 프로젝트’",
+   "title_en": "A Case Study on Collective Intelligence-Based Ecological Education with the Use of Public Participations GIS Technology : 'Firefly Project' in Muju Purunkum High School",
+   "journal": "학습자중심교과교육연구",
+   "year": 2016,
+   "volume": "16",
+   "issue": "1",
+   "fpage": "41",
+   "lpage": "78",
+   "biblio": "16(1), 41–78",
+   "doi": "",
+   "authors": [
+    {
+     "name": "고성원",
+     "affiliation": "무주 푸른꿈고등학교",
+     "english": ""
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002078615"
+  },
+  {
+   "id": "ART001920760",
+   "title": "언어네트워크분석에 기초한 과학학습의 목적에 대한고등학교 교사와 학생들의 인식",
+   "title_en": "High School Teachers' and Students' Perceptions on the Purpose of Science Learning based on the Semantic Network Analysis",
+   "journal": "한국과학교육학회지",
+   "year": 2014,
+   "volume": "34",
+   "issue": "6",
+   "fpage": "571",
+   "lpage": "581",
+   "biblio": "34(6), 571–581",
+   "doi": "10.14697/jkase.2014.34.6.0571",
+   "authors": [
+    {
+     "name": "박경진",
+     "affiliation": "전북대학교",
+     "english": "Kyeong-Jin Park"
+    },
+    {
+     "name": "정덕호",
+     "affiliation": "전북대학교",
+     "english": "CHUNG DUK HO"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "State University of New York at Stony Brook",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 11,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001920760"
+  },
+  {
+   "id": "ART001375200",
+   "title": "규칙적인 운동과 F1, 6DP의 투여가 유산소지구력 및 항산화능에 미치는 영향",
+   "title_en": "The effects of regular exercise and F1,6DP suplement on endurance exercise capacity and antioxidant capacity",
+   "journal": "한국체육과학회지",
+   "year": 2009,
+   "volume": "18",
+   "issue": "3",
+   "fpage": "1167",
+   "lpage": "1174",
+   "biblio": "18(3), 1167–1174",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이종우",
+     "affiliation": "경기대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    },
+    {
+     "name": "이천호",
+     "affiliation": "성신여자대학교",
+     "english": ""
+    },
+    {
+     "name": "박석",
+     "affiliation": "아주대학교",
+     "english": "Sok Park"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001375200"
+  },
+  {
+   "id": "ART001329055",
+   "title": "PBL 기반의 환경교육 프로그램이 환경에 대한 태도, 행동, 지식에 미치는 효과",
+   "title_en": "Application Effects on Attitudes, Behaviors, and Knowledge toward Environment of Environmental Education Program based on Problem-Based Learning",
+   "journal": "교원교육",
+   "year": 2009,
+   "volume": "25",
+   "issue": "1",
+   "fpage": "306",
+   "lpage": "326",
+   "biblio": "25(1), 306–326",
+   "doi": "",
+   "authors": [
+    {
+     "name": "현윤숙",
+     "affiliation": "도당고등학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "차희영",
+     "affiliation": "한국교원대학교",
+     "english": "Heeyoung Cha"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001329055"
+  },
+  {
+   "id": "ART001306344",
+   "title": "관찰 자료의 종류와 제시 방법에 따른 초등학생들의 생물 관찰 유형 분석",
+   "title_en": "An Analysis on the Behavioral Patterns of Elementary Students while Observing Living Things according to Observation Materials Types",
+   "journal": "생물교육",
+   "year": 2008,
+   "volume": "36",
+   "issue": "4",
+   "fpage": "566",
+   "lpage": "576",
+   "biblio": "36(4), 566–576",
+   "doi": "10.15717/bioedu.2008.36.4.566",
+   "authors": [
+    {
+     "name": "박창선",
+     "affiliation": "신하초등학교",
+     "english": ""
+    },
+    {
+     "name": "엄안흠",
+     "affiliation": "한국교원대학교",
+     "english": "Ahn-Heum Eom"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "차희영",
+     "affiliation": "한국교원대학교",
+     "english": "Heeyoung Cha"
+    }
+   ],
+   "citations_kci": 10,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001306344"
+  },
+  {
+   "id": "ART002223586",
+   "title": "과학영재학생과 일반학생에 대한 완벽주의 성향 검사도구의 일반화타당도 검증 및 집단간 차이 분석",
+   "title_en": "Difference Analysis Between Groups and the Generalizability of the Instrument for Measuring Science-Gifted and General Students’Perfectionism",
+   "journal": "과학영재교육",
+   "year": 2017,
+   "volume": "9",
+   "issue": "1",
+   "fpage": "41",
+   "lpage": "60",
+   "biblio": "9(1), 41–60",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김아름",
+     "affiliation": "전북대학교",
+     "english": ""
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002223586"
+  },
+  {
+   "id": "ART002431862",
+   "title": "예비 생물교사들의 ‘좋은 과학교과서’에 대한 가치지향 탐색 - 모의 과학교과서 선정위원회 활동 사례를 중심으로 -",
+   "title_en": "Exploring the Value Orientation of Pre-service Biology Teachers toward ‘Good Science Textbooks’ - Focusing on the Activities of the Mock Science Textbook Selection Committee -",
+   "journal": "생물교육",
+   "year": 2018,
+   "volume": "46",
+   "issue": "4",
+   "fpage": "574",
+   "lpage": "585",
+   "biblio": "46(4), 574–585",
+   "doi": "10.15717/bioedu.2018.46.4.574",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "충북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "박은주",
+     "affiliation": "봉의고등학교",
+     "english": "PARK EUN JU"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002431862"
+  },
+  {
+   "id": "ART001702741",
+   "title": "초등 영재학생의 영재학급과 일반학급에서의 교우관계 분석",
+   "title_en": "A Study of Gifted Students' Peer Relationship in an Elementary School's General and Gifted Classes",
+   "journal": "영재교육연구",
+   "year": 2012,
+   "volume": "22",
+   "issue": "3",
+   "fpage": "757",
+   "lpage": "777",
+   "biblio": "22(3), 757–777",
+   "doi": "",
+   "authors": [
+    {
+     "name": "권혁천",
+     "affiliation": "원평초등학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "정덕호",
+     "affiliation": "전북대학교",
+     "english": "CHUNG DUK HO"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001702741"
+  },
+  {
+   "id": "ART002694679",
+   "title": "인간 및 비인간 주체의 교육적 피드백에 대한 고등학생의 인식 분석: 교사, 또래, 인공지능의 피드백을 중심으로",
+   "title_en": "Analysis of high school students’ perception on instructional feedback from humans and non-human subject: Focused on feedback from teachers, peers, and artificial intelligence",
+   "journal": "학습자중심교과교육연구",
+   "year": 2021,
+   "volume": "21",
+   "issue": "5",
+   "fpage": "733",
+   "lpage": "745",
+   "biblio": "21(5), 733–745",
+   "doi": "10.22251/jlcci.2021.21.5.733",
+   "authors": [
+    {
+     "name": "박지선",
+     "affiliation": "이화여자대학교",
+     "english": "Jisun Park"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee， Jun-Ki"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "충북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002694679"
+  },
+  {
+   "id": "ART001300916",
+   "title": "초등교사의 과학 전문성과 과학관련 연수에 대한 인식 조사",
+   "title_en": "A Survey on Elementary School Teacher's Perceptions about the Professionality of Science Contents and In-service Programs",
+   "journal": "교원교육",
+   "year": 2008,
+   "volume": "24",
+   "issue": "4",
+   "fpage": "237",
+   "lpage": "256",
+   "biblio": "24(4), 237–256",
+   "doi": "",
+   "authors": [
+    {
+     "name": "조진범",
+     "affiliation": "전남풍양초등학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "차희영",
+     "affiliation": "한국교원대학교",
+     "english": "Heeyoung Cha"
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001300916"
+  },
+  {
+   "id": "ART000996898",
+   "title": "운동강도에 따른 지방연소량과 지방 연소 관련 호르몬의 변화 연구",
+   "title_en": "A study of the change of fat oxidation and related hormones by exercise intensity",
+   "journal": "한국체육과학회지",
+   "year": 2003,
+   "volume": "12",
+   "issue": "2",
+   "fpage": "637",
+   "lpage": "646",
+   "biblio": "12(2), 637–646",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이상현",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "이용수",
+     "affiliation": "세종대학교",
+     "english": "Lee, Young Soo"
+    },
+    {
+     "name": "이상호",
+     "affiliation": "세종대학교",
+     "english": "sang ho lee"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000996898"
+  },
+  {
+   "id": "ART001112985",
+   "title": "과학 관련 태도의 성차와 관련된 사회적 요인 분석",
+   "title_en": "Analysis of Social Factors Affecting Gender Differencesin Science-Related Attitudes",
+   "journal": "한국과학교육학회지",
+   "year": 2007,
+   "volume": "27",
+   "issue": "7",
+   "fpage": "586",
+   "lpage": "594",
+   "biblio": "27(7), 586–594",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "차희영",
+     "affiliation": "한국교원대학교",
+     "english": "Heeyoung Cha"
+    },
+    {
+     "name": "김수원",
+     "affiliation": "한국교원대학교",
+     "english": ""
+    },
+    {
+     "name": "이경화",
+     "affiliation": "한국교원대학교",
+     "english": "Kyeong-Hwa, Lee"
+    }
+   ],
+   "citations_kci": 17,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001112985"
+  },
+  {
+   "id": "ART000979955",
+   "title": "연결이음 접합된 섬유금속적층판의 하중전달 거동 연구",
+   "title_en": "Load Transfer Behaviors of the Splice-Jointed Fiber Metal Laminates",
+   "journal": "대한기계학회논문집 A",
+   "year": 2005,
+   "volume": "29",
+   "issue": "2",
+   "fpage": "220",
+   "lpage": "227",
+   "biblio": "29(2), 220–227",
+   "doi": "",
+   "authors": [
+    {
+     "name": "최흥섭",
+     "affiliation": "(주)대한항공",
+     "english": "최 흥 섭"
+    },
+    {
+     "name": "최원종",
+     "affiliation": "한국항공대학교",
+     "english": "CHOI WON JONG"
+    },
+    {
+     "name": "노희석",
+     "affiliation": "(주)대한항공",
+     "english": "노 희 석"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "경기공업대학",
+     "english": "하 민 수"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000979955"
+  },
+  {
+   "id": "ART000989154",
+   "title": "여자축구 선수들의 등속성 각근력과 무산소성 운동능력의 상관관계 연구",
+   "title_en": "The Study of Correlation between the Isokinetic Leg Strength and Anaerobic Exercise Capacity of Women Soccer Players",
+   "journal": "한국 스포츠 리서치",
+   "year": 2003,
+   "volume": "14",
+   "issue": "5",
+   "fpage": "1667",
+   "lpage": "1678",
+   "biblio": "14(5), 1667–1678",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이상현",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "이용수",
+     "affiliation": "세종대학교",
+     "english": "Lee, Young Soo"
+    },
+    {
+     "name": "이상호",
+     "affiliation": "세종대학교",
+     "english": "sang ho lee"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    }
+   ],
+   "citations_kci": 9,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000989154"
+  },
+  {
+   "id": "ART001477076",
+   "title": "단기간의 카테킨 섭취가 운동후 회복기 지방연소 및 혈중 지질성분에 미치는 영향",
+   "title_en": "Effects of Catechin Supplement on Fat Oxidation and Blood Lipid after Exercise",
+   "journal": "한국체육과학회지",
+   "year": 2010,
+   "volume": "19",
+   "issue": "3",
+   "fpage": "1249",
+   "lpage": "1257",
+   "biblio": "19(3), 1249–1257",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    },
+    {
+     "name": "지치환",
+     "affiliation": "한서대학교",
+     "english": "Chi-Hwan Ji"
+    },
+    {
+     "name": "김정석",
+     "affiliation": "용인대학교",
+     "english": ""
+    },
+    {
+     "name": "박석",
+     "affiliation": "상명대학교",
+     "english": "Sok Park"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001477076"
+  },
+  {
+   "id": "ART001486646",
+   "title": "검사 상황 차이에 따른 진화 기작 개념의 응답 유형 분석",
+   "title_en": "Analysis of Responses Patterns about Evolutionary Mechanism Conceptions in Terms of the Different Test Conditions",
+   "journal": "생물교육",
+   "year": 2010,
+   "volume": "38",
+   "issue": "3",
+   "fpage": "437",
+   "lpage": "454",
+   "biblio": "38(3), 437–454",
+   "doi": "10.15717/bioedu.2010.38.3.437",
+   "authors": [
+    {
+     "name": "이혜림",
+     "affiliation": "목포고등학교",
+     "english": ""
+    },
+    {
+     "name": "김성하",
+     "affiliation": "한국교원대학교",
+     "english": "Sung-Ha Kim"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "오하이오주립대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "차희영",
+     "affiliation": "한국교원대학교",
+     "english": "Heeyoung Cha"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001486646"
+  },
+  {
+   "id": "ART001486655",
+   "title": "생물 전공자와 비전공자의 진화에 관한 개념, 흥미, 수용 및 종교성에 관한 연구",
+   "title_en": "A Study of Conceptions, Interest and Acceptance of Evolution, and Religiosity between Biology Majors and Non-majors in Colleges",
+   "journal": "생물교육",
+   "year": 2010,
+   "volume": "38",
+   "issue": "3",
+   "fpage": "467",
+   "lpage": "475",
+   "biblio": "38(3), 467–475",
+   "doi": "10.15717/bioedu.2010.38.3.467",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "오하이오주립대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "구슬애",
+     "affiliation": "한국교원대학교",
+     "english": ""
+    },
+    {
+     "name": "차희영",
+     "affiliation": "한국교원대학교",
+     "english": "Heeyoung Cha"
+    }
+   ],
+   "citations_kci": 21,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001486655"
+  },
+  {
+   "id": "ART001670146",
+   "title": "자연과학고등학교 학생들의 학년과 성별에 따른 과학 학습 동기 구조의 차이 분석",
+   "title_en": "The analysis of differences in structure of Natural Science High School students' science learning motivation in terms of school year and gender",
+   "journal": "중등교육연구",
+   "year": 2012,
+   "volume": "60",
+   "issue": "2",
+   "fpage": "365",
+   "lpage": "384",
+   "biblio": "60(2), 365–384",
+   "doi": "10.25152/ser.2012.60.2.365",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "오하이오주립대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "김미영",
+     "affiliation": "전북대학교",
+     "english": "Kim Mi-young"
+    },
+    {
+     "name": "박경화",
+     "affiliation": "전북대학교",
+     "english": "PARK,KYUNG HWA"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 10,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001670146"
+  },
+  {
+   "id": "ART002846678",
+   "title": "초‧중등 과학교사들의 인공지능 기반 서술형 자동채점 시스템 수용의도에 대한 연구",
+   "title_en": "A Study on Elementary and Secondary Science Teachers' Acceptance Intention of Automated Computer Scoring System Using Artificial Intelligence",
+   "journal": "현장과학교육",
+   "year": 2022,
+   "volume": "16",
+   "issue": "2",
+   "fpage": "195",
+   "lpage": "205",
+   "biblio": "16(2), 195–205",
+   "doi": "10.15737/ssj.16.2.202205.195",
+   "authors": [
+    {
+     "name": "박지선",
+     "affiliation": "이화여자대학교",
+     "english": "Jisun Park"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "충북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "서울대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 10,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002846678"
+  },
+  {
+   "id": "ART002885608",
+   "title": "과학연구자의 인지편향 조절을 위한 개별화 웹기반 교육 프로그램 개발",
+   "title_en": "Development of a Personalized Web based Educational Program for Scientific Researchers' Cognitive bias Regulation",
+   "journal": "Brain, Digital, & Learning",
+   "year": 2022,
+   "volume": "12",
+   "issue": "3",
+   "fpage": "387",
+   "lpage": "402",
+   "biblio": "12(3), 387–402",
+   "doi": "10.31216/bdl.20220024",
+   "authors": [
+    {
+     "name": "배상우",
+     "affiliation": "서강대학교",
+     "english": "Bae, Sang-woo"
+    },
+    {
+     "name": "박은주",
+     "affiliation": "강원대학교 교육연구소",
+     "english": "PARK EUN JU"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002885608"
+  },
+  {
+   "id": "ART002308016",
+   "title": "일반계 고등학생과의 비교를 통한 공업계 특성화고등학교 학생들의 과학학습동기 탐색",
+   "title_en": "Exploring science learning motivation of technical high school students through comparison",
+   "journal": "과학교육연구지",
+   "year": 2017,
+   "volume": "41",
+   "issue": "3",
+   "fpage": "281",
+   "lpage": "296",
+   "biblio": "41(3), 281–296",
+   "doi": "10.21796/jse.2017.41.3.281",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "이고은",
+     "affiliation": "충주공업고등학교",
+     "english": "Goeun Lee"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002308016"
+  },
+  {
+   "id": "ART002397947",
+   "title": "Rogers의 혁신특성에 기반한 융합교육에 대한 중등교사의 구조적 인식 분석",
+   "title_en": "Analysis of the Structural Perceptions of Secondary School Teachers on the Convergence Education Based on Rogers' Innovative Attributes",
+   "journal": "교육문화연구",
+   "year": 2018,
+   "volume": "24",
+   "issue": "5",
+   "fpage": "179",
+   "lpage": "196",
+   "biblio": "24(5), 179–196",
+   "doi": "10.24159/joec.2018.24.5.179",
+   "authors": [
+    {
+     "name": "김성기",
+     "affiliation": "광주과학고등학교",
+     "english": "Kim Sungki"
+    },
+    {
+     "name": "백성혜",
+     "affiliation": "한국교원대학교",
+     "english": "Paik Seounghey"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "김상인",
+     "affiliation": "한국교원대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002397947"
+  },
+  {
+   "id": "ART001691379",
+   "title": "일반고 학생들과의 비교 분석을 통한 자연과학고 학생들의 과학 동기 수준 및 구조 분석",
+   "title_en": "The Analysis of Level and Structure of Natural Science High School Students' Science Motivation Compared to General High School Students'",
+   "journal": "한국과학교육학회지",
+   "year": 2012,
+   "volume": "32",
+   "issue": "5",
+   "fpage": "866",
+   "lpage": "878",
+   "biblio": "32(5), 866–878",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "김미영",
+     "affiliation": "전북대학교",
+     "english": "Kim Mi-young"
+    },
+    {
+     "name": "박경화",
+     "affiliation": "전북대학교",
+     "english": "PARK,KYUNG HWA"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 15,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001691379"
+  },
+  {
+   "id": "ART001728062",
+   "title": "한국과 미국 대학생들의 종교성, 진화 흥미, 진화 개념, 진화 수용의 수준과 구조 비교",
+   "title_en": "A Comparative Study of Korean and United States College Students' Degree of Religiosity, Evolutionary Interest, Understanding and Acceptance and Their Structures",
+   "journal": "한국과학교육학회지",
+   "year": 2012,
+   "volume": "32",
+   "issue": "10",
+   "fpage": "1537",
+   "lpage": "1550",
+   "biblio": "32(10), 1537–1550",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "차희영",
+     "affiliation": "한국교원대학교",
+     "english": "Heeyoung Cha"
+    },
+    {
+     "name": "구슬애",
+     "affiliation": "한국교원대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001728062"
+  },
+  {
+   "id": "ART002584357",
+   "title": "공학계열 대학생의 물리학습동기 측정",
+   "title_en": "Measurement of Motivation to Learn Physics in Engineering College Students",
+   "journal": "과학교육연구지",
+   "year": 2020,
+   "volume": "44",
+   "issue": "1",
+   "fpage": "74",
+   "lpage": "83",
+   "biblio": "44(1), 74–83",
+   "doi": "10.21796/jse.2020.44.1.74",
+   "authors": [
+    {
+     "name": "문공주",
+     "affiliation": "서울대학교",
+     "english": "Kongju Mun"
+    },
+    {
+     "name": "황요한",
+     "affiliation": "충남대학교",
+     "english": "Hwang, Yohan"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002584357"
+  },
+  {
+   "id": "ART002672631",
+   "title": "LoRa, Sensor Node, Cloud Platform을 활용한 계측관리에 관한 연구",
+   "title_en": "Measurement Management System Using LoRa, Sensor Node, and Cloud Platform",
+   "journal": "한국방재학회논문집",
+   "year": 2020,
+   "volume": "20",
+   "issue": "6",
+   "fpage": "143",
+   "lpage": "150",
+   "biblio": "20(6), 143–150",
+   "doi": "10.9798/kosham.2020.20.6.143",
+   "authors": [
+    {
+     "name": "이강중",
+     "affiliation": "서울과학기술대학교",
+     "english": "Lee, KangJung"
+    },
+    {
+     "name": "김지환",
+     "affiliation": "국가철도공단",
+     "english": "Kim, JiHwan"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "엠와이씨앤엠",
+     "english": "Ha， MinSoo"
+    },
+    {
+     "name": "조국환",
+     "affiliation": "서울과학기술대학교",
+     "english": "Guk-Hwan Cho"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002672631"
+  },
+  {
+   "id": "ART002738420",
+   "title": "AAAS 생태개념 검사도구를 이용한 중·고등학생들의 생태 개념수준 및 오개념 탐색",
+   "title_en": "Study on Reliability of Translation of AAAS Ecological Concept Assessment and Student’s Misconception",
+   "journal": "생물교육",
+   "year": 2021,
+   "volume": "49",
+   "issue": "2",
+   "fpage": "240",
+   "lpage": "250",
+   "biblio": "49(2), 240–250",
+   "doi": "10.15717/bioedu.2021.49.2.240",
+   "authors": [
+    {
+     "name": "이상의",
+     "affiliation": "화천초등학교",
+     "english": "Sangeui Lee"
+    },
+    {
+     "name": "황효정",
+     "affiliation": "강원대학교",
+     "english": "Hwang, Hyojeong"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "박은주",
+     "affiliation": "강원대학교",
+     "english": "PARK EUN JU"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002738420"
+  },
+  {
+   "id": "ART001137166",
+   "title": "알부민, 카르니틴 단독 투여가 최대지방연소 운동강도에서 운동시 에너지 대사와 지방연소에 미치는 영향",
+   "title_en": "Effects of albumin and carnitine ingestion on energy metabolism variables and fat oxidation during exercise ofmaximal fat oxidation exercise intensity",
+   "journal": "운동과학",
+   "year": 2004,
+   "volume": "13",
+   "issue": "4",
+   "fpage": "493",
+   "lpage": "504",
+   "biblio": "13(4), 493–504",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이용수",
+     "affiliation": "세종대학교",
+     "english": "Lee, Young Soo"
+    },
+    {
+     "name": "이상호",
+     "affiliation": "경운대학교",
+     "english": "sang ho lee"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    },
+    {
+     "name": "이상현",
+     "affiliation": "세종대학교",
+     "english": "Sanghyoun Lee"
+    },
+    {
+     "name": "이승균",
+     "affiliation": "세종대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001137166"
+  },
+  {
+   "id": "ART002429282",
+   "title": "과학탐구 상황에서 고등학생들의 반회의주의적 태도 측정도구 개발 및 적용",
+   "title_en": "Developing and Applying the Questionnaire to Measure High School Students’ Unskeptical Attitude in Science Inquiry",
+   "journal": "과학교육연구지",
+   "year": 2018,
+   "volume": "42",
+   "issue": "3",
+   "fpage": "308",
+   "lpage": "321",
+   "biblio": "42(3), 308–321",
+   "doi": "10.21796/jse.2018.42.3.308",
+   "authors": [
+    {
+     "name": "아리프 라흐마툴라흐",
+     "affiliation": "노스캐롤라이나 주립 대학교",
+     "english": "Arif Rachmatullah"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002429282"
+  },
+  {
+   "id": "ART001773366",
+   "title": "외바퀴 구동 GYROBO의 제작 및 밸런싱 제어 구현",
+   "title_en": "Implementation and Balancing Control of One-Wheel Robot, GYROBO",
+   "journal": "제어.로봇.시스템학회 논문지",
+   "year": 2013,
+   "volume": "19",
+   "issue": "6",
+   "fpage": "501",
+   "lpage": "507",
+   "biblio": "19(6), 501–507",
+   "doi": "10.5302/j.icros.2013.13.1880",
+   "authors": [
+    {
+     "name": "김필교",
+     "affiliation": "LG Display",
+     "english": "Pil-Kyo Kim"
+    },
+    {
+     "name": "정슬",
+     "affiliation": "충남대학교",
+     "english": "Seul Jung"
+    },
+    {
+     "name": "박준형",
+     "affiliation": "HyunDai WIA",
+     "english": "Junehyung Park"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "충남대학교",
+     "english": "Min Soo Ha"
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001773366"
+  },
+  {
+   "id": "ART002309039",
+   "title": "기초과학, 응용과학, 융합과학에 대한 과학교사들의 인식구조 탐색",
+   "title_en": "Exploring the Perception Structure of Science Teachers on Basic Science, Applied Science, and Convergence Science",
+   "journal": "교사교육연구",
+   "year": 2017,
+   "volume": "56",
+   "issue": "4",
+   "fpage": "487",
+   "lpage": "499",
+   "biblio": "56(4), 487–499",
+   "doi": "10.15812/ter.56.4.201712.487",
+   "authors": [
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "정덕호",
+     "affiliation": "전북대학교",
+     "english": "CHUNG DUK HO"
+    },
+    {
+     "name": "박경진",
+     "affiliation": "한국과학기술원",
+     "english": "Kyeong-Jin Park"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002309039"
+  },
+  {
+   "id": "ART002433229",
+   "title": "시지푸스의 과학하기: 영구기관 발명가 3인이 보여주는 심리․사회학적 특성에 대한 사례연구",
+   "title_en": "Sisyphus’s science: A case study of psychological and sociological characteristics of three perpetual-motion machine inventors",
+   "journal": "학습자중심교과교육연구",
+   "year": 2019,
+   "volume": "19",
+   "issue": "1",
+   "fpage": "597",
+   "lpage": "621",
+   "biblio": "19(1), 597–621",
+   "doi": "10.22251/jlcci.2019.19.1.597",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "정철환",
+     "affiliation": "김·장법률사무소",
+     "english": "Jung， Chul Hwan"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "충북대학교",
+     "english": "SHIN SEIN"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002433229"
+  },
+  {
+   "id": "ART002835079",
+   "title": "대학 연구 공동체의 사회적⋅재정적 구조에 대한 이공계 학문후속세대의 인식 및 과학교육에 대한 제언",
+   "title_en": "Next-generation researchers’ perceptions of social and financial structure of college research communities in science and engineering fields and their suggestions on science education",
+   "journal": "학습자중심교과교육연구",
+   "year": 2022,
+   "volume": "22",
+   "issue": "8",
+   "fpage": "1",
+   "lpage": "16",
+   "biblio": "22(8), 1–16",
+   "doi": "10.22251/jlcci.2022.22.8.1",
+   "authors": [
+    {
+     "name": "하희수",
+     "affiliation": "서울대학교 교육종합연구원",
+     "english": "Heesoo Ha"
+    },
+    {
+     "name": "황효정",
+     "affiliation": "전북대학교",
+     "english": "Hwang, Hyojeong"
+    },
+    {
+     "name": "박지원",
+     "affiliation": "국립공원공단",
+     "english": "Jiwon Park"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002835079"
+  },
+  {
+   "id": "ART002818527",
+   "title": "지진 재해에 대한 시민들의 준비도 분석",
+   "title_en": "Analysis of Korean Citizens’ Preparedness for Earthquake Hazards",
+   "journal": "한국지구과학회지",
+   "year": 2022,
+   "volume": "43",
+   "issue": "1",
+   "fpage": "199",
+   "lpage": "209",
+   "biblio": "43(1), 199–209",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이기영",
+     "affiliation": "강원대학교",
+     "english": "Lee, Ki Young"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "한주",
+     "affiliation": "강원대학교",
+     "english": "Han Ju"
+    },
+    {
+     "name": "이창욱",
+     "affiliation": "강원대학교",
+     "english": "Chang-Wook Lee"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002818527"
+  },
+  {
+   "id": "ART002313329",
+   "title": "고등학생들이 이해하는 기초과학, 응용과학, 융합과학의 의미에 대한 언어네트워크 분석",
+   "title_en": "Semantic network analysis of high school students’ understanding about basic, applied, and convergence science",
+   "journal": "학습자중심교과교육연구",
+   "year": 2018,
+   "volume": "18",
+   "issue": "2",
+   "fpage": "75",
+   "lpage": "96",
+   "biblio": "18(2), 75–96",
+   "doi": "10.22251/jlcci.2018.18.2.75",
+   "authors": [
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "정덕호",
+     "affiliation": "전북대학교",
+     "english": "CHUNG DUK HO"
+    },
+    {
+     "name": "박경진",
+     "affiliation": "KAIST 과학영재교육연구원",
+     "english": "Park， Kyeong-Jin"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002313329"
+  },
+  {
+   "id": "ART002291790",
+   "title": "과학 학습에 대한 이해 및 접근법 평가 도구 번역본의 타당화 및 관련 변인 탐색",
+   "title_en": "Exploring Validity and Reliability of Translated Version of Conceptions of, and the Approaches to Learning Science (CALS) and Demographic Variables Related to CALS scores",
+   "journal": "학습자중심교과교육연구",
+   "year": 2017,
+   "volume": "17",
+   "issue": "23",
+   "fpage": "115",
+   "lpage": "135",
+   "biblio": "17(23), 115–135",
+   "doi": "10.22251/jlcci.2017.17.23.115",
+   "authors": [
+    {
+     "name": "아리프 라흐마툴라흐",
+     "affiliation": "강원대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002291790"
+  },
+  {
+   "id": "ART002048286",
+   "title": "과학영재 중학생들과 일반 중학생들의 과학과 관련된 직업에 대한 인식 비교: 언어 네트워크 분석법 중심으로",
+   "title_en": "The Comparison of Perceptions of Science-related Career Between General and Science Gifted Middle School Students using Semantic Network Analysis",
+   "journal": "영재교육연구",
+   "year": 2015,
+   "volume": "25",
+   "issue": "5",
+   "fpage": "673",
+   "lpage": "696",
+   "biblio": "25(5), 673–696",
+   "doi": "",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이태경",
+     "affiliation": "울산 신언중학교",
+     "english": ""
+    },
+    {
+     "name": "정영희",
+     "affiliation": "전북대학교",
+     "english": "Jung, Young-Hee"
+    }
+   ],
+   "citations_kci": 14,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002048286"
+  },
+  {
+   "id": "ART001989137",
+   "title": "중학교 과학영재학생과 일반학생들의 직업가치관 구조분석: 사회네트워크적 접근",
+   "title_en": "Analyzing the Structure of Science Gifted and General Middle School Students’ Values of Career: Social Network Approach",
+   "journal": "영재교육연구",
+   "year": 2015,
+   "volume": "25",
+   "issue": "2",
+   "fpage": "195",
+   "lpage": "216",
+   "biblio": "25(2), 195–216",
+   "doi": "",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이태경",
+     "affiliation": "울산 신언중",
+     "english": ""
+    },
+    {
+     "name": "정영희",
+     "affiliation": "전북대학교",
+     "english": "Jung, Young-Hee"
+    }
+   ],
+   "citations_kci": 12,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001989137"
+  },
+  {
+   "id": "ART001295870",
+   "title": "중탄산나트륨 섭취가 점증부하운동시 대사변인 및 운동시속시간에 미치는 영향",
+   "title_en": "The effects of sodium bicarbonate ingestion on metabolic variables and exercise duration at treadmill running",
+   "journal": "한국체육과학회지",
+   "year": 2008,
+   "volume": "17",
+   "issue": "4",
+   "fpage": "1287",
+   "lpage": "1297",
+   "biblio": "17(4), 1287–1297",
+   "doi": "",
+   "authors": [
+    {
+     "name": "강덕모",
+     "affiliation": "세종대학교",
+     "english": "Deok-Mo Kang"
+    },
+    {
+     "name": "이용수",
+     "affiliation": "세종대학교",
+     "english": "Lee, Young Soo"
+    },
+    {
+     "name": "박석",
+     "affiliation": "상명대학교",
+     "english": "Sok Park"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001295870"
+  },
+  {
+   "id": "ART002688597",
+   "title": "과학교사의 수행평가에 대한 평가 전문성 탐색",
+   "title_en": "Exploring the science teachers’ assessment literacy for performance assessment",
+   "journal": "교육과정평가연구",
+   "year": 2021,
+   "volume": "24",
+   "issue": "1",
+   "fpage": "231",
+   "lpage": "251",
+   "biblio": "24(1), 231–251",
+   "doi": "10.29221/jce.2021.24.1.231",
+   "authors": [
+    {
+     "name": "김성기",
+     "affiliation": "한국교육과정평가원",
+     "english": "Kim Sungki"
+    },
+    {
+     "name": "민희정",
+     "affiliation": "언남중학교",
+     "english": "Min, Heejung"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "백성혜",
+     "affiliation": "한국교원대학교",
+     "english": "Paik Seounghey"
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002688597"
+  },
+  {
+   "id": "ART000985705",
+   "title": "줄넘기 운동과 달리기 운동이 비만 초등학생의 신체성분 변화 및 기초체력에 미치는 영향",
+   "title_en": "A Study on of the Body Composition and Physical Fitness through Jumping-rope Exercise and Runing for Primary Students",
+   "journal": "한국 스포츠 리서치",
+   "year": 2003,
+   "volume": "14",
+   "issue": "1",
+   "fpage": "593",
+   "lpage": "603",
+   "biblio": "14(1), 593–603",
+   "doi": "",
+   "authors": [
+    {
+     "name": "한상철",
+     "affiliation": "인천대학교",
+     "english": "Han， Sang-Chul"
+    },
+    {
+     "name": "강계윤",
+     "affiliation": "인천대학교",
+     "english": ""
+    },
+    {
+     "name": "김평석",
+     "affiliation": "단국대학교",
+     "english": ""
+    },
+    {
+     "name": "이상호",
+     "affiliation": "세종대학교",
+     "english": "sang ho lee"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    }
+   ],
+   "citations_kci": 22,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000985705"
+  },
+  {
+   "id": "ART001880436",
+   "title": "과학교사들의 2009 개정 교육과정 융합형 ‘과학’ 수용에 관한 인과 모델 연구",
+   "title_en": "The Study of Causal Model on Science Teachers' Adoption of 'Science' Focusing on the Fusion in the 2009 Revised Curriculum",
+   "journal": "한국과학교육학회지",
+   "year": 2014,
+   "volume": "34",
+   "issue": "3",
+   "fpage": "235",
+   "lpage": "246",
+   "biblio": "34(3), 235–246",
+   "doi": "10.14697/jkase.2014.34.3.0235",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "State University of New York at Stony Brook",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "박현주",
+     "affiliation": "조선대학교",
+     "english": "Park,Hyun-Ju"
+    },
+    {
+     "name": "정덕호",
+     "affiliation": "전북대학교",
+     "english": "CHUNG DUK HO"
+    },
+    {
+     "name": "임재근",
+     "affiliation": "대전성모초등학교",
+     "english": "Lim, Jae-Keun"
+    }
+   ],
+   "citations_kci": 20,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001880436"
+  },
+  {
+   "id": "ART001872908",
+   "title": "고등학생들의 융합에 대한 태도 검사도구의 개발과 타당화",
+   "title_en": "The Development and Validation of Instrument for Measuring High School Students’ Attitude Toward Convergence",
+   "journal": "한국과학교육학회지",
+   "year": 2014,
+   "volume": "34",
+   "issue": "2",
+   "fpage": "123",
+   "lpage": "134",
+   "biblio": "34(2), 123–134",
+   "doi": "10.14697/jkase.2014.34.2.0123",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "State University of New York at Stony Brook",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "박현주",
+     "affiliation": "조선대학교",
+     "english": "Park,Hyun-Ju"
+    },
+    {
+     "name": "정덕호",
+     "affiliation": "전북대학교",
+     "english": "CHUNG DUK HO"
+    },
+    {
+     "name": "임재근",
+     "affiliation": "대전성모초등학교",
+     "english": "Lim, Jae-Keun"
+    }
+   ],
+   "citations_kci": 19,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001872908"
+  },
+  {
+   "id": "ART002923674",
+   "title": "Comparison of Biological Concept Assessment Scores by Handwriting and Computer Writing",
+   "title_en": "Comparison of Biological Concept Assessment Scores by Handwriting and Computer Writing",
+   "journal": "Brain, Digital, & Learning",
+   "year": 2022,
+   "volume": "12",
+   "issue": "4",
+   "fpage": "663",
+   "lpage": "674",
+   "biblio": "12(4), 663–674",
+   "doi": "10.31216/bdl.20220041",
+   "authors": [
+    {
+     "name": "성정화",
+     "affiliation": "강원대학교 부설고등학교",
+     "english": "Jeonghwa Seong"
+    },
+    {
+     "name": "파딜라 사라 메이라니",
+     "affiliation": "강원대학교",
+     "english": "Sarah Meilani Fadillah"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002923674"
+  },
+  {
+   "id": "ART000989394",
+   "title": "조깅과 중량운동의 혼합 운동 프로그램이 에너지 소비량에 미치는 영향",
+   "title_en": "A Study on the Effects of the Exercise Programs Combining Jogging and Weigth Training on Nutrient-wise Energy Consumption",
+   "journal": "한국 스포츠 리서치",
+   "year": 2003,
+   "volume": "14",
+   "issue": "5",
+   "fpage": "1947",
+   "lpage": "1956",
+   "biblio": "14(5), 1947–1956",
+   "doi": "",
+   "authors": [
+    {
+     "name": "한상철",
+     "affiliation": "인천대학교",
+     "english": "Han， Sang-Chul"
+    },
+    {
+     "name": "장희정",
+     "affiliation": "인천대학교",
+     "english": ""
+    },
+    {
+     "name": "이수영",
+     "affiliation": "동서울대학",
+     "english": ""
+    },
+    {
+     "name": "이상호",
+     "affiliation": "세종대학교",
+     "english": "sang ho lee"
+    },
+    {
+     "name": "이상현",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000989394"
+  },
+  {
+   "id": "ART000985633",
+   "title": "동충하초 투여가 최대한 운동 시 지방연소에 미치는 영향",
+   "title_en": "Effects of Cordyceps Militaris Ingestion on Fat Oxidation during Submaximal Exercise",
+   "journal": "한국 스포츠 리서치",
+   "year": 2003,
+   "volume": "14",
+   "issue": "4",
+   "fpage": "1109",
+   "lpage": "1118",
+   "biblio": "14(4), 1109–1118",
+   "doi": "",
+   "authors": [
+    {
+     "name": "김철우",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "이용수",
+     "affiliation": "세종대학교",
+     "english": "Lee, Young Soo"
+    },
+    {
+     "name": "이상현",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "이상호",
+     "affiliation": "세종대학교",
+     "english": "sang ho lee"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    },
+    {
+     "name": "윤영조",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "이재일",
+     "affiliation": "장백밀리타리스 동충하초",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000985633"
+  },
+  {
+   "id": "ART002324715",
+   "title": "게이미피케이션 콘텐츠가 과학 수업에 미치는 영향",
+   "title_en": "The Effects of Science Class applied Gamification Contents",
+   "journal": "현장과학교육",
+   "year": 2018,
+   "volume": "12",
+   "issue": "1",
+   "fpage": "75",
+   "lpage": "84",
+   "biblio": "12(1), 75–84",
+   "doi": "10.15737/ssj.12.1.201802.75",
+   "authors": [
+    {
+     "name": "박성진",
+     "affiliation": "강원대학교",
+     "english": "Park sungjin"
+    },
+    {
+     "name": "김상균",
+     "affiliation": "강원대학교",
+     "english": "Sangkyun Kim"
+    },
+    {
+     "name": "아리프 라흐마툴라",
+     "affiliation": "강원대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "윤희숙",
+     "affiliation": "강원대학교",
+     "english": "Yoon, Heesook"
+    }
+   ],
+   "citations_kci": 27,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002324715"
+  },
+  {
+   "id": "ART002486830",
+   "title": "양서류에 대한 긍정적 감정의 비선형적 발생- 카타스트로프 모델링 분석 -",
+   "title_en": "Non-linear Emergence of Positive Emotions toward Amphibian - Catastrophe Modeling Analysis -",
+   "journal": "생물교육",
+   "year": 2019,
+   "volume": "47",
+   "issue": "2",
+   "fpage": "141",
+   "lpage": "152",
+   "biblio": "47(2), 141–152",
+   "doi": "10.15717/bioedu.2019.47.2.141",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "충북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "아리프 라흐마툴라흐",
+     "affiliation": "노스캐롤라이나 주립 대학교",
+     "english": "Arif Rachmatullah"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002486830"
+  },
+  {
+   "id": "ART002196223",
+   "title": "잠재집단분석방법을 통한 공과대학 학생들의 직업가치관 유형탐색",
+   "title_en": "Exploring the Patterns of Engineering Students’ Career Value Orientation through Latent Class Analysis",
+   "journal": "학습자중심교과교육연구",
+   "year": 2017,
+   "volume": "17",
+   "issue": "3",
+   "fpage": "29",
+   "lpage": "51",
+   "biblio": "17(3), 29–51",
+   "doi": "10.22251/jlcci.2017.17.3.29",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "아리프 라흐마툴라흐",
+     "affiliation": "강원대학교",
+     "english": ""
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002196223"
+  },
+  {
+   "id": "ART002203565",
+   "title": "공과대학 학생들의 융합에 대한 태도와 공학교육인증, 성별, 학년과의 관련성 -잠재집단분석의 적용-",
+   "title_en": "The Relationship of Engineering Education Accreditation Program, Gender, and Academic Year with Attitude towards Convergence among Engineering Students: Application of Latent Classes Analysis",
+   "journal": "한국과학교육학회지",
+   "year": 2017,
+   "volume": "37",
+   "issue": "1",
+   "fpage": "113",
+   "lpage": "123",
+   "biblio": "37(1), 113–123",
+   "doi": "10.14697/jkase.2017.37.1.0113",
+   "authors": [
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "아리프 라흐마툴라흐",
+     "affiliation": "강원대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 11,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002203565"
+  },
+  {
+   "id": "ART002187056",
+   "title": "과학중점고등학교 학생들의 이공계 진로동기에 대한 종단분석",
+   "title_en": "A Longitudinal Study of Science Core School Students’ STEM Career Motivation",
+   "journal": "한국과학교육학회지",
+   "year": 2016,
+   "volume": "36",
+   "issue": "6",
+   "fpage": "835",
+   "lpage": "849",
+   "biblio": "36(6), 835–849",
+   "doi": "10.14697/jkase.2016.36.6.0835",
+   "authors": [
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "아리프 라흐마툴라흐",
+     "affiliation": "강원대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    }
+   ],
+   "citations_kci": 14,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002187056"
+  },
+  {
+   "id": "ART002222643",
+   "title": "잠재집단분석방법을 통한 공과대학 학생들의 성별, 학년별, 공학인증제 프로그램 선택에 따른 공학 창의성 유형 탐색",
+   "title_en": "Exploring the Patterns of Engineering College Students’ Engineering-Related Creativity by Gender, Academic Year, and Engineering Education Accreditation Program through Latent Class Analysis",
+   "journal": "과학교육연구지",
+   "year": 2017,
+   "volume": "41",
+   "issue": "1",
+   "fpage": "16",
+   "lpage": "35",
+   "biblio": "41(1), 16–35",
+   "doi": "10.21796/jse.2017.41.1.16",
+   "authors": [
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "아리프 라흐마툴라흐",
+     "affiliation": "강원대학교",
+     "english": "Arif Rachmatullah"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002222643"
+  },
+  {
+   "id": "ART001345624",
+   "title": "규칙적인 운동과 F1,6DP의 투여가 운동수행능력 및 글리코겐 저장에 미치는 영향",
+   "title_en": "The effect of regular exercise and F1,6DP on exercise capacity and glycogen uptake in rats",
+   "journal": "한국체육학회지",
+   "year": 2009,
+   "volume": "48",
+   "issue": "3",
+   "fpage": "545",
+   "lpage": "551",
+   "biblio": "48(3), 545–551",
+   "doi": "",
+   "authors": [
+    {
+     "name": "신용업",
+     "affiliation": "용인대학교",
+     "english": ""
+    },
+    {
+     "name": "이종우",
+     "affiliation": "경기대학교",
+     "english": ""
+    },
+    {
+     "name": "곽한병",
+     "affiliation": "경기대학교",
+     "english": "KWAK,  HAN PYONG"
+    },
+    {
+     "name": "박경실",
+     "affiliation": "경기대학교",
+     "english": "PARK  KYOUNG  SHIL"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    },
+    {
+     "name": "박석",
+     "affiliation": "상명대학교",
+     "english": "Sok Park"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001345624"
+  },
+  {
+   "id": "ART002240318",
+   "title": "유전과 진화개념 문제를 활용한 과잉확신 인지편향 측정의 타당화 및 성별과 계열차 분석",
+   "title_en": "Validating Overconfidence Biases Measurement Using Genetics and Evolution Concept Test and Exploring Gender and Academic Track Differences",
+   "journal": "학습자중심교과교육연구",
+   "year": 2017,
+   "volume": "17",
+   "issue": "12",
+   "fpage": "27",
+   "lpage": "51",
+   "biblio": "17(12), 27–51",
+   "doi": "10.22251/jlcci.2017.17.12.27",
+   "authors": [
+    {
+     "name": "우미경",
+     "affiliation": "강원대학교",
+     "english": ""
+    },
+    {
+     "name": "아리프 라흐마툴라흐",
+     "affiliation": "강원대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002240318"
+  },
+  {
+   "id": "ART002260982",
+   "title": "과학 관련성 태도 변화 검사도구(CARS-Changes in Attitude about the Relevance of Science) 번역본의 타당도와 관련 변인 탐색 및 동형 검사 도구 구성",
+   "title_en": "Validating the Translated Version of CARS(Changes in Attitude About the Relevance of Science), Exploring Variables Related to CARS Scores, and Constructing Two Equivalent Test Sets of CARS",
+   "journal": "과학교육연구지",
+   "year": 2017,
+   "volume": "41",
+   "issue": "2",
+   "fpage": "179",
+   "lpage": "194",
+   "biblio": "41(2), 179–194",
+   "doi": "10.21796/jse.2017.41.2.179",
+   "authors": [
+    {
+     "name": "박은주",
+     "affiliation": "강원대학교",
+     "english": "PARK EUN JU"
+    },
+    {
+     "name": "이상의",
+     "affiliation": "강원대학교",
+     "english": "Sangeui Lee"
+    },
+    {
+     "name": "아리프 라흐마툴라흐",
+     "affiliation": "강원대학교",
+     "english": "Arif Rachmatullah"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002260982"
+  },
+  {
+   "id": "ART001427959",
+   "title": "여름철 폭염주의보 수준의 열 스트레스가 여성노인의 심폐체력 및 면역기능에 미치는 영향",
+   "title_en": "Effects of Extreme Heat Environmental from Global Warming on Cardiorespiratory Fitness and Immunity Function in Elderly Women",
+   "journal": "한국사회체육학회지",
+   "year": 2010,
+   "volume": "",
+   "issue": "39",
+   "fpage": "683",
+   "lpage": "692",
+   "biblio": "683–692",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박석",
+     "affiliation": "상명대학교",
+     "english": "Sok Park"
+    },
+    {
+     "name": "이영준",
+     "affiliation": "숭실대학교",
+     "english": "Young Jun， Lee"
+    },
+    {
+     "name": "이종우",
+     "affiliation": "경기대학교",
+     "english": ""
+    },
+    {
+     "name": "라경환",
+     "affiliation": "경기대학교",
+     "english": ""
+    },
+    {
+     "name": "백승옥",
+     "affiliation": "안양과학대학",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    },
+    {
+     "name": "이천호",
+     "affiliation": "성신여자대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001427959"
+  },
+  {
+   "id": "ART002552494",
+   "title": "집단중심 추세모형을 이용한 과학중점학교 1학년 프로그램이 고등학생들의 과학과 핵심역량과 과학학습동기에 미치는 영향 탐색",
+   "title_en": "Exploring the Effect of First Year Science-Focused School Program on High School Students’ Science Core Competency and Science Learning Motivation Using Group-Based Trajectory Modeling",
+   "journal": "한국과학교육학회지",
+   "year": 2019,
+   "volume": "39",
+   "issue": "6",
+   "fpage": "799",
+   "lpage": "807",
+   "biblio": "39(6), 799–807",
+   "doi": "10.14697/jkase.2019.39.6.799",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이기영",
+     "affiliation": "강원대학교",
+     "english": "Lee, Ki Young"
+    },
+    {
+     "name": "최은환",
+     "affiliation": "춘천고등학교",
+     "english": "Eunhwan Choi"
+    },
+    {
+     "name": "김일찬",
+     "affiliation": "춘천고등학교",
+     "english": "Ilchan Kim"
+    },
+    {
+     "name": "유지혜",
+     "affiliation": "설악고등학교",
+     "english": "Jihye Yu"
+    },
+    {
+     "name": "원복연",
+     "affiliation": "춘천고등학교",
+     "english": "Bokyeon Won"
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002552494"
+  },
+  {
+   "id": "ART001125285",
+   "title": "골프 선수들의 심리적 기술의 차이 분석",
+   "title_en": "A Study on the Differences in Psychological Skills among Golf Players",
+   "journal": "한국체육학회지",
+   "year": 2004,
+   "volume": "43",
+   "issue": "5",
+   "fpage": "153",
+   "lpage": "162",
+   "biblio": "43(5), 153–162",
+   "doi": "",
+   "authors": [
+    {
+     "name": "강유원",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "문지영",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "권은택",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "이상현",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "이상호",
+     "affiliation": "세종대학교",
+     "english": "Sang Ho Lee"
+    },
+    {
+     "name": "이승균",
+     "affiliation": "세종대학교",
+     "english": ""
+    },
+    {
+     "name": "하민수",
+     "affiliation": "세종대학교",
+     "english": "Minsoo Ha"
+    },
+    {
+     "name": "김이수",
+     "affiliation": "세종대학교",
+     "english": "Yi-soo Kim"
+    }
+   ],
+   "citations_kci": 14,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001125285"
+  },
+  {
+   "id": "ART001204483",
+   "title": "중학생의 과학 탐구 능력 측정을 위한 평가 도구의 개발",
+   "title_en": "Development of Test of Science Inquiry Skills (TSIS) for Middle School Students",
+   "journal": "생물교육",
+   "year": 2007,
+   "volume": "35",
+   "issue": "2",
+   "fpage": "163",
+   "lpage": "177",
+   "biblio": "35(2), 163–177",
+   "doi": "10.15717/bioedu.2007.35.2.163",
+   "authors": [
+    {
+     "name": "김수경",
+     "affiliation": "동대전중학교",
+     "english": ""
+    },
+    {
+     "name": "김명숙",
+     "affiliation": "청주청운중학교",
+     "english": ""
+    },
+    {
+     "name": "이은경",
+     "affiliation": "한국교원대학교",
+     "english": "Lee Eun-kyong"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "The Ohio State Univ.",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "김동훈",
+     "affiliation": "한국교원대학교",
+     "english": "KIM DONG HUN"
+    },
+    {
+     "name": "김중복",
+     "affiliation": "한국교원대학교",
+     "english": "Jung Bog Kim"
+    },
+    {
+     "name": "차희영",
+     "affiliation": "한국교원대학교",
+     "english": "Heeyoung Cha"
+    },
+    {
+     "name": "김성하",
+     "affiliation": "한국교원대학교",
+     "english": "Sung-Ha Kim"
+    },
+    {
+     "name": "강성주",
+     "affiliation": "한국교원대학교",
+     "english": "Seong-Joo Kang"
+    },
+    {
+     "name": "김정률",
+     "affiliation": "한국교원대학교",
+     "english": "Jeongyul Kim"
+    }
+   ],
+   "citations_kci": 24,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001204483"
+  },
+  {
+   "id": "ART002502290",
+   "title": "학습 도구로서의 서술형 평가 그리고 인공지능의 활용: WA3I 프로젝트 사례",
+   "title_en": "Assessment as a learning tool and utilization of artificial intelligence: WA3I project case",
+   "journal": "현장과학교육",
+   "year": 2019,
+   "volume": "13",
+   "issue": "3",
+   "fpage": "271",
+   "lpage": "282",
+   "biblio": "13(3), 271–282",
+   "doi": "10.15737/ssj.13.3.201908.271",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이경건",
+     "affiliation": "서울대학교",
+     "english": "Gyeong-Geon Lee"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "충북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "최성철",
+     "affiliation": "가천대학교",
+     "english": "Sungchul Choi"
+    },
+    {
+     "name": "주재걸",
+     "affiliation": "고려대학교",
+     "english": "Jaegul Choo"
+    },
+    {
+     "name": "김남형",
+     "affiliation": "가천대학교",
+     "english": "Kim Namhyoung"
+    },
+    {
+     "name": "이현주",
+     "affiliation": "가천대학교",
+     "english": "Lee， Hyunjoo"
+    },
+    {
+     "name": "이종호",
+     "affiliation": "가천대학교",
+     "english": "Jongho Lee"
+    },
+    {
+     "name": "이주림",
+     "affiliation": "고려대학교",
+     "english": "Jurim Lee"
+    },
+    {
+     "name": "조용장",
+     "affiliation": "고려대학교",
+     "english": "Yongjang Jo"
+    },
+    {
+     "name": "강경필",
+     "affiliation": "고려대학교",
+     "english": "Kyeongpil Kang"
+    },
+    {
+     "name": "박지선",
+     "affiliation": "이화여자대학교",
+     "english": "Jisun Park"
+    }
+   ],
+   "citations_kci": 47,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002502290"
+  },
+  {
+   "id": "ART002757209",
+   "title": "Addressing Challenges to a Systematic Thinking Pattern of Scientists: A Literature Review of Cognitive Bias in Scientific Work",
+   "title_en": "Addressing Challenges to a Systematic Thinking Pattern of Scientists: A Literature Review of Cognitive Bias in Scientific Work",
+   "journal": "Brain, Digital, & Learning",
+   "year": 2021,
+   "volume": "11",
+   "issue": "3",
+   "fpage": "417",
+   "lpage": "430",
+   "biblio": "11(3), 417–430",
+   "doi": "10.31216/bdl.20210027",
+   "authors": [
+    {
+     "name": "Rahmi Qurota Aini",
+     "affiliation": "미들테네시주립대학교",
+     "english": ""
+    },
+    {
+     "name": "유스티카 샤반다리",
+     "affiliation": "강원대학교",
+     "english": "Yustika Syabandari"
+    },
+    {
+     "name": "아이 너래사리 루스마나",
+     "affiliation": "강원대학교",
+     "english": "Ai Nurlaelasari Rusmana"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002757209"
+  },
+  {
+   "id": "ART002799616",
+   "title": "Bibliometric and Clustering Keywords Network Analysis of Scientist Creativity Research",
+   "title_en": "Bibliometric and Clustering Keywords Network Analysis of Scientist Creativity Research",
+   "journal": "Brain, Digital, & Learning",
+   "year": 2021,
+   "volume": "11",
+   "issue": "4",
+   "fpage": "563",
+   "lpage": "576",
+   "biblio": "11(4), 563–576",
+   "doi": "10.31216/bdl.20210036",
+   "authors": [
+    {
+     "name": "Rahmi Qurota Aini",
+     "affiliation": "미들테네시주립대학교",
+     "english": ""
+    },
+    {
+     "name": "유스티카 샤반다리",
+     "affiliation": "강원대학교",
+     "english": "Yustika Syabandari"
+    },
+    {
+     "name": "아이 너래사리 루스마나",
+     "affiliation": "강원대학교",
+     "english": "Ai Nurlaelasari Rusmana"
+    },
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002799616"
+  },
+  {
+   "id": "ART002129902",
+   "title": "문화와 생태 관점에서 인도네시아 과학(생물)교육의 이해",
+   "title_en": "Understanding Indonesian Science (biology) Education in Terms of Cultural and Ecological Perspective",
+   "journal": "교원교육",
+   "year": 2016,
+   "volume": "32",
+   "issue": "3",
+   "fpage": "1",
+   "lpage": "28",
+   "biblio": "32(3), 1–28",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "이준기",
+     "affiliation": "전북대학교",
+     "english": "Lee, Jun-Ki"
+    },
+    {
+     "name": "신세인",
+     "affiliation": "전북대학교",
+     "english": "SHIN SEIN"
+    },
+    {
+     "name": "페니 로스하얀티",
+     "affiliation": "Universitas PGRI Semarang",
+     "english": ""
+    },
+    {
+     "name": "롤리타사리 아데 뚜리아나",
+     "affiliation": "강원대학교",
+     "english": ""
+    },
+    {
+     "name": "아리프 라흐마툴라흐",
+     "affiliation": "강원대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002129902"
+  },
+  {
+   "id": "ART002383165",
+   "title": "2015 개정 과학과 교육과정에 기초한 과학과 핵심역량 조사 문항의 개발 및 적용",
+   "title_en": "Developing and Applying the Questionnaire to Measure Science Core Competencies Based on the 2015 Revised National Science Curriculum",
+   "journal": "한국과학교육학회지",
+   "year": 2018,
+   "volume": "38",
+   "issue": "4",
+   "fpage": "495",
+   "lpage": "504",
+   "biblio": "38(4), 495–504",
+   "doi": "10.14697/jkase.2018.38.4.495",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "박현주",
+     "affiliation": "조선대학교",
+     "english": "Park,Hyun-Ju"
+    },
+    {
+     "name": "김용진",
+     "affiliation": "경상대학교",
+     "english": "Kim Yong-Jin"
+    },
+    {
+     "name": "강남화",
+     "affiliation": "한국교원대학교",
+     "english": "Kang Nam-Hwa"
+    },
+    {
+     "name": "오필석",
+     "affiliation": "경인교육대학교",
+     "english": "Oh, Phil Seok"
+    },
+    {
+     "name": "김미점",
+     "affiliation": "경상대학교",
+     "english": "Kim， Mi-Jum"
+    },
+    {
+     "name": "민재식",
+     "affiliation": "경상대학교",
+     "english": "Min， Jae Sik"
+    },
+    {
+     "name": "이윤형",
+     "affiliation": "경상대학교",
+     "english": "Lee， Yoonhyeong"
+    },
+    {
+     "name": "한효정",
+     "affiliation": "경상대학교",
+     "english": "Han Hyojung"
+    },
+    {
+     "name": "김무경",
+     "affiliation": "경상대학교",
+     "english": "Moo-Gyeong Kim"
+    },
+    {
+     "name": "고성우",
+     "affiliation": "아라초등학교",
+     "english": "Sung-Woo Ko"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    }
+   ],
+   "citations_kci": 63,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002383165"
+  }
+ ]
+}

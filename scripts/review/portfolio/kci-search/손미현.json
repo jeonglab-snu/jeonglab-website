@@ -1,0 +1,1686 @@
+{
+ "name": "손미현",
+ "checkedAt": "2027-01-01",
+ "total": 47,
+ "records": [
+  {
+   "id": "ART001551704",
+   "title": "학교 음악예술프로그램 개발을 위한 초등학교와 중학교 학생들의 음악예술향수에 대한 실태 및 요구분석",
+   "title_en": "The Status and Demands of the Elementary and Secondary School Students' Musical Enjoyment for the Provision of School Music-Arts Program",
+   "journal": "예술교육연구",
+   "year": 2011,
+   "volume": "9",
+   "issue": "1",
+   "fpage": "1",
+   "lpage": "22",
+   "biblio": "9(1), 1–22",
+   "doi": "",
+   "authors": [
+    {
+     "name": "석문주",
+     "affiliation": "경인교육대학교",
+     "english": "Moon Joo Seog"
+    },
+    {
+     "name": "최은식",
+     "affiliation": "건국대학교",
+     "english": "Eunshik Choi"
+    },
+    {
+     "name": "박장미",
+     "affiliation": "경인교육대학교",
+     "english": ""
+    },
+    {
+     "name": "손미현",
+     "affiliation": "인천은봉초등학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 18,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001551704"
+  },
+  {
+   "id": "ART003355613",
+   "title": "과학영재 중학교 1학년 표준 교육과정 개발 연구: 역량기반 성취기준을 중심으로",
+   "title_en": "Standard Curriculum for Scientifically Gifted Seventh Graders: A Focus on Competency-Based Achievement Standards",
+   "journal": "현장과학교육",
+   "year": 2026,
+   "volume": "20",
+   "issue": "3",
+   "fpage": "294",
+   "lpage": "311",
+   "biblio": "20(3), 294–311",
+   "doi": "10.15737/ssj.20.3.202606.294",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "경상국립대학교",
+     "english": "Mihyun, Son"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003355613"
+  },
+  {
+   "id": "ART002995691",
+   "title": "실제 데이터 분석 과정이 고등학생의 질문 생성에 미치는 영향",
+   "title_en": "The Effect of Data Analysis Process on High School Students' Question Generation",
+   "journal": "현장과학교육",
+   "year": 2023,
+   "volume": "17",
+   "issue": "3",
+   "fpage": "346",
+   "lpage": "360",
+   "biblio": "17(3), 346–360",
+   "doi": "10.15737/ssj.17.3.202308.346",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002995691"
+  },
+  {
+   "id": "ART003004070",
+   "title": "과학 교사의 인공지능 활용 역량과 디지털 역량에 대한 필요성과 활용 사례 분석",
+   "title_en": "Analysis of the Necessity of AI Utilization and Digital Competencies and Use Cases for Science Teachers",
+   "journal": "Brain, Digital, & Learning",
+   "year": 2023,
+   "volume": "13",
+   "issue": "3",
+   "fpage": "245",
+   "lpage": "263",
+   "biblio": "13(3), 245–263",
+   "doi": "10.31216/bdl.20230015",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003004070"
+  },
+  {
+   "id": "ART003004256",
+   "title": "지식정보처리역량 자가진단을 위한 측정도구 개발 및 타당화",
+   "title_en": "Development and Validation of Measurement Instrument for Self-diagnosis of Knowledge Information Processing Competency",
+   "journal": "교육과학연구",
+   "year": 2023,
+   "volume": "54",
+   "issue": "3",
+   "fpage": "191",
+   "lpage": "212",
+   "biblio": "54(3), 191–212",
+   "doi": "10.15854/jes.2023.09.54.3.191",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003004256"
+  },
+  {
+   "id": "ART003375274",
+   "title": "헤스 법칙 관련 실험 상황 해석 과정에서 나타나는 예비 화학 교사의 개념 자원 활성화 분석 -자원기반관점을 중심으로-",
+   "title_en": "Analysis of Conceptual Resource Activation in Preservice Chemistry Teachers’ Hess’s Law Experiments: Focusing on Resource-Based View",
+   "journal": "한국과학교육학회지",
+   "year": 2026,
+   "volume": "46",
+   "issue": "4",
+   "fpage": "577",
+   "lpage": "594",
+   "biblio": "46(4), 577–594",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이가은",
+     "affiliation": "서울대학교",
+     "english": "Gaeun Lee"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "경상국립대학교",
+     "english": "Mihyun, Son"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375274"
+  },
+  {
+   "id": "ART003086666",
+   "title": "환경과학 행위주체성 함양을 위한 데이터 기반 탐구프로그램 개발",
+   "title_en": "Development of Authentic Data-Driven Inquiryfor Environmental Science Agency",
+   "journal": "현장과학교육",
+   "year": 2024,
+   "volume": "18",
+   "issue": "2",
+   "fpage": "83",
+   "lpage": "98",
+   "biblio": "18(2), 83–98",
+   "doi": "10.15737/ssj.18.2.202405.83",
+   "authors": [
+    {
+     "name": "오혜란",
+     "affiliation": "서울특별시교육청융합과학교육원",
+     "english": "Hyeran Oh"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교 미래혁신연구원",
+     "english": "Mihyun Son"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003086666"
+  },
+  {
+   "id": "ART003289504",
+   "title": "AI 시대 중학교 과학영재에게 요구되는 핵심역량 탐색",
+   "title_en": "Exploring Core Competencies Required for Middle School Science-Gifted Students in the AI Era",
+   "journal": "교육과 학습: Global Creative Leader",
+   "year": 2025,
+   "volume": "15",
+   "issue": "4",
+   "fpage": "23",
+   "lpage": "49",
+   "biblio": "15(4), 23–49",
+   "doi": "10.34226/gcl.2025.15.4.23",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "경상국립대학교",
+     "english": "Son, Mihyun"
+    },
+    {
+     "name": "서경운",
+     "affiliation": "서울대학교",
+     "english": "Seo, Kyungwoon"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003289504"
+  },
+  {
+   "id": "ART002938598",
+   "title": "‘끓는점 오름’에 대한 실증적 고찰",
+   "title_en": "Empirical Investigation on ‘Boiling Point Elevation’",
+   "journal": "현장과학교육",
+   "year": 2023,
+   "volume": "17",
+   "issue": "1",
+   "fpage": "25",
+   "lpage": "33",
+   "biblio": "17(1), 25–33",
+   "doi": "10.15737/ssj.17.1.202302.25",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교 사범대학 화학교육과, 서울대학교 교육종합연구원",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002938598"
+  },
+  {
+   "id": "ART003192463",
+   "title": "과학 교과 온톨로지 개발과정에서 내용 전문가들이겪는 어려움과 해결방안",
+   "title_en": "Difficulties and Solutions Experienced by Content Experts in the Process of Developing a Science Curriculum Ontology",
+   "journal": "Brain, Digital, & Learning",
+   "year": 2025,
+   "volume": "15",
+   "issue": "1",
+   "fpage": "39",
+   "lpage": "60",
+   "biblio": "15(1), 39–60",
+   "doi": "10.31216/bdl.2025.15.1.3",
+   "authors": [],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003192463"
+  },
+  {
+   "id": "ART003126215",
+   "title": "서지분석을 이용한 AI 리터러시, 디지털 리터러시, 데이터 리터러시, 지식정보처리역량의 연구 동향 및관계 분석",
+   "title_en": "Analyzing Research Trends and Relationships in AI Literacy, Digital Literacy, Data Literacy, and Knowledge Information Processing Competency through Bibliometric Analysis",
+   "journal": "Brain, Digital, & Learning",
+   "year": 2024,
+   "volume": "14",
+   "issue": "3",
+   "fpage": "385",
+   "lpage": "409",
+   "biblio": "14(3), 385–409",
+   "doi": "",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "Seoul National University",
+     "english": "Mihyun Son"
+    },
+    {
+     "name": "조헌국",
+     "affiliation": "Dankook University",
+     "english": "Hunkoog Jho"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003126215"
+  },
+  {
+   "id": "ART003262195",
+   "title": "인공지능 활용 리버스 엔지니어링 수업 지원 웹 애플리케이션 개발",
+   "title_en": "Development of an AI-Enhanced Web Application to Support Reverse-Engineering Instruction",
+   "journal": "교과교육학연구",
+   "year": 2025,
+   "volume": "29",
+   "issue": "5",
+   "fpage": "360",
+   "lpage": "372",
+   "biblio": "29(5), 360–372",
+   "doi": "10.24231/rici.2025.29.5.360",
+   "authors": [
+    {
+     "name": "염재무",
+     "affiliation": "강신중학교",
+     "english": "Yeom, JaeMoo"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "경상국립대학교",
+     "english": "Son, MiHyun"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003262195"
+  },
+  {
+   "id": "ART003115982",
+   "title": "기체압력 센서를 이용한화학 반응 속도 측정의 개선 방안 연구",
+   "title_en": "A Study on Improvements in Chemical Reaction Rate Measurement Using Gas Pressure Sensors",
+   "journal": "현장과학교육",
+   "year": 2024,
+   "volume": "18",
+   "issue": "3",
+   "fpage": "208",
+   "lpage": "216",
+   "biblio": "18(3), 208–216",
+   "doi": "10.15737/ssj.18.3.202408.208",
+   "authors": [
+    {
+     "name": "하희연",
+     "affiliation": "서울대학교 사범대학 화학교육과",
+     "english": "Huiyeon Ha"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교 사범대학 화학교육과;서울대학교 교육종합연구원",
+     "english": "Dae Hong Jeong"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교 미래혁신연구원",
+     "english": "Mihyun Son"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115982"
+  },
+  {
+   "id": "ART003150565",
+   "title": "입자 거동에 대한 미시적 관점과 과정적 관점에서의 교과서 설명 분석 -샤를 법칙을 중심으로-",
+   "title_en": "An Analysis of Textbook Explanations of Particle Behavior from Sub-Microscopic and Process Perspectives: Focusing on Charles’s Law",
+   "journal": "한국과학교육학회지",
+   "year": 2024,
+   "volume": "44",
+   "issue": "6",
+   "fpage": "559",
+   "lpage": "567",
+   "biblio": "44(6), 559–567",
+   "doi": "10.14697/jkase.2024.44.6.559",
+   "authors": [
+    {
+     "name": "하희연",
+     "affiliation": "서울대학교",
+     "english": "Huiyeon Ha"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "Dae Hong Jeong"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun Son"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003150565"
+  },
+  {
+   "id": "ART003041194",
+   "title": "끓음에 대한 교과서 설명과 실험 관찰 간 불일치 상황의 실증적 고찰",
+   "title_en": "Empirical Investigation on Discrepancy of Textbook Explanations and Experimental Observations on Boiling",
+   "journal": "현장과학교육",
+   "year": 2023,
+   "volume": "17",
+   "issue": "5",
+   "fpage": "523",
+   "lpage": "536",
+   "biblio": "17(5), 523–536",
+   "doi": "10.15737/ssj.17.5.202312.523",
+   "authors": [
+    {
+     "name": "공소영",
+     "affiliation": "서울대학교 화학교육과",
+     "english": "Soyeong Gong"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003041194"
+  },
+  {
+   "id": "ART003266183",
+   "title": "과학사적 일화 활용 수업을 통한 고등학생의 과학의 본성 견해 변화 －VOSE 기반 분석－",
+   "title_en": "Changes in High School Students’ Views of the Nature of Science through Instruction with Historical Vignettes －An Analysis Based on the VOSE－",
+   "journal": "교원교육",
+   "year": 2025,
+   "volume": "41",
+   "issue": "6",
+   "fpage": "181",
+   "lpage": "201",
+   "biblio": "41(6), 181–201",
+   "doi": "10.14333/kjte.2025.41.6.09",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "탄현중학교",
+     "english": "Son, Mi-Hyun"
+    },
+    {
+     "name": "노아름",
+     "affiliation": "한국교원대학교",
+     "english": "Noh, Arum"
+    },
+    {
+     "name": "이수경",
+     "affiliation": "전북대학교",
+     "english": "Lee, Su-Kyeong"
+    },
+    {
+     "name": "최혁준",
+     "affiliation": "한국교원대학교",
+     "english": "Choi, Hyukjoon"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003266183"
+  },
+  {
+   "id": "ART001411513",
+   "title": "인지적 도제이론을 활용한 음악개념학습이 음악 성취도에 미치는 영향",
+   "title_en": "The Effect of Music Concept Learning Based on the Cognitive Apprenticeship Theory on the Students' Music Achievement",
+   "journal": "음악교육연구",
+   "year": 2009,
+   "volume": "37",
+   "issue": "",
+   "fpage": "85",
+   "lpage": "112",
+   "biblio": "37, 85–112",
+   "doi": "",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "은봉초등학교",
+     "english": "Sohn, Mi-Hyun"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001411513"
+  },
+  {
+   "id": "ART002875670",
+   "title": "과학과 교육과정 개정에 따른 중학교 화학 내용의 통시적 분석",
+   "title_en": "Diachronic Analysis of Middle School Chemistry Contents by the Revised Curriculum of Science",
+   "journal": "현장과학교육",
+   "year": 2022,
+   "volume": "16",
+   "issue": "3",
+   "fpage": "379",
+   "lpage": "395",
+   "biblio": "16(3), 379–395",
+   "doi": "10.15737/ssj.16.3.202208.379",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002875670"
+  },
+  {
+   "id": "ART002403108",
+   "title": "연잎 구조의 초발수 특성을 구현한 실험자료 개발",
+   "title_en": "Development of Experiment Materials for Superhydrophobic Effect of Lotus Leaf Structure",
+   "journal": "현장과학교육",
+   "year": 2018,
+   "volume": "12",
+   "issue": "3",
+   "fpage": "291",
+   "lpage": "296",
+   "biblio": "12(3), 291–296",
+   "doi": "10.15737/ssj.12.3.201810.291",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002403108"
+  },
+  {
+   "id": "ART002403232",
+   "title": "지식정보처리역량에 대한 과학교사의 인식 조사",
+   "title_en": "A Study of Science Teachers’ Perception on Knowledge Information Processing Competency",
+   "journal": "한국과학교육학회지",
+   "year": 2018,
+   "volume": "38",
+   "issue": "5",
+   "fpage": "693",
+   "lpage": "703",
+   "biblio": "38(5), 693–703",
+   "doi": "10.14697/jkase.2018.38.5.693",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교 교육종합연구원",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 27,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002403232"
+  },
+  {
+   "id": "ART002432604",
+   "title": "화학교과 실험교육 연구의 최근 사례 리뷰 및 현장교육 활용 방안 제안",
+   "title_en": "Review of Recent Studies on Chemical Experiments and Suggestions for their Implementation in School Education",
+   "journal": "현장과학교육",
+   "year": 2018,
+   "volume": "12",
+   "issue": "4",
+   "fpage": "399",
+   "lpage": "416",
+   "biblio": "12(4), 399–416",
+   "doi": "10.15737/ssj.12.4.201812.399",
+   "authors": [
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002432604"
+  },
+  {
+   "id": "ART002925025",
+   "title": "한국 STEAM 교사연구회의 특징 분석 :우수 교사연구회 보고서를 중심으로",
+   "title_en": "The Study on Features of STEAM Teachers’ Research Group in Korea: Focused on the report of the Outstanding Teachers’ Research Group",
+   "journal": "현장수업연구",
+   "year": 2020,
+   "volume": "1",
+   "issue": "2",
+   "fpage": "29",
+   "lpage": "51",
+   "biblio": "1(2), 29–51",
+   "doi": "10.22768/jfls.2020.1.2.29",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "무학중학교",
+     "english": "Mi Hyun Son"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교 화학교육과",
+     "english": ""
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002925025"
+  },
+  {
+   "id": "ART002473500",
+   "title": "융합 사례 분석을 통한 융합교육의 방향성 모색",
+   "title_en": "A study on the Direction of Integrated Education through Integrated Case Analysis",
+   "journal": "학습자중심교과교육연구",
+   "year": 2019,
+   "volume": "19",
+   "issue": "11",
+   "fpage": "889",
+   "lpage": "916",
+   "biblio": "19(11), 889–916",
+   "doi": "10.22251/jlcci.2019.19.11.889",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 20,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002473500"
+  },
+  {
+   "id": "ART002523092",
+   "title": "STEAM 교육의 한계와 개선방향 -STEAM 교육 전문성을 가진 교사의 견해를 바탕으로-",
+   "title_en": "Limits of STEAM Education and its Improvement Alternative : Based on the Viewpoints of STEAM Expert Teachers",
+   "journal": "한국과학교육학회지",
+   "year": 2019,
+   "volume": "39",
+   "issue": "5",
+   "fpage": "573",
+   "lpage": "584",
+   "biblio": "39(5), 573–584",
+   "doi": "10.14697/jkase.2019.39.5.573",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun Son"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 22,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002523092"
+  },
+  {
+   "id": "ART002624727",
+   "title": "지식정보화 사회에서의 과학탐구 교육 방향성 탐색",
+   "title_en": "Exploring the Direction of Science Inquiry Education in Knowledge-Information Based society",
+   "journal": "현장과학교육",
+   "year": 2020,
+   "volume": "14",
+   "issue": "3",
+   "fpage": "401",
+   "lpage": "414",
+   "biblio": "14(3), 401–414",
+   "doi": "10.15737/ssj.14.3.202008.401",
+   "authors": [
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "무학중학교, 서울대학교",
+     "english": "Mihyun, Son"
+    }
+   ],
+   "citations_kci": 21,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002624727"
+  },
+  {
+   "id": "ART002678178",
+   "title": "지식정보처리역량 함양을 위한 데이터 기반 과학탐구 모형 개발",
+   "title_en": "Development of Data-Driven Science Inquiry Model and Strategy for Cultivating Knowledge-Information-Processing Competency",
+   "journal": "한국과학교육학회지",
+   "year": 2020,
+   "volume": "40",
+   "issue": "6",
+   "fpage": "657",
+   "lpage": "670",
+   "biblio": "40(6), 657–670",
+   "doi": "10.14697/jkase.2020.40.6.657",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교 교육종합연구원",
+     "english": "Mihyun, Son"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 23,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002678178"
+  },
+  {
+   "id": "ART002445903",
+   "title": "시스템 사고력 평가를 위한 활동지와 루부릭 개발-통합과학 지구 시스템 단원을 중심으로",
+   "title_en": "Development Worksheet and Rubric for System Thinking Assesment -Focused on the Earth System Unit in ‘Integrated Science’",
+   "journal": "현장과학교육",
+   "year": 2019,
+   "volume": "13",
+   "issue": "1",
+   "fpage": "78",
+   "lpage": "94",
+   "biblio": "13(1), 78–94",
+   "doi": "10.15737/ssj.13.1.201902.78",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002445903"
+  },
+  {
+   "id": "ART002204936",
+   "title": "나노 STEAM 프로그램의 적용이 자유학기제 학생들의 정의적 측면에 미치는 영향",
+   "title_en": "Effects of Nano-Science based STEAM Programs on the Affective Aspects of Students under Free Semester Courses",
+   "journal": "현장과학교육",
+   "year": 2017,
+   "volume": "11",
+   "issue": "1",
+   "fpage": "77",
+   "lpage": "89",
+   "biblio": "11(1), 77–89",
+   "doi": "10.15737/ssj.11.1.201702.77",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "무학중학교",
+     "english": "Mihyun, Son"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "최원호",
+     "affiliation": "순천대학교",
+     "english": "Wonho Choi"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002204936"
+  },
+  {
+   "id": "ART002366972",
+   "title": "지식정보처리역량 관점에서 중학생들의 과학탐구활동 어려움 분석",
+   "title_en": "Analysis of Middle School Students’ Difficulties in Science Inquiry Activity in View of Knowledge and Information Processing Competence",
+   "journal": "한국과학교육학회지",
+   "year": 2018,
+   "volume": "38",
+   "issue": "3",
+   "fpage": "441",
+   "lpage": "449",
+   "biblio": "38(3), 441–449",
+   "doi": "10.14697/jkase.2018.38.3.441",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "손정우",
+     "affiliation": "경상대학교",
+     "english": "Son Jeongwoo"
+    }
+   ],
+   "citations_kci": 36,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002366972"
+  },
+  {
+   "id": "ART002088197",
+   "title": "나노과학 기반의 STEAM 프로그램 개발과정에서 개발자 교사들이 경험하는 어려움과 극복 방안 사례 연구",
+   "title_en": "Resolution Methods for Developer’s Difficulties Case Study in STEAM program developing Process based on Nano Science",
+   "journal": "현장과학교육",
+   "year": 2016,
+   "volume": "10",
+   "issue": "1",
+   "fpage": "103",
+   "lpage": "116",
+   "biblio": "10(1), 103–116",
+   "doi": "10.15737/ssj.10.1.201602.103",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "무학중학교, 서울대학교",
+     "english": "Mihyun, Son"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "최원호",
+     "affiliation": "순천대학교",
+     "english": "Wonho Choi"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002088197"
+  },
+  {
+   "id": "ART002368538",
+   "title": "어포던스 관점에서 살펴본 디지털 탐구도구의 역할과 특징: 과학탐구 활동 사례를 중심으로",
+   "title_en": "Role and Characteristics of Digital Inquiry Instruments in Respect of Affordance :Focused on Science Inquiry Activity",
+   "journal": "현장과학교육",
+   "year": 2018,
+   "volume": "12",
+   "issue": "2",
+   "fpage": "274",
+   "lpage": "286",
+   "biblio": "12(2), 274–286",
+   "doi": "10.15737/ssj.12.2.201806.274",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    },
+    {
+     "name": "조영환",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 17,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002368538"
+  },
+  {
+   "id": "ART002846683",
+   "title": "정량적 반응 속도 측정 탐구 도구 개발 -과산화 수소 반응을 이용하여-",
+   "title_en": "Development of Experimental equipment for Quantitative Reaction Rate Measurement -Using Decomposition of Hydrogen Peroxide-",
+   "journal": "현장과학교육",
+   "year": 2022,
+   "volume": "16",
+   "issue": "2",
+   "fpage": "288",
+   "lpage": "299",
+   "biblio": "16(2), 288–299",
+   "doi": "10.15737/ssj.16.2.202205.288",
+   "authors": [
+    {
+     "name": "권용석",
+     "affiliation": "서울대학교",
+     "english": "Yong Seok Kwon"
+    },
+    {
+     "name": "이주호",
+     "affiliation": "서울대학교 화학교육과",
+     "english": "Joo Ho Lee"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002846683"
+  },
+  {
+   "id": "ART002523110",
+   "title": "산 종류에 따른 폴리우레탄 탄성체의 합성",
+   "title_en": "Synthesis of Polyurethane Elastomers by Different Kinds of Acids",
+   "journal": "폴리머",
+   "year": 2019,
+   "volume": "43",
+   "issue": "6",
+   "fpage": "824",
+   "lpage": "830",
+   "biblio": "43(6), 824–830",
+   "doi": "10.7317/pk.2019.43.6.824",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "한국기술교육대학교",
+     "english": "Sohn Mi Hyun"
+    },
+    {
+     "name": "리시앙수",
+     "affiliation": "한국기술교육대학교",
+     "english": "Xiangxu Li"
+    },
+    {
+     "name": "조을룡",
+     "affiliation": "한국기술교육대학교",
+     "english": "Ur Ryong Cho"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 1,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002523110"
+  },
+  {
+   "id": "ART002487929",
+   "title": "Changes in the Properties of Bio-Based Thermoplastic Polyurethanes with Different Chain Extenders",
+   "title_en": "Changes in the Properties of Bio-Based Thermoplastic Polyurethanes with Different Chain Extenders",
+   "journal": "폴리머",
+   "year": 2019,
+   "volume": "43",
+   "issue": "4",
+   "fpage": "621",
+   "lpage": "628",
+   "biblio": "43(4), 621–628",
+   "doi": "10.7317/pk.2019.43.4.621",
+   "authors": [
+    {
+     "name": "리시앙수",
+     "affiliation": "한국기술교육대학교",
+     "english": "Xiangxu Li"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "한국기술교육대학교",
+     "english": "Mi Hyun Sohn"
+    },
+    {
+     "name": "조을룡",
+     "affiliation": "한국기술교육대학교",
+     "english": "Ur Ryong Cho"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002487929"
+  },
+  {
+   "id": "ART002509162",
+   "title": "Synthesis and Properties of Bio-Thermoplastic Polyurethanes with Different Isocyanate Contents",
+   "title_en": "Synthesis and Properties of Bio-Thermoplastic Polyurethanes with Different Isocyanate Contents",
+   "journal": "엘라스토머 및 콤포지트",
+   "year": 2019,
+   "volume": "54",
+   "issue": "3",
+   "fpage": "225",
+   "lpage": "231",
+   "biblio": "54(3), 225–231",
+   "doi": "10.7473/ec.2019.54.3.225",
+   "authors": [
+    {
+     "name": "조을룡",
+     "affiliation": "한국기술교육대학교",
+     "english": "Ur Ryong Cho"
+    },
+    {
+     "name": "Xiangxu Li",
+     "affiliation": "Korea University of Technology and Education",
+     "english": ""
+    },
+    {
+     "name": "손미현",
+     "affiliation": "Korea University of Technology and Education",
+     "english": "Mi Hyun Sohn"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002509162"
+  },
+  {
+   "id": "ART002540379",
+   "title": "Synthesis of Biomass-derived Polyurethane by Chain Extender Type",
+   "title_en": "Synthesis of Biomass-derived Polyurethane by Chain Extender Type",
+   "journal": "엘라스토머 및 콤포지트",
+   "year": 2019,
+   "volume": "54",
+   "issue": "4",
+   "fpage": "279",
+   "lpage": "285",
+   "biblio": "54(4), 279–285",
+   "doi": "10.7473/ec.2019.54.4.279",
+   "authors": [
+    {
+     "name": "조을룡",
+     "affiliation": "한국기술교육대학교",
+     "english": "Ur Ryong Cho"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "Korea University of Technology and Education",
+     "english": "Mi Hyun Sohn"
+    },
+    {
+     "name": "Xiangxu Li",
+     "affiliation": "Korea University of Technology and Education",
+     "english": ""
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002540379"
+  },
+  {
+   "id": "ART002512939",
+   "title": "Study on Mechanical Properties Modification of Styrene butadiene rubber composites filling with Graphene and Molybdenum Disulfide",
+   "title_en": "Study on Mechanical Properties Modification of Styrene butadiene rubber composites filling with Graphene and Molybdenum Disulfide",
+   "journal": "반도체디스플레이기술학회지",
+   "year": 2019,
+   "volume": "18",
+   "issue": "3",
+   "fpage": "52",
+   "lpage": "59",
+   "biblio": "18(3), 52–59",
+   "doi": "",
+   "authors": [
+    {
+     "name": "리시앙수",
+     "affiliation": "한국기술교육대학교",
+     "english": "Xiangxu Li"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "한국기술교육대학교",
+     "english": "Sohn Mi Hyun"
+    },
+    {
+     "name": "김유수",
+     "affiliation": "한국기술교육대학교",
+     "english": "Kim Yu Soo"
+    },
+    {
+     "name": "정예린",
+     "affiliation": "한국기술교육대학교",
+     "english": "Jeong Ye Rin"
+    },
+    {
+     "name": "조을룡",
+     "affiliation": "한국기술교육대학교",
+     "english": "Ur Ryong Cho"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002512939"
+  },
+  {
+   "id": "ART002531064",
+   "title": "이공계열 전공 공부에 필요한 고등학교 과학과 선수과목에 대한 대학생들의 인식에 대한 질적 탐구",
+   "title_en": "Qualitative inquiry of university students' perception of highschool prerequisite science courses required for science and engineering majors",
+   "journal": "현장과학교육",
+   "year": 2019,
+   "volume": "13",
+   "issue": "4",
+   "fpage": "377",
+   "lpage": "389",
+   "biblio": "13(4), 377–389",
+   "doi": "10.15737/ssj.13.4.201911.377",
+   "authors": [
+    {
+     "name": "곽영순",
+     "affiliation": "한국교원대학교",
+     "english": "Kwak Youngsun"
+    },
+    {
+     "name": "조향숙",
+     "affiliation": "(재)한국과학창의재단",
+     "english": "Hyang-Suk Cho"
+    },
+    {
+     "name": "이일",
+     "affiliation": "서울대학교",
+     "english": "Il Lee"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002531064"
+  },
+  {
+   "id": "ART002436156",
+   "title": "실제적 맥락을 적용한 중학교 과학 탐구 학습이 학습자 질문 수준에 미치는 영향",
+   "title_en": "The Effect of Authentic Contexts on Learners’ Questioning Level in Science Inquiry Learning at Middle School",
+   "journal": "학습자중심교과교육연구",
+   "year": 2019,
+   "volume": "19",
+   "issue": "2",
+   "fpage": "1299",
+   "lpage": "1323",
+   "biblio": "19(2), 1299–1323",
+   "doi": "10.22251/jlcci.2019.19.2.1299",
+   "authors": [
+    {
+     "name": "정석훈",
+     "affiliation": "서울대학교",
+     "english": "Seok Hun Jeong"
+    },
+    {
+     "name": "한예진",
+     "affiliation": "서울대학교",
+     "english": "YeJin Han"
+    },
+    {
+     "name": "모윤하",
+     "affiliation": "서울대학교",
+     "english": "Yunha Mo"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "조영환",
+     "affiliation": "서울대학교",
+     "english": "Cho, Young Hoan"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002436156"
+  },
+  {
+   "id": "ART001579490",
+   "title": "국가 음악과 교육과정에 기초한 초⋅중등학교 음악예술프로그램 적용",
+   "title_en": "The Application of Musical Arts Programs for Elementary and Secondary School Students based on the National Music Curriculum",
+   "journal": "교육과학연구",
+   "year": 2011,
+   "volume": "42",
+   "issue": "2",
+   "fpage": "157",
+   "lpage": "190",
+   "biblio": "42(2), 157–190",
+   "doi": "",
+   "authors": [
+    {
+     "name": "석문주",
+     "affiliation": "경인교육대학교",
+     "english": "Moon Joo Seog"
+    },
+    {
+     "name": "권덕원",
+     "affiliation": "경인교육대학교",
+     "english": "Kwon Doug Won"
+    },
+    {
+     "name": "최은식",
+     "affiliation": "건국대학교",
+     "english": "Eunshik Choi"
+    },
+    {
+     "name": "최미영",
+     "affiliation": "대구교육대학교",
+     "english": "Choi, Mi Young"
+    },
+    {
+     "name": "김명숙",
+     "affiliation": "경인교육대학교",
+     "english": "Kim, Myung sook"
+    },
+    {
+     "name": "박장미",
+     "affiliation": "경인교육대학교",
+     "english": "Park, Jang Mi"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "인천은봉초등학교",
+     "english": "Sohh Mi Hyun"
+    },
+    {
+     "name": "정지혜",
+     "affiliation": "김포유현초등학교",
+     "english": "Jeong, Ji hye"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001579490"
+  },
+  {
+   "id": "ART002222648",
+   "title": "‘실버케어 전문가’ 미래직업 연계형 STEAM 프로그램이 초등학생의 미래지향 시간관, 진로인식 및 과학적 태도에 미치는 영향",
+   "title_en": "The Effects of ‘Silver Care Expert’ Future Career-related STEAM Program for the Elementary Students' Future Time Perspective, Career Awareness and Scientific Attitudes",
+   "journal": "과학교육연구지",
+   "year": 2017,
+   "volume": "41",
+   "issue": "1",
+   "fpage": "111",
+   "lpage": "134",
+   "biblio": "41(1), 111–134",
+   "doi": "10.21796/jse.2017.41.1.111",
+   "authors": [
+    {
+     "name": "유미현",
+     "affiliation": "아주대학교",
+     "english": "Mihyun Yoo"
+    },
+    {
+     "name": "최정진",
+     "affiliation": "아주대학교",
+     "english": "Jung Jin Choi"
+    },
+    {
+     "name": "박문숙",
+     "affiliation": "현일초등학교",
+     "english": "Mun Sook Park"
+    },
+    {
+     "name": "채수진",
+     "affiliation": "아주대학교",
+     "english": "Chae, Su Jin"
+    },
+    {
+     "name": "김보라",
+     "affiliation": "성서초등학교",
+     "english": "Bo Ra Kim"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "무학중학교",
+     "english": "Mihyun, Son"
+    },
+    {
+     "name": "임은경",
+     "affiliation": "백암고등학교",
+     "english": "Eun- Kyong Lim"
+    },
+    {
+     "name": "유화수",
+     "affiliation": "보인고등학교",
+     "english": "Hwasoo Yu"
+    },
+    {
+     "name": "서종원",
+     "affiliation": "3D KIDS",
+     "english": "Jong Won Seo"
+    },
+    {
+     "name": "김주미",
+     "affiliation": "과천국립과학관",
+     "english": "Ju Mi Kim"
+    },
+    {
+     "name": "김수현",
+     "affiliation": "아주대학교",
+     "english": "Kim Soohyun"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002222648"
+  },
+  {
+   "id": "ART002839558",
+   "title": "고교학점제를 위한 융합교육(STEAM) 프로그램 개발",
+   "title_en": "Development of Convergence Education (STEAM) Program for High School Credit System",
+   "journal": "과학교육연구지",
+   "year": 2022,
+   "volume": "46",
+   "issue": "1",
+   "fpage": "93",
+   "lpage": "108",
+   "biblio": "46(1), 93–108",
+   "doi": "10.21796/jse.2022.46.1.93",
+   "authors": [
+    {
+     "name": "권혁수",
+     "affiliation": "공주대학교",
+     "english": "Hyuksoo Kwon"
+    },
+    {
+     "name": "김어진",
+     "affiliation": "오산중학교",
+     "english": "Eojin Kim"
+    },
+    {
+     "name": "김재운",
+     "affiliation": "세종늘벗학교",
+     "english": "Jaewoon Kim"
+    },
+    {
+     "name": "민재식",
+     "affiliation": "삼일여자고등학교",
+     "english": "Jaesik Min"
+    },
+    {
+     "name": "배상일",
+     "affiliation": "백송고등학교",
+     "english": "SangIl Bae"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    },
+    {
+     "name": "이효녕",
+     "affiliation": "경북대학교",
+     "english": "Lee, Hyonyong"
+    },
+    {
+     "name": "최진영",
+     "affiliation": "대전제일고등학교",
+     "english": "JinYoung Choi"
+    },
+    {
+     "name": "한미영",
+     "affiliation": "대전과학고등학교",
+     "english": "Mi Young Han"
+    },
+    {
+     "name": "함형인",
+     "affiliation": "평동중학교",
+     "english": "Hyungin-Ham"
+    }
+   ],
+   "citations_kci": 10,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002839558"
+  },
+  {
+   "id": "ART002383165",
+   "title": "2015 개정 과학과 교육과정에 기초한 과학과 핵심역량 조사 문항의 개발 및 적용",
+   "title_en": "Developing and Applying the Questionnaire to Measure Science Core Competencies Based on the 2015 Revised National Science Curriculum",
+   "journal": "한국과학교육학회지",
+   "year": 2018,
+   "volume": "38",
+   "issue": "4",
+   "fpage": "495",
+   "lpage": "504",
+   "biblio": "38(4), 495–504",
+   "doi": "10.14697/jkase.2018.38.4.495",
+   "authors": [
+    {
+     "name": "하민수",
+     "affiliation": "강원대학교",
+     "english": "Minsu Ha"
+    },
+    {
+     "name": "박현주",
+     "affiliation": "조선대학교",
+     "english": "Park,Hyun-Ju"
+    },
+    {
+     "name": "김용진",
+     "affiliation": "경상대학교",
+     "english": "Kim Yong-Jin"
+    },
+    {
+     "name": "강남화",
+     "affiliation": "한국교원대학교",
+     "english": "Kang Nam-Hwa"
+    },
+    {
+     "name": "오필석",
+     "affiliation": "경인교육대학교",
+     "english": "Oh, Phil Seok"
+    },
+    {
+     "name": "김미점",
+     "affiliation": "경상대학교",
+     "english": "Kim， Mi-Jum"
+    },
+    {
+     "name": "민재식",
+     "affiliation": "경상대학교",
+     "english": "Min， Jae Sik"
+    },
+    {
+     "name": "이윤형",
+     "affiliation": "경상대학교",
+     "english": "Lee， Yoonhyeong"
+    },
+    {
+     "name": "한효정",
+     "affiliation": "경상대학교",
+     "english": "Han Hyojung"
+    },
+    {
+     "name": "김무경",
+     "affiliation": "경상대학교",
+     "english": "Moo-Gyeong Kim"
+    },
+    {
+     "name": "고성우",
+     "affiliation": "아라초등학교",
+     "english": "Sung-Woo Ko"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    }
+   ],
+   "citations_kci": 63,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002383165"
+  },
+  {
+   "id": "ART002939265",
+   "title": "Changing Epidemiology of Pathogenic Bacteria Over the Past 20 Years in Korea",
+   "title_en": "Changing Epidemiology of Pathogenic Bacteria Over the Past 20 Years in Korea",
+   "journal": "Journal of Korean Medical Science",
+   "year": 2023,
+   "volume": "38",
+   "issue": "10",
+   "fpage": "1",
+   "lpage": "14",
+   "biblio": "38(10), 1–14",
+   "doi": "10.3346/jkms.2023.38.e73",
+   "authors": [],
+   "citations_kci": 5,
+   "citations_wos": 11,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002939265"
+  },
+  {
+   "id": "ART002496455",
+   "title": "혈관내피세포에서 牛蒡子 에탄올 추출물의 항염증 효과",
+   "title_en": "Anti-Inflammatory Effect of Ethanol Extract from the seeds of Arctium Lappa L. in Vascular Endothelial Cells",
+   "journal": "대한한방부인과학회지",
+   "year": 2019,
+   "volume": "32",
+   "issue": "3",
+   "fpage": "20",
+   "lpage": "31",
+   "biblio": "32(3), 20–31",
+   "doi": "10.15204/jkobgy.2019.32.3.020",
+   "authors": [
+    {
+     "name": "이윤정",
+     "affiliation": "원광대학교 한의과대학 생리학교실",
+     "english": "Yun-Jung Lee"
+    },
+    {
+     "name": "윤정주",
+     "affiliation": "원광대학교 한의과대학 생리학교실",
+     "english": "Jung-Joo Yoon"
+    },
+    {
+     "name": "김혜윰",
+     "affiliation": "원광대학교 한의과대학 생리학교실",
+     "english": "Hye Yoom Kim"
+    },
+    {
+     "name": "안유미",
+     "affiliation": "원광대학교 한의과대학 생리학교실",
+     "english": "You-Mee Ahn"
+    },
+    {
+     "name": "홍미현",
+     "affiliation": "원광대학교 한의과대학 생리학교실",
+     "english": "Mi-Hyeon Hong"
+    },
+    {
+     "name": "손찬옥",
+     "affiliation": "원광대학교 한의과대학 생리학교실",
+     "english": "Chan-Ok Son"
+    },
+    {
+     "name": "나세원",
+     "affiliation": "원광대학교 한의과대학 생리학교실",
+     "english": "Se-Won Na"
+    },
+    {
+     "name": "이호섭",
+     "affiliation": "원광대학교 한의과대학 생리학교실",
+     "english": "Lee Ho Sub"
+    },
+    {
+     "name": "강대길",
+     "affiliation": "원광대학교 한의과대학 생리학교실",
+     "english": "Dae Gill Kang"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002496455"
+  },
+  {
+   "id": "ART002369179",
+   "title": "TNF-α로 유도된 혈관내피세포의 혈관염증에 미치는 五積散의 억제 효과",
+   "title_en": "Inhibitory Effects of Ojeoksan on TNF-α-induced Vascular Inflammation in Human Umbilical Vein Endothelial Cells",
+   "journal": "대한본초학회지",
+   "year": 2018,
+   "volume": "33",
+   "issue": "4",
+   "fpage": "59",
+   "lpage": "67",
+   "biblio": "33(4), 59–67",
+   "doi": "10.6116/kjh.2018.33.4.59",
+   "authors": [
+    {
+     "name": "한병혁",
+     "affiliation": "원광대학교",
+     "english": "Han Byung Hyuk"
+    },
+    {
+     "name": "윤정주",
+     "affiliation": "원광대학교",
+     "english": "Jung Joo Yoon"
+    },
+    {
+     "name": "김혜윰",
+     "affiliation": "원광대학교",
+     "english": "Hye Yoom Kim"
+    },
+    {
+     "name": "안유미",
+     "affiliation": "원광대학교",
+     "english": "You-Mee Ahn"
+    },
+    {
+     "name": "홍미현",
+     "affiliation": "원광대학교",
+     "english": "Mihyeon Hong"
+    },
+    {
+     "name": "손찬옥",
+     "affiliation": "원광대학교",
+     "english": "Son ChanOk"
+    },
+    {
+     "name": "나세원",
+     "affiliation": "원광대학교 한의과대학 생리학교실",
+     "english": "Se-Won Na"
+    },
+    {
+     "name": "이윤정",
+     "affiliation": "원광대학교",
+     "english": ""
+    },
+    {
+     "name": "강대길",
+     "affiliation": "원광대학교",
+     "english": "Dae Gill Kang"
+    },
+    {
+     "name": "이호섭",
+     "affiliation": "원광대학교",
+     "english": "Lee Ho Sub"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002369179"
+  },
+  {
+   "id": "ART002379414",
+   "title": "피부각질세포에서 梔子柏皮湯의 아토피 피부염 개선효과",
+   "title_en": "Protective Effects of Chijabaegpi-tang on Atopic Dermatitis in TNF-α/IFNγ-induced HaCaT Cells",
+   "journal": "동의생리병리학회지",
+   "year": 2018,
+   "volume": "32",
+   "issue": "4",
+   "fpage": "226",
+   "lpage": "231",
+   "biblio": "32(4), 226–231",
+   "doi": "10.15188/kjopp.2018.08.32.4.226",
+   "authors": [
+    {
+     "name": "은소영",
+     "affiliation": "원광대학교",
+     "english": "eun so young"
+    },
+    {
+     "name": "윤정주",
+     "affiliation": "원광대학교",
+     "english": "Jung Joo Yoon"
+    },
+    {
+     "name": "김혜윰",
+     "affiliation": "원광대학교",
+     "english": "Hye Yoom Kim"
+    },
+    {
+     "name": "안유미",
+     "affiliation": "원광대학교",
+     "english": "You-Mee Ahn"
+    },
+    {
+     "name": "한병혁",
+     "affiliation": "원광대학교",
+     "english": "Han Byung Hyuk"
+    },
+    {
+     "name": "홍미현",
+     "affiliation": "원광대학교 한의과대학",
+     "english": "Mihyeon Hong"
+    },
+    {
+     "name": "손찬옥",
+     "affiliation": "원광대학교 한의과대학 생리학교실",
+     "english": "Chan-Ok Son"
+    },
+    {
+     "name": "나세원",
+     "affiliation": "원광대학교 한의과대학 생리학교실",
+     "english": "Se-Won Na"
+    },
+    {
+     "name": "이윤정",
+     "affiliation": "원광대학교",
+     "english": ""
+    },
+    {
+     "name": "강대길",
+     "affiliation": "원광대학교",
+     "english": "Dae Gill Kang"
+    },
+    {
+     "name": "이호섭",
+     "affiliation": "원광대학교",
+     "english": "Lee Ho Sub"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002379414"
+  }
+ ]
+}

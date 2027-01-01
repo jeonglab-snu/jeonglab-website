@@ -1,6 +1,6 @@
 {
  "name": "석효준",
- "checkedAt": "2026-12-17",
+ "checkedAt": "2027-01-01",
  "total": 6,
  "records": [
   {
@@ -30,6 +30,34 @@
    "citations_kci": 0,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003347519"
+  },
+  {
+   "id": "ART002502297",
+   "title": "스마트폰 보호 필름을 이용한 빛의 편광 실험",
+   "title_en": "Light Polarization Experiments using a Smartphone Screen Protector",
+   "journal": "현장과학교육",
+   "year": 2019,
+   "volume": "13",
+   "issue": "3",
+   "fpage": "203",
+   "lpage": "210",
+   "biblio": "13(3), 203–210",
+   "doi": "10.15737/ssj.13.3.201908.203",
+   "authors": [
+    {
+     "name": "이장규",
+     "affiliation": "공주대학교",
+     "english": "Lee Jangkyu"
+    },
+    {
+     "name": "석효준",
+     "affiliation": "공주대학교",
+     "english": "Hyojun Seok"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002502297"
   },
   {
    "id": "ART002843722",
@@ -65,6 +93,34 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002843722"
   },
   {
+   "id": "ART002787917",
+   "title": "대학 물리학 교재에 제시된 반도체와 다이오드의 원리에 관한 내용 분석",
+   "title_en": "Analysis of the Principle of Semiconductor and Diode Presented in University Physics Textbooks",
+   "journal": "새물리",
+   "year": 2021,
+   "volume": "71",
+   "issue": "12",
+   "fpage": "1044",
+   "lpage": "1057",
+   "biblio": "71(12), 1044–1057",
+   "doi": "",
+   "authors": [
+    {
+     "name": "하상우",
+     "affiliation": "경북대학교",
+     "english": "Ha Sangwoo"
+    },
+    {
+     "name": "석효준",
+     "affiliation": "공주대학교",
+     "english": "Hyojun Seok"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002787917"
+  },
+  {
    "id": "ART002843713",
    "title": "2015 개정 교육과정 물리학 II 교과서의 트랜지스터에 관한 내용 분석",
    "title_en": "Analysis of the Contents of Transistors in Physics II Textbooks of the 2015 Revised Curriculum",
@@ -96,62 +152,6 @@
    "citations_kci": 1,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002843713"
-  },
-  {
-   "id": "ART002502297",
-   "title": "스마트폰 보호 필름을 이용한 빛의 편광 실험",
-   "title_en": "Light Polarization Experiments using a Smartphone Screen Protector",
-   "journal": "현장과학교육",
-   "year": 2019,
-   "volume": "13",
-   "issue": "3",
-   "fpage": "203",
-   "lpage": "210",
-   "biblio": "13(3), 203–210",
-   "doi": "10.15737/ssj.13.3.201908.203",
-   "authors": [
-    {
-     "name": "이장규",
-     "affiliation": "공주대학교",
-     "english": "Lee Jangkyu"
-    },
-    {
-     "name": "석효준",
-     "affiliation": "공주대학교",
-     "english": "Hyojun Seok"
-    }
-   ],
-   "citations_kci": 2,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002502297"
-  },
-  {
-   "id": "ART002787917",
-   "title": "대학 물리학 교재에 제시된 반도체와 다이오드의 원리에 관한 내용 분석",
-   "title_en": "Analysis of the Principle of Semiconductor and Diode Presented in University Physics Textbooks",
-   "journal": "새물리",
-   "year": 2021,
-   "volume": "71",
-   "issue": "12",
-   "fpage": "1044",
-   "lpage": "1057",
-   "biblio": "71(12), 1044–1057",
-   "doi": "",
-   "authors": [
-    {
-     "name": "하상우",
-     "affiliation": "경북대학교",
-     "english": "Ha Sangwoo"
-    },
-    {
-     "name": "석효준",
-     "affiliation": "공주대학교",
-     "english": "Hyojun Seok"
-    }
-   ],
-   "citations_kci": 0,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002787917"
   },
   {
    "id": "ART002292382",

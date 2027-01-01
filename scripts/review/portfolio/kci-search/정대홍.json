@@ -1,6 +1,6 @@
 {
  "name": "정대홍",
- "checkedAt": "2026-12-16",
+ "checkedAt": "2027-01-01",
  "total": 87,
  "records": [
   {
@@ -164,39 +164,6 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003401895"
   },
   {
-   "id": "ART003375274",
-   "title": "헤스 법칙 관련 실험 상황 해석 과정에서 나타나는 예비 화학 교사의 개념 자원 활성화 분석 -자원기반관점을 중심으로-",
-   "title_en": "Analysis of Conceptual Resource Activation in Preservice Chemistry Teachers’ Hess’s Law Experiments: Focusing on Resource-Based View",
-   "journal": "한국과학교육학회지",
-   "year": 2026,
-   "volume": "46",
-   "issue": "4",
-   "fpage": "577",
-   "lpage": "594",
-   "biblio": "46(4), 577–594",
-   "doi": "",
-   "authors": [
-    {
-     "name": "이가은",
-     "affiliation": "서울대학교",
-     "english": "Gaeun Lee"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    },
-    {
-     "name": "손미현",
-     "affiliation": "경상국립대학교",
-     "english": "Mihyun, Son"
-    }
-   ],
-   "citations_kci": 0,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375274"
-  },
-  {
    "id": "ART003059155",
    "title": "AI 융합교육이 학습자의 인공지능 가치 인식에 미치는 영향 – 방송미디어 분야 특성화고 학생 사례 중심으로",
    "title_en": "The Effect of AI Convergence Education on Learners’ Perception of Artificial Intelligence Value",
@@ -281,6 +248,39 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115987"
   },
   {
+   "id": "ART003375274",
+   "title": "헤스 법칙 관련 실험 상황 해석 과정에서 나타나는 예비 화학 교사의 개념 자원 활성화 분석 -자원기반관점을 중심으로-",
+   "title_en": "Analysis of Conceptual Resource Activation in Preservice Chemistry Teachers’ Hess’s Law Experiments: Focusing on Resource-Based View",
+   "journal": "한국과학교육학회지",
+   "year": 2026,
+   "volume": "46",
+   "issue": "4",
+   "fpage": "577",
+   "lpage": "594",
+   "biblio": "46(4), 577–594",
+   "doi": "",
+   "authors": [
+    {
+     "name": "이가은",
+     "affiliation": "서울대학교",
+     "english": "Gaeun Lee"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "경상국립대학교",
+     "english": "Mihyun, Son"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375274"
+  },
+  {
    "id": "ART003262564",
    "title": "2022 개정 교육과정의 ‘통합과학 1, 2’에 대한 과학 교사 인식",
    "title_en": "Perception of Science Teachers on ‘Integrated Science 1, 2’ in the 2022 Revised Curriculum",
@@ -340,39 +340,6 @@
    "citations_kci": 0,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003401920"
-  },
-  {
-   "id": "ART002846680",
-   "title": "데이터 기반 과학 탐구 사례 연구",
-   "title_en": "A Case Study of the Data-based Scientific Inquiry",
-   "journal": "현장과학교육",
-   "year": 2022,
-   "volume": "16",
-   "issue": "2",
-   "fpage": "165",
-   "lpage": "178",
-   "biblio": "16(2), 165–178",
-   "doi": "10.15737/ssj.16.2.202205.165",
-   "authors": [
-    {
-     "name": "한미영",
-     "affiliation": "서울대학교",
-     "english": "Mi Young Han"
-    },
-    {
-     "name": "김현정",
-     "affiliation": "공주대학교",
-     "english": "Hyunjung Kim"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    }
-   ],
-   "citations_kci": 17,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002846680"
   },
   {
    "id": "ART003115986",
@@ -492,32 +459,103 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003135922"
   },
   {
-   "id": "ART002875675",
-   "title": "무선 온도 센서를 활용한 샤를 법칙 실험 개선",
-   "title_en": "Improving Charles’ Law Experiment Using Wireless Temperature Sensor",
+   "id": "ART003115982",
+   "title": "기체압력 센서를 이용한화학 반응 속도 측정의 개선 방안 연구",
+   "title_en": "A Study on Improvements in Chemical Reaction Rate Measurement Using Gas Pressure Sensors",
    "journal": "현장과학교육",
-   "year": 2022,
-   "volume": "16",
+   "year": 2024,
+   "volume": "18",
    "issue": "3",
-   "fpage": "425",
-   "lpage": "438",
-   "biblio": "16(3), 425–438",
-   "doi": "10.15737/ssj.16.3.202208.425",
+   "fpage": "208",
+   "lpage": "216",
+   "biblio": "18(3), 208–216",
+   "doi": "10.15737/ssj.18.3.202408.208",
    "authors": [
     {
-     "name": "백명주",
+     "name": "하희연",
+     "affiliation": "서울대학교 사범대학 화학교육과",
+     "english": "Huiyeon Ha"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교 사범대학 화학교육과;서울대학교 교육종합연구원",
+     "english": "Dae Hong Jeong"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교 미래혁신연구원",
+     "english": "Mihyun Son"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115982"
+  },
+  {
+   "id": "ART003150565",
+   "title": "입자 거동에 대한 미시적 관점과 과정적 관점에서의 교과서 설명 분석 -샤를 법칙을 중심으로-",
+   "title_en": "An Analysis of Textbook Explanations of Particle Behavior from Sub-Microscopic and Process Perspectives: Focusing on Charles’s Law",
+   "journal": "한국과학교육학회지",
+   "year": 2024,
+   "volume": "44",
+   "issue": "6",
+   "fpage": "559",
+   "lpage": "567",
+   "biblio": "44(6), 559–567",
+   "doi": "10.14697/jkase.2024.44.6.559",
+   "authors": [
+    {
+     "name": "하희연",
      "affiliation": "서울대학교",
-     "english": "Myoung Joo Baek"
+     "english": "Huiyeon Ha"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "Dae Hong Jeong"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun Son"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003150565"
+  },
+  {
+   "id": "ART003041194",
+   "title": "끓음에 대한 교과서 설명과 실험 관찰 간 불일치 상황의 실증적 고찰",
+   "title_en": "Empirical Investigation on Discrepancy of Textbook Explanations and Experimental Observations on Boiling",
+   "journal": "현장과학교육",
+   "year": 2023,
+   "volume": "17",
+   "issue": "5",
+   "fpage": "523",
+   "lpage": "536",
+   "biblio": "17(5), 523–536",
+   "doi": "10.15737/ssj.17.5.202312.523",
+   "authors": [
+    {
+     "name": "공소영",
+     "affiliation": "서울대학교 화학교육과",
+     "english": "Soyeong Gong"
     },
     {
      "name": "정대홍",
      "affiliation": "서울대학교",
      "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
     }
    ],
-   "citations_kci": 5,
+   "citations_kci": 0,
    "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002875675"
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003041194"
   },
   {
    "id": "ART003179704",
@@ -558,230 +596,22 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003179704"
   },
   {
-   "id": "ART003150565",
-   "title": "입자 거동에 대한 미시적 관점과 과정적 관점에서의 교과서 설명 분석 -샤를 법칙을 중심으로-",
-   "title_en": "An Analysis of Textbook Explanations of Particle Behavior from Sub-Microscopic and Process Perspectives: Focusing on Charles’s Law",
-   "journal": "한국과학교육학회지",
-   "year": 2024,
-   "volume": "44",
-   "issue": "6",
-   "fpage": "559",
-   "lpage": "567",
-   "biblio": "44(6), 559–567",
-   "doi": "10.14697/jkase.2024.44.6.559",
-   "authors": [
-    {
-     "name": "하희연",
-     "affiliation": "서울대학교",
-     "english": "Huiyeon Ha"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "Dae Hong Jeong"
-    },
-    {
-     "name": "손미현",
-     "affiliation": "서울대학교",
-     "english": "Mihyun Son"
-    }
-   ],
-   "citations_kci": 0,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003150565"
-  },
-  {
-   "id": "ART003115982",
-   "title": "기체압력 센서를 이용한화학 반응 속도 측정의 개선 방안 연구",
-   "title_en": "A Study on Improvements in Chemical Reaction Rate Measurement Using Gas Pressure Sensors",
-   "journal": "현장과학교육",
-   "year": 2024,
-   "volume": "18",
-   "issue": "3",
-   "fpage": "208",
-   "lpage": "216",
-   "biblio": "18(3), 208–216",
-   "doi": "10.15737/ssj.18.3.202408.208",
-   "authors": [
-    {
-     "name": "하희연",
-     "affiliation": "서울대학교 사범대학 화학교육과",
-     "english": "Huiyeon Ha"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교 사범대학 화학교육과;서울대학교 교육종합연구원",
-     "english": "Dae Hong Jeong"
-    },
-    {
-     "name": "손미현",
-     "affiliation": "서울대학교 미래혁신연구원",
-     "english": "Mihyun Son"
-    }
-   ],
-   "citations_kci": 1,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003115982"
-  },
-  {
-   "id": "ART003041194",
-   "title": "끓음에 대한 교과서 설명과 실험 관찰 간 불일치 상황의 실증적 고찰",
-   "title_en": "Empirical Investigation on Discrepancy of Textbook Explanations and Experimental Observations on Boiling",
-   "journal": "현장과학교육",
-   "year": 2023,
-   "volume": "17",
-   "issue": "5",
-   "fpage": "523",
-   "lpage": "536",
-   "biblio": "17(5), 523–536",
-   "doi": "10.15737/ssj.17.5.202312.523",
-   "authors": [
-    {
-     "name": "공소영",
-     "affiliation": "서울대학교 화학교육과",
-     "english": "Soyeong Gong"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    },
-    {
-     "name": "손미현",
-     "affiliation": "서울대학교",
-     "english": "Mihyun, Son"
-    }
-   ],
-   "citations_kci": 0,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003041194"
-  },
-  {
-   "id": "ART002823130",
-   "title": "들깨종자의 부위별 향기성분",
-   "title_en": "Volatile Compounds in Different Parts of Perilla frutescense Seeds",
-   "journal": "한국식품영양과학회지",
-   "year": 2022,
-   "volume": "51",
-   "issue": "3",
-   "fpage": "237",
-   "lpage": "244",
-   "biblio": "51(3), 237–244",
-   "doi": "10.3746/jkfn.2022.51.3.237",
-   "authors": [
-    {
-     "name": "신태환",
-     "affiliation": "충북대학교",
-     "english": "TaeHwan Shin"
-    },
-    {
-     "name": "유태용",
-     "affiliation": "충북대학교 식품생명공학과",
-     "english": "Tae Yong You"
-    },
-    {
-     "name": "조연재",
-     "affiliation": "충북대학교",
-     "english": "Jo Yeon Jae"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "농업회사법인 (주)보성코퍼레이션",
-     "english": "Dae Hong Jeong"
-    },
-    {
-     "name": "강태수",
-     "affiliation": "충북도립대학교 조리제빵과",
-     "english": "Tae Su Kang"
-    },
-    {
-     "name": "이준수",
-     "affiliation": "충북대학교",
-     "english": "Junsoo Lee"
-    },
-    {
-     "name": "정헌상",
-     "affiliation": "충북대학교",
-     "english": "Heon Sang Jeong"
-    }
-   ],
-   "citations_kci": 0,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002823130"
-  },
-  {
-   "id": "ART001035923",
-   "title": "끓는점 오름 현상에 대한 학생, 예비교사, 화학교사의 개념 분석",
-   "title_en": "Conception Analysis of Students, Pre-service Teachers and Chemistry Teachers on Boiling Point Elevation",
-   "journal": "한국과학교육학회지",
-   "year": 2006,
-   "volume": "26",
-   "issue": "7",
-   "fpage": "805",
-   "lpage": "812",
-   "biblio": "26(7), 805–812",
-   "doi": "",
-   "authors": [
-    {
-     "name": "윤희숙",
-     "affiliation": "서울대학교",
-     "english": ""
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    }
-   ],
-   "citations_kci": 17,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001035923"
-  },
-  {
-   "id": "ART001920757",
-   "title": "과학교과에서의 핵심역량에 대한 세계의 동향에 준거하여 우리나라 현장 교사들의 인식 연구",
-   "title_en": "Study on Korean Science Teachers’ Perception in Accordance with the Trends of Core Competencies in Science Education Worldwide",
-   "journal": "한국과학교육학회지",
-   "year": 2014,
-   "volume": "34",
-   "issue": "6",
-   "fpage": "535",
-   "lpage": "547",
-   "biblio": "34(6), 535–547",
-   "doi": "10.14697/jkase.2014.34.6.0535",
-   "authors": [
-    {
-     "name": "고은정",
-     "affiliation": "서울대학교",
-     "english": "Eunjeong Ko"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    }
-   ],
-   "citations_kci": 59,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001920757"
-  },
-  {
-   "id": "ART002557468",
-   "title": "중학교 ‘분자운동과 상태변화’에 대한 수업에서 스마트 기기 활용 모델링 학습의 효과",
-   "title_en": "The Effect of Modeling Activities Using Smart Device in the Class of Middle School on the Molecular Movement and Phase Change",
+   "id": "ART002470329",
+   "title": "과학교과에서 모델링 활동의 학습진행과정 구성 연구: 중학교 분자운동과 상태변화 영역을 중심으로",
+   "title_en": "Construction of Learning Progression for the Modeling Activities in Science Education: Focused on the Molecular Movement and Phase Change",
    "journal": "학습자중심교과교육연구",
-   "year": 2020,
-   "volume": "20",
-   "issue": "3",
+   "year": 2019,
+   "volume": "19",
+   "issue": "10",
    "fpage": "21",
-   "lpage": "52",
-   "biblio": "20(3), 21–52",
-   "doi": "10.22251/jlcci.2020.20.3.21",
+   "lpage": "51",
+   "biblio": "19(10), 21–51",
+   "doi": "10.22251/jlcci.2019.19.10.21",
    "authors": [
     {
      "name": "고은정",
      "affiliation": "문현여자고등학교",
-     "english": "Eun Jung Koh"
+     "english": "Koh Eun Jung"
     },
     {
      "name": "정대홍",
@@ -789,65 +619,9 @@
      "english": "JEONG, DAE  HONG"
     }
    ],
-   "citations_kci": 3,
+   "citations_kci": 2,
    "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002557468"
-  },
-  {
-   "id": "ART001747881",
-   "title": "기체발생 과정에서 질량 확인 실험의 문제 및 개선 방안",
-   "title_en": "Problem in Mass Verifying Experiments during Gas Evolving Process and its Solution",
-   "journal": "현장과학교육",
-   "year": 2013,
-   "volume": "7",
-   "issue": "1",
-   "fpage": "25",
-   "lpage": "37",
-   "biblio": "7(1), 25–37",
-   "doi": "10.15737/ssj.7.1.201302.25",
-   "authors": [
-    {
-     "name": "황선미",
-     "affiliation": "상암고등학교",
-     "english": ""
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    }
-   ],
-   "citations_kci": 4,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001747881"
-  },
-  {
-   "id": "ART001508694",
-   "title": "HCl(aq) + Mg(s) 반응의 반응속도 정량 측정 방법 개선 -조작의 편이성과 재현성을 고려하여-",
-   "title_en": "Improvement of Quantitative Detection Method of Reaction Rate Between HCl(aq) and Mg(s) - for Simplicity of Manipulation and Reproducibility -",
-   "journal": "현장과학교육",
-   "year": 2010,
-   "volume": "4",
-   "issue": "2",
-   "fpage": "74",
-   "lpage": "79",
-   "biblio": "4(2), 74–79",
-   "doi": "10.15737/ssj.4.2.201008.74",
-   "authors": [
-    {
-     "name": "백종호",
-     "affiliation": "서울대학교",
-     "english": "Jongho Baek"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    }
-   ],
-   "citations_kci": 4,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001508694"
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002470329"
   },
   {
    "id": "ART002531069",
@@ -878,22 +652,22 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002531069"
   },
   {
-   "id": "ART002470329",
-   "title": "과학교과에서 모델링 활동의 학습진행과정 구성 연구: 중학교 분자운동과 상태변화 영역을 중심으로",
-   "title_en": "Construction of Learning Progression for the Modeling Activities in Science Education: Focused on the Molecular Movement and Phase Change",
-   "journal": "학습자중심교과교육연구",
-   "year": 2019,
-   "volume": "19",
-   "issue": "10",
-   "fpage": "21",
-   "lpage": "51",
-   "biblio": "19(10), 21–51",
-   "doi": "10.22251/jlcci.2019.19.10.21",
+   "id": "ART001035923",
+   "title": "끓는점 오름 현상에 대한 학생, 예비교사, 화학교사의 개념 분석",
+   "title_en": "Conception Analysis of Students, Pre-service Teachers and Chemistry Teachers on Boiling Point Elevation",
+   "journal": "한국과학교육학회지",
+   "year": 2006,
+   "volume": "26",
+   "issue": "7",
+   "fpage": "805",
+   "lpage": "812",
+   "biblio": "26(7), 805–812",
+   "doi": "",
    "authors": [
     {
-     "name": "고은정",
-     "affiliation": "문현여자고등학교",
-     "english": "Koh Eun Jung"
+     "name": "윤희숙",
+     "affiliation": "서울대학교",
+     "english": ""
     },
     {
      "name": "정대홍",
@@ -901,9 +675,487 @@
      "english": "JEONG, DAE  HONG"
     }
    ],
+   "citations_kci": 17,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001035923"
+  },
+  {
+   "id": "ART001747881",
+   "title": "기체발생 과정에서 질량 확인 실험의 문제 및 개선 방안",
+   "title_en": "Problem in Mass Verifying Experiments during Gas Evolving Process and its Solution",
+   "journal": "현장과학교육",
+   "year": 2013,
+   "volume": "7",
+   "issue": "1",
+   "fpage": "25",
+   "lpage": "37",
+   "biblio": "7(1), 25–37",
+   "doi": "10.15737/ssj.7.1.201302.25",
+   "authors": [
+    {
+     "name": "황선미",
+     "affiliation": "상암고등학교",
+     "english": ""
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001747881"
+  },
+  {
+   "id": "ART001920757",
+   "title": "과학교과에서의 핵심역량에 대한 세계의 동향에 준거하여 우리나라 현장 교사들의 인식 연구",
+   "title_en": "Study on Korean Science Teachers’ Perception in Accordance with the Trends of Core Competencies in Science Education Worldwide",
+   "journal": "한국과학교육학회지",
+   "year": 2014,
+   "volume": "34",
+   "issue": "6",
+   "fpage": "535",
+   "lpage": "547",
+   "biblio": "34(6), 535–547",
+   "doi": "10.14697/jkase.2014.34.6.0535",
+   "authors": [
+    {
+     "name": "고은정",
+     "affiliation": "서울대학교",
+     "english": "Eunjeong Ko"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 59,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001920757"
+  },
+  {
+   "id": "ART001508694",
+   "title": "HCl(aq) + Mg(s) 반응의 반응속도 정량 측정 방법 개선 -조작의 편이성과 재현성을 고려하여-",
+   "title_en": "Improvement of Quantitative Detection Method of Reaction Rate Between HCl(aq) and Mg(s) - for Simplicity of Manipulation and Reproducibility -",
+   "journal": "현장과학교육",
+   "year": 2010,
+   "volume": "4",
+   "issue": "2",
+   "fpage": "74",
+   "lpage": "79",
+   "biblio": "4(2), 74–79",
+   "doi": "10.15737/ssj.4.2.201008.74",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "서울대학교",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 4,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001508694"
+  },
+  {
+   "id": "ART002557468",
+   "title": "중학교 ‘분자운동과 상태변화’에 대한 수업에서 스마트 기기 활용 모델링 학습의 효과",
+   "title_en": "The Effect of Modeling Activities Using Smart Device in the Class of Middle School on the Molecular Movement and Phase Change",
+   "journal": "학습자중심교과교육연구",
+   "year": 2020,
+   "volume": "20",
+   "issue": "3",
+   "fpage": "21",
+   "lpage": "52",
+   "biblio": "20(3), 21–52",
+   "doi": "10.22251/jlcci.2020.20.3.21",
+   "authors": [
+    {
+     "name": "고은정",
+     "affiliation": "문현여자고등학교",
+     "english": "Eun Jung Koh"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002557468"
+  },
+  {
+   "id": "ART001403138",
+   "title": "고등학교 과학 교과서에서「pH가 효소의 작용에 미치는 영향」실험의 문제점 분석 -녹말과 요오드 반응을 중심으로-",
+   "title_en": "Problem Analysis of the Experiments Illustrating pH Effects on Enzyme Activities in High School Science Textbooks - Focused on Starch-Iodine Reaction -",
+   "journal": "한국과학교육학회지",
+   "year": 2009,
+   "volume": "29",
+   "issue": "8",
+   "fpage": "923",
+   "lpage": "933",
+   "biblio": "29(8), 923–933",
+   "doi": "",
+   "authors": [
+    {
+     "name": "지재화",
+     "affiliation": "태릉고등학교",
+     "english": ""
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 7,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001403138"
+  },
+  {
+   "id": "ART002423310",
+   "title": "음식물·농업폐기물 열분해장치 개발",
+   "title_en": "Development of a Torrefaction Unit for Food and Agricultural Wastes",
+   "journal": "농업생명과학연구",
+   "year": 2018,
+   "volume": "52",
+   "issue": "6",
+   "fpage": "73",
+   "lpage": "79",
+   "biblio": "52(6), 73–79",
+   "doi": "10.14397/jals.2018.52.6.73",
+   "authors": [
+    {
+     "name": "송대빈",
+     "affiliation": "경상대학교",
+     "english": "Dae-Bin Song"
+    },
+    {
+     "name": "임기현",
+     "affiliation": "엔디티엔지니어링(주)",
+     "english": "Ki Hyeon Lim"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "엔디티엔지니어링(주)",
+     "english": "Dae Hong Jung"
+    }
+   ],
    "citations_kci": 2,
    "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002470329"
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002423310"
+  },
+  {
+   "id": "ART002515612",
+   "title": "소각장 폐열을 활용한 농업폐기물 열풍 건조장치 개발",
+   "title_en": "Development of Heated-Air Dryer for Agricultural Waste Using Waste Heat of Incineration Plant",
+   "journal": "농업생명과학연구",
+   "year": 2019,
+   "volume": "53",
+   "issue": "5",
+   "fpage": "137",
+   "lpage": "143",
+   "biblio": "53(5), 137–143",
+   "doi": "10.14397/jals.2019.53.5.137",
+   "authors": [
+    {
+     "name": "송대빈",
+     "affiliation": "경상대학교 생물산업기계공학과",
+     "english": "Dae-Bin Song"
+    },
+    {
+     "name": "임기현",
+     "affiliation": "엔디티엔지니어링(주)",
+     "english": "Ki Hyeon Lim"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "엔디티엔지니어링(주)",
+     "english": "Dae Hong Jung"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002515612"
+  },
+  {
+   "id": "ART002473500",
+   "title": "융합 사례 분석을 통한 융합교육의 방향성 모색",
+   "title_en": "A study on the Direction of Integrated Education through Integrated Case Analysis",
+   "journal": "학습자중심교과교육연구",
+   "year": 2019,
+   "volume": "19",
+   "issue": "11",
+   "fpage": "889",
+   "lpage": "916",
+   "biblio": "19(11), 889–916",
+   "doi": "10.22251/jlcci.2019.19.11.889",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 20,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002473500"
+  },
+  {
+   "id": "ART002523092",
+   "title": "STEAM 교육의 한계와 개선방향 -STEAM 교육 전문성을 가진 교사의 견해를 바탕으로-",
+   "title_en": "Limits of STEAM Education and its Improvement Alternative : Based on the Viewpoints of STEAM Expert Teachers",
+   "journal": "한국과학교육학회지",
+   "year": 2019,
+   "volume": "39",
+   "issue": "5",
+   "fpage": "573",
+   "lpage": "584",
+   "biblio": "39(5), 573–584",
+   "doi": "10.14697/jkase.2019.39.5.573",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun Son"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 22,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002523092"
+  },
+  {
+   "id": "ART002624727",
+   "title": "지식정보화 사회에서의 과학탐구 교육 방향성 탐색",
+   "title_en": "Exploring the Direction of Science Inquiry Education in Knowledge-Information Based society",
+   "journal": "현장과학교육",
+   "year": 2020,
+   "volume": "14",
+   "issue": "3",
+   "fpage": "401",
+   "lpage": "414",
+   "biblio": "14(3), 401–414",
+   "doi": "10.15737/ssj.14.3.202008.401",
+   "authors": [
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "손미현",
+     "affiliation": "무학중학교, 서울대학교",
+     "english": "Mihyun, Son"
+    }
+   ],
+   "citations_kci": 21,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002624727"
+  },
+  {
+   "id": "ART002489219",
+   "title": "Developing Heated Air Dryer for Food Waste Using Steam Generated from Incineration Plant",
+   "title_en": "Developing Heated Air Dryer for Food Waste Using Steam Generated from Incineration Plant",
+   "journal": "Journal of Biosystems Engineering",
+   "year": 2019,
+   "volume": "44",
+   "issue": "2",
+   "fpage": "112",
+   "lpage": "119",
+   "biblio": "44(2), 112–119",
+   "doi": "10.1007/s42853-019-00021-1",
+   "authors": [
+    {
+     "name": "송대빈",
+     "affiliation": "경상대학교",
+     "english": "Dae-Bin Song"
+    },
+    {
+     "name": "임기현",
+     "affiliation": "엔디티엔지니어링(주)",
+     "english": "Ki Hyeon Lim"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "엔디티엔지니어링 (주)",
+     "english": "Dae Hong Jung"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002489219"
+  },
+  {
+   "id": "ART001872898",
+   "title": "탐구 실험을 활용한 과학교사 논변 과제 개발과정에서 드러난 쟁점 및 수정 효과: 기체에 대한 샤를의 법칙 실험 사례",
+   "title_en": "Issues and Effects in Developing Inquiry-Based Argumentation Task for Science Teachers: A Case of Charles’ Law Experiment",
+   "journal": "한국과학교육학회지",
+   "year": 2014,
+   "volume": "34",
+   "issue": "2",
+   "fpage": "79",
+   "lpage": "92",
+   "biblio": "34(2), 79–92",
+   "doi": "10.14697/jkase.2014.34.2.0079",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "서울대학교",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "황세영",
+     "affiliation": "서울대학교",
+     "english": "Seyoung Hwang"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001872898"
+  },
+  {
+   "id": "ART002678178",
+   "title": "지식정보처리역량 함양을 위한 데이터 기반 과학탐구 모형 개발",
+   "title_en": "Development of Data-Driven Science Inquiry Model and Strategy for Cultivating Knowledge-Information-Processing Competency",
+   "journal": "한국과학교육학회지",
+   "year": 2020,
+   "volume": "40",
+   "issue": "6",
+   "fpage": "657",
+   "lpage": "670",
+   "biblio": "40(6), 657–670",
+   "doi": "10.14697/jkase.2020.40.6.657",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교 교육종합연구원",
+     "english": "Mihyun, Son"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 23,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002678178"
+  },
+  {
+   "id": "ART002127086",
+   "title": "과학탐구와 디자인 융합교육 프로그램 개발: 부력의 원리와수영복 만들기",
+   "title_en": "Development of Convergence Education Program for Scientific Inquiry and Design: Buoyancy Principles and Swimsuit Design",
+   "journal": "현장과학교육",
+   "year": 2016,
+   "volume": "10",
+   "issue": "2",
+   "fpage": "182",
+   "lpage": "194",
+   "biblio": "10(2), 182–194",
+   "doi": "10.15737/ssj.10.2.201606.182",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "서울대학교",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "조영환",
+     "affiliation": "서울대학교",
+     "english": "Cho, Young Hoan"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002127086"
+  },
+  {
+   "id": "ART001301851",
+   "title": "중학교 과학 교과서의 ‘물질 영역’ 실험 활동에 포함된 실험 수행 능력",
+   "title_en": "Laboratory Abilities to Carry-out Experimentations of Matter in the Middle School Science Texts",
+   "journal": "한국과학교육학회지",
+   "year": 2008,
+   "volume": "28",
+   "issue": "8",
+   "fpage": "870",
+   "lpage": "879",
+   "biblio": "28(8), 870–879",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박현주",
+     "affiliation": "조선대학교",
+     "english": "Park,Hyun-Ju"
+    },
+    {
+     "name": "민병욱",
+     "affiliation": "천안중학교",
+     "english": "ByoungWook Min"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001301851"
+  },
+  {
+   "id": "ART002445903",
+   "title": "시스템 사고력 평가를 위한 활동지와 루부릭 개발-통합과학 지구 시스템 단원을 중심으로",
+   "title_en": "Development Worksheet and Rubric for System Thinking Assesment -Focused on the Earth System Unit in ‘Integrated Science’",
+   "journal": "현장과학교육",
+   "year": 2019,
+   "volume": "13",
+   "issue": "1",
+   "fpage": "78",
+   "lpage": "94",
+   "biblio": "13(1), 78–94",
+   "doi": "10.15737/ssj.13.1.201902.78",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002445903"
   },
   {
    "id": "ART001893119",
@@ -937,6 +1189,100 @@
    "citations_kci": 4,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001893119"
+  },
+  {
+   "id": "ART001709391",
+   "title": "주사기와 압력계를 이용한 액체의 증기압 측정방법 연구 : 25℃에서 80℃ 범위에 적용",
+   "title_en": "A Method Measuring Vapor Pressure of Liquid Using Syringe and Pressure Gauge from 25 ℃ up to 80 ℃",
+   "journal": "현장과학교육",
+   "year": 2012,
+   "volume": "6",
+   "issue": "3",
+   "fpage": "224",
+   "lpage": "230",
+   "biblio": "6(3), 224–230",
+   "doi": "10.15737/ssj.6.3.201210.224",
+   "authors": [
+    {
+     "name": "우현승",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001709391"
+  },
+  {
+   "id": "ART001529732",
+   "title": "과학과 행동영역에 대한 과학 교사들의 인식 조사",
+   "title_en": "Science Teachers' Perceptions of Science Practices",
+   "journal": "한국과학교육학회지",
+   "year": 2011,
+   "volume": "31",
+   "issue": "1",
+   "fpage": "61",
+   "lpage": "77",
+   "biblio": "31(1), 61–77",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박현주",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "최원호",
+     "affiliation": "한국교육과정평가원",
+     "english": "Wonho Choi"
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001529732"
+  },
+  {
+   "id": "ART002846680",
+   "title": "데이터 기반 과학 탐구 사례 연구",
+   "title_en": "A Case Study of the Data-based Scientific Inquiry",
+   "journal": "현장과학교육",
+   "year": 2022,
+   "volume": "16",
+   "issue": "2",
+   "fpage": "165",
+   "lpage": "178",
+   "biblio": "16(2), 165–178",
+   "doi": "10.15737/ssj.16.2.202205.165",
+   "authors": [
+    {
+     "name": "한미영",
+     "affiliation": "서울대학교",
+     "english": "Mi Young Han"
+    },
+    {
+     "name": "김현정",
+     "affiliation": "공주대학교",
+     "english": "Hyunjung Kim"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 17,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002846680"
   },
   {
    "id": "ART002403108",
@@ -1023,34 +1369,6 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002432604"
   },
   {
-   "id": "ART001709391",
-   "title": "주사기와 압력계를 이용한 액체의 증기압 측정방법 연구 : 25℃에서 80℃ 범위에 적용",
-   "title_en": "A Method Measuring Vapor Pressure of Liquid Using Syringe and Pressure Gauge from 25 ℃ up to 80 ℃",
-   "journal": "현장과학교육",
-   "year": 2012,
-   "volume": "6",
-   "issue": "3",
-   "fpage": "224",
-   "lpage": "230",
-   "biblio": "6(3), 224–230",
-   "doi": "10.15737/ssj.6.3.201210.224",
-   "authors": [
-    {
-     "name": "우현승",
-     "affiliation": "서울대학교",
-     "english": ""
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    }
-   ],
-   "citations_kci": 2,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001709391"
-  },
-  {
    "id": "ART001524212",
    "title": "학교 현장에 적용 가능한 ‘샤를의 법칙’ 실험방법의 분석 및 개발",
    "title_en": "Analysis and Development of Experimental Method of Charle's Law Applicable to School",
@@ -1117,22 +1435,60 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001526231"
   },
   {
-   "id": "ART001529732",
-   "title": "과학과 행동영역에 대한 과학 교사들의 인식 조사",
-   "title_en": "Science Teachers' Perceptions of Science Practices",
-   "journal": "한국과학교육학회지",
-   "year": 2011,
+   "id": "ART001028273",
+   "title": "흐름주입식 바이오센서용 기질용액 자동희석 장치 개발",
+   "title_en": "Development of an auto dilution unit of substrate solution for a flow injection type biosensor",
+   "journal": "Journal of Biosystems Engineering",
+   "year": 2006,
    "volume": "31",
-   "issue": "1",
-   "fpage": "61",
-   "lpage": "77",
-   "biblio": "31(1), 61–77",
+   "issue": "5",
+   "fpage": "443",
+   "lpage": "448",
+   "biblio": "31(5), 443–448",
    "doi": "",
    "authors": [
     {
-     "name": "박현주",
-     "affiliation": "서울대학교",
-     "english": ""
+     "name": "송대빈",
+     "affiliation": "경상대학교",
+     "english": "Dae-Bin Song"
+    },
+    {
+     "name": "정효석",
+     "affiliation": "경상대학교",
+     "english": "Hyoseok Jung"
+    },
+    {
+     "name": "김성태",
+     "affiliation": "경상대학교",
+     "english": "SungTaeKim"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "경상대학교",
+     "english": "Dae Hong Jung"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001028273"
+  },
+  {
+   "id": "ART002088197",
+   "title": "나노과학 기반의 STEAM 프로그램 개발과정에서 개발자 교사들이 경험하는 어려움과 극복 방안 사례 연구",
+   "title_en": "Resolution Methods for Developer’s Difficulties Case Study in STEAM program developing Process based on Nano Science",
+   "journal": "현장과학교육",
+   "year": 2016,
+   "volume": "10",
+   "issue": "1",
+   "fpage": "103",
+   "lpage": "116",
+   "biblio": "10(1), 103–116",
+   "doi": "10.15737/ssj.10.1.201602.103",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "무학중학교, 서울대학교",
+     "english": "Mihyun, Son"
     },
     {
      "name": "정대홍",
@@ -1141,412 +1497,193 @@
     },
     {
      "name": "최원호",
-     "affiliation": "한국교육과정평가원",
+     "affiliation": "순천대학교",
      "english": "Wonho Choi"
     }
    ],
-   "citations_kci": 8,
+   "citations_kci": 4,
    "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001529732"
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002088197"
   },
   {
-   "id": "ART001403138",
-   "title": "고등학교 과학 교과서에서「pH가 효소의 작용에 미치는 영향」실험의 문제점 분석 -녹말과 요오드 반응을 중심으로-",
-   "title_en": "Problem Analysis of the Experiments Illustrating pH Effects on Enzyme Activities in High School Science Textbooks - Focused on Starch-Iodine Reaction -",
-   "journal": "한국과학교육학회지",
-   "year": 2009,
-   "volume": "29",
-   "issue": "8",
-   "fpage": "923",
-   "lpage": "933",
-   "biblio": "29(8), 923–933",
-   "doi": "",
-   "authors": [
-    {
-     "name": "지재화",
-     "affiliation": "태릉고등학교",
-     "english": ""
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    }
-   ],
-   "citations_kci": 7,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001403138"
-  },
-  {
-   "id": "ART001301851",
-   "title": "중학교 과학 교과서의 ‘물질 영역’ 실험 활동에 포함된 실험 수행 능력",
-   "title_en": "Laboratory Abilities to Carry-out Experimentations of Matter in the Middle School Science Texts",
-   "journal": "한국과학교육학회지",
-   "year": 2008,
-   "volume": "28",
-   "issue": "8",
-   "fpage": "870",
-   "lpage": "879",
-   "biblio": "28(8), 870–879",
-   "doi": "",
-   "authors": [
-    {
-     "name": "박현주",
-     "affiliation": "조선대학교",
-     "english": "Park,Hyun-Ju"
-    },
-    {
-     "name": "민병욱",
-     "affiliation": "천안중학교",
-     "english": "ByoungWook Min"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    }
-   ],
-   "citations_kci": 6,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001301851"
-  },
-  {
-   "id": "ART002127086",
-   "title": "과학탐구와 디자인 융합교육 프로그램 개발: 부력의 원리와수영복 만들기",
-   "title_en": "Development of Convergence Education Program for Scientific Inquiry and Design: Buoyancy Principles and Swimsuit Design",
+   "id": "ART001530175",
+   "title": "HCl(g)과 NH_3(g)를 이용한 ‘기체 확산 속도’에 관한 실험의 분석 및 개선 연구 -고등학교 화학 Ⅱ 단원에서-",
+   "title_en": "Analysis and Improvement of an Experiment on Diffusion Rate of Gases Introduced in High School Chemistry Textbooks",
    "journal": "현장과학교육",
-   "year": 2016,
-   "volume": "10",
-   "issue": "2",
-   "fpage": "182",
-   "lpage": "194",
-   "biblio": "10(2), 182–194",
-   "doi": "10.15737/ssj.10.2.201606.182",
-   "authors": [
-    {
-     "name": "백종호",
-     "affiliation": "서울대학교",
-     "english": "Jongho Baek"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    },
-    {
-     "name": "조영환",
-     "affiliation": "서울대학교",
-     "english": "Cho, Young Hoan"
-    }
-   ],
-   "citations_kci": 2,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002127086"
-  },
-  {
-   "id": "ART001872898",
-   "title": "탐구 실험을 활용한 과학교사 논변 과제 개발과정에서 드러난 쟁점 및 수정 효과: 기체에 대한 샤를의 법칙 실험 사례",
-   "title_en": "Issues and Effects in Developing Inquiry-Based Argumentation Task for Science Teachers: A Case of Charles’ Law Experiment",
-   "journal": "한국과학교육학회지",
-   "year": 2014,
-   "volume": "34",
-   "issue": "2",
-   "fpage": "79",
-   "lpage": "92",
-   "biblio": "34(2), 79–92",
-   "doi": "10.14697/jkase.2014.34.2.0079",
-   "authors": [
-    {
-     "name": "백종호",
-     "affiliation": "서울대학교",
-     "english": "Jongho Baek"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    },
-    {
-     "name": "황세영",
-     "affiliation": "서울대학교",
-     "english": "Seyoung Hwang"
-    }
-   ],
-   "citations_kci": 5,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001872898"
-  },
-  {
-   "id": "ART002515612",
-   "title": "소각장 폐열을 활용한 농업폐기물 열풍 건조장치 개발",
-   "title_en": "Development of Heated-Air Dryer for Agricultural Waste Using Waste Heat of Incineration Plant",
-   "journal": "농업생명과학연구",
-   "year": 2019,
-   "volume": "53",
-   "issue": "5",
-   "fpage": "137",
-   "lpage": "143",
-   "biblio": "53(5), 137–143",
-   "doi": "10.14397/jals.2019.53.5.137",
-   "authors": [
-    {
-     "name": "송대빈",
-     "affiliation": "경상대학교 생물산업기계공학과",
-     "english": "Dae-Bin Song"
-    },
-    {
-     "name": "임기현",
-     "affiliation": "엔디티엔지니어링(주)",
-     "english": "Ki Hyeon Lim"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "엔디티엔지니어링(주)",
-     "english": "Dae Hong Jung"
-    }
-   ],
-   "citations_kci": 3,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002515612"
-  },
-  {
-   "id": "ART002523092",
-   "title": "STEAM 교육의 한계와 개선방향 -STEAM 교육 전문성을 가진 교사의 견해를 바탕으로-",
-   "title_en": "Limits of STEAM Education and its Improvement Alternative : Based on the Viewpoints of STEAM Expert Teachers",
-   "journal": "한국과학교육학회지",
-   "year": 2019,
-   "volume": "39",
-   "issue": "5",
-   "fpage": "573",
-   "lpage": "584",
-   "biblio": "39(5), 573–584",
-   "doi": "10.14697/jkase.2019.39.5.573",
-   "authors": [
-    {
-     "name": "손미현",
-     "affiliation": "서울대학교",
-     "english": "Mihyun Son"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    }
-   ],
-   "citations_kci": 22,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002523092"
-  },
-  {
-   "id": "ART002678178",
-   "title": "지식정보처리역량 함양을 위한 데이터 기반 과학탐구 모형 개발",
-   "title_en": "Development of Data-Driven Science Inquiry Model and Strategy for Cultivating Knowledge-Information-Processing Competency",
-   "journal": "한국과학교육학회지",
-   "year": 2020,
-   "volume": "40",
-   "issue": "6",
-   "fpage": "657",
-   "lpage": "670",
-   "biblio": "40(6), 657–670",
-   "doi": "10.14697/jkase.2020.40.6.657",
-   "authors": [
-    {
-     "name": "손미현",
-     "affiliation": "서울대학교 교육종합연구원",
-     "english": "Mihyun, Son"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    }
-   ],
-   "citations_kci": 23,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002678178"
-  },
-  {
-   "id": "ART002624727",
-   "title": "지식정보화 사회에서의 과학탐구 교육 방향성 탐색",
-   "title_en": "Exploring the Direction of Science Inquiry Education in Knowledge-Information Based society",
-   "journal": "현장과학교육",
-   "year": 2020,
-   "volume": "14",
-   "issue": "3",
-   "fpage": "401",
-   "lpage": "414",
-   "biblio": "14(3), 401–414",
-   "doi": "10.15737/ssj.14.3.202008.401",
-   "authors": [
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    },
-    {
-     "name": "손미현",
-     "affiliation": "무학중학교, 서울대학교",
-     "english": "Mihyun, Son"
-    }
-   ],
-   "citations_kci": 21,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002624727"
-  },
-  {
-   "id": "ART002489219",
-   "title": "Developing Heated Air Dryer for Food Waste Using Steam Generated from Incineration Plant",
-   "title_en": "Developing Heated Air Dryer for Food Waste Using Steam Generated from Incineration Plant",
-   "journal": "Journal of Biosystems Engineering",
-   "year": 2019,
-   "volume": "44",
-   "issue": "2",
-   "fpage": "112",
-   "lpage": "119",
-   "biblio": "44(2), 112–119",
-   "doi": "10.1007/s42853-019-00021-1",
-   "authors": [
-    {
-     "name": "송대빈",
-     "affiliation": "경상대학교",
-     "english": "Dae-Bin Song"
-    },
-    {
-     "name": "임기현",
-     "affiliation": "엔디티엔지니어링(주)",
-     "english": "Ki Hyeon Lim"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "엔디티엔지니어링 (주)",
-     "english": "Dae Hong Jung"
-    }
-   ],
-   "citations_kci": 3,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002489219"
-  },
-  {
-   "id": "ART002473500",
-   "title": "융합 사례 분석을 통한 융합교육의 방향성 모색",
-   "title_en": "A study on the Direction of Integrated Education through Integrated Case Analysis",
-   "journal": "학습자중심교과교육연구",
-   "year": 2019,
-   "volume": "19",
-   "issue": "11",
-   "fpage": "889",
-   "lpage": "916",
-   "biblio": "19(11), 889–916",
-   "doi": "10.22251/jlcci.2019.19.11.889",
-   "authors": [
-    {
-     "name": "손미현",
-     "affiliation": "서울대학교",
-     "english": "Mihyun, Son"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    }
-   ],
-   "citations_kci": 20,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002473500"
-  },
-  {
-   "id": "ART002423310",
-   "title": "음식물·농업폐기물 열분해장치 개발",
-   "title_en": "Development of a Torrefaction Unit for Food and Agricultural Wastes",
-   "journal": "농업생명과학연구",
-   "year": 2018,
-   "volume": "52",
-   "issue": "6",
-   "fpage": "73",
-   "lpage": "79",
-   "biblio": "52(6), 73–79",
-   "doi": "10.14397/jals.2018.52.6.73",
-   "authors": [
-    {
-     "name": "송대빈",
-     "affiliation": "경상대학교",
-     "english": "Dae-Bin Song"
-    },
-    {
-     "name": "임기현",
-     "affiliation": "엔디티엔지니어링(주)",
-     "english": "Ki Hyeon Lim"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "엔디티엔지니어링(주)",
-     "english": "Dae Hong Jung"
-    }
-   ],
-   "citations_kci": 2,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002423310"
-  },
-  {
-   "id": "ART002445903",
-   "title": "시스템 사고력 평가를 위한 활동지와 루부릭 개발-통합과학 지구 시스템 단원을 중심으로",
-   "title_en": "Development Worksheet and Rubric for System Thinking Assesment -Focused on the Earth System Unit in ‘Integrated Science’",
-   "journal": "현장과학교육",
-   "year": 2019,
-   "volume": "13",
-   "issue": "1",
-   "fpage": "78",
-   "lpage": "94",
-   "biblio": "13(1), 78–94",
-   "doi": "10.15737/ssj.13.1.201902.78",
-   "authors": [
-    {
-     "name": "손미현",
-     "affiliation": "서울대학교",
-     "english": "Mihyun, Son"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    }
-   ],
-   "citations_kci": 6,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002445903"
-  },
-  {
-   "id": "ART002220466",
-   "title": "Profile Analysis of Elementary School Students’ Smart Device Usage",
-   "title_en": "Profile Analysis of Elementary School Students’ Smart Device Usage",
-   "journal": "Educational Technology International",
-   "year": 2017,
-   "volume": "18",
+   "year": 2011,
+   "volume": "5",
    "issue": "1",
    "fpage": "27",
-   "lpage": "47",
-   "biblio": "18(1), 27–47",
-   "doi": "",
+   "lpage": "34",
+   "biblio": "5(1), 27–34",
+   "doi": "10.15737/ssj.5.1.201102.27",
    "authors": [
     {
-     "name": "Youmi SUK",
-     "affiliation": "University of Wisconsin-Madison",
+     "name": "김영채",
+     "affiliation": "서울대학교",
      "english": ""
     },
     {
-     "name": "조영환",
-     "affiliation": "서울대학교",
-     "english": "Cho, Young Hoan"
+     "name": "성숙경",
+     "affiliation": "서울경일고등학교",
+     "english": "Sukkyoung Seong"
     },
     {
      "name": "정대홍",
      "affiliation": "서울대학교",
      "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001530175"
+  },
+  {
+   "id": "ART002368538",
+   "title": "어포던스 관점에서 살펴본 디지털 탐구도구의 역할과 특징: 과학탐구 활동 사례를 중심으로",
+   "title_en": "Role and Characteristics of Digital Inquiry Instruments in Respect of Affordance :Focused on Science Inquiry Activity",
+   "journal": "현장과학교육",
+   "year": 2018,
+   "volume": "12",
+   "issue": "2",
+   "fpage": "274",
+   "lpage": "286",
+   "biblio": "12(2), 274–286",
+   "doi": "10.15737/ssj.12.2.201806.274",
+   "authors": [
+    {
+     "name": "손미현",
+     "affiliation": "서울대학교",
+     "english": "Mihyun, Son"
+    },
+    {
+     "name": "조영환",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 17,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002368538"
+  },
+  {
+   "id": "ART002368539",
+   "title": "끓는점 오름의 비이상성 관찰과 입자적 관점의 설명",
+   "title_en": "Observation on Nonideality of Boiling Point Elevation and Microscopic Model",
+   "journal": "현장과학교육",
+   "year": 2018,
+   "volume": "12",
+   "issue": "2",
+   "fpage": "226",
+   "lpage": "235",
+   "biblio": "12(2), 226–235",
+   "doi": "10.15737/ssj.12.2.201806.226",
+   "authors": [
+    {
+     "name": "박철규",
+     "affiliation": "서울대학교",
+     "english": "Chulkyu Park"
+    },
+    {
+     "name": "오재욱",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "홍훈기",
+     "affiliation": "서울대학교",
+     "english": "Hong, Hun-Gi"
+    }
+   ],
+   "citations_kci": 6,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002368539"
+  },
+  {
+   "id": "ART001802356",
+   "title": "Spatial deformation of nanocellulose hydrogel enhances SERS",
+   "title_en": "Spatial deformation of nanocellulose hydrogel enhances SERS",
+   "journal": "BioChip Journal",
+   "year": 2013,
+   "volume": "7",
+   "issue": "3",
+   "fpage": "234",
+   "lpage": "241",
+   "biblio": "7(3), 234–241",
+   "doi": "10.1007/s13206-013-7306-5",
+   "authors": [
+    {
+     "name": "박민성",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "장혜진",
+     "affiliation": "서울대학교",
+     "english": "Jang Hea-Jin"
+    },
+    {
+     "name": "현진호",
+     "affiliation": "서울대학교",
+     "english": "Hyun， Jinho"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 43,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001802356"
+  },
+  {
+   "id": "ART002729933",
+   "title": "Analysis of Drying Performance and Cost of Large-Capacity Sewage Sludge Dryer",
+   "title_en": "Analysis of Drying Performance and Cost of Large-Capacity Sewage Sludge Dryer",
+   "journal": "Journal of Biosystems Engineering",
+   "year": 2021,
+   "volume": "46",
+   "issue": "2",
+   "fpage": "105",
+   "lpage": "111",
+   "biblio": "46(2), 105–111",
+   "doi": "10.1007/s42853-021-00091-0",
+   "authors": [
+    {
+     "name": "송대빈",
+     "affiliation": "경상국립대학교",
+     "english": "Dae-Bin Song"
+    },
+    {
+     "name": "임기현",
+     "affiliation": "NDT Engineering Co., Ltd.",
+     "english": "Lim Ki Hyeon"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "NDT Engineering Co., Ltd.",
+     "english": "Jung Dae Hong"
+    },
+    {
+     "name": "윤종현",
+     "affiliation": "NDT Engineering Co., Ltd.",
+     "english": "Yoon Jong Hyun"
     }
    ],
    "citations_kci": 1,
    "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002220466"
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002729933"
   },
   {
    "id": "ART002204936",
@@ -1582,60 +1719,22 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002204936"
   },
   {
-   "id": "ART002030406",
-   "title": "문제 해결 중심 탐구실험에서 예비 화학교사들이 경험한 어려움에 대한 연구",
-   "title_en": "An Investigation on Pre-service Chemistry Teachers’ Difficulties in Practice of Inquiry-based Experiment",
-   "journal": "대한화학회지",
-   "year": 2015,
-   "volume": "59",
-   "issue": "5",
-   "fpage": "434",
-   "lpage": "444",
-   "biblio": "59(5), 434–444",
-   "doi": "10.5012/jkcs.2015.59.5.434",
+   "id": "ART002220466",
+   "title": "Profile Analysis of Elementary School Students’ Smart Device Usage",
+   "title_en": "Profile Analysis of Elementary School Students’ Smart Device Usage",
+   "journal": "Educational Technology International",
+   "year": 2017,
+   "volume": "18",
+   "issue": "1",
+   "fpage": "27",
+   "lpage": "47",
+   "biblio": "18(1), 27–47",
+   "doi": "",
    "authors": [
     {
-     "name": "백종호",
-     "affiliation": "서울대학교",
-     "english": "Jongho Baek"
-    },
-    {
-     "name": "최취임",
-     "affiliation": "서울대학교",
+     "name": "Youmi SUK",
+     "affiliation": "University of Wisconsin-Madison",
      "english": ""
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "Dae Hong Jeong"
-    }
-   ],
-   "citations_kci": 15,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002030406"
-  },
-  {
-   "id": "ART002346356",
-   "title": "과학담화에서 과학자와 중학생의 제스처 비교 -분자운동과 물질의 상태변화를 중심으로-",
-   "title_en": "The Difference of Gestures between Scientists and Middle School Students in Scientific Discourse: Focus on Molecular Movement and the Change in State of Material",
-   "journal": "한국과학교육학회지",
-   "year": 2018,
-   "volume": "38",
-   "issue": "2",
-   "fpage": "273",
-   "lpage": "291",
-   "biblio": "38(2), 273–291",
-   "doi": "10.14697/jkase.2018.38.2.273",
-   "authors": [
-    {
-     "name": "김지현",
-     "affiliation": "서울대학교",
-     "english": "Ji Hyeon Kim"
-    },
-    {
-     "name": "조해리",
-     "affiliation": "서울대학교",
-     "english": "Hae Ree Cho"
     },
     {
      "name": "조영환",
@@ -1645,12 +1744,106 @@
     {
      "name": "정대홍",
      "affiliation": "서울대학교",
-     "english": "Dae Hong Jeong"
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002220466"
+  },
+  {
+   "id": "ART001422734",
+   "title": "분자확산에 대한 이론적 고찰과 탐구실험을 통한 예비교사의 개념변화",
+   "title_en": "Theoretical Investigation on Molecular Diffusion and Conceptual Change of Preservice Teachers by Inquiry Experiment",
+   "journal": "한국과학교육학회지",
+   "year": 2010,
+   "volume": "30",
+   "issue": "1",
+   "fpage": "80",
+   "lpage": "93",
+   "biblio": "30(1), 80–93",
+   "doi": "",
+   "authors": [
+    {
+     "name": "성숙경",
+     "affiliation": "서울경일고등학교",
+     "english": ""
+    },
+    {
+     "name": "백종호",
+     "affiliation": "서울대학교",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
     }
    ],
    "citations_kci": 5,
    "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002346356"
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001422734"
+  },
+  {
+   "id": "ART001612873",
+   "title": "수업에 대한 멘토링이 초임화학교사의 교수실행에 미치는 영향",
+   "title_en": "The Effect of Mentoring on Beginning Chemistry Teacher's Teaching Practice",
+   "journal": "한국과학교육학회지",
+   "year": 2011,
+   "volume": "31",
+   "issue": "8",
+   "fpage": "1055",
+   "lpage": "1076",
+   "biblio": "31(8), 1055–1076",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박현주",
+     "affiliation": "서울대학교",
+     "english": "Park, Hyun Ju"
+    },
+    {
+     "name": "성숙경",
+     "affiliation": "서울경일고등학교",
+     "english": ""
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 12,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001612873"
+  },
+  {
+   "id": "ART002875675",
+   "title": "무선 온도 센서를 활용한 샤를 법칙 실험 개선",
+   "title_en": "Improving Charles’ Law Experiment Using Wireless Temperature Sensor",
+   "journal": "현장과학교육",
+   "year": 2022,
+   "volume": "16",
+   "issue": "3",
+   "fpage": "425",
+   "lpage": "438",
+   "biblio": "16(3), 425–438",
+   "doi": "10.15737/ssj.16.3.202208.425",
+   "authors": [
+    {
+     "name": "백명주",
+     "affiliation": "서울대학교",
+     "english": "Myoung Joo Baek"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002875675"
   },
   {
    "id": "ART002403111",
@@ -1717,6 +1910,77 @@
    "citations_kci": 36,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002366972"
+  },
+  {
+   "id": "ART002346356",
+   "title": "과학담화에서 과학자와 중학생의 제스처 비교 -분자운동과 물질의 상태변화를 중심으로-",
+   "title_en": "The Difference of Gestures between Scientists and Middle School Students in Scientific Discourse: Focus on Molecular Movement and the Change in State of Material",
+   "journal": "한국과학교육학회지",
+   "year": 2018,
+   "volume": "38",
+   "issue": "2",
+   "fpage": "273",
+   "lpage": "291",
+   "biblio": "38(2), 273–291",
+   "doi": "10.14697/jkase.2018.38.2.273",
+   "authors": [
+    {
+     "name": "김지현",
+     "affiliation": "서울대학교",
+     "english": "Ji Hyeon Kim"
+    },
+    {
+     "name": "조해리",
+     "affiliation": "서울대학교",
+     "english": "Hae Ree Cho"
+    },
+    {
+     "name": "조영환",
+     "affiliation": "서울대학교",
+     "english": "Cho, Young Hoan"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "Dae Hong Jeong"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002346356"
+  },
+  {
+   "id": "ART002030406",
+   "title": "문제 해결 중심 탐구실험에서 예비 화학교사들이 경험한 어려움에 대한 연구",
+   "title_en": "An Investigation on Pre-service Chemistry Teachers’ Difficulties in Practice of Inquiry-based Experiment",
+   "journal": "대한화학회지",
+   "year": 2015,
+   "volume": "59",
+   "issue": "5",
+   "fpage": "434",
+   "lpage": "444",
+   "biblio": "59(5), 434–444",
+   "doi": "10.5012/jkcs.2015.59.5.434",
+   "authors": [
+    {
+     "name": "백종호",
+     "affiliation": "서울대학교",
+     "english": "Jongho Baek"
+    },
+    {
+     "name": "최취임",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "Dae Hong Jeong"
+    }
+   ],
+   "citations_kci": 15,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002030406"
   },
   {
    "id": "ART002600662",
@@ -1793,394 +2057,6 @@
    "citations_kci": 1,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002628200"
-  },
-  {
-   "id": "ART001612873",
-   "title": "수업에 대한 멘토링이 초임화학교사의 교수실행에 미치는 영향",
-   "title_en": "The Effect of Mentoring on Beginning Chemistry Teacher's Teaching Practice",
-   "journal": "한국과학교육학회지",
-   "year": 2011,
-   "volume": "31",
-   "issue": "8",
-   "fpage": "1055",
-   "lpage": "1076",
-   "biblio": "31(8), 1055–1076",
-   "doi": "",
-   "authors": [
-    {
-     "name": "박현주",
-     "affiliation": "서울대학교",
-     "english": "Park, Hyun Ju"
-    },
-    {
-     "name": "성숙경",
-     "affiliation": "서울경일고등학교",
-     "english": ""
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    }
-   ],
-   "citations_kci": 12,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001612873"
-  },
-  {
-   "id": "ART001422734",
-   "title": "분자확산에 대한 이론적 고찰과 탐구실험을 통한 예비교사의 개념변화",
-   "title_en": "Theoretical Investigation on Molecular Diffusion and Conceptual Change of Preservice Teachers by Inquiry Experiment",
-   "journal": "한국과학교육학회지",
-   "year": 2010,
-   "volume": "30",
-   "issue": "1",
-   "fpage": "80",
-   "lpage": "93",
-   "biblio": "30(1), 80–93",
-   "doi": "",
-   "authors": [
-    {
-     "name": "성숙경",
-     "affiliation": "서울경일고등학교",
-     "english": ""
-    },
-    {
-     "name": "백종호",
-     "affiliation": "서울대학교",
-     "english": "Jongho Baek"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    }
-   ],
-   "citations_kci": 5,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001422734"
-  },
-  {
-   "id": "ART001028273",
-   "title": "흐름주입식 바이오센서용 기질용액 자동희석 장치 개발",
-   "title_en": "Development of an auto dilution unit of substrate solution for a flow injection type biosensor",
-   "journal": "Journal of Biosystems Engineering",
-   "year": 2006,
-   "volume": "31",
-   "issue": "5",
-   "fpage": "443",
-   "lpage": "448",
-   "biblio": "31(5), 443–448",
-   "doi": "",
-   "authors": [
-    {
-     "name": "송대빈",
-     "affiliation": "경상대학교",
-     "english": "Dae-Bin Song"
-    },
-    {
-     "name": "정효석",
-     "affiliation": "경상대학교",
-     "english": "Hyoseok Jung"
-    },
-    {
-     "name": "김성태",
-     "affiliation": "경상대학교",
-     "english": "SungTaeKim"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "경상대학교",
-     "english": "Dae Hong Jung"
-    }
-   ],
-   "citations_kci": 0,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001028273"
-  },
-  {
-   "id": "ART001530175",
-   "title": "HCl(g)과 NH_3(g)를 이용한 ‘기체 확산 속도’에 관한 실험의 분석 및 개선 연구 -고등학교 화학 Ⅱ 단원에서-",
-   "title_en": "Analysis and Improvement of an Experiment on Diffusion Rate of Gases Introduced in High School Chemistry Textbooks",
-   "journal": "현장과학교육",
-   "year": 2011,
-   "volume": "5",
-   "issue": "1",
-   "fpage": "27",
-   "lpage": "34",
-   "biblio": "5(1), 27–34",
-   "doi": "10.15737/ssj.5.1.201102.27",
-   "authors": [
-    {
-     "name": "김영채",
-     "affiliation": "서울대학교",
-     "english": ""
-    },
-    {
-     "name": "성숙경",
-     "affiliation": "서울경일고등학교",
-     "english": "Sukkyoung Seong"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    }
-   ],
-   "citations_kci": 3,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001530175"
-  },
-  {
-   "id": "ART001802356",
-   "title": "Spatial deformation of nanocellulose hydrogel enhances SERS",
-   "title_en": "Spatial deformation of nanocellulose hydrogel enhances SERS",
-   "journal": "BioChip Journal",
-   "year": 2013,
-   "volume": "7",
-   "issue": "3",
-   "fpage": "234",
-   "lpage": "241",
-   "biblio": "7(3), 234–241",
-   "doi": "10.1007/s13206-013-7306-5",
-   "authors": [
-    {
-     "name": "박민성",
-     "affiliation": "서울대학교",
-     "english": ""
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    },
-    {
-     "name": "장혜진",
-     "affiliation": "서울대학교",
-     "english": "Jang Hea-Jin"
-    },
-    {
-     "name": "현진호",
-     "affiliation": "서울대학교",
-     "english": "Hyun， Jinho"
-    }
-   ],
-   "citations_kci": 1,
-   "citations_wos": 43,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001802356"
-  },
-  {
-   "id": "ART002368538",
-   "title": "어포던스 관점에서 살펴본 디지털 탐구도구의 역할과 특징: 과학탐구 활동 사례를 중심으로",
-   "title_en": "Role and Characteristics of Digital Inquiry Instruments in Respect of Affordance :Focused on Science Inquiry Activity",
-   "journal": "현장과학교육",
-   "year": 2018,
-   "volume": "12",
-   "issue": "2",
-   "fpage": "274",
-   "lpage": "286",
-   "biblio": "12(2), 274–286",
-   "doi": "10.15737/ssj.12.2.201806.274",
-   "authors": [
-    {
-     "name": "손미현",
-     "affiliation": "서울대학교",
-     "english": "Mihyun, Son"
-    },
-    {
-     "name": "조영환",
-     "affiliation": "서울대학교",
-     "english": ""
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    }
-   ],
-   "citations_kci": 17,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002368538"
-  },
-  {
-   "id": "ART002368539",
-   "title": "끓는점 오름의 비이상성 관찰과 입자적 관점의 설명",
-   "title_en": "Observation on Nonideality of Boiling Point Elevation and Microscopic Model",
-   "journal": "현장과학교육",
-   "year": 2018,
-   "volume": "12",
-   "issue": "2",
-   "fpage": "226",
-   "lpage": "235",
-   "biblio": "12(2), 226–235",
-   "doi": "10.15737/ssj.12.2.201806.226",
-   "authors": [
-    {
-     "name": "박철규",
-     "affiliation": "서울대학교",
-     "english": "Chulkyu Park"
-    },
-    {
-     "name": "오재욱",
-     "affiliation": "서울대학교",
-     "english": ""
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    },
-    {
-     "name": "홍훈기",
-     "affiliation": "서울대학교",
-     "english": "Hong, Hun-Gi"
-    }
-   ],
-   "citations_kci": 6,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002368539"
-  },
-  {
-   "id": "ART002088197",
-   "title": "나노과학 기반의 STEAM 프로그램 개발과정에서 개발자 교사들이 경험하는 어려움과 극복 방안 사례 연구",
-   "title_en": "Resolution Methods for Developer’s Difficulties Case Study in STEAM program developing Process based on Nano Science",
-   "journal": "현장과학교육",
-   "year": 2016,
-   "volume": "10",
-   "issue": "1",
-   "fpage": "103",
-   "lpage": "116",
-   "biblio": "10(1), 103–116",
-   "doi": "10.15737/ssj.10.1.201602.103",
-   "authors": [
-    {
-     "name": "손미현",
-     "affiliation": "무학중학교, 서울대학교",
-     "english": "Mihyun, Son"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    },
-    {
-     "name": "최원호",
-     "affiliation": "순천대학교",
-     "english": "Wonho Choi"
-    }
-   ],
-   "citations_kci": 4,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002088197"
-  },
-  {
-   "id": "ART002729933",
-   "title": "Analysis of Drying Performance and Cost of Large-Capacity Sewage Sludge Dryer",
-   "title_en": "Analysis of Drying Performance and Cost of Large-Capacity Sewage Sludge Dryer",
-   "journal": "Journal of Biosystems Engineering",
-   "year": 2021,
-   "volume": "46",
-   "issue": "2",
-   "fpage": "105",
-   "lpage": "111",
-   "biblio": "46(2), 105–111",
-   "doi": "10.1007/s42853-021-00091-0",
-   "authors": [
-    {
-     "name": "송대빈",
-     "affiliation": "경상국립대학교",
-     "english": "Dae-Bin Song"
-    },
-    {
-     "name": "임기현",
-     "affiliation": "NDT Engineering Co., Ltd.",
-     "english": "Lim Ki Hyeon"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "NDT Engineering Co., Ltd.",
-     "english": "Jung Dae Hong"
-    },
-    {
-     "name": "윤종현",
-     "affiliation": "NDT Engineering Co., Ltd.",
-     "english": "Yoon Jong Hyun"
-    }
-   ],
-   "citations_kci": 1,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002729933"
-  },
-  {
-   "id": "ART001130348",
-   "title": "중학교 과학영재 학생들의 성취목적과 학습전략에 관한 조사 연구 - 과학영재와 일반학생의 비교 -",
-   "title_en": "A Study on Science-Gifted Middle School Students' Achievement Goal and Learning Strategy - Comparison between science-gifted and general students -",
-   "journal": "교육학연구",
-   "year": 2006,
-   "volume": "44",
-   "issue": "3",
-   "fpage": "213",
-   "lpage": "235",
-   "biblio": "44(3), 213–235",
-   "doi": "",
-   "authors": [
-    {
-     "name": "최취임",
-     "affiliation": "서울대학교",
-     "english": ""
-    },
-    {
-     "name": "최승언",
-     "affiliation": "서울대학교",
-     "english": "SEUNG-URN CHOE"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    },
-    {
-     "name": "전미란",
-     "affiliation": "서울대학교",
-     "english": ""
-    }
-   ],
-   "citations_kci": 2,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001130348"
-  },
-  {
-   "id": "ART001444395",
-   "title": "화학Ⅰ 금속의 반응성 실험의 문제점 분석 및 개선방안",
-   "title_en": "Problem Analysis and Improvement of an Experiment on Reactivity of Metals in Chemistry I",
-   "journal": "대한화학회지",
-   "year": 2009,
-   "volume": "53",
-   "issue": "3",
-   "fpage": "368",
-   "lpage": "376",
-   "biblio": "53(3), 368–376",
-   "doi": "",
-   "authors": [
-    {
-     "name": "성숙경",
-     "affiliation": "서울경일고등학교",
-     "english": ""
-    },
-    {
-     "name": "최취임",
-     "affiliation": "서울대학교",
-     "english": "Chui Im Choi"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    }
-   ],
-   "citations_kci": 5,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001444395"
   },
   {
    "id": "ART001029127",
@@ -2297,6 +2173,125 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002164691"
   },
   {
+   "id": "ART001130348",
+   "title": "중학교 과학영재 학생들의 성취목적과 학습전략에 관한 조사 연구 - 과학영재와 일반학생의 비교 -",
+   "title_en": "A Study on Science-Gifted Middle School Students' Achievement Goal and Learning Strategy - Comparison between science-gifted and general students -",
+   "journal": "교육학연구",
+   "year": 2006,
+   "volume": "44",
+   "issue": "3",
+   "fpage": "213",
+   "lpage": "235",
+   "biblio": "44(3), 213–235",
+   "doi": "",
+   "authors": [
+    {
+     "name": "최취임",
+     "affiliation": "서울대학교",
+     "english": ""
+    },
+    {
+     "name": "최승언",
+     "affiliation": "서울대학교",
+     "english": "SEUNG-URN CHOE"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "전미란",
+     "affiliation": "서울대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001130348"
+  },
+  {
+   "id": "ART001444395",
+   "title": "화학Ⅰ 금속의 반응성 실험의 문제점 분석 및 개선방안",
+   "title_en": "Problem Analysis and Improvement of an Experiment on Reactivity of Metals in Chemistry I",
+   "journal": "대한화학회지",
+   "year": 2009,
+   "volume": "53",
+   "issue": "3",
+   "fpage": "368",
+   "lpage": "376",
+   "biblio": "53(3), 368–376",
+   "doi": "",
+   "authors": [
+    {
+     "name": "성숙경",
+     "affiliation": "서울경일고등학교",
+     "english": ""
+    },
+    {
+     "name": "최취임",
+     "affiliation": "서울대학교",
+     "english": "Chui Im Choi"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001444395"
+  },
+  {
+   "id": "ART001419069",
+   "title": "화학 교사에게 필요한 실험 능력",
+   "title_en": "Identification of Secondary Chemistry Teachers' Ability to Carry-out Experimentation",
+   "journal": "대한화학회지",
+   "year": 2009,
+   "volume": "53",
+   "issue": "6",
+   "fpage": "765",
+   "lpage": "773",
+   "biblio": "53(6), 765–773",
+   "doi": "",
+   "authors": [
+    {
+     "name": "박현주",
+     "affiliation": "조선대학교",
+     "english": "Park,Hyun-Ju"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "서울대학교",
+     "english": "JEONG, DAE  HONG"
+    },
+    {
+     "name": "노석구",
+     "affiliation": "경인교육대학교",
+     "english": "Noh, Sukgoo"
+    },
+    {
+     "name": "임희준",
+     "affiliation": "경인교육대학교",
+     "english": "Lim, Heejun"
+    },
+    {
+     "name": "한재영",
+     "affiliation": "충북대학교",
+     "english": "JaeYoung Han"
+    },
+    {
+     "name": "박종윤",
+     "affiliation": "이화여자대학교",
+     "english": ""
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001419069"
+  },
+  {
    "id": "ART001114381",
    "title": "개방적 가설검증 학습모형을 적용한 과학 탐구학습의 효과:화학 I ‘금속과 그 이용’ 단원을 중심으로",
    "title_en": "The Effects of Science Inquiry Learning Applying Open- Ended Hypothesis-Testing Learning Model: On the ‘Metals and Their Applications’ Unit in Chemistry I",
@@ -2371,54 +2366,6 @@
    "citations_kci": 8,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001524169"
-  },
-  {
-   "id": "ART001419069",
-   "title": "화학 교사에게 필요한 실험 능력",
-   "title_en": "Identification of Secondary Chemistry Teachers' Ability to Carry-out Experimentation",
-   "journal": "대한화학회지",
-   "year": 2009,
-   "volume": "53",
-   "issue": "6",
-   "fpage": "765",
-   "lpage": "773",
-   "biblio": "53(6), 765–773",
-   "doi": "",
-   "authors": [
-    {
-     "name": "박현주",
-     "affiliation": "조선대학교",
-     "english": "Park,Hyun-Ju"
-    },
-    {
-     "name": "정대홍",
-     "affiliation": "서울대학교",
-     "english": "JEONG, DAE  HONG"
-    },
-    {
-     "name": "노석구",
-     "affiliation": "경인교육대학교",
-     "english": "Noh, Sukgoo"
-    },
-    {
-     "name": "임희준",
-     "affiliation": "경인교육대학교",
-     "english": "Lim, Heejun"
-    },
-    {
-     "name": "한재영",
-     "affiliation": "충북대학교",
-     "english": "JaeYoung Han"
-    },
-    {
-     "name": "박종윤",
-     "affiliation": "이화여자대학교",
-     "english": ""
-    }
-   ],
-   "citations_kci": 5,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001419069"
   },
   {
    "id": "ART001252813",
@@ -2553,6 +2500,59 @@
    "citations_kci": 6,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002436156"
+  },
+  {
+   "id": "ART002823130",
+   "title": "들깨종자의 부위별 향기성분",
+   "title_en": "Volatile Compounds in Different Parts of Perilla frutescense Seeds",
+   "journal": "한국식품영양과학회지",
+   "year": 2022,
+   "volume": "51",
+   "issue": "3",
+   "fpage": "237",
+   "lpage": "244",
+   "biblio": "51(3), 237–244",
+   "doi": "10.3746/jkfn.2022.51.3.237",
+   "authors": [
+    {
+     "name": "신태환",
+     "affiliation": "충북대학교",
+     "english": "TaeHwan Shin"
+    },
+    {
+     "name": "유태용",
+     "affiliation": "충북대학교 식품생명공학과",
+     "english": "Tae Yong You"
+    },
+    {
+     "name": "조연재",
+     "affiliation": "충북대학교",
+     "english": "Jo Yeon Jae"
+    },
+    {
+     "name": "정대홍",
+     "affiliation": "농업회사법인 (주)보성코퍼레이션",
+     "english": "Dae Hong Jeong"
+    },
+    {
+     "name": "강태수",
+     "affiliation": "충북도립대학교 조리제빵과",
+     "english": "Tae Su Kang"
+    },
+    {
+     "name": "이준수",
+     "affiliation": "충북대학교",
+     "english": "Junsoo Lee"
+    },
+    {
+     "name": "정헌상",
+     "affiliation": "충북대학교",
+     "english": "Heon Sang Jeong"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002823130"
   },
   {
    "id": "ART002012417",

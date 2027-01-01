@@ -1,6 +1,6 @@
 {
  "name": "권우진",
- "checkedAt": "2026-12-17",
+ "checkedAt": "2027-01-01",
  "total": 31,
  "records": [
   {
@@ -318,29 +318,6 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002013458"
   },
   {
-   "id": "ART002868877",
-   "title": "식감형용사 어휘목록 개발 연",
-   "title_en": "A study on the Development of Korean Mouthfeel Adjective Lexicon List.",
-   "journal": "한국언어문화",
-   "year": 2022,
-   "volume": "",
-   "issue": "78",
-   "fpage": "5",
-   "lpage": "31",
-   "biblio": "5–31",
-   "doi": "",
-   "authors": [
-    {
-     "name": "권우진",
-     "affiliation": "한양대학교  ERICA",
-     "english": "Ujin Kwon"
-    }
-   ],
-   "citations_kci": 2,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002868877"
-  },
-  {
    "id": "ART003194034",
    "title": "성인 문해 교과서 학습 목표 연구 -초등과정을 중심으로-",
    "title_en": "A Study on Learning Objectives in Adult Literacy Textbooks- Focusing on Elementary Level -",
@@ -362,39 +339,6 @@
    "citations_kci": 0,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003194034"
-  },
-  {
-   "id": "ART002853385",
-   "title": "V2V 통신을 이용한 상대 차량 상태 추정 알고리즘 개발",
-   "title_en": "Development of Target Vehicle State Estimation Algorithm Using V2V Communication",
-   "journal": "자동차안전학회지",
-   "year": 2022,
-   "volume": "14",
-   "issue": "2",
-   "fpage": "70",
-   "lpage": "74",
-   "biblio": "14(2), 70–74",
-   "doi": "10.22680/kasa2022.14.2.070",
-   "authors": [
-    {
-     "name": "권우진",
-     "affiliation": "서울대학교",
-     "english": "Woojin Kwon"
-    },
-    {
-     "name": "조아라",
-     "affiliation": "서울대학교",
-     "english": "A RA CHO"
-    },
-    {
-     "name": "이경수",
-     "affiliation": "서울대학교",
-     "english": "Kyongsu Yi"
-    }
-   ],
-   "citations_kci": 1,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002853385"
   },
   {
    "id": "ART003223303",
@@ -423,34 +367,6 @@
    "citations_kci": 1,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003223303"
-  },
-  {
-   "id": "ART002840439",
-   "title": "최근 천문학 연구 키워드와 천체 분야 교육과정 내용 요소 비교 분석",
-   "title_en": "A Comparative Analysis of Keywords in Astronomical Journals and Concepts in Secondary School Astronomy Curriculum",
-   "journal": "한국과학교육학회지",
-   "year": 2022,
-   "volume": "42",
-   "issue": "2",
-   "fpage": "289",
-   "lpage": "309",
-   "biblio": "42(2), 289–309",
-   "doi": "10.14697/jkase.2022.42.2.289",
-   "authors": [
-    {
-     "name": "신현정",
-     "affiliation": "서울대학교",
-     "english": "Hyeon Jeong Shin"
-    },
-    {
-     "name": "권우진",
-     "affiliation": "서울대학교",
-     "english": "Woojin Kwon"
-    }
-   ],
-   "citations_kci": 3,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002840439"
   },
   {
    "id": "ART003341707",
@@ -673,29 +589,6 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000851626"
   },
   {
-   "id": "ART001604926",
-   "title": "스토리텔링을 적용한 자기소개 연구",
-   "title_en": "A study on self-introduction using storytelling",
-   "journal": "작문연구",
-   "year": 2011,
-   "volume": "",
-   "issue": "13",
-   "fpage": "254",
-   "lpage": "278",
-   "biblio": "254–278",
-   "doi": "",
-   "authors": [
-    {
-     "name": "권우진",
-     "affiliation": "한양대학교",
-     "english": "Ujin Kwon"
-    }
-   ],
-   "citations_kci": 8,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001604926"
-  },
-  {
    "id": "ART001669284",
    "title": "조언 연구－조언의 요건에 대하여－",
    "title_en": "A Study on the Advice",
@@ -717,6 +610,29 @@
    "citations_kci": 2,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001669284"
+  },
+  {
+   "id": "ART001604926",
+   "title": "스토리텔링을 적용한 자기소개 연구",
+   "title_en": "A study on self-introduction using storytelling",
+   "journal": "작문연구",
+   "year": 2011,
+   "volume": "",
+   "issue": "13",
+   "fpage": "254",
+   "lpage": "278",
+   "biblio": "254–278",
+   "doi": "",
+   "authors": [
+    {
+     "name": "권우진",
+     "affiliation": "한양대학교",
+     "english": "Ujin Kwon"
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001604926"
   },
   {
    "id": "ART002925305",
@@ -788,32 +704,27 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002451576"
   },
   {
-   "id": "ART002541626",
-   "title": "한국어 식감 어휘장 연구",
-   "title_en": "A Study on the Korean Mouthfeel Lexical Field",
-   "journal": "사회언어학",
-   "year": 2019,
-   "volume": "27",
-   "issue": "4",
-   "fpage": "1",
-   "lpage": "35",
-   "biblio": "27(4), 1–35",
-   "doi": "10.14353/sjk.2019.27.4.01",
+   "id": "ART002868877",
+   "title": "식감형용사 어휘목록 개발 연",
+   "title_en": "A study on the Development of Korean Mouthfeel Adjective Lexicon List.",
+   "journal": "한국언어문화",
+   "year": 2022,
+   "volume": "",
+   "issue": "78",
+   "fpage": "5",
+   "lpage": "31",
+   "biblio": "5–31",
+   "doi": "",
    "authors": [
     {
      "name": "권우진",
-     "affiliation": "한양대학교",
+     "affiliation": "한양대학교  ERICA",
      "english": "Ujin Kwon"
-    },
-    {
-     "name": "전은진",
-     "affiliation": "한양대학교",
-     "english": "Jeon, Eunjin"
     }
    ],
-   "citations_kci": 8,
+   "citations_kci": 2,
    "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002541626"
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002868877"
   },
   {
    "id": "ART002761969",
@@ -842,6 +753,34 @@
    "citations_kci": 0,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002761969"
+  },
+  {
+   "id": "ART002541626",
+   "title": "한국어 식감 어휘장 연구",
+   "title_en": "A Study on the Korean Mouthfeel Lexical Field",
+   "journal": "사회언어학",
+   "year": 2019,
+   "volume": "27",
+   "issue": "4",
+   "fpage": "1",
+   "lpage": "35",
+   "biblio": "27(4), 1–35",
+   "doi": "10.14353/sjk.2019.27.4.01",
+   "authors": [
+    {
+     "name": "권우진",
+     "affiliation": "한양대학교",
+     "english": "Ujin Kwon"
+    },
+    {
+     "name": "전은진",
+     "affiliation": "한양대학교",
+     "english": "Jeon, Eunjin"
+    }
+   ],
+   "citations_kci": 8,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002541626"
   },
   {
    "id": "ART001391125",
@@ -908,6 +847,67 @@
    "citations_kci": 2,
    "citations_wos": 14,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002400724"
+  },
+  {
+   "id": "ART002853385",
+   "title": "V2V 통신을 이용한 상대 차량 상태 추정 알고리즘 개발",
+   "title_en": "Development of Target Vehicle State Estimation Algorithm Using V2V Communication",
+   "journal": "자동차안전학회지",
+   "year": 2022,
+   "volume": "14",
+   "issue": "2",
+   "fpage": "70",
+   "lpage": "74",
+   "biblio": "14(2), 70–74",
+   "doi": "10.22680/kasa2022.14.2.070",
+   "authors": [
+    {
+     "name": "권우진",
+     "affiliation": "서울대학교",
+     "english": "Woojin Kwon"
+    },
+    {
+     "name": "조아라",
+     "affiliation": "서울대학교",
+     "english": "A RA CHO"
+    },
+    {
+     "name": "이경수",
+     "affiliation": "서울대학교",
+     "english": "Kyongsu Yi"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002853385"
+  },
+  {
+   "id": "ART002840439",
+   "title": "최근 천문학 연구 키워드와 천체 분야 교육과정 내용 요소 비교 분석",
+   "title_en": "A Comparative Analysis of Keywords in Astronomical Journals and Concepts in Secondary School Astronomy Curriculum",
+   "journal": "한국과학교육학회지",
+   "year": 2022,
+   "volume": "42",
+   "issue": "2",
+   "fpage": "289",
+   "lpage": "309",
+   "biblio": "42(2), 289–309",
+   "doi": "10.14697/jkase.2022.42.2.289",
+   "authors": [
+    {
+     "name": "신현정",
+     "affiliation": "서울대학교",
+     "english": "Hyeon Jeong Shin"
+    },
+    {
+     "name": "권우진",
+     "affiliation": "서울대학교",
+     "english": "Woojin Kwon"
+    }
+   ],
+   "citations_kci": 3,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002840439"
   },
   {
    "id": "ART001297809",

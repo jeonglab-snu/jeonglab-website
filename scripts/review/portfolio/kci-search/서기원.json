@@ -1,6 +1,6 @@
 {
  "name": "서기원",
- "checkedAt": "2026-12-17",
+ "checkedAt": "2027-01-01",
  "total": 43,
  "records": [
   {
@@ -86,6 +86,34 @@
    "citations_kci": 1,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001601889"
+  },
+  {
+   "id": "ART001773090",
+   "title": "특성화고등학교의 체육교사가 직무 수행 중에 경험하는 정서",
+   "title_en": "A study of Experienced by Physical Education Teachers in a Specialized High School",
+   "journal": "한국체육교육학회지",
+   "year": 2013,
+   "volume": "18",
+   "issue": "1",
+   "fpage": "65",
+   "lpage": "79",
+   "biblio": "18(1), 65–79",
+   "doi": "",
+   "authors": [
+    {
+     "name": "서기원",
+     "affiliation": "한국교원대학교",
+     "english": ""
+    },
+    {
+     "name": "정구인",
+     "affiliation": "한국교원대학교",
+     "english": "JungKooin"
+    }
+   ],
+   "citations_kci": 1,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001773090"
   },
   {
    "id": "ART002055576",
@@ -182,34 +210,6 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001720607"
   },
   {
-   "id": "ART001773090",
-   "title": "특성화고등학교의 체육교사가 직무 수행 중에 경험하는 정서",
-   "title_en": "A study of Experienced by Physical Education Teachers in a Specialized High School",
-   "journal": "한국체육교육학회지",
-   "year": 2013,
-   "volume": "18",
-   "issue": "1",
-   "fpage": "65",
-   "lpage": "79",
-   "biblio": "18(1), 65–79",
-   "doi": "",
-   "authors": [
-    {
-     "name": "서기원",
-     "affiliation": "한국교원대학교",
-     "english": ""
-    },
-    {
-     "name": "정구인",
-     "affiliation": "한국교원대학교",
-     "english": "Jung, Koo-in"
-    }
-   ],
-   "citations_kci": 1,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001773090"
-  },
-  {
    "id": "ART001221768",
    "title": "Effect of surface treatment methods on the shear bond strength of resincement to zirconia ceramic",
    "title_en": "Effect of surface treatment methods on the shear bond strength of resincement to zirconia ceramic",
@@ -291,6 +291,39 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002196572"
   },
   {
+   "id": "ART002036167",
+   "title": "약물 서방 방출형 다공성 수산화인회석",
+   "title_en": "Porous Hydroxyapatite for Sustained Drug Release",
+   "journal": "대한치과재료학회지",
+   "year": 2015,
+   "volume": "42",
+   "issue": "3",
+   "fpage": "217",
+   "lpage": "228",
+   "biblio": "42(3), 217–228",
+   "doi": "10.14815/kjdm.2015.42.3.217",
+   "authors": [
+    {
+     "name": "서기원",
+     "affiliation": "조선대학교",
+     "english": ""
+    },
+    {
+     "name": "강동호",
+     "affiliation": "조선대학교 치과대학 치과재료학교실",
+     "english": "Dong-Ho Kang"
+    },
+    {
+     "name": "고영무",
+     "affiliation": "조선대학교",
+     "english": "YEONG-MU KO"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002036167"
+  },
+  {
    "id": "ART001215221",
    "title": "일개 대학병원 외래에서 Women's Health Initiative(WHI) 연구발표 이후 골다공증 관련 약물의 처방 변화",
    "title_en": "Change in Medication of Osteoporosis in a University Hospital after Women's Health Initiative (WHI) Clinical Trial",
@@ -327,39 +360,6 @@
    "citations_kci": 0,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001215221"
-  },
-  {
-   "id": "ART002036167",
-   "title": "약물 서방 방출형 다공성 수산화인회석",
-   "title_en": "Porous Hydroxyapatite for Sustained Drug Release",
-   "journal": "대한치과재료학회지",
-   "year": 2015,
-   "volume": "42",
-   "issue": "3",
-   "fpage": "217",
-   "lpage": "228",
-   "biblio": "42(3), 217–228",
-   "doi": "10.14815/kjdm.2015.42.3.217",
-   "authors": [
-    {
-     "name": "서기원",
-     "affiliation": "조선대학교",
-     "english": ""
-    },
-    {
-     "name": "강동호",
-     "affiliation": "조선대학교 치과대학 치과재료학교실",
-     "english": "Dong-Ho Kang"
-    },
-    {
-     "name": "고영무",
-     "affiliation": "조선대학교",
-     "english": "YEONG-MU KO"
-    }
-   ],
-   "citations_kci": 0,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002036167"
   },
   {
    "id": "ART001362306",
@@ -562,6 +562,54 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001499410"
   },
   {
+   "id": "ART001924858",
+   "title": "빅데이터 환경에서 연속 질의 처리를 위한 리버스 k-최근접 질의 처리 기법",
+   "title_en": "Reverse k-Nearest Neighbor Query Processing Method for Continuous Query Processing in Bigdata Environments",
+   "journal": "한국콘텐츠학회 논문지",
+   "year": 2014,
+   "volume": "14",
+   "issue": "10",
+   "fpage": "454",
+   "lpage": "462",
+   "biblio": "14(10), 454–462",
+   "doi": "10.5392/jkca.2014.14.10.454",
+   "authors": [
+    {
+     "name": "임종태",
+     "affiliation": "충북대학교",
+     "english": "Jongtae Lim"
+    },
+    {
+     "name": "박선용",
+     "affiliation": "충북대학교",
+     "english": ""
+    },
+    {
+     "name": "서기원",
+     "affiliation": "충북대학교",
+     "english": ""
+    },
+    {
+     "name": "이민호",
+     "affiliation": "한국과학기술정보연구원",
+     "english": "MIN-HO LEE"
+    },
+    {
+     "name": "복경수",
+     "affiliation": "충북대학교",
+     "english": "Kyoungsoo Bok"
+    },
+    {
+     "name": "유재수",
+     "affiliation": "충북대학교",
+     "english": "Yoo, Jae-soo"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001924858"
+  },
+  {
    "id": "ART001864917",
    "title": "고관절 주변에 발생한 요독성 종양성 석회증",
    "title_en": "Uremic Tumoral Calcinosis around the Hip Joint in a Patient on Hemodialysis",
@@ -613,54 +661,6 @@
    "citations_kci": 1,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001864917"
-  },
-  {
-   "id": "ART001924858",
-   "title": "빅데이터 환경에서 연속 질의 처리를 위한 리버스 k-최근접 질의 처리 기법",
-   "title_en": "Reverse k-Nearest Neighbor Query Processing Method for Continuous Query Processing in Bigdata Environments",
-   "journal": "한국콘텐츠학회 논문지",
-   "year": 2014,
-   "volume": "14",
-   "issue": "10",
-   "fpage": "454",
-   "lpage": "462",
-   "biblio": "14(10), 454–462",
-   "doi": "10.5392/jkca.2014.14.10.454",
-   "authors": [
-    {
-     "name": "임종태",
-     "affiliation": "충북대학교",
-     "english": "Jongtae Lim"
-    },
-    {
-     "name": "박선용",
-     "affiliation": "충북대학교",
-     "english": ""
-    },
-    {
-     "name": "서기원",
-     "affiliation": "충북대학교",
-     "english": ""
-    },
-    {
-     "name": "이민호",
-     "affiliation": "한국과학기술정보연구원",
-     "english": "MIN-HO LEE"
-    },
-    {
-     "name": "복경수",
-     "affiliation": "충북대학교",
-     "english": "Kyoungsoo Bok"
-    },
-    {
-     "name": "유재수",
-     "affiliation": "충북대학교",
-     "english": "Yoo, Jae-soo"
-    }
-   ],
-   "citations_kci": 0,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001924858"
   },
   {
    "id": "ART001033454",
@@ -1042,54 +1042,6 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003135620"
   },
   {
-   "id": "ART002927601",
-   "title": "샴 네트워크 기반 전장상황 분석을 위한 추천 학습모델",
-   "title_en": "Recommendation Model for Battlefield Analysis based on Siamese Network",
-   "journal": "한국컴퓨터정보학회논문지",
-   "year": 2023,
-   "volume": "28",
-   "issue": "1",
-   "fpage": "1",
-   "lpage": "8",
-   "biblio": "28(1), 1–8",
-   "doi": "10.9708/jksci.2023.28.01.001",
-   "authors": [
-    {
-     "name": "서기원",
-     "affiliation": "한국과학기술원",
-     "english": "Geewon Suh"
-    },
-    {
-     "name": "신유경",
-     "affiliation": "한화시스템",
-     "english": "Yukyung Shin"
-    },
-    {
-     "name": "진소연",
-     "affiliation": "한화시스템",
-     "english": "Soyeon Jin"
-    },
-    {
-     "name": "이우신",
-     "affiliation": "광운대학교",
-     "english": "Woosin Lee"
-    },
-    {
-     "name": "안종철",
-     "affiliation": "한화 시스템",
-     "english": "Jongchul Ahn"
-    },
-    {
-     "name": "서창호",
-     "affiliation": "한국과학기술원",
-     "english": "Changho Suh"
-    }
-   ],
-   "citations_kci": 5,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002927601"
-  },
-  {
    "id": "ART003102878",
    "title": "지휘결심을 위한 자동 방책평가",
    "title_en": "Automated Course of Action Evaluation for Military Decision-Making",
@@ -1141,6 +1093,54 @@
    "citations_kci": 1,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003102878"
+  },
+  {
+   "id": "ART002927601",
+   "title": "샴 네트워크 기반 전장상황 분석을 위한 추천 학습모델",
+   "title_en": "Recommendation Model for Battlefield Analysis based on Siamese Network",
+   "journal": "한국컴퓨터정보학회논문지",
+   "year": 2023,
+   "volume": "28",
+   "issue": "1",
+   "fpage": "1",
+   "lpage": "8",
+   "biblio": "28(1), 1–8",
+   "doi": "10.9708/jksci.2023.28.01.001",
+   "authors": [
+    {
+     "name": "서기원",
+     "affiliation": "한국과학기술원",
+     "english": "Geewon Suh"
+    },
+    {
+     "name": "신유경",
+     "affiliation": "한화시스템",
+     "english": "Yukyung Shin"
+    },
+    {
+     "name": "진소연",
+     "affiliation": "한화시스템",
+     "english": "Soyeon Jin"
+    },
+    {
+     "name": "이우신",
+     "affiliation": "광운대학교",
+     "english": "Woosin Lee"
+    },
+    {
+     "name": "안종철",
+     "affiliation": "한화 시스템",
+     "english": "Jongchul Ahn"
+    },
+    {
+     "name": "서창호",
+     "affiliation": "한국과학기술원",
+     "english": "Changho Suh"
+    }
+   ],
+   "citations_kci": 5,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002927601"
   },
   {
    "id": "ART002170604",
@@ -1232,39 +1232,6 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002529267"
   },
   {
-   "id": "ART002087039",
-   "title": "고등학교 지구과학 교과서에 제시된 판 이동의 주된 원동력에 대한 고찰",
-   "title_en": "A Study on the Dominant Driving Force of Plate Movement presented in the High School Earth Science Textbooks",
-   "journal": "한국지구과학회지",
-   "year": 2016,
-   "volume": "37",
-   "issue": "1",
-   "fpage": "62",
-   "lpage": "77",
-   "biblio": "37(1), 62–77",
-   "doi": "",
-   "authors": [
-    {
-     "name": "전태환",
-     "affiliation": "서울대학교",
-     "english": "Taehwan Jeon"
-    },
-    {
-     "name": "서기원",
-     "affiliation": "서울대학교",
-     "english": "Ki-Weon Seo"
-    },
-    {
-     "name": "이규호",
-     "affiliation": "경인교육대학교",
-     "english": "Lee Gyuho"
-    }
-   ],
-   "citations_kci": 2,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002087039"
-  },
-  {
    "id": "ART001951728",
    "title": "지구 평균 질량 변화를 포함한 GRACE 중력 모델 보정",
    "title_en": "Refinement of GRACE Gravity Model Including Earth’s Mean Mass Variations",
@@ -1296,6 +1263,39 @@
    "citations_kci": 2,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001951728"
+  },
+  {
+   "id": "ART002087039",
+   "title": "고등학교 지구과학 교과서에 제시된 판 이동의 주된 원동력에 대한 고찰",
+   "title_en": "A Study on the Dominant Driving Force of Plate Movement presented in the High School Earth Science Textbooks",
+   "journal": "한국지구과학회지",
+   "year": 2016,
+   "volume": "37",
+   "issue": "1",
+   "fpage": "62",
+   "lpage": "77",
+   "biblio": "37(1), 62–77",
+   "doi": "",
+   "authors": [
+    {
+     "name": "전태환",
+     "affiliation": "서울대학교",
+     "english": "Taehwan Jeon"
+    },
+    {
+     "name": "서기원",
+     "affiliation": "서울대학교",
+     "english": "Ki-Weon Seo"
+    },
+    {
+     "name": "이규호",
+     "affiliation": "경인교육대학교",
+     "english": "Lee Gyuho"
+    }
+   ],
+   "citations_kci": 2,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002087039"
   },
   {
    "id": "ART002522351",
@@ -1455,6 +1455,49 @@
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART000925424"
   },
   {
+   "id": "ART002766311",
+   "title": "트래픽 서비스 품질을 보장하기 위한 보안 자원 처리율 기반 매핑 알고리즘",
+   "title_en": "Security Resource Throughput-Based Mapping Algorithm for Guaranteeing Quality-of-Service of Traffic",
+   "journal": "한국통신학회논문지",
+   "year": 2021,
+   "volume": "46",
+   "issue": "10",
+   "fpage": "1632",
+   "lpage": "1645",
+   "biblio": "46(10), 1632–1645",
+   "doi": "10.7840/kics.2021.46.10.1632",
+   "authors": [
+    {
+     "name": "서기원",
+     "affiliation": "광주과학기술원",
+     "english": "Giwon Sur"
+    },
+    {
+     "name": "배재원",
+     "affiliation": "광주과학기술원",
+     "english": "Bae， Jaewon"
+    },
+    {
+     "name": "류선열",
+     "affiliation": "국방과학연구소",
+     "english": "Shunyuel Ryu"
+    },
+    {
+     "name": "김종원",
+     "affiliation": "광주과학기술원",
+     "english": "JongWon Kim"
+    },
+    {
+     "name": "임혁",
+     "affiliation": "광주과학기술원",
+     "english": "Hyuk Lim"
+    }
+   ],
+   "citations_kci": 0,
+   "citations_wos": 0,
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002766311"
+  },
+  {
    "id": "ART001728752",
    "title": "고령의 고관절 골절 환자의 수술 후 사망률 및 관련 인자",
    "title_en": "Postoperative Mortality and the Associated Factors in Elderly Patients with Hip Fracture",
@@ -1501,49 +1544,6 @@
    "citations_kci": 10,
    "citations_wos": 0,
    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001728752"
-  },
-  {
-   "id": "ART002766311",
-   "title": "트래픽 서비스 품질을 보장하기 위한 보안 자원 처리율 기반 매핑 알고리즘",
-   "title_en": "Security Resource Throughput-Based Mapping Algorithm for Guaranteeing Quality-of-Service of Traffic",
-   "journal": "한국통신학회논문지",
-   "year": 2021,
-   "volume": "46",
-   "issue": "10",
-   "fpage": "1632",
-   "lpage": "1645",
-   "biblio": "46(10), 1632–1645",
-   "doi": "10.7840/kics.2021.46.10.1632",
-   "authors": [
-    {
-     "name": "서기원",
-     "affiliation": "광주과학기술원",
-     "english": "Giwon Sur"
-    },
-    {
-     "name": "배재원",
-     "affiliation": "광주과학기술원",
-     "english": "Bae， Jaewon"
-    },
-    {
-     "name": "류선열",
-     "affiliation": "국방과학연구소",
-     "english": "Shunyuel Ryu"
-    },
-    {
-     "name": "김종원",
-     "affiliation": "광주과학기술원",
-     "english": "JongWon Kim"
-    },
-    {
-     "name": "임혁",
-     "affiliation": "광주과학기술원",
-     "english": "Hyuk Lim"
-    }
-   ],
-   "citations_kci": 0,
-   "citations_wos": 0,
-   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002766311"
   },
   {
    "id": "ART001968719",

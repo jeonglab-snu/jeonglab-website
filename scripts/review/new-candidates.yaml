@@ -1,4 +1,53 @@
-# OpenAlex 신규 논문 후보 (2026-12-03). 사이트에 아직 없는 논문입니다.
+# OpenAlex 신규 논문 후보 (2027-01-01). 사이트에 아직 없는 논문입니다.
 # likely: 정대홍 교수 소속이 서울대이거나 연구실 구성원이 공저자. check: 동명이인일 수 있어 확인 필요.
 # 확인한 논문은 content/publications/ 로 옮기고, 아닌 논문은 openalex-candidates.yaml 의 excluded 에 적으세요.
-[]
+- title: 4-Mercaptobenzoic Acid Labeled Gold-Silver-Alloy-Embedded Silica Nanoparticles as an Internal Standard Containing Nanostructures for Sensitive Quantitative Thiram Detection
+  year: 2019
+  venue: International Journal of Molecular Sciences
+  biblio: 20(19), 4841
+  authors: Xuan-Hung Pham, Eunil Hahm, Kim-Hung Huynh, Byung Sung Son, Hyung-Mo Kim, Dae Hong Jeong, Bong-Hyun Jun
+  doi: 10.3390/ijms20194841
+  citations: 51
+  jeong_affiliation: Department of Chemistry Education, Seoul National University, Seoul 151-742, Korea
+  lab_members: []
+  confidence: likely
+- title: Control of Silver Coating on Raman Label Incorporated Gold Nanoparticles Assembled Silica Nanoparticles
+  year: 2019
+  venue: International Journal of Molecular Sciences
+  biblio: 20(6), 1258
+  authors: Xuan-Hung Pham, Eunil Hahm, Eunji Kang, Byung Sung Son, Yuna Ha, Hyung-Mo Kim, Dae Hong Jeong, Bong-Hyun Jun
+  doi: 10.3390/ijms20061258
+  citations: 28
+  jeong_affiliation: Department of Chemistry Education and Center for Educational Research, Seoul National University, Seoul 151-742, Korea
+  lab_members: []
+  confidence: likely
+- title: Sensitive and selective detection of 4-aminophenol in the presence of acetaminophen using gold–silver core–shell nanoparticles embedded in silica nanostructures
+  year: 2019
+  venue: Journal of Industrial and Engineering Chemistry
+  biblio: 83, 208–213
+  authors: Xuan-Hung Pham, Eunil Hahm, Kim-Hung Huynh, Hyung-Mo Kim, Byung Sung Son, Dae Hong Jeong, Bong-Hyun Jun
+  doi: 10.1016/j.jiec.2019.11.030
+  citations: 25
+  jeong_affiliation: Department of Chemistry Education, Seoul National University, Seoul 151-742, Republic of Korea
+  lab_members: []
+  confidence: likely
+- title: Analysis and Optimization of Antibody Immobilization for Immunoassay Using Fiber-Optic Localized Surface Plasmon Resonance Biosensors
+  year: 2016
+  venue: Nanoscience and Nanotechnology Letters
+  biblio: 8(1), 8–12
+  authors: Minhee Uh, Suel-Ki Kang, Jae-Hyoung Park, Dae Hong Jeong, Ho-Young Lee, Sang-Myung Lee, Seung-Kig Lee
+  doi: 10.1166/nnl.2016.2117
+  citations: 2
+  jeong_affiliation: Seoul National Univ
+  lab_members: []
+  confidence: likely
+- title: Photochemical Kinetics of Maleic to Fumaric Acid on Silver Nanoparticle Surfaces
+  year: 2005
+  venue: Bulletin of the Korean Chemical Society
+  biblio: 26(5), 791–794
+  authors: Jang, Nak-Han, Jeong, Dae-Hong, Suh, Jung-Sang
+  doi: 10.5012/bkcs.2005.26.5.791
+  citations: 3
+  jeong_affiliation: Department of Chemistry Education, Seoul National University
+  lab_members: []
+  confidence: likely

@@ -8,7 +8,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acssensors.3c01042",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4385064694",
     "published": "2023-08-25"
   },
@@ -21,7 +21,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/admi.202201121",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4295011543",
     "published": "2022-10"
   },
@@ -34,7 +34,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d2cc02678c",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4283330717",
     "published": "2022-07-14"
   },
@@ -47,7 +47,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/00219266.2020.1757483",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3020244622",
     "published": "2022-03"
   }

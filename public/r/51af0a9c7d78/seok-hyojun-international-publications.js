@@ -8,7 +8,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/1361-6404/ae3924",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7124552474"
   },
   {
@@ -20,7 +20,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1103/7d5w-1mpm",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7252544222"
   },
   {
@@ -32,7 +32,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s42005-026-02633-4",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4414756271"
   },
   {
@@ -41,10 +41,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2022,
     "venue": "Optics Express, 30(14), 25249",
     "doi": "10.1364/oe.456731",
-    "citations": 7,
+    "citations": 8,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1364/oe.456731",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4283363348"
   },
   {
@@ -56,7 +56,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3938/phit.30.006",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3157488237",
     "isDomestic": true
   },
@@ -66,10 +66,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2020,
     "venue": "Scientific Reports, 10(1), 17496",
     "doi": "10.1038/s41598-020-74629-1",
-    "citations": 16,
+    "citations": 17,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41598-020-74629-1",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3093442180"
   },
   {
@@ -81,7 +81,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 8,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1103/physreva.98.043821",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2809322032"
   },
   {
@@ -93,7 +93,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 18,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1103/physreva.97.013805",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2752881197"
   },
   {
@@ -105,7 +105,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 31,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1103/physreva.95.053844",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2592024479"
   },
   {
@@ -114,10 +114,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2015,
     "venue": "Physical Review A, 92(4), 043817",
     "doi": "10.1103/physreva.92.043817",
-    "citations": 63,
+    "citations": 64,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1103/physreva.92.043817",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1910231540"
   },
   {
@@ -129,7 +129,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 13,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1103/physreva.90.043840",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2087271824"
   },
   {
@@ -141,7 +141,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 57,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1103/physreva.87.022318",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2161225562"
   },
   {
@@ -153,7 +153,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 52,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1103/physreva.88.063850",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1991616687"
   },
   {
@@ -165,7 +165,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 13,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1103/physreva.85.033822",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2064091061"
   },
   {
@@ -177,7 +177,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 48,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1103/physreva.86.063829",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1981022034"
   },
   {
@@ -189,7 +189,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 14,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1364/oe.18.007685",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2062023525"
   }
 ];

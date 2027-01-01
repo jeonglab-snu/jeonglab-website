@@ -5,10 +5,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2022,
     "venue": "Jurnal Pendidikan Fisika, 10(2), 75–92",
     "doi": "10.26618/jpf.v10i2.7639",
-    "citations": 8,
+    "citations": 9,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.26618/jpf.v10i2.7639",
-    "citationCheckedAt": "2026-12-25",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4312858823",
     "published": "2022-04-16"
   },
@@ -21,7 +21,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.29333/ejmste/12455",
-    "citationCheckedAt": "2026-12-25",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4295359919",
     "published": "2022-09-13"
   }

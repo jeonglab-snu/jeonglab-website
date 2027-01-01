@@ -625,6 +625,7 @@ window.PUBLICATION_ROLE_EVIDENCE = {
   "jeong-dae-hong": {
     "10.1002/adfm.201203726": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2005434755"}],
     "10.1002/adhm.201700870": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2775654853"}],
+    "10.1002/advs.202412732": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4405762275"}],
     "10.1002/jrs.6843": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4410825190"}],
     "10.1002/smll.200901459": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2013850442"}],
     "10.1002/smll.201400527": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2113075847"}],
@@ -639,6 +640,7 @@ window.PUBLICATION_ROLE_EVIDENCE = {
     "10.1021/ac0607663": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2024832835"}],
     "10.1021/ac802037x": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2027918727"}],
     "10.1021/acs.analchem.4c00772": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4399359636"}],
+    "10.1021/acs.jchemed.5c00754": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W7119552914"}],
     "10.1021/acs.jpcc.5c04222": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4414172682"}],
     "10.1021/acsami.8b15674": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2912667040"}],
     "10.1021/acssensors.6b00053": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2347061285"}],

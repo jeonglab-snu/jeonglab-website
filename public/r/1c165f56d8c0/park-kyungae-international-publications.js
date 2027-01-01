@@ -8,7 +8,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1109/jstars.2026.3678822",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7143400339",
     "published": "2026"
   },
@@ -21,7 +21,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2025gl117201",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4414782601",
     "published": "2025-10-16"
   },
@@ -34,7 +34,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/2150704x.2025.2513559",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4410992355",
     "published": "2025-08-03"
   },
@@ -47,7 +47,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 6,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41598-025-13428-y",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4412854888",
     "published": "2025-08-02"
   },
@@ -60,7 +60,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1109/jstars.2025.3557003",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4409129575",
     "published": "2025"
   },
@@ -70,10 +70,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "Advances in Space Research, 72(6), 2118–2136",
     "doi": "10.1016/j.asr.2023.06.055",
-    "citations": 25,
+    "citations": 26,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.asr.2023.06.055",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4382930324",
     "published": "2023-09"
   },
@@ -86,7 +86,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3389/fenvs.2023.1130585",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4323666614",
     "published": "2023-03-09"
   },
@@ -99,7 +99,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 8,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3389/fmars.2023.1149657",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4380052616",
     "published": "2023-06-08"
   },
@@ -112,7 +112,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3389/fmars.2022.1037029",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4316669355",
     "published": "2023-01-17"
   },
@@ -125,7 +125,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 25,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3389/fmars.2022.807570",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4220777029",
     "published": "2022-03-22"
   }

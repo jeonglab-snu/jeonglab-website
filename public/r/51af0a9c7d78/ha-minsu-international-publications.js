@@ -8,7 +8,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.33225/jbse/26.25.07",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7133130913"
   },
   {
@@ -20,7 +20,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.24042/tadris.v10i1.26513",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4416671339"
   },
   {
@@ -32,7 +32,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.18502/kss.v10i9.18527",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4409586378"
   },
   {
@@ -44,7 +44,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/09500693.2025.2453951",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4407733230"
   },
   {
@@ -53,10 +53,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2024,
     "venue": "Education and Information Technologies, 30(4), 4583–4606",
     "doi": "10.1007/s10639-024-12999-z",
-    "citations": 55,
+    "citations": 60,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s10639-024-12999-z",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4402079088"
   },
   {
@@ -68,7 +68,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 13,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/13504622.2024.2437125",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4405199946"
   },
   {
@@ -77,10 +77,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2024,
     "venue": "Jurnal Pendidikan Sains Indonesia, 12(4), 833–847",
     "doi": "10.24815/jpsi.v12i4.39979",
-    "citations": 1,
+    "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.24815/jpsi.v12i4.39979",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4403930599"
   },
   {
@@ -92,7 +92,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.18502/kss.v9i6.15312",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4392742548"
   },
   {
@@ -104,7 +104,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.29303/jppipa.v10i2.5209",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4392630830"
   },
   {
@@ -116,7 +116,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s11422-023-10204-0",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4396616878"
   },
   {
@@ -128,7 +128,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.32672/jsi.v25i1.1241",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4408775726"
   },
   {
@@ -137,10 +137,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2024,
     "venue": "Journal of Baltic Science Education, 23(2), 280–291",
     "doi": "10.33225/jbse/24.23.280",
-    "citations": 37,
+    "citations": 39,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.33225/jbse/24.23.280",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4394982588"
   },
   {
@@ -149,10 +149,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2024,
     "venue": "Asia-Pacific Science Education, 10(2), 265–288",
     "doi": "10.1163/23641177-bja10080",
-    "citations": 10,
+    "citations": 11,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja10080",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4405531373"
   },
   {
@@ -173,10 +173,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "Indonesian Journal Of Educational Research and Review, 6(3), 540–552",
     "doi": "10.23887/ijerr.v6i3.61882",
-    "citations": 20,
+    "citations": 22,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.23887/ijerr.v6i3.61882",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4392730756"
   },
   {
@@ -188,7 +188,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.32890/mjli2023.20.2.5",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4386103070"
   },
   {
@@ -200,7 +200,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.31764/ijeca.v6i1.13571",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4381805597"
   },
   {
@@ -212,7 +212,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja10045",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4293069131"
   },
   {
@@ -224,7 +224,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja10052",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4312218258"
   },
   {
@@ -236,7 +236,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 14,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/09500693.2022.2095680",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4284689957"
   },
   {
@@ -248,7 +248,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.18269/jpmipa.v27i2.50835",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4393327087"
   },
   {
@@ -260,7 +260,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.30880/jtet.2022.14.02.012",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4312269019"
   },
   {
@@ -272,7 +272,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s10775-021-09476-1",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3161929473"
   },
   {
@@ -284,7 +284,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 13,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s11191-020-00178-8",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3120154548"
   },
   {
@@ -293,10 +293,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2021,
     "venue": "Journal of Baltic Science Education, 20(6), 906–923",
     "doi": "10.33225/jbse/21.20.906",
-    "citations": 10,
+    "citations": 11,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.33225/jbse/21.20.906",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4200358169"
   },
   {
@@ -308,7 +308,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 16,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s11422-021-10066-4",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3200328520"
   },
   {
@@ -317,10 +317,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2021,
     "venue": "Remote Sensing, 13(7), 1365",
     "doi": "10.3390/rs13071365",
-    "citations": 40,
+    "citations": 41,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3390/rs13071365",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3146205142"
   },
   {
@@ -332,7 +332,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/09500693.2021.2002459",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3215030289"
   },
   {
@@ -344,7 +344,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s10758-021-09568-5",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3206899600"
   },
   {
@@ -356,7 +356,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/09500693.2021.1938278",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3167123717"
   },
   {
@@ -368,7 +368,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 14,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja10024",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3165198998"
   },
   {
@@ -377,10 +377,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2020,
     "venue": "Asia-Pacific Science Education, 6(1), 228–254",
     "doi": "10.1163/23641177-bja00001",
-    "citations": 14,
+    "citations": 17,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1163/23641177-bja00001",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3040290078"
   },
   {
@@ -392,7 +392,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 24,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s11191-020-00127-5",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3033341193"
   },
   {
@@ -404,7 +404,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 23,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/09500693.2019.1572936",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2912676934"
   },
   {
@@ -413,10 +413,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2019,
     "venue": "International Journal of Science Education, 41(5), 652–673",
     "doi": "10.1080/09500693.2019.1578002",
-    "citations": 46,
+    "citations": 47,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/09500693.2019.1578002",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2911819680"
   },
   {
@@ -428,7 +428,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 10,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1186/s41029-019-0048-5",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2995846362"
   },
   {
@@ -440,7 +440,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.15294/jpii.v8i3.18943",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2979550390"
   },
   {
@@ -449,10 +449,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2019,
     "venue": "Journal of Baltic Science Education, 18(5), 654–667",
     "doi": "10.33225/jbse/19.18.654",
-    "citations": 28,
+    "citations": 29,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.33225/jbse/19.18.654",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2979842665"
   },
   {
@@ -464,7 +464,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 27,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/00958964.2019.1633989",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2963905748"
   },
   {
@@ -476,7 +476,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/00219266.2019.1707261",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2997678437"
   },
   {
@@ -488,7 +488,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 16,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.15700/saje.v39n1a1611",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2925149097"
   },
   {
@@ -500,7 +500,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 10,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.33225/jbse/19.18.417",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2947712658"
   },
   {
@@ -512,7 +512,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.29333/ejmste/106164",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2925835025"
   },
   {
@@ -521,10 +521,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2018,
     "venue": "Journal of Baltic Science Education, 17(4), 674–687",
     "doi": "10.33225/jbse/18.17.674",
-    "citations": 13,
+    "citations": 12,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.33225/jbse/18.17.674",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3006173325"
   },
   {
@@ -533,10 +533,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2018,
     "venue": "International Journal for Educational and Vocational Guidance, 18(2), 203–231",
     "doi": "10.1007/s10775-017-9355-0",
-    "citations": 96,
+    "citations": 98,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s10775-017-9355-0",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2782922693"
   },
   {
@@ -548,7 +548,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 8,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.33225/jbse/18.17.633",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2909805573"
   },
   {
@@ -560,7 +560,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 30,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.29333/ejmste/91665",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2804778848"
   },
   {
@@ -572,7 +572,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.12973/eurasia.2017.01234a",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2690799281"
   },
   {
@@ -584,7 +584,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 25,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.12973/eurasia.2017.00976a",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2750270004"
   },
   {
@@ -593,10 +593,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2017,
     "venue": "Eurasia Journal of Mathematics Science and Technology Education, 13(5)",
     "doi": "10.12973/eurasia.2017.00683a",
-    "citations": 61,
+    "citations": 64,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.12973/eurasia.2017.00683a",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2573432511"
   },
   {
@@ -605,10 +605,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2017,
     "venue": "Journal of Baltic Science Education, 16(5), 797–812",
     "doi": "10.33225/jbse/17.16.797",
-    "citations": 13,
+    "citations": 14,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.33225/jbse/17.16.797",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2901991440"
   },
   {
@@ -620,7 +620,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 51,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s10956-015-9598-9",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2303518126"
   },
   {
@@ -632,7 +632,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 28,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s10956-015-9568-2",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W251928779"
   },
   {
@@ -644,7 +644,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 62,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1186/s12052-015-0040-9",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1920884715"
   },
   {
@@ -653,10 +653,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2014,
     "venue": "Science & Education, 23(5), 1051–1074",
     "doi": "10.1007/s11191-013-9626-1",
-    "citations": 44,
+    "citations": 46,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s11191-013-9626-1",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2121059197"
   },
   {
@@ -668,7 +668,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 22,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.5070/t581020235",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W236716666"
   },
   {
@@ -677,10 +677,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2013,
     "venue": "Journal of Science Education and Technology, 23(1), 160–182",
     "doi": "10.1007/s10956-013-9461-9",
-    "citations": 85,
+    "citations": 88,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s10956-013-9461-9",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2073725417"
   },
   {
@@ -689,10 +689,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2012,
     "venue": "Journal of Research in Science Teaching, 49(6), 744–777",
     "doi": "10.1002/tea.21028",
-    "citations": 213,
+    "citations": 216,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/tea.21028",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1976199158"
   },
   {
@@ -701,10 +701,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2012,
     "venue": "Journal of Research in Science Teaching, 49(1), 95–121",
     "doi": "10.1002/tea.20449",
-    "citations": 149,
+    "citations": 151,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/tea.20449",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2108099302"
   },
   {
@@ -716,7 +716,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 192,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1525/abt.2012.74.2.6",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2161573472"
   },
   {
@@ -725,10 +725,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2011,
     "venue": "CBE—Life Sciences Education, 10(4), 379–393",
     "doi": "10.1187/cbe.11-08-0081",
-    "citations": 95,
+    "citations": 96,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1187/cbe.11-08-0081",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2102716846"
   },
   {
@@ -737,10 +737,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2011,
     "venue": "Journal of Science Education and Technology, 21(1), 183–196",
     "doi": "10.1007/s10956-011-9300-9",
-    "citations": 171,
+    "citations": 174,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s10956-011-9300-9",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2074360952"
   },
   {
@@ -749,10 +749,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2010,
     "venue": "Evolution Education and Outreach, 3(4), 605–613",
     "doi": "10.1007/s12052-010-0282-5",
-    "citations": 54,
+    "citations": 55,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s12052-010-0282-5",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2118715177"
   },
   {
@@ -761,10 +761,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2010,
     "venue": "Journal of Research in Science Teaching, 48(3), 237–256",
     "doi": "10.1002/tea.20400",
-    "citations": 256,
+    "citations": 257,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/tea.20400",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2120320346"
   }
 ];

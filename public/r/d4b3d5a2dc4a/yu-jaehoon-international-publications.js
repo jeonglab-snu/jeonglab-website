@@ -8,7 +8,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 36,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/anie.199403391",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2041146482"
   },
   {
@@ -20,7 +20,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/s1016-8478(23)07268-0",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4390469456",
     "isDomestic": true
   },
@@ -33,7 +33,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/a704885h",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2120545028"
   },
   {
@@ -45,7 +45,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 29,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1073/pnas.95.6.2880",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2040547049"
   },
   {
@@ -57,7 +57,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3987/com-98-8289",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2950061763"
   },
   {
@@ -69,7 +69,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/s0960-894x(98)00191-7",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2044192742"
   },
   {
@@ -81,7 +81,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 34,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/ja991848u",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1978132434"
   },
   {
@@ -90,10 +90,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2001,
     "venue": "Biochemical and Biophysical Research Communications, 281(1), 237–243",
     "doi": "10.1006/bbrc.2001.4327",
-    "citations": 86,
+    "citations": 87,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1006/bbrc.2001.4327",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2062235055"
   },
   {
@@ -102,10 +102,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2001,
     "venue": "Molecules and Cells, 11(3), 303–311",
     "doi": "10.1016/s1016-8478(23)17040-3",
-    "citations": 69,
+    "citations": 70,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/s1016-8478(23)17040-3",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2472638964",
     "isDomestic": true
   },
@@ -115,10 +115,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2002,
     "venue": "Japanese Journal of Cancer Research, 93(4), 417–425",
     "doi": "10.1111/j.1349-7006.2002.tb01273.x",
-    "citations": 94,
+    "citations": 95,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1111/j.1349-7006.2002.tb01273.x",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2047643480"
   },
   {
@@ -130,7 +130,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 81,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/s1074-5521(02)00096-0",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2041073327"
   },
   {
@@ -142,7 +142,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 16,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/ja026937c",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1977690084"
   },
   {
@@ -154,7 +154,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/s1016-8478(23)15059-x",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2396841319",
     "isDomestic": true
   },
@@ -167,7 +167,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 26,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/s0006-291x(02)02858-9",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1989020235"
   },
   {
@@ -179,7 +179,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 6,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.bbrc.2003.10.059",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1996086269"
   },
   {
@@ -191,7 +191,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 47,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/ja038937y",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1967083311"
   },
   {
@@ -203,7 +203,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 26,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.bbrc.2004.12.011",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2047284277"
   },
   {
@@ -215,7 +215,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 22,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.bmc.2004.11.021",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2008587879"
   },
   {
@@ -227,7 +227,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 11,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1023/b:pham.0000012152.86004.aa",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2066368398"
   },
   {
@@ -252,7 +252,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 41,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.bbrc.2005.01.030",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2042574088"
   },
   {
@@ -264,7 +264,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/elps.200500154",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2157211098"
   },
   {
@@ -276,7 +276,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 47,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1158/1535-7163.mct-05-0204",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2145674702"
   },
   {
@@ -288,7 +288,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 43,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1042/bj20060347",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2090796495"
   },
   {
@@ -300,7 +300,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 26,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.bmcl.2006.06.094",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1982956566"
   },
   {
@@ -312,7 +312,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 24,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.bmc.2006.12.037",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2032603277"
   },
   {
@@ -324,7 +324,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 22,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.bmc.2006.09.035",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1997086430"
   },
   {
@@ -336,7 +336,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 8,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.5012/bkcs.2006.27.10.1664",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W108242883",
     "isDomestic": true
   },
@@ -349,7 +349,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 57,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1158/0008-5472.can-07-1128",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2146311551"
   },
   {
@@ -361,7 +361,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 51,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/anie.200703090",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2162514484"
   },
   {
@@ -373,7 +373,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 33,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/ja068265m",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2037196345"
   },
   {
@@ -385,7 +385,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 12,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.bmc.2007.08.053",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2106816535"
   },
   {
@@ -397,7 +397,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.bmc.2007.09.013",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2015740523"
   },
   {
@@ -409,7 +409,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 34,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1042/bj20080724",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2042968167"
   },
   {
@@ -421,7 +421,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 12,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/cbic.200800544",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2091442055"
   },
   {
@@ -433,7 +433,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.bmcl.2008.06.003",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2046969028"
   },
   {
@@ -445,7 +445,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 33,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/ja807609m",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2013362548"
   },
   {
@@ -457,7 +457,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/cbic.200900154",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2006283809"
   },
   {
@@ -469,7 +469,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/cbic.200900100",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2035158432"
   },
   {
@@ -481,7 +481,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 18,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/cbic.201000072",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2065426600"
   },
   {
@@ -493,7 +493,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 21,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.bmc.2011.02.011",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1963981597"
   },
   {
@@ -505,7 +505,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 14,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1089/nat.2011.0300",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2055414401"
   },
   {
@@ -517,7 +517,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 6,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.bmcl.2011.02.062",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2102552021"
   },
   {
@@ -529,7 +529,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 48,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/ja309760g",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2334996850"
   },
   {
@@ -541,7 +541,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 21,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/cmdc.201200463",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2030030367"
   },
   {
@@ -553,7 +553,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.bmcl.2012.03.048",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2165378461"
   },
   {
@@ -565,7 +565,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 21,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/cmdc.201300264",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2064502904"
   },
   {
@@ -577,7 +577,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 58,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/anie.201404684",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2117124607"
   },
   {
@@ -586,10 +586,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2014,
     "venue": "Biomacromolecules, 15(10), 3746–3752",
     "doi": "10.1021/bm501026e",
-    "citations": 56,
+    "citations": 57,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/bm501026e",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2320388176"
   },
   {
@@ -601,7 +601,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 30,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.bbrc.2014.04.103",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2010606001"
   },
   {
@@ -613,7 +613,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 16,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s00424-014-1603-2",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2012332727"
   },
   {
@@ -625,7 +625,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/cbic.201402126",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2065873979"
   },
   {
@@ -637,7 +637,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 85,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/jacs.5b09216",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2238347332"
   },
   {
@@ -649,7 +649,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 33,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.ejphar.2016.04.047",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2344935958"
   },
   {
@@ -661,7 +661,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 33,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.biomac.6b00874",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2503638812"
   },
   {
@@ -673,7 +673,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 10,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/mtna.2016.45",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2464960808"
   },
   {
@@ -685,7 +685,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 44,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.biomac.8b00428",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2805808442"
   },
   {
@@ -697,7 +697,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 42,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/c8sc00074c",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2796249284"
   },
   {
@@ -709,7 +709,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 25,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/advs.201800240",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2809566018"
   },
   {
@@ -721,7 +721,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 19,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acscentsci.8b00262",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2838236443"
   },
   {
@@ -733,7 +733,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 50,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.jconrel.2019.11.034",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2989682205"
   },
   {
@@ -745,7 +745,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/c9cc05960a",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2978175381"
   },
   {
@@ -757,7 +757,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 58,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.jconrel.2020.10.063",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3097180994"
   },
   {
@@ -769,7 +769,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 41,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.jmedchem.0c01506",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3098913677"
   },
   {
@@ -781,7 +781,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 23,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.jconrel.2020.12.020",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3113173323"
   },
   {
@@ -793,7 +793,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 10,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d0cc08268f",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3128822873"
   },
   {
@@ -805,7 +805,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d1bm00819f",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3194950647"
   },
   {
@@ -817,7 +817,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 12,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.bioconjchem.2c00518",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4310467539"
   },
   {
@@ -829,7 +829,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.jmedchem.3c01578",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4389975248"
   },
   {
@@ -841,7 +841,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.jmedchem.3c01473",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4390061282"
   },
   {
@@ -853,7 +853,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acsomega.4c04004",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4400676864"
   },
   {
@@ -865,7 +865,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 6,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3390/antibiotics14050445",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4409937780"
   },
   {
@@ -877,7 +877,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.biomaterials.2025.123891",
-    "citationCheckedAt": "2026-12-24",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4416978627"
   }
 ];

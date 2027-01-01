@@ -5,10 +5,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2026,
     "venue": "Astronomy and Astrophysics, 714, A253",
     "doi": "10.1051/0004-6361/202660609",
-    "citations": 2,
+    "citations": 3,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1051/0004-6361/202660609",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7203886792"
   },
   {
@@ -20,7 +20,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/aeb6db",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7226001229"
   },
   {
@@ -29,10 +29,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2026,
     "venue": "The Astrophysical Journal, 1005(1), 91",
     "doi": "10.3847/1538-4357/ae6ce5",
-    "citations": 2,
+    "citations": 3,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ae6ce5",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7166062510"
   },
   {
@@ -44,7 +44,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-3881/ae3135",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7130513607"
   },
   {
@@ -53,10 +53,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2026,
     "venue": "The Astronomical Journal, 172(4), 230",
     "doi": "10.3847/1538-3881/ae9bb0",
-    "citations": 1,
+    "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-3881/ae9bb0",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7203931907"
   },
   {
@@ -68,7 +68,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/aeaf4b",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7215074830"
   },
   {
@@ -80,7 +80,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ae38e1",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7131231791"
   },
   {
@@ -92,7 +92,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/aea568",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7212647924"
   },
   {
@@ -104,7 +104,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ae2865",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7130644365"
   },
   {
@@ -116,7 +116,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1051/0004-6361/202658979",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7138887048"
   },
   {
@@ -128,7 +128,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ae23ca",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7124756407"
   },
   {
@@ -140,7 +140,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1051/0004-6361/202661934",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7225388944"
   },
   {
@@ -152,7 +152,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/ae279e",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4417501935"
   },
   {
@@ -161,10 +161,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2025,
     "venue": "The Astrophysical Journal, 979(1), 17",
     "doi": "10.3847/1538-4357/ad9275",
-    "citations": 14,
+    "citations": 15,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad9275",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4406377081"
   },
   {
@@ -176,7 +176,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 6,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ade7fc",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4412997328"
   },
   {
@@ -188,7 +188,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 8,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/adc30b",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4409687499"
   },
   {
@@ -200,7 +200,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ade684",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4415655307"
   },
   {
@@ -212,7 +212,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 10,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/adc72a",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4410567193"
   },
   {
@@ -224,7 +224,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 8,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/adfa92",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4414736457"
   },
   {
@@ -236,7 +236,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/ae0c04",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4415357374"
   },
   {
@@ -248,7 +248,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/adcb9f",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4410568191"
   },
   {
@@ -260,7 +260,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ae0710",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4415902341"
   },
   {
@@ -269,10 +269,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2025,
     "venue": "The Astrophysical Journal Letters, 982(1), L22",
     "doi": "10.3847/2041-8213/adbc67",
-    "citations": 13,
+    "citations": 14,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/adbc67",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4408777420"
   },
   {
@@ -281,10 +281,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2025,
     "venue": "The Astrophysical Journal, 983(2), 184",
     "doi": "10.3847/1538-4357/adbe34",
-    "citations": 10,
+    "citations": 11,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/adbe34",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4409587109"
   },
   {
@@ -293,10 +293,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2025,
     "venue": "The Astrophysical Journal, 985(2), 222",
     "doi": "10.3847/1538-4357/adce80",
-    "citations": 9,
+    "citations": 10,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/adce80",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4410791141"
   },
   {
@@ -308,7 +308,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad9ea4",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4407944021"
   },
   {
@@ -320,7 +320,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 10,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/ad93d2",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4405658068"
   },
   {
@@ -332,7 +332,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 13,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad09e2",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4390988219"
   },
   {
@@ -344,7 +344,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 45,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-3881/ad152b",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4391137550"
   },
   {
@@ -356,7 +356,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 13,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad7e25",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4404298775"
   },
   {
@@ -368,7 +368,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 11,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad3442",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4395478498"
   },
   {
@@ -380,7 +380,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 30,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad1f57",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4392715807"
   },
   {
@@ -392,7 +392,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 15,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad4c6b",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4400415481"
   },
   {
@@ -401,10 +401,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2024,
     "venue": "Astronomy and Astrophysics, 690, A46",
     "doi": "10.1051/0004-6361/202449981",
-    "citations": 16,
+    "citations": 18,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1051/0004-6361/202449981",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4401203248"
   },
   {
@@ -416,7 +416,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 14,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad655e",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4403045342"
   },
   {
@@ -425,10 +425,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2024,
     "venue": "The Astrophysical Journal, 962(2), 136",
     "doi": "10.3847/1538-4357/ad165b",
-    "citations": 27,
+    "citations": 30,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad165b",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4391825225"
   },
   {
@@ -440,7 +440,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 12,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad6a5f",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4403433053"
   },
   {
@@ -452,7 +452,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 29,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/ad27d4",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4391800904"
   },
   {
@@ -464,7 +464,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/ad21e6",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4391335142"
   },
   {
@@ -473,10 +473,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2024,
     "venue": "Monthly Notices of the Royal Astronomical Society, 528(1), 843–862",
     "doi": "10.1093/mnras/stae040",
-    "citations": 27,
+    "citations": 29,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1093/mnras/stae040",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4390654743"
   },
   {
@@ -485,10 +485,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2024,
     "venue": "Monthly Notices of the Royal Astronomical Society, 533(2), 1938–1959",
     "doi": "10.1093/mnras/stae1829",
-    "citations": 7,
+    "citations": 8,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1093/mnras/stae1829",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4401229062"
   },
   {
@@ -500,7 +500,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad4f85",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4399116095"
   },
   {
@@ -509,10 +509,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2024,
     "venue": "The Astrophysical Journal, 977(1), 32",
     "doi": "10.3847/1538-4357/ad88ed",
-    "citations": 15,
+    "citations": 16,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad88ed",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4404856258"
   },
   {
@@ -524,7 +524,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1093/mnras/stae2659",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4404876093"
   },
   {
@@ -536,7 +536,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad8912",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4404778813"
   },
   {
@@ -548,7 +548,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/acdddf",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4384699418"
   },
   {
@@ -560,7 +560,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 17,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acbc26",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4327626985"
   },
   {
@@ -572,7 +572,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 10,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acefcf",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4387783899"
   },
   {
@@ -581,10 +581,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "The Astrophysical Journal, 951(1), 8",
     "doi": "10.3847/1538-4357/acd384",
-    "citations": 213,
+    "citations": 218,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acd384",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4382197383"
   },
   {
@@ -593,10 +593,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "The Astrophysical Journal, 951(1), 9",
     "doi": "10.3847/1538-4357/acd5c9",
-    "citations": 71,
+    "citations": 72,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acd5c9",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4382318873"
   },
   {
@@ -605,10 +605,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "The Astrophysical Journal, 951(1), 10",
     "doi": "10.3847/1538-4357/accf87",
-    "citations": 50,
+    "citations": 51,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/accf87",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4382197364"
   },
   {
@@ -617,10 +617,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "The Astrophysical Journal, 951(1), 11",
     "doi": "10.3847/1538-4357/accd71",
-    "citations": 45,
+    "citations": 46,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/accd71",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4382318926"
   },
   {
@@ -632,7 +632,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 18,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ace35c",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4386113398"
   },
   {
@@ -644,7 +644,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 23,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ace52d",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4386149805"
   },
   {
@@ -656,7 +656,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 43,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ace624",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4386158092"
   },
   {
@@ -668,7 +668,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 56,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acdd7a",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4385924962"
   },
   {
@@ -677,10 +677,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "The Astrophysical Journal, 958(1), 60",
     "doi": "10.3847/1538-4357/ad003a",
-    "citations": 25,
+    "citations": 26,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ad003a",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4388639841"
   },
   {
@@ -692,7 +692,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 11,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acfd24",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4388498423"
   },
   {
@@ -704,7 +704,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 76,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acf7c1",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4388697286"
   },
   {
@@ -713,10 +713,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "The Astrophysical Journal, 946(2), 62",
     "doi": "10.3847/1538-4357/acbea4",
-    "citations": 17,
+    "citations": 18,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acbea4",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4361272725"
   },
   {
@@ -728,7 +728,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 20,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acf853",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4387305699"
   },
   {
@@ -737,10 +737,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "The Astrophysical Journal, 944(2), 139",
     "doi": "10.3847/1538-4357/acac81",
-    "citations": 35,
+    "citations": 36,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acac81",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4321503464"
   },
   {
@@ -752,7 +752,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 14,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acd540",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4383371702"
   },
   {
@@ -764,7 +764,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acf8c2",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4388285969"
   },
   {
@@ -773,10 +773,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "The Astrophysical Journal, 952(1), 29",
     "doi": "10.3847/1538-4357/acd6f2",
-    "citations": 21,
+    "citations": 22,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/acd6f2",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4384297188"
   },
   {
@@ -785,10 +785,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2022,
     "venue": "The Astrophysical Journal, 934(2), 95",
     "doi": "10.3847/1538-4357/ac7a3b",
-    "citations": 36,
+    "citations": 37,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ac7a3b",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4283735989"
   },
   {
@@ -800,7 +800,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 24,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/ac6a53",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4225081535"
   },
   {
@@ -812,7 +812,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 12,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ac3424",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4205865801"
   },
   {
@@ -824,7 +824,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 12,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ac67a1",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4223973071"
   },
   {
@@ -836,7 +836,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 17,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ac66d9",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4224036210"
   },
   {
@@ -848,7 +848,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 48,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ac4bbe",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4214744376"
   },
   {
@@ -860,7 +860,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 13,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ac63bc",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4224911349"
   },
   {
@@ -872,7 +872,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 16,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-3881/ac8a43",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4301585443"
   },
   {
@@ -884,7 +884,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 12,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1093/mnras/stac1356",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4280648035"
   },
   {
@@ -893,10 +893,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2022,
     "venue": "The Astrophysical Journal, 941(1), 51",
     "doi": "10.3847/1538-4357/ac99e0",
-    "citations": 37,
+    "citations": 38,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ac99e0",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4312074043"
   },
   {
@@ -908,7 +908,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 15,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1093/mnras/stac528",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4214907077"
   },
   {
@@ -917,10 +917,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2022,
     "venue": "The Astrophysical Journal, 941(2), 122",
     "doi": "10.3847/1538-4357/ac9dfb",
-    "citations": 38,
+    "citations": 39,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ac9dfb",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4312070186"
   },
   {
@@ -932,7 +932,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 31,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/abd3aa",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3111586081"
   },
   {
@@ -944,7 +944,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 106,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1051/0004-6361/202038624",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3120950364"
   },
   {
@@ -956,7 +956,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 25,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ac0cf2",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3175506586"
   },
   {
@@ -968,7 +968,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 73,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/abcc6c",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3099446145"
   },
   {
@@ -980,7 +980,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 33,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ac15f3",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3183625870"
   },
   {
@@ -992,7 +992,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 28,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1093/mnras/stab608",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3091329135"
   },
   {
@@ -1004,7 +1004,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 33,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/abd0fc",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3113302476"
   },
   {
@@ -1016,7 +1016,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 89,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/abf243",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3143902349"
   },
   {
@@ -1028,7 +1028,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 22,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ac0881",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3171188853"
   },
   {
@@ -1040,7 +1040,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 32,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/abff53",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3163904567"
   },
   {
@@ -1052,7 +1052,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 39,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/abca99",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3101411268"
   },
   {
@@ -1064,7 +1064,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 31,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ac0ce9",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3199983395"
   },
   {
@@ -1076,7 +1076,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 23,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/ac3cc1",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3217629842"
   },
   {
@@ -1085,10 +1085,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2021,
     "venue": "The Astrophysical Journal Letters, 912(2), L27",
     "doi": "10.3847/2041-8213/abeb1c",
-    "citations": 47,
+    "citations": 48,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/abeb1c",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3134094874"
   },
   {
@@ -1100,7 +1100,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 54,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/abf3c4",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3140539212"
   },
   {
@@ -1112,7 +1112,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 15,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/abf3ca",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3139931002"
   },
   {
@@ -1124,7 +1124,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 60,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ac1679",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3186474699"
   },
   {
@@ -1136,7 +1136,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 31,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ab9f3a",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3038001413"
   },
   {
@@ -1148,7 +1148,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 59,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4365/abba26",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3095689257"
   },
   {
@@ -1160,7 +1160,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 49,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1093/mnras/staa2734",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3086756029"
   },
   {
@@ -1172,7 +1172,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 220,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41586-020-2779-6",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3092504443"
   },
   {
@@ -1184,7 +1184,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 77,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/aba1e2",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3038183753"
   },
   {
@@ -1196,7 +1196,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 36,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ab2458",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2945243872"
   },
   {
@@ -1208,7 +1208,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 60,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1093/mnras/stz1138",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2943191116"
   },
   {
@@ -1220,7 +1220,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 40,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/ab1e46",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2946029877"
   },
   {
@@ -1232,7 +1232,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 85,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4365/ab4257",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2972003170"
   },
   {
@@ -1244,7 +1244,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 16,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ab365d",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2965889361"
   },
   {
@@ -1256,7 +1256,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 87,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ab24c8",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2955404582"
   },
   {
@@ -1268,7 +1268,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 86,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ab286f",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2948067881"
   },
   {
@@ -1277,10 +1277,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2019,
     "venue": "The Astrophysical Journal, 876(1), 42",
     "doi": "10.3847/1538-4357/ab13a2",
-    "citations": 65,
+    "citations": 66,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ab13a2",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2950163788"
   },
   {
@@ -1292,7 +1292,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 60,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ab39dd",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2968035542"
   },
   {
@@ -1304,7 +1304,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 48,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1093/mnras/stz574",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2918098937"
   },
   {
@@ -1316,7 +1316,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4365/ab1eae",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2950994787"
   },
   {
@@ -1328,7 +1328,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 20,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ab12d1",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2941182432"
   },
   {
@@ -1340,7 +1340,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 63,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ab0958",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2915654042"
   },
   {
@@ -1352,7 +1352,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 68,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/ab1b23",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2936596612"
   },
   {
@@ -1364,7 +1364,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 72,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/aabd82",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2799187493"
   },
   {
@@ -1376,7 +1376,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 81,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/aac025",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2794857586"
   },
   {
@@ -1388,7 +1388,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 76,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/aac6ec",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2803443936"
   },
   {
@@ -1400,7 +1400,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 81,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/aac21a",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2797201842"
   },
   {
@@ -1412,7 +1412,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 63,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/aaef81",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2899960583"
   },
   {
@@ -1424,7 +1424,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 30,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1051/0004-6361/201833245",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2890124778"
   },
   {
@@ -1436,7 +1436,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 63,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/aac771",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2805282228"
   },
   {
@@ -1448,7 +1448,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 16,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/aadcf6",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2892810574"
   },
   {
@@ -1460,7 +1460,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 70,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/aac4a6",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2804476062"
   },
   {
@@ -1472,7 +1472,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 106,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1093/mnras/sty181",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2784284219"
   },
   {
@@ -1484,7 +1484,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 40,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/aac5d6",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2804922027"
   },
   {
@@ -1496,7 +1496,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 67,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4365/aaa3dd",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2770079520"
   },
   {
@@ -1508,7 +1508,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 153,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/aa998b",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2767381580"
   },
   {
@@ -1517,10 +1517,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2017,
     "venue": "The Astrophysical Journal, 842(1), 66",
     "doi": "10.3847/1538-4357/aa70a0",
-    "citations": 142,
+    "citations": 143,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/aa70a0",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2611376115"
   },
   {
@@ -1532,7 +1532,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 82,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/aa8b62",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2753604523"
   },
   {
@@ -1541,10 +1541,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2017,
     "venue": "The Astrophysical Journal, 846(2), 122",
     "doi": "10.3847/1538-4357/aa80e5",
-    "citations": 188,
+    "citations": 189,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/1538-4357/aa80e5",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2736479339"
   },
   {
@@ -1556,7 +1556,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 66,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1051/0004-6361/201527516",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2280270007"
   },
   {
@@ -1568,7 +1568,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 208,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1051/0004-6361/201527423",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2214344414"
   },
   {
@@ -1580,7 +1580,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 383,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1126/science.aaf8296",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2525559626"
   },
   {
@@ -1592,7 +1592,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 110,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/0004-637x/805/2/125",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1621338982"
   },
   {
@@ -1601,10 +1601,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2015,
     "venue": "The Astrophysical Journal, 813(1), 41",
     "doi": "10.1088/0004-637x/813/1/41",
-    "citations": 141,
+    "citations": 142,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/0004-637x/813/1/41",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2189142187"
   },
   {
@@ -1616,7 +1616,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 40,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/0004-637x/814/1/43",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2260636318"
   },
   {
@@ -1628,7 +1628,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 73,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/0004-637x/808/1/102",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2157296744"
   },
   {
@@ -1640,7 +1640,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1017/s1743921316008061",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2519237524"
   },
   {
@@ -1652,7 +1652,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 56,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/0004-637x/794/2/165",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2163500003"
   },
   {
@@ -1661,10 +1661,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2014,
     "venue": "The Astrophysical Journal, 797(2), 76",
     "doi": "10.1088/0004-637x/797/2/76",
-    "citations": 84,
+    "citations": 83,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/0004-637x/797/2/76",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2017690860"
   },
   {
@@ -1676,7 +1676,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 118,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1051/0004-6361/201322961",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2124771336"
   },
   {
@@ -1688,7 +1688,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 45,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/0004-637x/787/2/148",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2149874853"
   },
   {
@@ -1700,7 +1700,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 145,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/nature13850",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1966610377"
   },
   {
@@ -1712,7 +1712,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 266,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/0067-0049/213/1/13",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2012883677"
   },
   {
@@ -1724,7 +1724,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 62,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/2041-8205/798/1/l2",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1992590079"
   },
   {
@@ -1736,7 +1736,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 127,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/0004-637x/770/2/151",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2120515464"
   },
   {
@@ -1748,7 +1748,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 179,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/0004-637x/768/2/159",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2123808593"
   },
   {
@@ -1760,7 +1760,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 121,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/2041-8205/769/1/l15",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2149035155"
   },
   {
@@ -1772,7 +1772,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1017/s1743921313008016",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2033676474"
   },
   {
@@ -1784,7 +1784,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 64,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/0004-637x/779/2/93",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2028532621"
   },
   {
@@ -1793,10 +1793,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2012,
     "venue": "The Astrophysical Journal Letters, 760(1), L17",
     "doi": "10.1088/2041-8205/760/1/l17",
-    "citations": 237,
+    "citations": 238,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/2041-8205/760/1/l17",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2038654940"
   },
   {
@@ -1808,7 +1808,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 104,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/0067-0049/195/2/21",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2050364659"
   },
   {
@@ -1820,7 +1820,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 39,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1088/0004-637x/724/1/493",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2078873427"
   },
   {
@@ -1832,7 +1832,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 128,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1086/524361",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2043672006"
   },
   {
@@ -1844,7 +1844,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 52,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1086/508920",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2046957257"
   }
 ];

@@ -8,7 +8,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d6ta04651g",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7171715264"
   },
   {
@@ -17,10 +17,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2025,
     "venue": "Nature Communications, 16(1), 385",
     "doi": "10.1038/s41467-024-55774-x",
-    "citations": 71,
+    "citations": 73,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41467-024-55774-x",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4406053336"
   },
   {
@@ -32,7 +32,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d5ce00640f",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4412993101"
   },
   {
@@ -44,7 +44,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d3ce01146a",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4389253034"
   },
   {
@@ -56,7 +56,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d3tc01826a",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4386303979"
   },
   {
@@ -68,7 +68,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 105,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d3cs00302g",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4386438860"
   },
   {
@@ -80,7 +80,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d3qm00678f",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4386059236"
   },
   {
@@ -92,7 +92,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3791/65619",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4381734620"
   },
   {
@@ -104,7 +104,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 12,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d2cc01031c",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4223589730"
   },
   {
@@ -116,7 +116,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 44,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/jacs.0c13459",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3133977031"
   },
   {
@@ -128,7 +128,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 44,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/adma.202007412",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3140815840"
   },
   {
@@ -140,7 +140,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 51,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.chemmater.0c04874",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3155397444"
   },
   {
@@ -149,10 +149,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2020,
     "venue": "Journal of the American Chemical Society, 142(31), 13278–13282",
     "doi": "10.1021/jacs.0c04277",
-    "citations": 84,
+    "citations": 85,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/jacs.0c04277",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3041163746"
   },
   {
@@ -161,10 +161,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2019,
     "venue": "Nature Communications, 10(1), 3620",
     "doi": "10.1038/s41467-019-11629-4",
-    "citations": 129,
+    "citations": 132,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41467-019-11629-4",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2968489961"
   },
   {
@@ -176,7 +176,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 19,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.inorgchem.9b00889",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2951079926"
   },
   {
@@ -188,7 +188,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 42,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acsami.8b19630",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2909789602"
   },
   {
@@ -200,7 +200,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 182,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/adma.201805293",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2907819203"
   },
   {
@@ -209,10 +209,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2017,
     "venue": "Journal of the American Chemical Society, 139(42), 15135–15141",
     "doi": "10.1021/jacs.7b07925",
-    "citations": 197,
+    "citations": 200,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/jacs.7b07925",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2759076196"
   },
   {
@@ -221,10 +221,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2017,
     "venue": "Journal of the American Chemical Society, 139(49), 17743–17746",
     "doi": "10.1021/jacs.7b10323",
-    "citations": 187,
+    "citations": 190,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/jacs.7b10323",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2768650853"
   },
   {
@@ -236,7 +236,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 37,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/c6ce02122k",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2550000184"
   },
   {
@@ -245,10 +245,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2013,
     "venue": "Journal of the American Chemical Society, 135(39), 14619–14626",
     "doi": "10.1021/ja4039642",
-    "citations": 419,
+    "citations": 425,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/ja4039642",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2005588386"
   },
   {
@@ -257,10 +257,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2012,
     "venue": "Nanoscale Research Letters, 7(1), 461",
     "doi": "10.1186/1556-276x-7-461",
-    "citations": 29,
+    "citations": 31,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1186/1556-276x-7-461",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2126491295"
   }
 ];

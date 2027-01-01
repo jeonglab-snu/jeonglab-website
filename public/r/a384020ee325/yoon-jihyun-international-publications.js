@@ -32,7 +32,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 30,
     "citationDatabase": "OpenAlex",
     "url": "https://pubs.acs.org/doi/10.1021/acs.jchemed.8b00663",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2912624035"
   },
   {
@@ -44,7 +44,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 10,
     "citationDatabase": "OpenAlex",
     "url": "https://www.ejmste.com/article/empathy-as-an-element-of-promoting-the-manifestation-of-group-creativity-and-survey-on-empathic-4859",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2672960319"
   },
   {

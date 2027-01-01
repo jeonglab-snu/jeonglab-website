@@ -8,7 +8,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 21,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s40299-013-0140-7",
-    "citationCheckedAt": "2026-12-25",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2017497142"
   },
   {
@@ -29,10 +29,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2005,
     "venue": "Science Education, 89(2), 314–334",
     "doi": "10.1002/sce.20053",
-    "citations": 244,
+    "citations": 246,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/sce.20053",
-    "citationCheckedAt": "2026-12-25",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2083703787"
   },
   {
@@ -44,7 +44,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 53,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/ed082p1558",
-    "citationCheckedAt": "2026-12-25",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2007207320"
   },
   {
@@ -53,10 +53,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2005,
     "venue": "International Journal of Science Education, 27(9), 1037–1058",
     "doi": "10.1080/09500690500038553",
-    "citations": 131,
+    "citations": 132,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/09500690500038553",
-    "citationCheckedAt": "2026-12-25",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2148685706"
   },
   {
@@ -68,7 +68,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 27,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/0950069042000205422",
-    "citationCheckedAt": "2026-12-25",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2091852598"
   },
   {
@@ -77,10 +77,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2004,
     "venue": "Research in Science Education, 34(1), 71–96",
     "doi": "10.1023/b:rise.0000021001.77568.b3",
-    "citations": 183,
+    "citations": 184,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1023/b:rise.0000021001.77568.b3",
-    "citationCheckedAt": "2026-12-25",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2115650503"
   }
 ];

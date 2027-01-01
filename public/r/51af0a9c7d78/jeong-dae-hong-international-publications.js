@@ -33,6 +33,17 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationUrl": "https://openalex.org/W7153438672"
   },
   {
+    "title": "Real-Time Monitoring of Aspirin Synthesis Using Raman Spectroscopy: A Kinetics Experiment for Physical Chemistry Laboratory",
+    "authors": "Wonki Son, Doohyun Baik, Sung Gun Lee, Dae Hong Jeong",
+    "year": 2026,
+    "venue": "Journal of Chemical Education, 103(2), 967–975",
+    "doi": "10.1021/acs.jchemed.5c00754",
+    "citations": 2,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1021/acs.jchemed.5c00754",
+    "citationUrl": "https://openalex.org/W7119552914"
+  },
+  {
     "title": "Robust preprocessing and peak extraction method for machine learning-based classification of surface-enhanced Raman spectroscopy",
     "authors": "Juno Hwang, Sungjun Kwak, Mi Sook Cho, Jang-Jon Lee, Dae Hong Jeong, Junghyo Jo",
     "year": 2026,
@@ -132,6 +143,17 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationUrl": "https://openalex.org/W4399359636"
   },
   {
+    "title": "Real‐Time Monitoring of Volatile Organic Compound‐Mediated Plant Intercommunication Using Surface‐Enhanced Raman Scattering Nanosensor",
+    "authors": "Yun Sik Choi, Won Ki Son, Hyuna Kwak, Jiyeun Park, Sumin Choi, Daeseob Sim, Min Gyeong Kim, Hyungsuk Kimm, Hokyoung Son, Dae Hong Jeong, Seon‐Yeong Kwak",
+    "year": 2024,
+    "venue": "Advanced Science, 12(7), e2412732",
+    "doi": "10.1002/advs.202412732",
+    "citations": 43,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1002/advs.202412732",
+    "citationUrl": "https://openalex.org/W4405762275"
+  },
+  {
     "title": "SERS detection of dopamine using metal-chelated Ag nanoshell",
     "authors": "Mingyeong Kim, Yun Sik Choi, Dae Hong Jeong",
     "year": 2024,
@@ -148,7 +170,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "Optics Express, 31(8), 12645",
     "doi": "10.1364/oe.485021",
-    "citations": 13,
+    "citations": 14,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1364/oe.485021",
     "citationUrl": "https://openalex.org/W4327983503"
@@ -192,7 +214,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2022,
     "venue": "Nature Nanotechnology, 18(2), 205–216",
     "doi": "10.1038/s41565-022-01274-2",
-    "citations": 188,
+    "citations": 191,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41565-022-01274-2",
     "citationUrl": "https://openalex.org/W4311675337"
@@ -203,7 +225,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2022,
     "venue": "Journal of Industrial and Engineering Chemistry, 108, 514–521",
     "doi": "10.1016/j.jiec.2022.01.033",
-    "citations": 33,
+    "citations": 34,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.jiec.2022.01.033",
     "citationUrl": "https://openalex.org/W4210464764"
@@ -225,7 +247,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2021,
     "venue": "Journal of Nanobiotechnology, 19(1), 73",
     "doi": "10.1186/s12951-021-00817-4",
-    "citations": 40,
+    "citations": 41,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1186/s12951-021-00817-4",
     "citationUrl": "https://openalex.org/W3134422311"
@@ -236,7 +258,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2021,
     "venue": "Scientific Reports, 11(1), 15985",
     "doi": "10.1038/s41598-021-95375-y",
-    "citations": 49,
+    "citations": 50,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41598-021-95375-y",
     "citationUrl": "https://openalex.org/W3192835091"
@@ -247,7 +269,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2021,
     "venue": "Applied Surface Science, 558, 149787",
     "doi": "10.1016/j.apsusc.2021.149787",
-    "citations": 19,
+    "citations": 21,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.apsusc.2021.149787",
     "citationUrl": "https://openalex.org/W3153201833"
@@ -258,7 +280,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2021,
     "venue": "Nanomaterials, 12(1), 33",
     "doi": "10.3390/nano12010033",
-    "citations": 61,
+    "citations": 62,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3390/nano12010033",
     "citationUrl": "https://openalex.org/W4200624871"
@@ -280,7 +302,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2021,
     "venue": "Sensors, 21(12), 4099",
     "doi": "10.3390/s21124099",
-    "citations": 34,
+    "citations": 35,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3390/s21124099",
     "citationUrl": "https://openalex.org/W3169279321"
@@ -341,6 +363,17 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationUrl": "https://openalex.org/W3093461832"
   },
   {
+    "title": "4-Mercaptobenzoic Acid Labeled Gold-Silver-Alloy-Embedded Silica Nanoparticles as an Internal Standard Containing Nanostructures for Sensitive Quantitative Thiram Detection",
+    "authors": "Xuan-Hung Pham, Eunil Hahm, Kim-Hung Huynh, Byung Sung Son, Hyung-Mo Kim, Dae Hong Jeong, Bong-Hyun Jun",
+    "year": 2019,
+    "venue": "International Journal of Molecular Sciences, 20(19), 4841",
+    "doi": "10.3390/ijms20194841",
+    "citations": 51,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.3390/ijms20194841",
+    "citationUrl": "https://openalex.org/W2976144931"
+  },
+  {
     "title": "Characterization and validation of multimodal annihilation-gamma/near-infrared/visible laparoscopic system",
     "authors": "Seong Hyun Song, Han Gyu Kang, Young Been Han, Ho-Young Lee, Dae-Hong Jeong, Soo Mee Kim, Seong Jong Hong",
     "year": 2019,
@@ -350,6 +383,17 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1117/1.jbo.24.9.096008",
     "citationUrl": "https://openalex.org/W2975138558"
+  },
+  {
+    "title": "Control of Silver Coating on Raman Label Incorporated Gold Nanoparticles Assembled Silica Nanoparticles",
+    "authors": "Xuan-Hung Pham, Eunil Hahm, Eunji Kang, Byung Sung Son, Yuna Ha, Hyung-Mo Kim, Dae Hong Jeong, Bong-Hyun Jun",
+    "year": 2019,
+    "venue": "International Journal of Molecular Sciences, 20(6), 1258",
+    "doi": "10.3390/ijms20061258",
+    "citations": 28,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.3390/ijms20061258",
+    "citationUrl": "https://openalex.org/W2922031901"
   },
   {
     "title": "Effect of Alkylamines on Morphology Control of Silver Nanoshells for Highly Enhanced Raman Scattering",
@@ -366,7 +410,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "title": "Graphical and SERS dual-modal identifier for encoding OBOC library",
     "authors": "Homan Kang, Yul Koh, Sinyoung Jeong, Chulhwan Jeong, Myeong Geun Cha, Min-Hye Oh, Jin-Kyoung Yang, Hyunmi Lee, Dae Hong Jeong, Bong-Hyun Jun, Hyejin Chang, Yong-Kweon Kim, Yoon-Sik Lee",
     "year": 2019,
-    "venue": "Sensors and Actuators B Chemical, 303, 127211",
+    "venue": "Sensors and Actuators B: Chemical, 303, 127211",
     "doi": "10.1016/j.snb.2019.127211",
     "citations": 10,
     "citationDatabase": "OpenAlex",
@@ -379,7 +423,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2019,
     "venue": "Optics & Laser Technology, 114, 171–178",
     "doi": "10.1016/j.optlastec.2019.02.002",
-    "citations": 70,
+    "citations": 71,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.optlastec.2019.02.002",
     "citationUrl": "https://openalex.org/W2911894106"
@@ -394,6 +438,17 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/smll.201900613",
     "citationUrl": "https://openalex.org/W2937601339"
+  },
+  {
+    "title": "Sensitive and selective detection of 4-aminophenol in the presence of acetaminophen using gold–silver core–shell nanoparticles embedded in silica nanostructures",
+    "authors": "Xuan-Hung Pham, Eunil Hahm, Kim-Hung Huynh, Hyung-Mo Kim, Byung Sung Son, Dae Hong Jeong, Bong-Hyun Jun",
+    "year": 2019,
+    "venue": "Journal of Industrial and Engineering Chemistry, 83, 208–213",
+    "doi": "10.1016/j.jiec.2019.11.030",
+    "citations": 25,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1016/j.jiec.2019.11.030",
+    "citationUrl": "https://openalex.org/W2991151615"
   },
   {
     "title": "Size-controllable and uniform gold bumpy nanocubes for single-particle-level surface-enhanced Raman scattering sensitivity",
@@ -434,7 +489,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2018,
     "venue": "Scientific Reports, 8(1), 6290",
     "doi": "10.1038/s41598-018-24664-w",
-    "citations": 53,
+    "citations": 54,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41598-018-24664-w",
     "citationUrl": "https://openalex.org/W2807067628"
@@ -445,7 +500,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2018,
     "venue": "Journal of Alloys and Compounds, 779, 360–366",
     "doi": "10.1016/j.jallcom.2018.11.270",
-    "citations": 37,
+    "citations": 38,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.jallcom.2018.11.270",
     "citationUrl": "https://openalex.org/W2901094728"
@@ -454,9 +509,9 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "title": "Localized surface plasmon resonance biosensor using nanopatterned gold particles on the surface of an optical fiber",
     "authors": "Hyeong-Min Kim, Minhee Uh, Dae Hong Jeong, Ho-Young Lee, Jae-Hyoung Park, Seung-Ki Lee",
     "year": 2018,
-    "venue": "Sensors and Actuators B Chemical, 280, 183–191",
+    "venue": "Sensors and Actuators B: Chemical, 280, 183–191",
     "doi": "10.1016/j.snb.2018.10.059",
-    "citations": 113,
+    "citations": 114,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.snb.2018.10.059",
     "citationUrl": "https://openalex.org/W2897458263"
@@ -467,7 +522,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2018,
     "venue": "ACS Applied Materials & Interfaces, 10(47), 40748–40755",
     "doi": "10.1021/acsami.8b12640",
-    "citations": 66,
+    "citations": 68,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acsami.8b12640",
     "citationUrl": "https://openalex.org/W2899470780"
@@ -476,7 +531,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "title": "Real-time detection of prostate-specific antigens using a highly reliable fiber-optic localized surface plasmon resonance sensor combined with micro fluidic channel",
     "authors": "Hyeong-Min Kim, Jae-Hyoung Park, Dae Hong Jeong, Ho-Young Lee, Seung-Ki Lee",
     "year": 2018,
-    "venue": "Sensors and Actuators B Chemical, 273, 891–898",
+    "venue": "Sensors and Actuators B: Chemical, 273, 891–898",
     "doi": "10.1016/j.snb.2018.07.007",
     "citations": 72,
     "citationDatabase": "OpenAlex",
@@ -489,7 +544,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2018,
     "venue": "ACS Sensors, 3(1), 151–159",
     "doi": "10.1021/acssensors.7b00782",
-    "citations": 223,
+    "citations": 225,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acssensors.7b00782",
     "citationUrl": "https://openalex.org/W2777410013"
@@ -522,7 +577,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2017,
     "venue": "Applied Physics Letters, 111(17), 173103",
     "doi": "10.1063/1.4987021",
-    "citations": 41,
+    "citations": 42,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1063/1.4987021",
     "citationUrl": "https://openalex.org/W2766278400"
@@ -533,7 +588,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2017,
     "venue": "European Journal of Nanomedicine, 9(3-4), 91–104",
     "doi": "10.1515/ejnm-2017-0005",
-    "citations": 23,
+    "citations": 24,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1515/ejnm-2017-0005",
     "citationUrl": "https://openalex.org/W2756436508"
@@ -588,7 +643,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2017,
     "venue": "Nanomaterials, 7(1), 8",
     "doi": "10.3390/nano7010008",
-    "citations": 26,
+    "citations": 27,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3390/nano7010008",
     "citationUrl": "https://openalex.org/W2571070746"
@@ -599,7 +654,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2017,
     "venue": "Scientific Reports, 7(1), 1035",
     "doi": "10.1038/s41598-017-01020-y",
-    "citations": 42,
+    "citations": 44,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41598-017-01020-y",
     "citationUrl": "https://openalex.org/W2606140368"
@@ -621,7 +676,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2017,
     "venue": "PLoS ONE, 12(6), e0178651",
     "doi": "10.1371/journal.pone.0178651",
-    "citations": 23,
+    "citations": 24,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1371/journal.pone.0178651",
     "citationUrl": "https://openalex.org/W2620893531"
@@ -632,10 +687,21 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2017,
     "venue": "Advanced Healthcare Materials, 7(4), 1700870",
     "doi": "10.1002/adhm.201700870",
-    "citations": 25,
+    "citations": 26,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/adhm.201700870",
     "citationUrl": "https://openalex.org/W2775654853"
+  },
+  {
+    "title": "Analysis and Optimization of Antibody Immobilization for Immunoassay Using Fiber-Optic Localized Surface Plasmon Resonance Biosensors",
+    "authors": "Minhee Uh, Suel-Ki Kang, Jae-Hyoung Park, Dae Hong Jeong, Ho-Young Lee, Sang-Myung Lee, Seung-Kig Lee",
+    "year": 2016,
+    "venue": "Nanoscience and Nanotechnology Letters, 8(1), 8–12",
+    "doi": "10.1166/nnl.2016.2117",
+    "citations": 2,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1166/nnl.2016.2117",
+    "citationUrl": "https://openalex.org/W2383035727"
   },
   {
     "title": "Fabrication and independent control of patterned polymer gate for a few-layer WSe2 field-effect transistor",
@@ -676,7 +742,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2016,
     "venue": "ACS Sensors, 1(6), 645–649",
     "doi": "10.1021/acssensors.6b00053",
-    "citations": 89,
+    "citations": 91,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acssensors.6b00053",
     "citationUrl": "https://openalex.org/W2347061285"
@@ -698,7 +764,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2016,
     "venue": "RSC Advances, 6(54), 48644–48650",
     "doi": "10.1039/c6ra04296a",
-    "citations": 23,
+    "citations": 24,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/c6ra04296a",
     "citationUrl": "https://openalex.org/W2349074105"
@@ -709,7 +775,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2016,
     "venue": "Scientific Reports, 6(1), 26082",
     "doi": "10.1038/srep26082",
-    "citations": 44,
+    "citations": 45,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/srep26082",
     "citationUrl": "https://openalex.org/W2399547481"
@@ -720,7 +786,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2015,
     "venue": "Nature Communications, 6(1), 7109",
     "doi": "10.1038/ncomms8109",
-    "citations": 268,
+    "citations": 269,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/ncomms8109",
     "citationUrl": "https://openalex.org/W290599317"
@@ -786,7 +852,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2015,
     "venue": "Scientific Reports, 5(1), 10144",
     "doi": "10.1038/srep10144",
-    "citations": 36,
+    "citations": 38,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/srep10144",
     "citationUrl": "https://openalex.org/W2271837165"
@@ -797,7 +863,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2015,
     "venue": "Scientific Reports, 5(1), 9455",
     "doi": "10.1038/srep09455",
-    "citations": 93,
+    "citations": 94,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/srep09455",
     "citationUrl": "https://openalex.org/W2032209127"
@@ -817,7 +883,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "title": "Litmus-type thermochromic and solvatochromic sensors prepared with α-synuclein amyloid fibrils and polydiacetylene",
     "authors": "Jee Eun Yang, Soonkoo Lee, Ghibom Bhak, Minwoo Lee, Dae H. Jeong, Seunho Jung, Seung R. Paik",
     "year": 2015,
-    "venue": "Sensors and Actuators B Chemical, 227, 313–319",
+    "venue": "Sensors and Actuators B: Chemical, 227, 313–319",
     "doi": "10.1016/j.snb.2015.12.060",
     "citations": 18,
     "citationDatabase": "OpenAlex",
@@ -852,7 +918,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2015,
     "venue": "Biomaterials, 45, 81–92",
     "doi": "10.1016/j.biomaterials.2014.12.036",
-    "citations": 85,
+    "citations": 87,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.biomaterials.2014.12.036",
     "citationUrl": "https://openalex.org/W2079984987"
@@ -874,7 +940,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2014,
     "venue": "ACS Applied Materials & Interfaces, 6(15), 11859–11863",
     "doi": "10.1021/am503675x",
-    "citations": 59,
+    "citations": 60,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/am503675x",
     "citationUrl": "https://openalex.org/W2327499024"
@@ -918,7 +984,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2014,
     "venue": "Journal of Materials Chemistry B, 2(28), 4415–4421",
     "doi": "10.1039/c4tb00442f",
-    "citations": 63,
+    "citations": 64,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/c4tb00442f",
     "citationUrl": "https://openalex.org/W2150054218"
@@ -951,7 +1017,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2014,
     "venue": "ACS Applied Materials & Interfaces, 6(15), 12541–12549",
     "doi": "10.1021/am502435x",
-    "citations": 148,
+    "citations": 149,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/am502435x",
     "citationUrl": "https://openalex.org/W2322712435"
@@ -962,7 +1028,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2014,
     "venue": "Small, 10(15), 3007–3011",
     "doi": "10.1002/smll.201400527",
-    "citations": 59,
+    "citations": 60,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/smll.201400527",
     "citationUrl": "https://openalex.org/W2113075847"
@@ -973,7 +1039,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2013,
     "venue": "Rapid Communication in Photoscience, 2(2), 46–51",
     "doi": "10.5857/rcp.2013.2.2.46",
-    "citations": 2,
+    "citations": 3,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.5857/rcp.2013.2.2.46",
     "citationUrl": "https://openalex.org/W2053505475"
@@ -984,7 +1050,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2013,
     "venue": "New Journal of Chemistry, 37(5), 1378–1384",
     "doi": "10.1039/c3nj41170b",
-    "citations": 13,
+    "citations": 14,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/c3nj41170b",
     "citationUrl": "https://openalex.org/W2076119092"
@@ -995,7 +1061,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2013,
     "venue": "Advanced Functional Materials, 23(30), 3719–3727",
     "doi": "10.1002/adfm.201203726",
-    "citations": 153,
+    "citations": 154,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/adfm.201203726",
     "citationUrl": "https://openalex.org/W2005434755"
@@ -1028,7 +1094,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2012,
     "venue": "Journal of Nanoscience and Nanotechnology, 12(10), 7815–7821",
     "doi": "10.1166/jnn.2012.6218",
-    "citations": 33,
+    "citations": 34,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1166/jnn.2012.6218",
     "citationUrl": "https://openalex.org/W2332023081"
@@ -1039,7 +1105,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2012,
     "venue": "IEEE Sensors Journal, 13(1), 351–358",
     "doi": "10.1109/jsen.2012.2216520",
-    "citations": 18,
+    "citations": 19,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1109/jsen.2012.2216520",
     "citationUrl": "https://openalex.org/W1977932551"
@@ -1050,7 +1116,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2012,
     "venue": "Molecules, 17(3), 2474–2490",
     "doi": "10.3390/molecules17032474",
-    "citations": 92,
+    "citations": 93,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3390/molecules17032474",
     "citationUrl": "https://openalex.org/W2113641187"
@@ -1083,7 +1149,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2012,
     "venue": "Biosensors and Bioelectronics, 39(1), 346–351",
     "doi": "10.1016/j.bios.2012.08.013",
-    "citations": 173,
+    "citations": 175,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.bios.2012.08.013",
     "citationUrl": "https://openalex.org/W2012751087"
@@ -1105,7 +1171,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2012,
     "venue": "Advanced Functional Materials, 22(9), 1843–1849",
     "doi": "10.1002/adfm.201102930",
-    "citations": 149,
+    "citations": 150,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/adfm.201102930",
     "citationUrl": "https://openalex.org/W2038511802"
@@ -1127,7 +1193,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2011,
     "venue": "Chemical Communications, 47(8), 2306–2308",
     "doi": "10.1039/c0cc04415f",
-    "citations": 65,
+    "citations": 66,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/c0cc04415f",
     "citationUrl": "https://openalex.org/W2069606780"
@@ -1138,7 +1204,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2011,
     "venue": "Optical Engineering, 50(12), 1–9",
     "doi": "10.1117/1.3662418",
-    "citations": 50,
+    "citations": 51,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1117/1.3662418",
     "citationUrl": "https://openalex.org/W2004606603"
@@ -1248,7 +1314,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2009,
     "venue": "Advanced Materials, 21(43), 4357–4361",
     "doi": "10.1002/adma.200900480",
-    "citations": 42,
+    "citations": 43,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/adma.200900480",
     "citationUrl": "https://openalex.org/W2155231028"
@@ -1259,7 +1325,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2009,
     "venue": "Biomaterials, 30(23-24), 3915–3925",
     "doi": "10.1016/j.biomaterials.2009.03.059",
-    "citations": 60,
+    "citations": 61,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.biomaterials.2009.03.059",
     "citationUrl": "https://openalex.org/W2051819521"
@@ -1270,7 +1336,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2009,
     "venue": "Small, 6(1), 119–125",
     "doi": "10.1002/smll.200901459",
-    "citations": 207,
+    "citations": 209,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/smll.200901459",
     "citationUrl": "https://openalex.org/W2013850442"
@@ -1323,9 +1389,9 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "title": "Antimicrobial effects of silver nanoparticles",
     "authors": "Jun Sung Kim, Eunye Kuk, Kyeong Nam Yu, Jong-Ho Kim, Sung Jin Park, Hu Jang Lee, So Hyun Kim, Young Kyung Park, Yong Ho Park, Cheol-Yong Hwang, Yong-Kwon Kim, Yoon-Sik Lee, Dae Hong Jeong, Myung-Haing Cho",
     "year": 2007,
-    "venue": "Nanomedicine Nanotechnology Biology and Medicine, 3(1), 95–101",
+    "venue": "Nanomedicine: Nanotechnology, Biology and Medicine, 3(1), 95–101",
     "doi": "10.1016/j.nano.2006.12.001",
-    "citations": 5625,
+    "citations": 5683,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.nano.2006.12.001",
     "citationUrl": "https://openalex.org/W2146482929"
@@ -1336,7 +1402,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2007,
     "venue": "Ecotoxicology, 17(1), 37–45",
     "doi": "10.1007/s10646-007-0174-9",
-    "citations": 95,
+    "citations": 96,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s10646-007-0174-9",
     "citationUrl": "https://openalex.org/W2058783561"
@@ -1358,7 +1424,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2007,
     "venue": "Journal of Combinatorial Chemistry, 9(2), 237–244",
     "doi": "10.1021/cc0600831",
-    "citations": 96,
+    "citations": 97,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/cc0600831",
     "citationUrl": "https://openalex.org/W2023829746"
@@ -1380,7 +1446,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2006,
     "venue": "Analytical Chemistry, 78(19), 6967–6973",
     "doi": "10.1021/ac0607663",
-    "citations": 284,
+    "citations": 287,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/ac0607663",
     "citationUrl": "https://openalex.org/W2024832835"
@@ -1400,7 +1466,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "title": "Raman spectroscopic studies on interactions of water soluble cationic oxovanadyl (IV) meso-tetrakis(1-methylpyridium-4-yl) porphyrin with nucleic acids",
     "authors": "Dae Won Cho, Dae Hong Jeong, Jae-Hong Ko, Seog K. Kim, Minjoong Yoon",
     "year": 2005,
-    "venue": "Journal of Photochemistry and Photobiology A Chemistry, 174(3), 207–213",
+    "venue": "Journal of Photochemistry and Photobiology A: Chemistry, 174(3), 207–213",
     "doi": "10.1016/j.jphotochem.2005.02.011",
     "citations": 13,
     "citationDatabase": "OpenAlex",
@@ -1413,7 +1479,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2004,
     "venue": "Chemical Physics Letters, 397(1-3), 91–95",
     "doi": "10.1016/j.cplett.2004.07.112",
-    "citations": 102,
+    "citations": 104,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.cplett.2004.07.112",
     "citationUrl": "https://openalex.org/W2068225611"
@@ -1435,7 +1501,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2004,
     "venue": "The Journal of Physical Chemistry B, 108(34), 12724–12728",
     "doi": "10.1021/jp037973g",
-    "citations": 174,
+    "citations": 175,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/jp037973g",
     "citationUrl": "https://openalex.org/W2058187480"
@@ -1490,7 +1556,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2002,
     "venue": "Chemistry - A European Journal, 9(1), 58–75",
     "doi": "10.1002/chem.200390004",
-    "citations": 87,
+    "citations": 90,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/chem.200390004",
     "citationUrl": "https://openalex.org/W2071175344"
@@ -1512,7 +1578,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2002,
     "venue": "Journal of the American Chemical Society, 124(49), 14642–14654",
     "doi": "10.1021/ja020826w",
-    "citations": 258,
+    "citations": 260,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/ja020826w",
     "citationUrl": "https://openalex.org/W2009781414"
@@ -1589,7 +1655,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2000,
     "venue": "Angewandte Chemie International Edition, 39(8), 1458–1462",
     "doi": "10.1002/(sici)1521-3773(20000417)39:8<1458::aid-anie1458>3.0.co;2-e",
-    "citations": 369,
+    "citations": 374,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/(sici)1521-3773(20000417)39:8<1458::aid-anie1458>3.0.co;2-e",
     "citationUrl": "https://openalex.org/W1966287720"
@@ -1622,7 +1688,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2000,
     "venue": "Journal of the American Chemical Society, 123(1), 76–86",
     "doi": "10.1021/ja0009976",
-    "citations": 237,
+    "citations": 240,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/ja0009976",
     "citationUrl": "https://openalex.org/W2026465919"

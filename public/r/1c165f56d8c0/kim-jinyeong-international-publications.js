@@ -8,7 +8,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d6ta04651g",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7171715264",
     "published": "2026-09-01"
   },
@@ -18,10 +18,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2025,
     "venue": "Nature Communications, 16(1), 385",
     "doi": "10.1038/s41467-024-55774-x",
-    "citations": 71,
+    "citations": 73,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41467-024-55774-x",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4406053336",
     "published": "2025-01-04"
   },
@@ -34,7 +34,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d5ce00640f",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4412993101",
     "published": "2025-09-15"
   },
@@ -47,7 +47,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d3ce01146a",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4389253034",
     "published": "2024-01-02"
   },
@@ -60,7 +60,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d3tc01826a",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4386303979",
     "published": "2023-10-05"
   },
@@ -73,7 +73,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 105,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d3cs00302g",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4386438860",
     "published": "2023-09-18"
   },
@@ -86,7 +86,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d3qm00678f",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4386059236",
     "published": "2023-11-06"
   },
@@ -99,7 +99,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3791/65619",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4381734620",
     "published": "2023-06-23",
     "publishedOnline": true
@@ -113,7 +113,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 12,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d2cc01031c",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4223589730",
     "published": "2022-05-17"
   }

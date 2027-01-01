@@ -8,7 +8,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/asia.70735",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7154474310",
     "published": "2026-04"
   },
@@ -21,7 +21,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.orglett.5c05174",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7125679753",
     "published": "2026-02-06"
   },
@@ -34,7 +34,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acscatal.6c01569",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7163689254",
     "published": "2026-06-19"
   },
@@ -47,7 +47,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acsaem.6c02466",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7225752588",
     "published": "2026-11-23"
   },
@@ -60,7 +60,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.orglett.5c00124",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4407341300",
     "published": "2025-02-21"
   },
@@ -73,7 +73,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 26,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.accounts.4c00712",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4406048879",
     "published": "2025-01-21"
   },
@@ -86,7 +86,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acscatal.5c05612",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4417153768",
     "published": "2025-12-19"
   },
@@ -99,7 +99,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.orglett.5c02033",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4411695080",
     "published": "2025-07-11"
   },
@@ -112,7 +112,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.joc.3c02509",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4395038748",
     "published": "2024-05-03"
   },
@@ -125,7 +125,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.orglett.4c01703",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4400041676",
     "published": "2024-07-12"
   },
@@ -135,10 +135,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2024,
     "venue": "ACS Catalysis, 14(10), 7814–7845",
     "doi": "10.1021/acscatal.4c01333",
-    "citations": 22,
+    "citations": 23,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acscatal.4c01333",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4396668677",
     "published": "2024-05-17"
   },
@@ -151,7 +151,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1055/a-2317-6730",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4396499054",
     "published": "2024-10"
   },
@@ -164,7 +164,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 13,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/adsc.202300357",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4381187361",
     "published": "2023-07-04"
   },
@@ -174,11 +174,11 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "ChemSusChem, 16(11), e202300691",
     "doi": "10.1002/cssc.202300691",
-    "citations": 2,
+    "citations": 1,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/cssc.202300691",
-    "citationCheckedAt": "2026-12-16",
-    "citationUrl": "https://openalex.org/W4364375830",
+    "citationCheckedAt": "2027-01-01",
+    "citationUrl": "https://openalex.org/W4379967389",
     "published": "2023-06-09"
   },
   {
@@ -187,10 +187,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "Angewandte Chemie International Edition, 62(26), e202303460",
     "doi": "10.1002/anie.202303460",
-    "citations": 25,
+    "citations": 26,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/anie.202303460",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4366742793",
     "published": "2023-06-26"
   },
@@ -203,7 +203,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 12,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.orglett.3c01820",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4385230794",
     "published": "2023-08-04"
   },
@@ -216,7 +216,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 6,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3389/fphar.2023.1095955",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4366588934",
     "published": "2023-04-20"
   },
@@ -229,7 +229,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d2py01363k",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4311355834",
     "published": "2023-01-03"
   },
@@ -242,7 +242,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 6,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/cctc.202201138",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4313533094",
     "published": "2023-02-20"
   },
@@ -255,7 +255,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 6,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/chem.202202120",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4295279235",
     "published": "2022-12-09"
   },
@@ -268,7 +268,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/d2cp00063f",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4220929015",
     "published": "2022-04-20"
   },
@@ -281,7 +281,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 15,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/anie.202116154",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4210969685",
     "published": "2022-04-19"
   },
@@ -294,7 +294,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 32,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acscatal.2c01404",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4281550734",
     "published": "2022-06-17"
   }

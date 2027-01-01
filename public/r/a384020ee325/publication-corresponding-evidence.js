@@ -4,6 +4,7 @@ window.PUBLICATION_ROLE_EVIDENCE = {
   "jeong-dae-hong": {
     "10.1002/adfm.201203726": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2005434755"}],
     "10.1002/adhm.201700870": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2775654853"}],
+    "10.1002/advs.202412732": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4405762275"}],
     "10.1002/bkcs.10179": [{"role":"교신저자","label":"KCI","url":"https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001971035"}],
     "10.1002/jrs.6843": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4410825190"}],
     "10.1002/smll.200901459": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2013850442"}],
@@ -20,6 +21,7 @@ window.PUBLICATION_ROLE_EVIDENCE = {
     "10.1021/ac0607663": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2024832835"}],
     "10.1021/ac802037x": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2027918727"}],
     "10.1021/acs.analchem.4c00772": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4399359636"}],
+    "10.1021/acs.jchemed.5c00754": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W7119552914"}],
     "10.1021/acs.jpcc.5c04222": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4414172682"}],
     "10.1021/acsami.8b15674": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2912667040"}],
     "10.1021/acssensors.6b00053": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2347061285"}],
@@ -331,6 +333,7 @@ window.PUBLICATION_ROLE_EVIDENCE = {
     "10.1007/s11165-024-10160-x": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4391775999"}],
     "10.1007/s11165-026-10337-6": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W7161578504"}],
     "10.1080/0047231x.2026.2742520": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W7221548735"}],
+    "10.1080/0047231x.2026.2781147": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W7255089674"}],
     "10.1080/09500693.2026.2651920": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W7155363199"}],
     "10.21601/ijese/12299": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W4289078014"}],
     "10.29333/ejmste/81821": [{"role":"교신저자","label":"OpenAlex","url":"https://api.openalex.org/works/W2781723353"}],

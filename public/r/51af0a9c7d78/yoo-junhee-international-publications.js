@@ -5,10 +5,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2022,
     "venue": "Jurnal Pendidikan Fisika, 10(2), 75–92",
     "doi": "10.26618/jpf.v10i2.7639",
-    "citations": 8,
+    "citations": 9,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.26618/jpf.v10i2.7639",
-    "citationCheckedAt": "2026-12-25",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4312858823"
   },
   {
@@ -20,7 +20,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.29333/ejmste/12455",
-    "citationCheckedAt": "2026-12-25",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4295359919"
   },
   {
@@ -29,10 +29,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2016,
     "venue": "Physical Review Physics Education Research, 12(2), 020143",
     "doi": "10.1103/physrevphyseducres.12.020143",
-    "citations": 76,
+    "citations": 79,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1103/physrevphyseducres.12.020143",
-    "citationCheckedAt": "2026-12-25",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2563279640"
   },
   {
@@ -44,7 +44,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 9,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1121/1.2218983",
-    "citationCheckedAt": "2026-12-25",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1999975489"
   },
   {
@@ -56,7 +56,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 38,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1250/ast.25.406",
-    "citationCheckedAt": "2026-12-25",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2084335636"
   }
 ];

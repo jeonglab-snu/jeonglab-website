@@ -5,10 +5,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2026,
     "venue": "Atmospheric chemistry and physics, 26(9), 6427–6448",
     "doi": "10.5194/acp-26-6427-2026",
-    "citations": 0,
+    "citations": 1,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.5194/acp-26-6427-2026",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4410333942",
     "published": "2026-05-12"
   },
@@ -21,7 +21,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 7,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.5194/acp-26-6683-2026",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7161561115",
     "published": "2026-05-18"
   },
@@ -34,7 +34,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 1,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.atmosenv.2026.122198",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7165783429",
     "published": "2026-10"
   },
@@ -47,7 +47,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.5194/acp-26-4439-2026",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7147567781",
     "published": "2026-04-01"
   },
@@ -60,7 +60,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1073/pnas.2534130123",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7161556461",
     "published": "2026-05-26"
   },
@@ -70,10 +70,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2025,
     "venue": "Science Advances, 11(11), eadr2616",
     "doi": "10.1126/sciadv.adr2616",
-    "citations": 67,
+    "citations": 68,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1126/sciadv.adr2616",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4408423656",
     "published": "2025-03-14"
   },
@@ -86,7 +86,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.5194/gmd-18-6737-2025",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4414747670",
     "published": "2025-10-02"
   },
@@ -99,7 +99,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.est.5c08113",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7117255597",
     "published": "2026-01-13"
   },
@@ -109,10 +109,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2024,
     "venue": "Atmospheric chemistry and physics, 24(19), 11365–11389",
     "doi": "10.5194/acp-24-11365-2024",
-    "citations": 13,
+    "citations": 14,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.5194/acp-24-11365-2024",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4403339643",
     "published": "2024-10-11"
   },
@@ -125,7 +125,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 12,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2023jd040434",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4394781475",
     "published": "2024-04-28"
   },
@@ -138,7 +138,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 42,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.5194/acp-24-8943-2024",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4401596522",
     "published": "2024-08-15"
   },
@@ -148,10 +148,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "Journal of Geophysical Research Atmospheres, 128(8), e2022JD037257",
     "doi": "10.1029/2022jd037257",
-    "citations": 13,
+    "citations": 14,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2022jd037257",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4361293162",
     "published": "2023-04-27"
   },
@@ -161,10 +161,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "Geoscientific model development, 16(13), 3893–3906",
     "doi": "10.5194/gmd-16-3893-2023",
-    "citations": 17,
+    "citations": 18,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.5194/gmd-16-3893-2023",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4384030260",
     "published": "2023-07-12"
   },
@@ -177,7 +177,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 32,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2022ms003458",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4383262790",
     "published": "2023-07"
   },
@@ -190,7 +190,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 20,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2022jd037935",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4366410434",
     "published": "2023-05-16"
   },
@@ -203,7 +203,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 37,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.est.3c02823",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4386467403",
     "published": "2023-09-19"
   },
@@ -216,7 +216,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.atmosenv.2023.119644",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4319765820",
     "published": "2023-04"
   },
@@ -229,7 +229,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 30,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.est.2c05376",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4317951999",
     "published": "2023-02-07"
   },
@@ -242,7 +242,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 88,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1029/2021ms002889",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4281250027",
     "published": "2022-06"
   }

@@ -1,1967 +1,1660 @@
-# 연구자 포트폴리오 OpenAlex 새 논문 후보 (2026-12-16). 사이트에는 아직 넣지 않았습니다.
+# 연구자 포트폴리오 OpenAlex 새 논문 후보 (2027-01-01). 사이트에는 아직 넣지 않았습니다.
 # likely: 논문의 저자 ORCID가 연구자 ORCID와 같음. check: ORCID로 확인되지 않음 — 동명이인일 수 있어 정대홍 교수 확인 필요.
 # 확인한 논문은 해외 목록과 data/researchers.json 에 함께 넣고, 아닌 논문은 excluded.yaml 에 이유와 함께 적습니다.
 # snapshot_new: OpenAlex 저자 ID로 목록을 보여 주는 연구자에게 이번에 새로 나타난 논문 (화면에 자동 반영됨, 확인용).
-candidates: []
-snapshot_new:
-  - researcher: A5006933139
-    title: Structural and electrochemical properties of Mn-based DRX cathodes via metal composition control
+candidates:
+  - researcher: ha-minsu
+    name: 하민수
+    title: DISTRACTOR SELECTIONS, CONFIDENCE JUDGMENTS, AND REASONING PROCESSES AMONG FILIPINO PRE-SERVICE SCIENCE TEACHERS
     year: 2026
-    doi: 10.1039/d6ra01437b
-    openalex: https://openalex.org/W7207753792
-  - researcher: A5006933139
-    title: Composition Engineering of Mn-Based Disordered Rocksalt for Understanding Electrode Degradation Behavior
+    venue: Journal of Baltic Science Education, 25(6), 1004
+    doi: 10.33225/jbse/26.25.1004
+    authors: Chelcea Mae Lagmay Darang, Sarah Meilani Fadillah, Rico Aquino Reyes, Joshua Joye Odon Caguioa, Minsu Ha
+    citations: 0
+    openalex: https://openalex.org/W7253696476
+    affiliation: Seoul National University, South Korea
+    confidence: likely
+  - researcher: ha-minsu
+    name: 하민수
+    title: Development of Education for Sustainable Development-Oriented Virtual Learning Media to Enhance Students’ Numeracy Literacy and Science Motivation
     year: 2026
-    doi: 10.1021/acsami.6c16379
-    openalex: https://openalex.org/W7213624185
-  - researcher: A5006933139
-    title: Robust preprocessing and peak extraction method for machine learning-based classification of surface-enhanced Raman spectroscopy
+    venue: Jurnal IPA & Pembelajaran IPA, 10(4), 1097–1112
+    doi: 10.24815/jipi.v10i4.3811
+    authors: Anita Anita, Fenny Roshayanti, Ary Susatyo Nugroho, Minsu Ha
+    citations: 0
+    openalex: https://openalex.org/W7255069817
+    affiliation: ''
+    confidence: likely
+  - researcher: shim-jimin
+    name: 심지민
+    title: Structural-interfacial co-stabilization of high-nickel cathodes enabled by a multifunctional covalent binder network
     year: 2026
-    doi: 10.1016/j.chemolab.2026.105902
-    openalex: https://openalex.org/W7213229001
-  - researcher: A5006933139
-    title: Identifying Lithium Percolation Network Connectivity Induced by Fluorination in Mn-Based Disordered Rocksalt Cathodes
+    venue: Chemical Engineering Journal, 549, 182444
+    doi: 10.1016/j.cej.2026.182444
+    authors: Yeong Hun Jeong, Jimin Shim
+    citations: 0
+    openalex: https://openalex.org/W7214533998
+    affiliation: Department of Chemistry Education, Seoul National University, Seoul, 08826, Republic of Korea
+    confidence: likely
+  - researcher: kwon-seungryong
+    name: 권승룡
+    title: 'Recent Progress in Soft‐Material‐Enabled Self‐Powered Sensors: Electrochemical Principles and Operating Strategies'
     year: 2026
-    doi: 10.1021/acs.chemmater.6c00779
-    openalex: https://openalex.org/W7169777541
-  - researcher: A5006933139
-    title: Molecular affinity–driven SERS detection of natural dyes using metal coordination
+    venue: Advanced Materials Technologies, e71589
+    doi: 10.1002/admt.71589
+    authors: Jeongse Yun, Sieun Kim, Seung‐Ryong Kwon
+    citations: 0
+    openalex: https://openalex.org/W7255217613
+    affiliation: Department of Chemistry Gyeongsang National University  Jinju South Korea | Research Institute of Molecular Alchemy Gyeongsang National University  Jinju South Korea
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    list: 인포스피어 사업단
+    title: Effect of the urban environment on the growth and reproduction of creeping woodsorrel, Oxalis corniculata L.
     year: 2026
-    doi: 10.1016/j.dyepig.2026.113786
-    openalex: https://openalex.org/W7153438672
-  - researcher: A5006933139
-    title: Moisture‐Tolerant, Lithiophilic Artificial Solid Electrolyte Interphase Enables Ambient‐Processable Lithium Metal Anodes
+    venue: Urban Ecosystems, 29(5), 283
+    doi: 10.1007/s11252-026-02146-6
+    authors: Sujin Park, SiHun Lee, Jae Geun Kim
+    citations: 0
+    openalex: https://openalex.org/W7220673843
+    affiliation: >-
+      Center for Education Research, Seoul National University, Seoul, 08826, Republic of Korea | Department of Biology Education, Seoul National University, Seoul, 08826, Republic of Korea |
+      Department of Science Education, Graduate School, Seoul National University, Seoul, 08826, Republic of Korea | Graduate School of Interdisciplinary Program in Environmental Education, Seoul
+      National University, Seoul, Republic of Korea
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    list: 인포스피어 사업단
+    title: 'Two newly reported pollinator species of Dasyhelea (Diptera: Ceratopogonidae) from flowers of Aristolochia contorta Bunge in Korea'
+    year: 2026
+    venue: Journal of Asia-Pacific Entomology, 29(2), 102565
+    doi: 10.1016/j.aspen.2026.102565
+    authors: Woo Jun Bang, Jun-Ho Lee, Si-Hyun Park, Jae Geun Kim, Hangah Lim, Sang-Gyu Kim, Hyojoong Kim, Heung Sik Lee, Seunggwan Shin
+    citations: 1
+    openalex: https://openalex.org/W7160623607
+    affiliation: >-
+      Center for Education Research, Seoul National University, Seoul 08826, the Republic of Korea | Department of Biology Education, Seoul National University, Seoul 08826, the Republic of Korea |
+      Department of Science Education, Graduate School, Seoul National University, Seoul 08826, the Republic of Korea
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    list: 인포스피어 사업단
+    title: Effects of flood frequency and bank types on plant species composition in riparian wetlands
     year: 2025
-    doi: 10.1002/aenm.202505981
-    openalex: https://openalex.org/W4416732768
-  - researcher: A5006933139
-    title: Unraveling Two Distinct Spectral Features in the SERS Spectrum of Dopamine
+    venue: Journal of Ecology and Environment, 49
+    doi: 10.5141/jee.25.088
+    authors: Kun Woo Kim, Jae Geun Kim
+    citations: 0
+    openalex: https://openalex.org/W7117307178
+    affiliation: >-
+      Center for Education Research, Seoul National University, Seoul 08826, Republic of Korea | Department of Biology Education, Seoul National University, Seoul 08826, Republic of Korea | Department
+      of Science Education, Graduate School, Seoul National University, Seoul 08826, Republic of Korea
+    confidence: likely
+  - researcher: yu-junhua
+    name: 유준화
+    list: 인포스피어 사업단
+    title: 2D MOFs nanosheets derived from 2D LDHs as a multifunctional sensitizer for sono-photodynamic therapy-mediated tumor treatment
     year: 2025
-    doi: 10.1021/acs.jpcc.5c04222
-    openalex: https://openalex.org/W4414172682
-  - researcher: A5006933139
-    title: One-Step Synthesis of Roughened Ag Nanoshells with Internal Standards for Label-Free SERS Detection of Environmental Contaminants
-    year: 2025
-    doi: 10.1021/acsanm.5c02071
-    openalex: https://openalex.org/W4412391183
-  - researcher: A5006933139
-    title: Conformational Equilibrium of Cysteamine on Silver Metal Surface Studied by Surface‐Enhanced Raman Scattering
-    year: 2025
-    doi: 10.1002/jrs.6843
-    openalex: https://openalex.org/W4410825190
-  - researcher: A5006933139
-    title: Synthesis of Porous Au-Shell-Coated Silica Nanoparticles (SiO 2 @Au@AuPS) under Mild Conditions for Photothermal Therapy and Chemotherapy of Cancer Cells
-    year: 2025
-    doi: 10.1021/acsanm.4c06900
-    openalex: https://openalex.org/W4406864986
-  - researcher: A5006933139
-    title: Optimized amounts of excess Li in cation-disordered rocksalt cathodes assisted by carbon nanotubes
-    year: 2025
-    doi: 10.1039/d5ta02962g
-    openalex: https://openalex.org/W4412637905
-  - researcher: A5006933139
-    title: Chiral-Induced Surface-Enhanced Raman Optical Activity on a Single-Particle Substrate
-    year: 2024
-    doi: 10.1021/acs.analchem.4c00772
-    openalex: https://openalex.org/W4399359636
-  - researcher: A5006933139
-    title: SERS detection of dopamine using metal-chelated Ag nanoshell
-    year: 2024
-    doi: 10.1039/d4ra00476k
-    openalex: https://openalex.org/W4396533500
-  - researcher: A5006933139
-    title: Mercury Ion-Responsive Coalescence of Silver Nanoparticles on a Silica Nanoparticle Core for Surface-Enhanced Raman Scattering Sensing
-    year: 2023
-    doi: 10.1021/acsanm.3c04843
-    openalex: https://openalex.org/W4389330136
-  - researcher: A5006933139
-    title: SERS detection of shikonin dye by metal-coordinated tethering on gold nanofilm
-    year: 2023
-    doi: 10.1016/j.dyepig.2023.111296
-    openalex: https://openalex.org/W4362640042
-  - researcher: A5006933139
-    title: Enhancement of the signal-to-noise ratio in fiber-optics based SERS detection by rough-cutting the end surface
-    year: 2023
-    doi: 10.1364/oe.485021
-    openalex: https://openalex.org/W4327983503
-  - researcher: A5006933139
-    title: In vivo surface-enhanced Raman scattering nanosensor for the real-time monitoring of multiple stress signalling molecules in plants
-    year: 2022
-    doi: 10.1038/s41565-022-01274-2
-    openalex: https://openalex.org/W4311675337
-  - researcher: A5006933139
-    title: The Suitability and Characteristics Analysis of Key Science Inquiry Activities in the 2015 National Science Curriculum in Korea
-    year: 2022
-    doi: 10.1163/23641177-bja10043
-    openalex: https://openalex.org/W4293062426
-  - researcher: A5006933139
-    title: Highly sensitive near-infrared SERS nanoprobes for in vivo imaging using gold-assembled silica nanoparticles with controllable nanogaps
-    year: 2022
-    doi: 10.1186/s12951-022-01327-7
-    openalex: https://openalex.org/W4221090520
-  - researcher: A5006933139
-    title: Iridium-cobalt mixed oxide electrode for efficient chlorine evolution in dilute chloride solutions
-    year: 2022
-    doi: 10.1016/j.jiec.2022.01.033
-    openalex: https://openalex.org/W4210464764
-  - researcher: A5006933139
-    title: Lateral Flow Immunoassay with Quantum-Dot-Embedded Silica Nanoparticles for Prostate-Specific Antigen Detection
-    year: 2021
-    doi: 10.3390/nano12010033
-    openalex: https://openalex.org/W4200624871
-  - researcher: A5006933139
-    title: Design and validation of fiber optic localized surface plasmon resonance sensor for thyroglobulin immunoassay with high sensitivity and rapid detection
-    year: 2021
-    doi: 10.1038/s41598-021-95375-y
-    openalex: https://openalex.org/W3192835091
-  - researcher: A5006933139
-    title: Silver-Assembled Silica Nanoparticles in Lateral Flow Immunoassay for Visual Inspection of Prostate-Specific Antigen
-    year: 2021
-    doi: 10.3390/s21124099
-    openalex: https://openalex.org/W3169279321
-  - researcher: A5006933139
-    title: Recent Advances in Surface-Enhanced Raman Scattering Magnetic Plasmonic Particles for Bioapplications
-    year: 2021
-    doi: 10.3390/nano11051215
-    openalex: https://openalex.org/W3159718682
-  - researcher: A5006933139
-    title: High-throughput multiplex analysis method based on Fluorescence–SERS quantum Dot-Embedded silver bumpy nanoprobes
-    year: 2021
-    doi: 10.1016/j.apsusc.2021.149787
-    openalex: https://openalex.org/W3153201833
-  - researcher: A5006933139
-    title: Au–Ag assembled on silica nanoprobes for visual semiquantitative detection of prostate-specific antigen
-    year: 2021
-    doi: 10.1186/s12951-021-00817-4
-    openalex: https://openalex.org/W3134422311
-  - researcher: A5006933139
-    title: Template-Assisted Plasmonic Nanogap Shells for Highly Enhanced Detection of Cancer Biomarkers
-    year: 2021
-    doi: 10.3390/ijms22041752
-    openalex: https://openalex.org/W3129100200
-  - researcher: A5006933139
-    title: Surface Modification of a Stable CdSeZnS/ZnS Alloy Quantum Dot for Immunoassay
+    venue: Chemical Engineering Journal, 505, 159771
+    doi: 10.1016/j.cej.2025.159771
+    authors: Tingting Hu, Tao Wang, Yu Yang, Chun Yu, Junhua Yu, Ruizheng Liang, Weiping Ji
+    citations: 32
+    openalex: https://openalex.org/W4406602297
+    affiliation: Department of Genaral Surgery, The Quzhou Affiliated Hospital of Wenzhou Medical University, Quzhou People’s Hospital, Quzhou, Zhejiang, 324002, PR China
+    confidence: likely
+  - researcher: kwon-woojin
+    name: 권우진
+    title: Grain Growth Revealed by Multi-wavelength Analysis of Non-axisymmetric Substructures in the Protostellar Disk WL 17
     year: 2020
-    doi: 10.1155/2020/4937049
-    openalex: https://openalex.org/W3093461832
-  - researcher: A5006933139
-    title: Enzyme-amplified SERS immunoassay with Ag-Au bimetallic SERS hot spots
+    venue: The Bulletin of The Korean Astronomical Society, 45(1)
+    doi: ''
+    authors: Ilseung Han, Woojin Kwon, Yusuke Aso
+    citations: 0
+    openalex: https://openalex.org/W3131498498
+    affiliation: ''
+    confidence: likely
+  - researcher: kwon-woojin
+    name: 권우진
+    title: BISTROs and Varying Magnetic Fields with Density in Serpens Main
     year: 2020
-    doi: 10.1007/s12274-020-3014-3
-    openalex: https://openalex.org/W3086561286
-  - researcher: A5006933139
-    title: Comparison of measurement protocol for biosensors using fiber optic localized surface plasmon resonance sensor
+    venue: The Bulletin of The Korean Astronomical Society, 45(1)
+    doi: ''
+    authors: Woojin Kwon
+    citations: 0
+    openalex: https://openalex.org/W3132756891
+    affiliation: ''
+    confidence: likely
+  - researcher: kwon-woojin
+    name: 권우진
+    title: Two distinct types of dust polarization in the disk and its vicinity around the protostar TMC-1A
     year: 2020
-    doi: 10.1016/j.yofte.2020.102324
-    openalex: https://openalex.org/W3046902338
-  - researcher: A5006933139
-    title: Sensitive detection of virus with broad dynamic range based on highly bright quantum dot-embedded nanoprobe and magnetic beads
-    year: 2020
-    doi: 10.1016/j.jiec.2020.07.030
-    openalex: https://openalex.org/W3046180121
-  - researcher: A5006933139
-    title: The Effect of Modeling Activities Using Smart Device in the Class of Middle School on the Molecular Movement and Phase Change
-    year: 2020
-    doi: 10.22251/jlcci.2020.20.3.21
-    openalex: https://openalex.org/W3006887070
-  - researcher: A5006933139
-    title: Development of Data-Driven Science Inquiry Model and Strategy for Cultivating Knowledge-Information-Processing Competency
-    year: 2020
-    doi: 10.14697/jkase.2020.40.6.657
-    openalex: https://openalex.org/W3154496445
-  - researcher: A5006933139
-    title: Graphical and SERS dual-modal identifier for encoding OBOC library
-    year: 2019
-    doi: 10.1016/j.snb.2019.127211
-    openalex: https://openalex.org/W2979207588
-  - researcher: A5006933139
-    title: Characterization and validation of multimodal annihilation-gamma/near-infrared/visible laparoscopic system
-    year: 2019
-    doi: 10.1117/1.jbo.24.9.096008
-    openalex: https://openalex.org/W2975138558
-  - researcher: A5006933139
-    title: A study on the Direction of Integrated Education through Integrated Case Analysis
-    year: 2019
-    doi: 10.22251/jlcci.2019.19.11.889
-    openalex: https://openalex.org/W2950932341
-  - researcher: A5006933139
-    title: 'Construction of Learning Progression for the Modeling Activities in Science Education: Focused on the Molecular Movement and Phase Change'
-    year: 2019
-    doi: 10.22251/jlcci.2019.19.10.21
-    openalex: https://openalex.org/W2950030144
-  - researcher: A5006933139
-    title: Size-controllable and uniform gold bumpy nanocubes for single-particle-level surface-enhanced Raman scattering sensitivity
-    year: 2019
-    doi: 10.1039/c9cp00138g
-    openalex: https://openalex.org/W2922023016
-  - researcher: A5006933139
-    title: Reaction Kinetics‐Mediated Control over Silver Nanogap Shells as Surface‐Enhanced Raman Scattering Nanoprobes for Detection of Alzheimer's Disease Biomarkers
-    year: 2019
-    doi: 10.1002/smll.201900613
-    openalex: https://openalex.org/W2937601339
-  - researcher: A5006933139
-    title: Two-dimensional SERS encoding method for on-bead peptide sequencing in high-throughput bioanalysis
-    year: 2019
-    doi: 10.1039/c8cc10224d
-    openalex: https://openalex.org/W2913604082
-  - researcher: A5006933139
-    title: Improved stability of gold nanoparticles on the optical fiber and their application to refractive index sensor based on localized surface plasmon resonance
-    year: 2019
-    doi: 10.1016/j.optlastec.2019.02.002
-    openalex: https://openalex.org/W2911894106
-  - researcher: A5006933139
-    title: Effect of Alkylamines on Morphology Control of Silver Nanoshells for Highly Enhanced Raman Scattering
-    year: 2019
-    doi: 10.1021/acsami.8b15674
-    openalex: https://openalex.org/W2912667040
-  - researcher: A5006933139
-    title: Fabrication of Remarkably Bright QD Densely‐Embedded Silica Nanoparticle
-    year: 2019
-    doi: 10.1002/bkcs.11629
-    openalex: https://openalex.org/W2911042374
-  - researcher: A5006933139
-    title: Development Worksheet and Rubric for System Thinking Assesment -Focused on the Earth System Unit in ‘Integrated Science’
-    year: 2019
-    doi: 10.15737/ssj.13.1.201902.78
-    openalex: https://openalex.org/W2967174137
-  - researcher: A5006933139
-    title: Trends of Core Competence-related Research on Science Education in Korea
-    year: 2019
-    doi: 10.15737/ssj.13.4.201911.359
-    openalex: https://openalex.org/W2996161792
-  - researcher: A5006933139
-    title: 'Limits of STEAM Education and its Improvement Alternative : Based on the Viewpoints of STEAM Expert Teachers'
-    year: 2019
-    doi: 10.14697/jkase.2019.39.5.573
-    openalex: https://openalex.org/W2998009321
-  - researcher: A5006933139
-    title: Gold-silver bimetallic nanoparticles with a Raman labeling chemical assembled on silica nanoparticles as an internal-standard-containing nanoprobe
-    year: 2018
-    doi: 10.1016/j.jallcom.2018.11.270
-    openalex: https://openalex.org/W2901094728
-  - researcher: A5006933139
-    title: Multilayer Ag-Embedded Silica Nanostructure as a Surface-Enhanced Raman Scattering-Based Chemical Sensor with Dual-Function Internal Standards
-    year: 2018
-    doi: 10.1021/acsami.8b12640
-    openalex: https://openalex.org/W2899470780
-  - researcher: A5006933139
-    title: Localized surface plasmon resonance biosensor using nanopatterned gold particles on the surface of an optical fiber
-    year: 2018
-    doi: 10.1016/j.snb.2018.10.059
-    openalex: https://openalex.org/W2897458263
-  - researcher: A5006933139
-    title: 중학교 교과서에 도입된 용해도 측정 실험의 한계점 분석 및 대체 실험 제안
-    year: 2018
+    venue: The Bulletin of The Korean Astronomical Society, 45(1)
     doi: ''
-    openalex: https://openalex.org/W3182747730
-  - researcher: A5006933139
-    title: Assembly of Plasmonic and Magnetic Nanoparticles with Fluorescent Silica Shell Layer for Tri-functional SERS-Magnetic-Fluorescence Probes and Its Bioapplications
-    year: 2018
-    doi: 10.1038/s41598-018-32044-7
-    openalex: https://openalex.org/W2889653641
-  - researcher: A5006933139
-    title: Real-time detection of prostate-specific antigens using a highly reliable fiber-optic localized surface plasmon resonance sensor combined with micro fluidic channel
-    year: 2018
-    doi: 10.1016/j.snb.2018.07.007
-    openalex: https://openalex.org/W2811491635
-  - researcher: A5006933139
-    title: Enzyme-catalyzed Ag Growth on Au Nanoparticle-assembled Structure for Highly Sensitive Colorimetric Immunoassay
-    year: 2018
-    doi: 10.1038/s41598-018-24664-w
-    openalex: https://openalex.org/W2807067628
-  - researcher: A5006933139
-    title: Au ion-mediated self-assembled tyrosine-rich peptide nanostructure embedded with gold nanoparticle satellites
-    year: 2018
-    doi: 10.1016/j.jiec.2018.04.007
-    openalex: https://openalex.org/W2797230003
-  - researcher: A5006933139
-    title: Subnanomolar Sensitivity of Filter Paper-Based SERS Sensor for Pesticide Detection by Hydrophobicity Change of Paper Surface
-    year: 2018
-    doi: 10.1021/acssensors.7b00782
-    openalex: https://openalex.org/W2777410013
-  - researcher: A5006933139
-    title: A Study of Science Teachers’ Perception on Knowledge Information Processing Competency
-    year: 2018
-    doi: 10.14697/jkase.2018.38.5.693
-    openalex: https://openalex.org/W2903930499
-  - researcher: A5006933139
-    title: Limit Analysis of Solubility Measurement in Middle School Textbooks and Proposal of Alternate Method
-    year: 2018
-    doi: 10.15737/ssj.12.3.201810.367
-    openalex: https://openalex.org/W2912184862
-  - researcher: A5006933139
-    title: Role and Characteristics of Digital Inquiry Instruments in Respect of Affordance :Focused on Science Inquiry Activity
-    year: 2018
-    doi: 10.15737/ssj.12.2.201806.274
-    openalex: https://openalex.org/W2950482468
-  - researcher: A5006933139
-    title: Development of Experiment Materials for Superhydrophobic Effect of Lotus Leaf Structure
-    year: 2018
-    doi: 10.15737/ssj.12.3.201810.291
-    openalex: https://openalex.org/W2952912640
-  - researcher: A5006933139
-    title: Review of Recent Studies on Chemical Experiments and Suggestions for their Implementation in School Education
-    year: 2018
-    doi: 10.15737/ssj.12.4.201812.399
-    openalex: https://openalex.org/W2966775676
-  - researcher: A5006933139
-    title: Observation on Nonideality of Boiling Point Elevation and Microscopic Model
-    year: 2018
-    doi: 10.15737/ssj.12.2.201806.226
-    openalex: https://openalex.org/W2968887452
-  - researcher: A5006933139
-    title: Analysis of Middle School Students’ Difficulties in Science Inquiry Activity in View of Knowledge and Information Processing Competence
-    year: 2018
-    doi: 10.14697/jkase.2018.38.3.441
-    openalex: https://openalex.org/W2990293700
-  - researcher: A5006933139
-    title: 'The Difference of Gestures between Scientists and Middle School Students in Scientific Discourse: Focus on Molecular Movement and the Change in State of Material'
-    year: 2018
-    doi: 10.14697/jkase.2018.38.2.273
-    openalex: https://openalex.org/W3041576616
-  - researcher: A5006933139
-    title: Ultrasensitive NIR‐SERRS Probes with Multiplexed Ratiometric Quantification for In Vivo Antibody Leads Validation
-    year: 2017
-    doi: 10.1002/adhm.201700870
-    openalex: https://openalex.org/W2775654853
-  - researcher: A5006933139
-    title: Electrical and thermoelectric transport by variable range hopping in reduced graphene oxide
-    year: 2017
-    doi: 10.1063/1.4987021
-    openalex: https://openalex.org/W2766278400
-  - researcher: A5006933139
-    title: Endoscopic imaging using surface-enhanced Raman scattering
-    year: 2017
-    doi: 10.1515/ejnm-2017-0005
-    openalex: https://openalex.org/W2756436508
-  - researcher: A5006933139
-    title: A dual modal silver bumpy nanoprobe for photoacoustic imaging and SERS multiplexed identification of in vivo lymph nodes
-    year: 2017
-    doi: 10.1039/c7nr03742b
-    openalex: https://openalex.org/W2740450590
-  - researcher: A5006933139
-    title: Adenosine Triphosphate-Encapsulated Liposomes with Plasmonic Nanoparticles for Surface Enhanced Raman Scattering-Based Immunoassays
-    year: 2017
-    doi: 10.3390/s17071480
-    openalex: https://openalex.org/W2718581669
-  - researcher: A5006933139
-    title: Highly Sensitive Magnetic-SERS Dual-Function Silica Nanoprobes for Effective On-Site Organic Chemical Detection
-    year: 2017
-    doi: 10.3390/nano7060146
-    openalex: https://openalex.org/W2615544136
-  - researcher: A5006933139
-    title: Screening of Pro–Asp Sequences Exposed on Bacteriophage M13 as an Ideal Anchor for Gold Nanocubes
-    year: 2017
-    doi: 10.1021/acssynbio.7b00106
-    openalex: https://openalex.org/W2620439248
-  - researcher: A5006933139
-    title: Thin silica shell coated Ag assembled nanostructures for expanding generality of SERS analytes
-    year: 2017
-    doi: 10.1371/journal.pone.0178651
-    openalex: https://openalex.org/W2620893531
-  - researcher: A5006933139
-    title: Profile Analysis of Elementary School Students’ Smart Device Usage
-    year: 2017
+    authors: Yusuke Aso, Woojin Kwon, Tao-Chung Ching, S. Lai, Zhi‐Yun Li, Naomi Hirano, Ramprasad Rao
+    citations: 0
+    openalex: https://openalex.org/W3133189919
+    affiliation: ''
+    confidence: likely
+  - researcher: kwon-woojin
+    name: 권우진
+    title: 'BISTRO: B-fields In STar-forming Region Observations'
+    year: 2016
+    venue: 한국천문학회보, 41(2), 47
     doi: ''
-    openalex: https://openalex.org/W2626274275
-  - researcher: A5006933139
-    title: Simultaneous Detection of EGFR and VEGF in Colorectal Cancer using Fluorescence-Raman Endoscopy
-    year: 2017
-    doi: 10.1038/s41598-017-01020-y
-    openalex: https://openalex.org/W2606140368
-  - researcher: A5006933139
-    title: Gold Nanoparticle/Graphene Oxide Hybrid Sheets Attached on Mesenchymal Stem Cells for Effective Photothermal Cancer Therapy
-    year: 2017
-    doi: 10.1021/acs.chemmater.6b05164
-    openalex: https://openalex.org/W2601665849
-  - researcher: A5006933139
-    title: Fabrication of Localized Surface Plasmon Resonance Sensor Based on Optical Fiber and Micro Fluidic Channel
-    year: 2017
-    doi: 10.1166/jnn.2017.12771
-    openalex: https://openalex.org/W2621535489
-  - researcher: A5006933139
-    title: SERS-Based Flavonoid Detection Using Ethylenediamine-β-Cyclodextrin as a Capturing Ligand
-    year: 2017
-    doi: 10.3390/nano7010008
-    openalex: https://openalex.org/W2571070746
-  - researcher: A5006933139
-    title: Synthesis of optically tunable bumpy silver nanoshells by changing the silica core size and their SERS activities
-    year: 2017
-    doi: 10.1039/c7ra06170f
-    openalex: https://openalex.org/W2748796519
-  - researcher: A5006933139
-    title: Silver Nanoparticle-Embedded Thin Silica-Coated Graphene Oxide as an SERS Substrate
+    authors: Woojin Kwon
+    citations: 0
+    openalex: https://openalex.org/W2741577772
+    affiliation: ''
+    confidence: likely
+  - researcher: kwon-woojin
+    name: 권우진
+    title: Kinematics of the Envelope and Two Bipolar Jets in L1157
     year: 2016
-    doi: 10.3390/nano6100176
-    openalex: https://openalex.org/W2521329509
-  - researcher: A5006933139
-    title: Glucose detection using 4-mercaptophenyl boronic acid-incorporated silver nanoparticles-embedded silica-coated graphene oxide as a SERS substrate
-    year: 2016
-    doi: 10.1007/s13206-016-1107-6
-    openalex: https://openalex.org/W2523265460
-  - researcher: A5006933139
-    title: Fabrication and independent control of patterned polymer gate for a few-layer WSe2 field-effect transistor
-    year: 2016
-    doi: 10.1063/1.4961990
-    openalex: https://openalex.org/W2511586275
-  - researcher: A5006933139
-    title: β-CD Dimer-immobilized Ag Assembly Embedded Silica Nanoparticles for Sensitive Detection of Polycyclic Aromatic Hydrocarbons
-    year: 2016
-    doi: 10.1038/srep26082
-    openalex: https://openalex.org/W2399547481
-  - researcher: A5006933139
-    title: PSA Detection with Femtomolar Sensitivity and a Broad Dynamic Range Using SERS Nanoprobes and an Area-Scanning Method
-    year: 2016
-    doi: 10.1021/acssensors.6b00053
-    openalex: https://openalex.org/W2347061285
-  - researcher: A5006933139
-    title: Multiplex Molecular Target Detection in a Colorectal Cancer Orthotopic Xenograft Model Utilizing Simultaneous Fluorescence-Raman Endoscopic System
-    year: 2016
+    venue: 한국천문학회보, 41(1), 72
     doi: ''
-    openalex: https://openalex.org/W2544440438
-  - researcher: A5006933139
-    title: Magnetoresistance (MR) of twisted bilayer graphene on electron transparent substrate
-    year: 2016
-    doi: 10.1016/j.synthmet.2015.12.029
-    openalex: https://openalex.org/W2261801285
-  - researcher: A5006933139
-    title: Size effect of gold on Ag-coated Au nanoparticle-embedded silica nanospheres
-    year: 2016
-    doi: 10.1039/c6ra04296a
-    openalex: https://openalex.org/W2349074105
-  - researcher: A5006933139
-    title: 'Development of Convergence Education Program for Scientific Inquiry and Design: Buoyancy Principles and Swimsuit Design'
-    year: 2016
-    doi: 10.15737/ssj.10.2.201606.182
-    openalex: https://openalex.org/W2947232898
-  - researcher: A5006933139
-    title: Improvement of the Flame Reaction Experiment for Observation of Pure Element Flame Color - Considering the Solubility of Materials -
-    year: 2016
-    doi: 10.15737/ssj.10.3.201610.236
-    openalex: https://openalex.org/W2967747834
-  - researcher: A5006933139
-    title: Resolution Methods for Developer’s Difficulties Case Study in STEAM program developing Process based on Nano Science
-    year: 2016
-    doi: 10.15737/ssj.10.1.201602.103
-    openalex: https://openalex.org/W3082245805
-  - researcher: A5006933139
-    title: Litmus-type thermochromic and solvatochromic sensors prepared with α-synuclein amyloid fibrils and polydiacetylene
+    authors: Woojin Kwon, Manuel Fernández-López, Ian Stephens, Leslie W. Looney
+    citations: 0
+    openalex: https://openalex.org/W2471019438
+    affiliation: ''
+    confidence: likely
+  - researcher: kwon-woojin
+    name: 권우진
+    title: Warm Dust and Gas of Massive YSOs Revealed by Herschel PACS Spectroscopy
     year: 2015
-    doi: 10.1016/j.snb.2015.12.060
-    openalex: https://openalex.org/W2219383744
-  - researcher: A5006933139
-    title: Analysis and reproduction of snail trails on silver grid lines in crystalline silicon photovoltaic modules
-    year: 2015
-    doi: 10.1016/j.solener.2015.11.040
-    openalex: https://openalex.org/W2209460386
-  - researcher: A5006933139
-    title: Large scale synthesis of surface-enhanced Raman scattering nanoprobes with high reproducibility and long-term stability
-    year: 2015
-    doi: 10.1016/j.jiec.2015.09.035
-    openalex: https://openalex.org/W2185946975
-  - researcher: A5006933139
-    title: An Investigation on Pre-service Chemistry Teachers’ Difficulties in Practice of Inquiry-based Experiment
-    year: 2015
-    doi: 10.5012/jkcs.2015.59.5.434
-    openalex: https://openalex.org/W2335893744
-  - researcher: A5006933139
-    title: Fabrication of Ag nanoaggregates/SiO2 yolk–shell nanoprobes for surface-enhanced Raman scattering
-    year: 2015
-    doi: 10.1016/j.jiec.2015.09.016
-    openalex: https://openalex.org/W2139069606
-  - researcher: A5006933139
-    title: Concave Rhombic Dodecahedral Au Nanocatalyst with Multiple High-Index Facets for CO 2 Reduction
-    year: 2015
-    doi: 10.1021/acsnano.5b03065
-    openalex: https://openalex.org/W2411411243
-  - researcher: A5006933139
-    title: 'Science Teachers'' Seminar between Korea and Timor-Leste: Volunteer Service, Conflict and Science Education'
-    year: 2015
-    doi: 10.14697/jkase.2015.35.3.0455
-    openalex: https://openalex.org/W2401466794
-  - researcher: A5006933139
-    title: Direct Identification of On-Bead Peptides Using Surface-Enhanced Raman Spectroscopic Barcoding System for High-Throughput Bioanalysis
-    year: 2015
-    doi: 10.1038/srep10144
-    openalex: https://openalex.org/W2271837165
-  - researcher: A5006933139
-    title: A carbon nanotube wall membrane for water treatment
-    year: 2015
-    doi: 10.1038/ncomms8109
-    openalex: https://openalex.org/W290599317
-  - researcher: A5006933139
-    title: A fast and reliable readout method for quantitative analysis of surface-enhanced Raman scattering nanoprobes on chip surface
-    year: 2015
-    doi: 10.1063/1.4921100
-    openalex: https://openalex.org/W621922383
-  - researcher: A5006933139
-    title: Carbon nanotube-bonded graphene hybrid aerogels and their application to water purification
-    year: 2015
-    doi: 10.1039/c5nr01018g
-    openalex: https://openalex.org/W1972910198
-  - researcher: A5006933139
-    title: Verification of electron doping in single-layer graphene due to H2 exposure with thermoelectric power
-    year: 2015
-    doi: 10.1063/1.4917470
-    openalex: https://openalex.org/W1974142977
-  - researcher: A5006933139
-    title: Fluorescence-Raman Dual Modal Endoscopic System for Multiplexed Molecular Diagnostics
-    year: 2015
-    doi: 10.1038/srep09455
-    openalex: https://openalex.org/W2032209127
-  - researcher: A5006933139
-    title: 'Silica Core‐based Surface‐enhanced Raman Scattering ( SERS ) Tag: Advances in Multifunctional SERS Nanoprobes for Bioimaging and Targeting of Biomarkers#'
-    year: 2015
-    doi: 10.1002/bkcs.10179
-    openalex: https://openalex.org/W2105425646
-  - researcher: A5006933139
-    title: Free‐Standing Gold‐Nanoparticle Monolayer Film Fabricated by Protein Self‐Assembly of α‐Synuclein
-    year: 2015
-    doi: 10.1002/anie.201412461
-    openalex: https://openalex.org/W1995957167
-  - researcher: A5006933139
-    title: Free‐Standing Gold‐Nanoparticle Monolayer Film Fabricated by Protein Self‐Assembly of α‐Synuclein
-    year: 2015
-    doi: 10.1002/ange.201412461
-    openalex: https://openalex.org/W4235713067
-  - researcher: A5006933139
-    title: Target-specific near-IR induced drug release and photothermal therapy with accumulated Au/Ag hollow nanoshells on pulmonary cancer cell membranes
-    year: 2015
-    doi: 10.1016/j.biomaterials.2014.12.036
-    openalex: https://openalex.org/W2079984987
-  - researcher: A5006933139
-    title: Local doping of graphene devices by selective hydrogen adsorption
-    year: 2015
-    doi: 10.1063/1.4906254
-    openalex: https://openalex.org/W2015230130
-  - researcher: A5006933139
-    title: Preparation of plasmonic magnetic nanoparticles and their light scattering properties
-    year: 2015
-    doi: 10.1039/c5ra00513b
-    openalex: https://openalex.org/W2020457410
-  - researcher: A5006933139
-    title: Competition between electron doping and short-range scattering in hydrogenated bilayer graphene on hexagonal boron nitride
-    year: 2015
-    doi: 10.1039/c5ra18945d
-    openalex: https://openalex.org/W2278437640
-  - researcher: A5006933139
-    title: Binder-free, high-performance carbon nanotube line emitters fabricated using mechanical clamping process
-    year: 2014
-    doi: 10.1016/j.jallcom.2014.12.005
-    openalex: https://openalex.org/W1998618152
-  - researcher: A5006933139
-    title: High performance CNT point emitter with graphene interfacial layer
-    year: 2014
-    doi: 10.1088/0957-4484/25/45/455601
-    openalex: https://openalex.org/W2168687056
-  - researcher: A5006933139
-    title: Using a Learning Progression to Characterize Korean Secondary Students' Knowledge and Submicroscopic Representations of the Particle Nature of Matter
-    year: 2014
-    doi: 10.14697/jkase.2014.34.5.0437
-    openalex: https://openalex.org/W2153549576
-  - researcher: A5006933139
-    title: Ag Shell–Au Satellite Hetero-Nanostructure for Ultra-Sensitive, Reproducible, and Homogeneous NIR SERS Activity
-    year: 2014
-    doi: 10.1021/am503675x
-    openalex: https://openalex.org/W2327499024
-  - researcher: A5006933139
-    title: One-step synthesis of silver nanoshells with bumps for highly sensitive near-IR SERS nanoprobes
-    year: 2014
-    doi: 10.1039/c4tb00442f
-    openalex: https://openalex.org/W2150054218
-  - researcher: A5006933139
-    title: Single-Step and Rapid Growth of Silver Nanoshells as SERS-Active Nanostructures for Label-Free Detection of Pesticides
-    year: 2014
-    doi: 10.1021/am502435x
-    openalex: https://openalex.org/W2322712435
-  - researcher: A5006933139
-    title: Ligand immobilization on polydiacetylene-coated and surface-enhanced Raman scattering-encoded beads for label-free detection
-    year: 2014
-    doi: 10.1016/j.jiec.2014.06.010
-    openalex: https://openalex.org/W2055205450
-  - researcher: A5006933139
-    title: The Study for the Bubble Gas Produced by Mixing Water and Ethanol in the View of School Science
-    year: 2014
-    doi: 10.15737/ssj.8.2.201406.155
-    openalex: https://openalex.org/W2334929581
-  - researcher: A5006933139
-    title: 'Issues and Effects in Developing Inquiry-Based Argumentation Task for Science Teachers: A Case of Charles'' Law Experiment'
-    year: 2014
-    doi: 10.14697/jkase.2014.34.2.0079
-    openalex: https://openalex.org/W2026345851
-  - researcher: A5006933139
-    title: Virus Templated Gold Nanocube Chain for SERS Nanoprobe
-    year: 2014
-    doi: 10.1002/smll.201400527
-    openalex: https://openalex.org/W2113075847
-  - researcher: A5006933139
-    title: Controlled Clustering of Gold Nanoparticles using Solid-support for Surface-enhanced Raman Spectroscopic Probes
-    year: 2014
-    doi: 10.5012/bkcs.2014.35.3.941
-    openalex: https://openalex.org/W1994913514
-  - researcher: A5006933139
-    title: Identification of Metalloporphyrins with High Sensitivity Using Graphene-Enhanced Resonance Raman Scattering
-    year: 2014
-    doi: 10.1021/la500389p
-    openalex: https://openalex.org/W2331366274
-  - researcher: A5006933139
-    title: 'Physicochemical Determinants of Multiwalled Carbon Nanotubes on Cellular Toxicity: Influence of a Synthetic Method and Post-treatment'
-    year: 2014
-    doi: 10.1021/tx400397g
-    openalex: https://openalex.org/W2322331876
-  - researcher: A5006933139
-    title: Plasmon-enhanced dye-sensitized solar cells using SiO2 spheres decorated with tightly assembled silver nanoparticles
-    year: 2014
-    doi: 10.1039/c4ra00596a
-    openalex: https://openalex.org/W2138376144
-  - researcher: A5006933139
-    title: Polymer-Mediated Formation and Assembly of Silver Nanoparticles on Silica Nanospheres for Sensitive Surface-Enhanced Raman Scattering Detection
-    year: 2013
-    doi: 10.1021/am404435d
-    openalex: https://openalex.org/W2334993497
-  - researcher: A5006933139
-    title: Spatial deformation of nanocellulose hydrogel enhances SERS
-    year: 2013
-    doi: 10.1007/s13206-013-7306-5
-    openalex: https://openalex.org/W2003834308
-  - researcher: A5006933139
-    title: Fiber-Optic Sensor Simultaneously Detecting Localized Surface Plasmon Resonance and Surface-Enhanced Raman Scattering
-    year: 2013
-    doi: 10.5857/rcp.2013.2.2.46
-    openalex: https://openalex.org/W2053505475
-  - researcher: A5006933139
-    title: Strong optical coupling between mutually orthogonal plasmon oscillations in a silver nanosphere–nanowire joined system
-    year: 2013
-    doi: 10.1039/c2cp43252h
-    openalex: https://openalex.org/W2013406416
-  - researcher: A5006933139
-    title: Near‐Infrared SERS Nanoprobes with Plasmonic Au/Ag Hollow‐Shell Assemblies for In Vivo Multiplex Detection
-    year: 2013
-    doi: 10.1002/adfm.201203726
-    openalex: https://openalex.org/W2005434755
-  - researcher: A5006933139
-    title: Fine size-regulation of nanocrystalline anatase-TiO2via sol–gel synthesis and subsequent phase transformation by calcination
-    year: 2013
-    doi: 10.1039/c3nj41170b
-    openalex: https://openalex.org/W2076119092
-  - researcher: A5006933139
-    title: Silver nanoparticles preferentially reduced on PEG-grafted glass surfaces for SERS applications
-    year: 2012
-    doi: 10.1016/j.materresbull.2012.12.055
-    openalex: https://openalex.org/W2073884274
-  - researcher: A5006933139
-    title: Analysis of Fiber-Optic Localized Surface Plasmon Resonance Sensor by Controlling Formation of Gold Nanoparticles and its Bio-Application
-    year: 2012
-    doi: 10.1166/jnn.2012.6218
-    openalex: https://openalex.org/W2332023081
-  - researcher: A5006933139
-    title: Fiber-Optic Refractive Index Sensor Based on the Cone-Based Round Structure
-    year: 2012
-    doi: 10.1109/jsen.2012.2216520
-    openalex: https://openalex.org/W1977932551
-  - researcher: A5006933139
-    title: Real-time label-free immunoassay of interferon-gamma and prostate-specific antigen using a Fiber-Optic Localized Surface Plasmon Resonance sensor
-    year: 2012
-    doi: 10.1016/j.bios.2012.08.013
-    openalex: https://openalex.org/W2012751087
-  - researcher: A5006933139
-    title: In situ fabrication of freestanding single‐walled carbon nanotube rope interconnection
-    year: 2012
-    doi: 10.1002/pssa.201228103
-    openalex: https://openalex.org/W1967020416
-  - researcher: A5006933139
-    title: Near-Infrared SERS Nanoprobes with Plasmonic Au/Ag Hollow-Shell Assemblies for In Vivo Multiplex Detection
-    year: 2012
-    doi: 10.5857/rcp.2012.1.2.053
-    openalex: https://openalex.org/W2176499239
-  - researcher: A5006933139
-    title: Fluorescence-Based Multiplex Protein Detection Using Optically Encoded Microbeads
-    year: 2012
-    doi: 10.3390/molecules17032474
-    openalex: https://openalex.org/W2113641187
-  - researcher: A5006933139
-    title: Ultrasensitive, Biocompatible, Quantum‐Dot‐Embedded Silica Nanoparticles for Bioimaging
-    year: 2012
-    doi: 10.1002/adfm.201102930
-    openalex: https://openalex.org/W2038511802
-  - researcher: A5006933139
-    title: Fabrication of fiber-optic localized surface plasmon resonance sensor and its application to detect antibody-antigen reaction of interferon-gamma
-    year: 2011
-    doi: 10.1117/1.3662418
-    openalex: https://openalex.org/W2004606603
-  - researcher: A5006933139
-    title: Surface-Enhanced Raman Scattering-Active Nanostructures and Strategies for Bioassays
-    year: 2011
-    doi: 10.2217/nnm.11.123
-    openalex: https://openalex.org/W2030156830
-  - researcher: A5006933139
-    title: Protein-Based SERS Technology Monitoring the Chemical Reactivity on an α-Synuclein-Mediated Two-Dimensional Array of Gold Nanoparticles
-    year: 2011
-    doi: 10.1021/la203124e
-    openalex: https://openalex.org/W2334882184
-  - researcher: A5006933139
-    title: Magnetic field induced aggregation of nanoparticles for sensitive molecular detection
-    year: 2011
-    doi: 10.1039/c0cp02055a
-    openalex: https://openalex.org/W2070144204
-  - researcher: A5006933139
-    title: Encoding peptide sequences with surface-enhanced Raman spectroscopic nanoparticles
-    year: 2011
-    doi: 10.1039/c0cc04415f
-    openalex: https://openalex.org/W2069606780
-  - researcher: A5006933139
-    title: Analysis and Improvement of an Experiment on Diffusion Rate of Gases Introduced in High School Chemistry Textbooks
-    year: 2011
-    doi: 10.15737/ssj.5.1.201102.27
-    openalex: https://openalex.org/W2042171812
-  - researcher: A5006933139
-    title: Base Effects on Fabrication of Silver Nanoparticles Embedded Silica Nanocomposite for Surface-Enhanced Raman Scattering (SERS)
-    year: 2011
-    doi: 10.1166/jnn.2011.3198
-    openalex: https://openalex.org/W2329418814
-  - researcher: A5006933139
-    title: Science Teachers' Perceptions of Science Practices
-    year: 2011
-    doi: 10.14697/jkase.2011.31.1.061
-    openalex: https://openalex.org/W2403018202
-  - researcher: A5006933139
-    title: The Effect of Mentoring on Beginning Chemistry Teacher's Teaching Practice
-    year: 2011
-    doi: 10.14697/jkase.2011.31.8.1055
-    openalex: https://openalex.org/W3150087721
-  - researcher: A5006933139
-    title: Preparation of polydiacetylene immobilized optically encoded beads
-    year: 2010
-    doi: 10.1016/j.jcis.2010.12.018
-    openalex: https://openalex.org/W2056784173
-  - researcher: A5006933139
-    title: Electromechanical properties of CNT-coated cotton yarn for electronic textile applications
-    year: 2010
-    doi: 10.1088/0964-1726/20/1/015004
-    openalex: https://openalex.org/W2082828406
-  - researcher: A5006933139
-    title: Toxicity and Clearance of Intratracheally Administered Multiwalled Carbon Nanotubes from Murine Lung
-    year: 2010
-    doi: 10.1080/15287394.2010.511578
-    openalex: https://openalex.org/W2000248842
-  - researcher: A5006933139
-    title: Crystal-like Growth of a Metal Oxide/CNT Composite Fiber with Electroplated “Seed” from a CNT-Dispersed Nonaqueous Electrolyte
-    year: 2010
-    doi: 10.1021/la101358q
-    openalex: https://openalex.org/W2324784023
-  - researcher: A5006933139
-    title: Improvement of Quantitative Detection Method of Reaction Rate Between HCl(aq) and Mg(s) - for Simplicity of Manipulation and Reproducibility -
-    year: 2010
-    doi: 10.15737/ssj.4.2.201008.74
-    openalex: https://openalex.org/W2318836116
-  - researcher: A5006933139
-    title: Effects of surface density and size of gold nanoparticles in a fiber-optic localized surface plasmon resonance sensor and its application to peptide detection
-    year: 2010
-    doi: 10.1088/0957-0233/21/8/085805
-    openalex: https://openalex.org/W1992431000
-  - researcher: A5006933139
-    title: Crystal-like growth of metal oxide/CNT composite with electroplated “seed”
-    year: 2010
+    venue: 한국천문학회보, 40(2), 41
     doi: ''
-    openalex: https://openalex.org/W3196676357
-  - researcher: A5006933139
-    title: Multifunctional Silver‐Embedded Magnetic Nanoparticles as SERS Nanoprobes and Their Applications
-    year: 2009
-    doi: 10.1002/smll.200901459
-    openalex: https://openalex.org/W2013850442
-  - researcher: A5006933139
-    title: Identification of Secondary Chemistry Teachers' Ability to Carry-out Experimentation
-    year: 2009
-    doi: 10.5012/jkcs.2009.53.6.765
-    openalex: https://openalex.org/W2142589285
-  - researcher: A5006933139
-    title: Macroscopic Single‐Walled‐Carbon‐Nanotube Fiber Self‐Assembled by Dip‐Coating Method
-    year: 2009
-    doi: 10.1002/adma.200900480
-    openalex: https://openalex.org/W2155231028
-  - researcher: A5006933139
-    title: Two-photon imaging of localized optical fields in the vicinity of silver nanowires using a scanning near-field optical microscope
-    year: 2009
-    doi: 10.1039/b904013g
-    openalex: https://openalex.org/W2040114217
-  - researcher: A5006933139
-    title: Problem Analysis and Improvement of an Experiment on Reactivityof Metals in ChemistryⅠ
-    year: 2009
-    doi: 10.5012/jkcs.2009.53.3.368
-    openalex: https://openalex.org/W817760798
-  - researcher: A5006933139
-    title: Protein separation and identification using magnetic beads encoded with surface-enhanced Raman spectroscopy
-    year: 2009
-    doi: 10.1016/j.ab.2009.05.005
-    openalex: https://openalex.org/W2090175791
-  - researcher: A5006933139
-    title: Magnetic surface-enhanced Raman spectroscopic (M-SERS) dots for the identification of bronchioalveolar stem cells in normal and lung cancer mice
-    year: 2009
-    doi: 10.1016/j.biomaterials.2009.03.059
-    openalex: https://openalex.org/W2051819521
-  - researcher: A5006933139
-    title: Analysis and Development of Experimental Method of Charle's Law Applicable to School
-    year: 2009
-    doi: 10.5012/jkcs.2009.53.2.175
-    openalex: https://openalex.org/W297955697
-  - researcher: A5006933139
-    title: Multiplex Immunoassay Using Fluorescent-Surface Enhanced Raman Spectroscopic Dots for the Detection of Bronchioalveolar Stem Cells in Murine Lung
-    year: 2008
-    doi: 10.1021/ac802037x
-    openalex: https://openalex.org/W2027918727
-  - researcher: A5006933139
-    title: Electrochemical behaviour of Heusler alloy Co2MnSi for secondary lithium batteries
-    year: 2008
-    doi: 10.1016/j.jpowsour.2008.11.094
-    openalex: https://openalex.org/W2058690826
-  - researcher: A5006933139
-    title: Analysis of Selection Items Test for Selecting Scientifically Gifted Students in Chemistry Class
-    year: 2008
-    doi: 10.5012/jkcs.2008.52.3.295
-    openalex: https://openalex.org/W1766772072
-  - researcher: A5006933139
-    title: Relation Analysis between Color and Wavelength Observed in Na Flame Reaction
-    year: 2008
-    doi: 10.15737/ssj.2.1.200802.52
-    openalex: https://openalex.org/W2329029285
-  - researcher: A5006933139
-    title: Laboratory Abilities to Carry-out Experimentations of Matter in the Middle School Science Texts
-    year: 2008
-    doi: ''
-    openalex: https://openalex.org/W2394628467
-  - researcher: A5006933139
-    title: Environmental levels of ultraviolet light potentiate the toxicity of sulfonamide antibiotics in Daphnia magna
-    year: 2007
-    doi: 10.1007/s10646-007-0174-9
-    openalex: https://openalex.org/W2058783561
-  - researcher: A5006933139
-    title: Multiplex Targeting, Tracking, and Imaging of Apoptosis by Fluorescent Surface Enhanced Raman Spectroscopic Dots
-    year: 2007
-    doi: 10.1021/bc070011i
-    openalex: https://openalex.org/W2054005348
-  - researcher: A5006933139
-    title: Antimicrobial effects of silver nanoparticles
-    year: 2007
-    doi: 10.1016/j.nano.2006.12.001
-    openalex: https://openalex.org/W2146482929
-  - researcher: A5006933139
-    title: Surface-Enhanced Raman Spectroscopic-Encoded Beads for Multiplex Immunoassay
-    year: 2007
-    doi: 10.1021/cc0600831
-    openalex: https://openalex.org/W2023829746
-  - researcher: A5006933139
-    title: 끓는점 오름 현상에 대한 학생, 예비교사, 화학교사의 개념 분석
-    year: 2006
-    doi: ''
-    openalex: https://openalex.org/W2519968032
-  - researcher: A5006933139
-    title: Understanding and Improvement of an Experiment Measuring Chemical Reaction Rates by Monitoring Volume Change of a Gas:On the Reaction between HCl(aq) and Mg(s)
-    year: 2006
-    doi: 10.5012/jkcs.2006.50.5.404
-    openalex: https://openalex.org/W1736469774
-  - researcher: A5006933139
-    title: 'The Effects of Science Inquiry Learning Applying Open- Ended Hypothesis-Testing Learning Model: On the ‘Metals and Their Applications’ Unit in Chemistry'
-    year: 2006
-    doi: 10.5012/jkcs.2006.50.5.385
-    openalex: https://openalex.org/W815713530
-  - researcher: A5006933139
-    title: Nanoparticle Probes with Surface Enhanced Raman Spectroscopic Tags for Cellular Cancer Targeting
-    year: 2006
-    doi: 10.1021/ac0607663
-    openalex: https://openalex.org/W2024832835
-  - researcher: A5006933139
-    title: Engineering Nanostructures for Single-Molecule Surface-Enhanced Raman Spectroscopy
-    year: 2006
-    doi: 10.1560/ijc_46_3_283
-    openalex: https://openalex.org/W1973766013
-  - researcher: A5006933139
-    title: 'Comparative Photophysics of [26]- and [28]Hexaphyrins(1.1.1.1.1.1): Large Two-Photon Absorption Cross Section of Aromatic [26]Hexaphyrins(1.1.1.1.1.1)'
-    year: 2005
-    doi: 10.1021/ja050895l
-    openalex: https://openalex.org/W2066837433
-  - researcher: A5006933139
-    title: Raman spectroscopic studies on interactions of water soluble cationic oxovanadyl (IV) meso-tetrakis(1-methylpyridium-4-yl) porphyrin with nucleic acids
-    year: 2005
-    doi: 10.1016/j.jphotochem.2005.02.011
-    openalex: https://openalex.org/W2067677480
-  - researcher: A5006933139
-    title: Engineering nanostructures for giant optical fields
-    year: 2004
-    doi: 10.1016/j.cplett.2004.07.112
-    openalex: https://openalex.org/W2068225611
-  - researcher: A5006933139
-    title: Polarized Surface Enhanced Raman Scattering from Aligned Silver Nanowire Rafts
-    year: 2004
-    doi: 10.1021/jp037973g
-    openalex: https://openalex.org/W2058187480
-  - researcher: A5006933139
-    title: Parallel synthesis and characterization of photoelectrochemically and electrochromically active tungsten–molybdenum oxides
-    year: 2004
-    doi: 10.1039/b313924g
-    openalex: https://openalex.org/W2155333928
-  - researcher: A5006933139
-    title: Resonance Raman spectroscopic study of fused multiporphyrin linear arrays
-    year: 2003
-    doi: 10.1063/1.1596854
-    openalex: https://openalex.org/W2044171730
-  - researcher: A5006933139
-    title: Photophysical Properties of a Three-Dimensional Zinc(II) Porphyrin Box
-    year: 2003
-    doi: 10.1021/jp022625k
-    openalex: https://openalex.org/W2070476712
-  - researcher: A5006933139
-    title: 'Ultrafast transient dynamics of Zn(II) porphyrins: Observation of vibrational coherence by controlling chirp of femtosecond pulses'
-    year: 2002
-    doi: 10.1063/1.1524175
-    openalex: https://openalex.org/W2015102774
-  - researcher: A5006933139
-    title: Fine Tuning of Photophysical Properties of meso–meso ‐Linked Zn II –Diporphyrins by Dihedral Angle Control
-    year: 2002
-    doi: 10.1002/chem.200390004
-    openalex: https://openalex.org/W2071175344
-  - researcher: A5006933139
-    title: Photophysical Properties of Porphyrin Tapes
-    year: 2002
-    doi: 10.1021/ja020826w
-    openalex: https://openalex.org/W2009781414
-  - researcher: A5006933139
-    title: Investigation of Interporphyrin Charge Resonance of Dihedral Angle Controlled Porphyrin Dimers by Resonance Raman Spectroscopy and MO Approaches
-    year: 2002
-    doi: 10.1021/jp021439b
-    openalex: https://openalex.org/W2022471488
-  - researcher: A5006933139
-    title: 'Direct Probe of Spectrally Narrowed Emission from π-Conjugated Polymers: The Elucidation of Mechanism for Spectral Line Narrowing'
-    year: 2002
-    doi: 10.1021/jp013755g
-    openalex: https://openalex.org/W2020615832
-  - researcher: A5006933139
-    title: Femtosecond Emission Studies on Gold Nanoparticles
-    year: 2002
-    doi: 10.1021/jp020656+
-    openalex: https://openalex.org/W2061098037
-  - researcher: A5006933139
-    title: Resonance Raman Spectroscopic Investigation of Directly Linked Zinc(II) Porphyrin Linear Arrays
-    year: 2002
-    doi: 10.1021/jp0132331
-    openalex: https://openalex.org/W2018418243
-  - researcher: A5006933139
-    title: Enhanced photochemistry of 2‐aminopyridine adsorbed on silver colloid surfaces
+    authors: Woojin Kwon, Floris F. S. van der Tak, A. Karska, Gregory J. Herczeg, L. Chavarría, F. Herpin, Friedrich Wyrowski, Jonathan Braine, E. F. van Dishoeck
+    citations: 0
+    openalex: https://openalex.org/W2363075133
+    affiliation: ''
+    confidence: likely
+  - researcher: kwon-woojin
+    name: 권우진
+    title: Morphology and Luminosity Bias of Galaxy Clustering
     year: 2001
-    doi: 10.1002/jrs.793
-    openalex: https://openalex.org/W2016312003
-  - researcher: A5006933139
-    title: Picosecond transient resonance Raman study on the excited‐state conformational dynamics of a highly ruffled nickel porphyrin
+    venue: 한국천문학회보, 26(1), 32
+    doi: ''
+    authors: Woojin Kwon, Changbom Park
+    citations: 0
+    openalex: https://openalex.org/W2221676189
+    affiliation: ''
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Effect of the urban environment on the growth and reproduction of creeping woodsorrel, Oxalis corniculata L.
+    year: 2026
+    venue: Urban Ecosystems, 29(5), 283
+    doi: 10.1007/s11252-026-02146-6
+    authors: Sujin Park, SiHun Lee, Jae Geun Kim
+    citations: 0
+    openalex: https://openalex.org/W7220673843
+    affiliation: >-
+      Center for Education Research, Seoul National University, Seoul, 08826, Republic of Korea | Department of Biology Education, Seoul National University, Seoul, 08826, Republic of Korea |
+      Department of Science Education, Graduate School, Seoul National University, Seoul, 08826, Republic of Korea | Graduate School of Interdisciplinary Program in Environmental Education, Seoul
+      National University, Seoul, Republic of Korea
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: 'Two newly reported pollinator species of Dasyhelea (Diptera: Ceratopogonidae) from flowers of Aristolochia contorta Bunge in Korea'
+    year: 2026
+    venue: Journal of Asia-Pacific Entomology, 29(2), 102565
+    doi: 10.1016/j.aspen.2026.102565
+    authors: Woo Jun Bang, Jun-Ho Lee, Si-Hyun Park, Jae Geun Kim, Hangah Lim, Sang-Gyu Kim, Hyojoong Kim, Heung Sik Lee, Seunggwan Shin
+    citations: 1
+    openalex: https://openalex.org/W7160623607
+    affiliation: >-
+      Center for Education Research, Seoul National University, Seoul 08826, the Republic of Korea | Department of Biology Education, Seoul National University, Seoul 08826, the Republic of Korea |
+      Department of Science Education, Graduate School, Seoul National University, Seoul 08826, the Republic of Korea
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Effects of flood frequency and bank types on plant species composition in riparian wetlands
+    year: 2025
+    venue: Journal of Ecology and Environment, 49
+    doi: 10.5141/jee.25.088
+    authors: Kun Woo Kim, Jae Geun Kim
+    citations: 0
+    openalex: https://openalex.org/W7117307178
+    affiliation: >-
+      Center for Education Research, Seoul National University, Seoul 08826, Republic of Korea | Department of Biology Education, Seoul National University, Seoul 08826, Republic of Korea | Department
+      of Science Education, Graduate School, Seoul National University, Seoul 08826, Republic of Korea
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: A Study on the Singapore’s College Admission Examination and System
+    year: 2021
+    venue: Korean Association For Learner-Centered Curriculum And Instruction, 21(20), 769–783
+    doi: 10.22251/jlcci.2021.21.20.769
+    authors: Seongmin Song, Jaegeun Kim
+    citations: 0
+    openalex: https://openalex.org/W3213834336
+    affiliation: ''
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: 'Developing ‘Civic Economy’ as School Curriculum: Issues and Reflections'
+    year: 2021
+    venue: 경제교육연구, 28(2), 1–26
+    doi: 10.37060/kjee.28.2.1
+    authors: Jaegeun Kim, Youngserk Park, Kyungmo Kim
+    citations: 1
+    openalex: https://openalex.org/W3200120564
+    affiliation: ''
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: 'Canada’s Financial Education: Current State and Cases'
+    year: 2021
+    venue: 경제교육연구, 28(1), 1–26
+    doi: 10.37060/kjee.28.1.1
+    authors: Jaegeun Kim
+    citations: 1
+    openalex: https://openalex.org/W3159995219
+    affiliation: ''
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Exploration of Economic Competencies for School Economics Education
+    year: 2020
+    venue: 경제교육연구, 27(3), 27–50
+    doi: 10.37060/kjee.27.3.2
+    authors: Youngserk Park, Kyungdong Hahn, Jaegeun Kim, Kyungmo Kim
+    citations: 1
+    openalex: https://openalex.org/W3121100372
+    affiliation: ''
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Deep Learning-based Abnormal Behavior Detection System for Dementia Patients
+    year: 2020
+    venue: Journal of Internet Computing and services, 21(3), 133–144
+    doi: 10.7472/jksii.2020.21.3.133
+    authors: Kookjin Kim, Seungjin Lee, Sungjoong Kim, Jae Geun Kim, Dongil Shin, Dong-Kyoo Shin
+    citations: 1
+    openalex: https://openalex.org/W3038702871
+    affiliation: Dept. of Computer Science and Engineering, Sejong Univ
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Types and Features of Integrative Social Studies Assessment Item
+    year: 2020
+    venue: Korean Association For Learner-Centered Curriculum And Instruction, 20(9), 273–300
+    doi: 10.22251/jlcci.2020.20.9.273
+    authors: Seong-min Song, Jaegeun Kim, Hwasoon Bae
+    citations: 0
+    openalex: https://openalex.org/W3126398398
+    affiliation: ''
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Trend and Item Analysis on Social Studies Elementary Teacher Employment Exam
+    year: 2020
+    venue: 사회과교육연구, 27(1), 119–134
+    doi: 10.37409/rsse.27.1.119
+    authors: Jinhee Lee, Eunjin Baek, Jaegeun Kim
+    citations: 2
+    openalex: https://openalex.org/W3018581996
+    affiliation: ''
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Afzelin suppresses proinflammatory responses in�particulate matter-exposed human keratinocytes
+    year: 2019
+    venue: International Journal of Molecular Medicine, 43(6), 2516–2522
+    doi: 10.3892/ijmm.2019.4162
+    authors: Ju Kim, Minjeong Kim, Jae Kim, Mi‑Kyung Lee, Seong Seo, Kui Park
+    citations: 59
+    openalex: https://openalex.org/W2938238151
+    affiliation: Department of Dermatology, Chung‑Ang University Hospital, Seoul 06973, Republic of Korea
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: An Exploratory Study on Key Issues and Expected Benefits from the Introduction of Financial Literacy Assessment in PISA in Economic Education
+    year: 2019
+    venue: The Korea Association of Yeolin Education, 27(1), 49–70
+    doi: 10.18230/tjye.2019.27.1.49
+    authors: So yeon Lee, Kyunghee Sung, Jaegeun Kim
+    citations: 0
+    openalex: https://openalex.org/W2925150574
+    affiliation: ''
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: 'Exploring the concept of ‘cultural citizenship’: cultural-art education’s implication for citizenship education'
+    year: 2019
+    venue: Journal of Education & Culture, 25(5), 503–521
+    doi: 10.24159/joec.2019.25.5.503
+    authors: Jae Geun Kim
+    citations: 2
+    openalex: https://openalex.org/W2996163649
+    affiliation: ''
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Trend and Item Analysis on the Secondary Teacher Certification Examination
+    year: 2019
+    venue: 경제교육연구, 26(1), 37–64
+    doi: ''
+    authors: Jae Geun Kim
+    citations: 0
+    openalex: https://openalex.org/W3104798196
+    affiliation: ''
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Acute Effects of Aerobic Treadmill Exercise Intensity on Expression of Irisin and FNDC5 in Male Mouse
+    year: 2018
+    venue: Exercise Science, 27(3), 209–216
+    doi: 10.15857/ksep.2018.27.3.209
+    authors: Hyun Namgoong, Ji-sung Lee, Jae-Geun Kim, Sewon Lee
+    citations: 5
+    openalex: https://openalex.org/W2892052620
+    affiliation: >-
+      ¹Department of Human Movement Science , ²Division of Life Sciences , Division of Sport Science & Sport Science Institute , Incheon National University , Incheon , Korea | ¹Department of Human
+      Movement Science, ²Division of Life Sciences,
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: DETECTION OF Lawsonia intracellularis DNA IN ILEAL TISSUES OF DEAD WILD BIRDS IN THE REPUBLIC OF KOREA
+    year: 2017
+    venue: Slovenian Veterinary Research, 54(3)
+    doi: 10.26873/svr-24742-2017
+    authors: Jung-Yong Yeh, Jeong-Min Hwang, Jae Geun Kim
+    citations: 1
+    openalex: https://openalex.org/W2763039804
+    affiliation: ''
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: 'Economic Justice Education: Justification from the Perspective of Citizenship Education'
+    year: 2017
+    venue: Korean Association For Learner-Centered Curriculum And Instruction, 17(14), 567–582
+    doi: 10.22251/jlcci.2017.17.14.567
+    authors: Jaegeun Kim
+    citations: 1
+    openalex: https://openalex.org/W2744980323
+    affiliation: ''
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: 'Coping with Economic Justice in CRISIS: A. Sen’s Capability Approach to Republic of KOREA'
+    year: 2016
+    venue: J-Institute, 1(1), 1–7
+    doi: 10.22471/crisis.2016.1.1.01
+    authors: Jaegeun Kim
+    citations: 0
+    openalex: https://openalex.org/W2757556113
+    affiliation: ''
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: The effects of forest-healing program on developing Youth activity competence
+    year: 2016
+    venue: Korean Journal of Youth Studies, 23(2), 1
+    doi: 10.21509/kjys.2016.02.23.2.1
+    authors: Kyung Hee Oh, Dong Jun Kim, Jae Geun Kim, Youn Soo Kim
+    citations: 8
+    openalex: https://openalex.org/W3143587467
+    affiliation: ''
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: 'Developing Teaching & Learning Program on the ‘Role of Corporation’: Based on the “Co - construction of Economic Knowledge”'
+    year: 2016
+    venue: 경제교육연구, 23(2), 31–65
+    doi: ''
+    authors: Youngdal Cho, Jae Geun Kim
+    citations: 1
+    openalex: https://openalex.org/W3126350767
+    affiliation: ''
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Electrospun manganese–cobalt oxide hollow nanofibres synthesized via combustion reactions and their lithium storage performance
+    year: 2015
+    venue: Nanoscale, 7(18), 8351–8355
+    doi: 10.1039/c5nr01145k
+    authors: Soo Min Hwang, So Yeun Kim, Jae-Geun Kim, Ki Jae Kim, Jong-Won Lee, Min-Sik Park, Young-Jun Kim, Mohammed Shahabuddin, Yusuke Yamauchi, Jung Ho Kim
+    citations: 118
+    openalex: https://openalex.org/W2083488817
+    affiliation: >-
+      Advanced Batteries Research Center | Korea Electronics Technology Institute | Seongnam-si, Republic of Korea | Advanced Batteries Research Center, Korea Electronics Technology Institute,
+      Seongnam-si, Gyeonggi-do 463-816, Republic of Korea
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: One-dimensional manganese-cobalt oxide nanofibres as bi-functional cathode catalysts for rechargeable metal-air batteries
+    year: 2015
+    venue: Scientific Reports, 5(1), 7665
+    doi: 10.1038/srep07665
+    authors: Kyu-Nam Jung, Soo Min Hwang, Min-Sik Park, Ki Jae Kim, Jae-Geun Kim, Shi Xue Dou, Jung Ho Kim, Jong-Won Lee
+    citations: 115
+    openalex: https://openalex.org/W2083521773
+    affiliation: Advanced Batteries Research Center, Korea Electronics Technology Institute, 68 Yatap-dong, Bundang-gu, Seongnam 463-816, Republic of Korea
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: A new strategy for integrating abundant oxygen functional groups into carbon felt electrode for vanadium redox flow batteries
+    year: 2014
+    venue: Scientific Reports, 4(1), 6906
+    doi: 10.1038/srep06906
+    authors: Ki Jae Kim, Seung-Wook Lee, Taeeun Yim, Jae-Geun Kim, Jang Wook Choi, Jung Ho Kim, Min-Sik Park, Young-Jun Kim
+    citations: 195
+    openalex: https://openalex.org/W2055412817
+    affiliation: >-
+      Advanced Batteries Research Center, Korea Electronics Technology Institute, Seongnam Gyeonggi 463-816, Republic of Korea | Advanced Batteries Research Center, Korea Electronics Technology
+      Institute, Seongnam Gyeonggi, Republic of Korea
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Understanding of Electrochemical Oxidation Route of Electrically Isolated Li2S Particles
+    year: 2014
+    venue: Journal of The Electrochemical Society, 161(14), A2133–A2137
+    doi: 10.1149/2.0201414jes
+    authors: Jeong Yoon Koh, Min-Sik Park, Eun Hee Kim, Bo Ock Jeong, Seok Kim, Ki Jae Kim, Jae-Geun Kim, Young-Jun Kim, Yongju Jung
+    citations: 29
+    openalex: https://openalex.org/W2171458623
+    affiliation: Advanced Batteries Research Center, Korea Electronics Technology Institute, Bundang-gu, Seongnam 463-816, South Korea
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: A case study on fibrous porous SnO2 anode for robust, high-capacity lithium-ion batteries
+    year: 2014
+    venue: Nano Energy, 10, 53–62
+    doi: 10.1016/j.nanoen.2014.08.020
+    authors: Soo Min Hwang, Young-Geun Lim, Jae-Geun Kim, Yoon-Uk Heo, Jun Hyung Lim, Yusuke Yamauchi, Min-Sik Park, Young-Jun Kim, Shi Xue Dou, Jung Ho Kim
+    citations: 197
+    openalex: https://openalex.org/W2024650433
+    affiliation: >-
+      Advanced Batteries Research Center, Korea Electronics Technology Institute, Seongnam 463-816, Republic of Korea | Institute for Superconducting and Electronic Materials, University of
+      Wollongong, North Wollongong, NSW 2500, Australia
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: 'A Study on Vietnam MBA Student Satisfaction for Overseas Expansion of Domestic University MBA Program : Comparison of Vietnam MBA Program'
+    year: 2014
+    venue: The e-Business Studies, 15(4), 425–448
+    doi: 10.15719/geba.15.4.201408.425
+    authors: Kim, Jae-Geun, 조춘한, Won, Jong-Ku
+    citations: 0
+    openalex: https://openalex.org/W2315309067
+    affiliation: ''
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Core–Shell Structured Silicon Nanoparticles@TiO2–x/Carbon Mesoporous Microfiber Composite as a Safe and High-Performance Lithium-Ion Battery Anode
+    year: 2014
+    venue: ACS Nano, 8(3), 2977–2985
+    doi: 10.1021/nn500278q
+    authors: Goojin Jeong, Jae-Geun Kim, Min-Sik Park, Minsu Seo, Soo Min Hwang, Young-Ugk Kim, Young-Jun Kim, Jung Ho Kim, Shi Xue Dou
+    citations: 256
+    openalex: https://openalex.org/W1970340739
+    affiliation: Institute for Superconducting and Electronic Materials, University of Wollongong, North Wollongong, NSW 2500, Australia
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Preparation and Applications of Activated Electrospun Nanofibers for Energy Storage Materials
+    year: 2013
+    venue: Current Organic Chemistry, 17(13), 1424–1433
+    doi: 10.2174/1385272811317130009
+    authors: Ji Im, Jumi Yun, Jae-Geun Kim, Young-Seak Lee
+    citations: 10
+    openalex: https://openalex.org/W2035506863
+    affiliation: University of Wollongong
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Controlled Ag-driven superior rate-capability of Li4Ti5O12 anodes for lithium rechargeable batteries
+    year: 2013
+    venue: Nano Research, 6(5), 365–372
+    doi: 10.1007/s12274-013-0313-y
+    authors: Jae-Geun Kim, Dongqi Shi, Min-Sik Park, Goojin Jeong, Yoon-Uk Heo, Minsu Seo, Young-Jun Kim, Jung Ho Kim, Shi Xue Dou
+    citations: 77
+    openalex: https://openalex.org/W1987120180
+    affiliation: Institute for Superconducting and Electronic Materials, University of Wollongong, North Wollongong, NSW, 2500, Australia | University of Wollongong
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Structurally and Electronically Designed TiO 2 N x Nanofibers for Lithium Rechargeable Batteries
+    year: 2013
+    venue: ACS Applied Materials & Interfaces, 5(3), 691–696
+    doi: 10.1021/am302197y
+    authors: Jae-Geun Kim, Dongqi Shi, Ki-Jeong Kong, Yoon-Uk Heo, Jung Ho Kim, Mi Ru Jo, Yoon Cheol Lee, Yong-Mook Kang, Shi Xue Dou
+    citations: 67
+    openalex: https://openalex.org/W158058618
+    affiliation: Institute for Superconducting and Electronic Materials, University of Wollongong, Innovation Campus, North Wollongong, NSW 2500, Australia
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Architecture designed ZnO hollow microspheres with wide-range visible-light photoresponses
+    year: 2013
+    venue: Journal of Materials Chemistry C, 1(42), 6924–6929
+    doi: 10.1039/c3tc31649a
+    authors: Ziqi Sun, Ting Liao, Jae-Geun Kim, Kesong Liu, Lei Jiang, Jung Ho Kim, Shi Xue Dou
+    citations: 29
+    openalex: https://openalex.org/W2099867997
+    affiliation: >-
+      Institute for Superconducting and Electronic Materials, University of Wollongong, Innovation Campus, North Wollongong, NSW 2500, Australia | Institute for Superconducting and Electronic
+      Materials, University of Wollongong, Innovation Campus,North Wollongong,Australia
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Calibration of SAW Based Capacitive Sensor Using Lumped Component and High Precision Gap Measurement
+    year: 2012
+    venue: Transactions of the Society of Information Storage Systems, 8(1), 16–21
+    doi: 10.9797/tsiss.2012.8.1.016
+    authors: Jae-Geun Kim, Byung-Han Ko, Young-Pil Park, No-Cheol Park
+    citations: 0
+    openalex: https://openalex.org/W2049512608
+    affiliation: 연세대학교 기계공학과
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Revision and update on clinical practice guideline for liver cirrhosis
+    year: 2012
+    venue: The Korean Journal of Hepatology, 18(1), 1–21
+    doi: 10.3350/kjhep.2012.18.1.1
+    authors: >-
+      Ki Tae Suk, Soon Koo Baik, Jung Hwan Yoon, Jae Youn Cheong, Yong Han Paik, Chang Hyeong Lee, Young Seok Kim, Jin Woo Lee, Dong Joon Kim, Sung Won Cho, Seong Gyu Hwang, Joo Hyun Sohn, Moon Young
+      Kim, Young Bae Kim, Jae Geun Kim, Yong Kyun Cho, Moon Seok Choi, Hyung Joon Kim, Hyun Woong Lee, Seung Up Kim, Ja Kyung Kim, Jin Young Choi, Dae Won Jun, Won Young Tak, Byung Seok Lee, Byoung
+      Kuk Jang, Woo Jin Chung, Hong Soo Kim, Jae Young Jang, Soung Won Jeong, Sang Gyune Kim, Oh Sang Kwon, Young Kul Jung, Won Hyeok Choe, June Sung Lee, In Hee Kim, Jae Jun Shim, Gab Jin Cheon, Si
+      Hyun Bae, Yeon Seok Seo, Dae Hee Choi, Se Jin Jang
+    citations: 150
+    openalex: https://openalex.org/W2106112359
+    affiliation: Department of Radiology, Ajou University College of Medicine, Suwon, Korea
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: TTF-1 Action on the Transcriptional Regulation of Cyclooxygenase-2 Gene in the Rat Brain
+    year: 2011
+    venue: PLoS ONE, 6(12), e28959
+    doi: 10.1371/journal.pone.0028959
+    authors: Chang Ho Yun, Jae Geun Kim, Byong Seo Park, Hye Myeong Lee, Dong Hee Kim, Eun Ok Kim, Joong Jean Park, Jeong Woo Park, Giuseppe Damante, Young Il Kim, Byung Ju Lee
+    citations: 12
+    openalex: https://openalex.org/W2163705625
+    affiliation: Department of Biological Sciences, College of Natural Sciences, University of Ulsan, Ulsan, South Korea
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Wireless Gap Sensor Based on Surface Acoustic Wave Device
+    year: 2011
+    venue: Transactions of the Korean Society for Noise and Vibration Engineering, 21(3), 206–211
+    doi: 10.5050/ksnve.2011.21.3.206
+    authors: Jae-Geun Kim, Kyoung-Soo Park, No-Cheol Park, Young-Pil Park, Taek-Joo Lee, Soo-Cheol Lim, Won-Suk Ohm
+    citations: 0
+    openalex: https://openalex.org/W2032178991
+    affiliation: 연세대학교 대학원 기계공학과
+    confidence: likely
+  - researcher: kim-jaegeun
+    name: 김재근
+    title: Deposition of YBCO Thin Film by Aerosol Assisted Spray Pyrolysis Using Nitrates
+    year: 2010
+    venue: IEEE Transactions on Applied Superconductivity, 21(3), 2937–2940
+    doi: 10.1109/tasc.2010.2091931
+    authors: Byeong-Joo Kim, Seok-Kwan Hong, Jae-Geun Kim, Jung-Ho Kim, S. X. Dou, L. Dunlop, A. Kursumovic, J. L. MacManus-Driscoll, Hee-Gyoun Lee, Gye-Won Hong
+    citations: 5
+    openalex: https://openalex.org/W2159925027
+    affiliation: ISEM, University of Wollongong, Wollongong, NSW, Australia
+    confidence: likely
+  - researcher: noh-taehee
+    name: 노태희
+    title: 과학 개념 학습에서 협동적 소집단 토론의 효과
+    year: 2002
+    venue: Journal of The Korean Association For Science Education, 22(1), 93–101
+    doi: ''
+    authors: 강석진, 한수진, 노태희
+    citations: 11
+    openalex: https://openalex.org/W2407540614
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: 다중 비유를 사용한 수업이 개념 이해 및 학습 동기에 미치는 효과
     year: 2001
-    doi: 10.1002/jrs.713
-    openalex: https://openalex.org/W2042999566
-  - researcher: A5006933139
-    title: Excited-State Energy Transfer Processes in Phenylene- and Biphenylene-Linked and Directly-Linked Zinc(II) and Free-Base Hybrid Diporphyrins
+    venue: Journal of the Korean Chemical Society, 45(2), 177–182
+    doi: ''
+    authors: 권혁순, 노태희
+    citations: 1
+    openalex: https://openalex.org/W2471927764
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: 학습 전략에 따른 소집단 토론에서의 언어적 상호작용 양상 비교
     year: 2001
-    doi: 10.1021/jp010385n
-    openalex: https://openalex.org/W2052749937
-  - researcher: A5006933139
-    title: Photophysical Properties of Long Rodlike M eso − Meso -Linked Zinc(II) Porphyrins Investigated by Time-Resolved Laser Spectroscopic Methods
+    venue: Journal of The Korean Association For Science Education, 21(2), 279–288
+    doi: ''
+    authors: 강석진, 한수진, 정영선, 노태희
+    citations: 2
+    openalex: https://openalex.org/W2502047396
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: 다중 비유의 사용 방식이 중학생들의 과학 개념 이해에 미치는 효과
+    year: 2001
+    venue: Journal of The Korean Association For Science Education, 21(1), 114–121
+    doi: ''
+    authors: 권혁순, 김창민, 노태희
+    citations: 0
+    openalex: https://openalex.org/W2955924270
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: 학생의 인지적 , 정의적 변인 , 변칙 사례에 의한 인지 갈등 , 개념 변화 사이의 관계
+    year: 2001
+    venue: Journal of The Korean Association For Science Education, 21(4), 658–667
+    doi: ''
+    authors: 노태희, 임희연, 강석진, 김순주
+    citations: 0
+    openalex: https://openalex.org/W3159573714
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: 구조화된 논쟁 전략이 공통과학 환경 단원 학습에 미치는 효과
     year: 2000
-    doi: 10.1021/ja0009976
-    openalex: https://openalex.org/W2026465919
-  - researcher: A5006933139
-    title: Photochemical Reactions of Phenazine and Acridine Adsorbed on Silver Colloid Surfaces
+    venue: 환경교육, 13(1), 44–52
+    doi: ''
+    authors: 한재영, 노태희
+    citations: 0
+    openalex: https://openalex.org/W1515146430
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: Verbal Behaviors in Paired Think-Aloud Problem Solving
     year: 2000
-    doi: 10.1021/jp001730w
-    openalex: https://openalex.org/W2082164538
-  - researcher: A5006933139
-    title: Extremely Long, Discrete meso – meso-Coupled Porphyrin Arrays
+    venue: Journal of The Korean Association For Science Education, 20(4), 624–633
+    doi: ''
+    authors: 전경문, 노태희
+    citations: 0
+    openalex: https://openalex.org/W2256837280
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: 학생의 내.외향성에 따른 협동학습의 효과
     year: 2000
-    doi: 10.1002/(sici)1521-3773(20000417)39:8<1458::aid-anie1458>3.0.co;2-e
-    openalex: https://openalex.org/W1966287720
-  - researcher: A5006933139
-    title: Extrem lange, diskrete Ketten ausmeso-meso-verknüpften Porphyrinen
+    venue: Journal of The Korean Association For Science Education, 20(1), 43–51
+    doi: ''
+    authors: 노태희, 한재영, 서인호, 전경문, 차정호
+    citations: 1
+    openalex: https://openalex.org/W2464892814
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: '연구논문 : 협동학습에서 학생의 의사소통 불안에 따른 소집단 구성의 효과'
     year: 2000
-    doi: 10.1002/(sici)1521-3757(20000417)112:8<1517::aid-ange1517>3.0.co;2-d
-    openalex: https://openalex.org/W1977169447
-  - researcher: A5006933139
-    title: Photodecomposition of Diazanaphthalenes Adsorbed on Silver Colloid Surfaces
+    venue: Journal of The Korean Association For Science Education, 20(1), 174–182
+    doi: ''
+    authors: 노태희, 서인호, 한재영, 전경문, 차정호
+    citations: 2
+    openalex: https://openalex.org/W2473661615
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: 해결자 , 청취자 활동에서의 언어적 행동
     year: 2000
-    doi: 10.1021/jp993814e
-    openalex: https://openalex.org/W2034601550
-  - researcher: A5006933139
-    title: Effect of inhomogeneous broadening on the surface photochemistry of phthalazine
+    venue: Journal of The Korean Association For Science Education, 20(4), 624–633
+    doi: ''
+    authors: 전경문, 노태희
+    citations: 0
+    openalex: https://openalex.org/W2782837774
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: 협동학습 과정에서의 언어적 행동과 화학 문제 해결력 사이의 관계
+    year: 2000
+    venue: Journal of The Korean Association For Science Education, 20(2), 234–243
+    doi: ''
+    authors: 전경문, 여경희, 노태희
+    citations: 0
+    openalex: https://openalex.org/W3200528646
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: 성과 나이에 따른 인지 갈등 유발 및 개념 변화의 비교
+    year: 2000
+    venue: Journal of The Korean Association For Science Education, 20(4), 634–641
+    doi: ''
+    authors: 노태희, 임희연, 강석진
+    citations: 2
+    openalex: https://openalex.org/W3212060283
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: 중학생의 컴퓨터실 학습 환경에 대한 인식과 컴퓨터 관련 태도
     year: 1999
-    doi: 10.1002/(sici)1097-4555(199907)30:7<595::aid-jrs425>3.0.co;2-7
-    openalex: https://openalex.org/W2091278688
-  - researcher: A5006933139
-    title: 'Adsorbate Photochemistry on a Colloid Surface: Phthalazine on Silver'
+    venue: The Journal of Korean Association of Computer Education, 2(4), 51–58
+    doi: ''
+    authors: 차정호, 노태희
+    citations: 0
+    openalex: https://openalex.org/W2254691935
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: '연구논문 : 학습자의 성취 수준에 따른 협동학습과 개별학습의 효과'
+    year: 1999
+    venue: Journal of The Korean Association For Science Education, 19(1), 137–145
+    doi: ''
+    authors: 임희준, 최경숙, 노태희
+    citations: 3
+    openalex: https://openalex.org/W2266644049
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: Effects of Concept Change Teaching MSeoung-HeyPaikodel Considering Students' Learning Motivations
+    year: 1999
+    venue: Journal of The Korean Association For Science Education, 19(2), 305–314
+    doi: ''
+    authors: 백성혜, 김혜경, 채우기, 권균, 노태희
+    citations: 1
+    openalex: https://openalex.org/W2268257344
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: The Relationships between Verbal Behaviors and Academic Achievement in Cooperative Learning
+    year: 1999
+    venue: Journal of The Korean Association For Science Education, 19(3), 367–376
+    doi: ''
+    authors: 임희준, 박수연, 노태희
+    citations: 1
+    openalex: https://openalex.org/W2271210358
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: 과학 교사들의 비유 사용 실태 및 인식 조사
+    year: 1999
+    venue: Journal of The Korean Association For Science Education, 19(4), 665–673
+    doi: ''
+    authors: 권혁순, 노태희
+    citations: 3
+    openalex: https://openalex.org/W2401920703
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: 문제 해결 전략에서 협동학습의 효과
+    year: 1999
+    venue: Journal of The Korean Association For Science Education, 19(4), 635–644
+    doi: ''
+    authors: 노태희, 여경희, 전경문
+    citations: 0
+    openalex: https://openalex.org/W2405009896
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: 협동학습 과정에서의 언어적 행동과 학업 성취도와의 관계
+    year: 1999
+    venue: Journal of The Korean Association For Science Education, 19(3), 367–376
+    doi: ''
+    authors: 임희준, 박수연, 노태희
+    citations: 0
+    openalex: https://openalex.org/W2618210618
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: 초등학교 자연 수업에서 브이도와 조절적 메타인지 학습 전략의 효과
+    year: 1999
+    venue: Journal of The Korean Association For Science Education, 19(2), 229–238
+    doi: ''
+    authors: 노태희, 장신호
+    citations: 0
+    openalex: https://openalex.org/W3162669108
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: Photocycloaddition of Cyclo-1,3-dienes to 9-Cyanophenanthrene
+    year: 1999
+    venue: Bulletin of the Korean Chemical Society, 20(11), 1351–1354
+    doi: ''
+    authors: 노태희, 전경문, 윤정애, 정영미
+    citations: 1
+    openalex: https://openalex.org/W761376451
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: The Use of Cognitive and Metacognitive Strategies of Elementary School Students in the Learning and Testing Situations
+    year: 1998
+    venue: Journal of The Korean Association For Science Education, 18(3), 327–336
+    doi: ''
+    authors: 노태희, Taehee, 장신호, Shinho, 임희준, Heejun
+    citations: 4
+    openalex: https://openalex.org/W2263566013
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: 평소 학습과 시험 상황에서 초등학생의 인지 전략과 메타인지 전략의 사용
+    year: 1998
+    venue: Journal of The Korean Association For Science Education, 18(3), 327–336
+    doi: ''
+    authors: 노태희, Taehee, 장신호, Shinho, 임희준, Heejun
+    citations: 0
+    openalex: https://openalex.org/W2618210626
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: '연구논문 : 협동학습 전략에서 소집단 구성 방법의 효과'
+    year: 1998
+    venue: Journal of The Korean Association For Science Education, 18(1), 61–70
+    doi: ''
+    authors: 노태희, Taehee, 박수연, Sooyoun, 임희준, Heejun, 차정호, Jeongho
+    citations: 5
+    openalex: https://openalex.org/W2619452811
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: 초등학교 자연 수업에서 메타인지 학습 전략의 효과
+    year: 1998
+    venue: Journal of The Korean Association For Science Education, 18(2), 173–182
+    doi: ''
+    authors: 노태희, Taehee, 장신호, Shinho, 임희준, Heejun
+    citations: 2
+    openalex: https://openalex.org/W3209905977
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: 학생들의 과학 학습 동기 및 전략
+    year: 1997
+    venue: Journal of The Korean Association For Science Education, 17(4), 415–423
+    doi: ''
+    authors: 전경문, 노태희
+    citations: 0
+    openalex: https://openalex.org/W3211296772
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: Comparison of Chemistry Problem Solving Behaviors In the Aspects of Cognitive Developmental Level of Student and Context of Problem
     year: 1996
-    doi: 10.1021/jp952184n
-    openalex: https://openalex.org/W1980306452
-  - researcher: A5006933139
-    title: A Simple Flow Method to Study Photochemistry of Molecules Adsorbed on Ag Colloid Surface
-    year: 1994
+    venue: Journal of The Korean Association For Science Education, 16(4), 389–400
     doi: ''
-    openalex: https://openalex.org/W835098076
-  - researcher: A5014750400
-    title: Stepwise filtration enables MOF crystal-penetrated polymer membranes with exposed facets
-    year: 2026
-    doi: 10.1039/d6ta04651g
-    openalex: https://openalex.org/W7171715264
-  - researcher: A5014750400
-    title: Optimization of Combined Coagulation-flocculation and Fenton Oxidation Processes for the Treatment of Surfactant-processed Wastewater
-    year: 2025
-    doi: 10.26511/jkset.26.6.3
-    openalex: https://openalex.org/W7127965263
-  - researcher: A5014750400
-    title: Recent advances on MOF ‐based colorimetric sensors
-    year: 2025
-    doi: 10.1002/bkcs.70066
-    openalex: https://openalex.org/W4414253031
-  - researcher: A5014750400
-    title: Colorimetric identification of colorless acid vapors using a metal-organic framework-based sensor
-    year: 2025
-    doi: 10.1038/s41467-024-55774-x
-    openalex: https://openalex.org/W4406053336
-  - researcher: A5014750400
-    title: Ligand-responsive MOF-based colourimetric sensor for visual identification of colourless corrosive acid and base vapours
-    year: 2025
-    doi: 10.1039/d5ce00640f
-    openalex: https://openalex.org/W4412993101
-  - researcher: A5014750400
-    title: TEMPO-immobilized metal–organic frameworks for efficient oxidative coupling of 2-aminophenols and aldehydes to benzoxazoles
-    year: 2024
-    doi: 10.1039/d3ce01146a
-    openalex: https://openalex.org/W4389253034
-  - researcher: A5014750400
-    title: A Study on the Supply Chain Optimization Method using SNA-based product tracking manufacturing data - Focused on the Plating Surface Treatment in the Manufacturing Industry -
-    year: 2023
-    doi: 10.38115/asgba.2023.20.5.72
-    openalex: https://openalex.org/W4388247725
-  - researcher: A5014750400
-    title: Covalent connections between metal–organic frameworks and polymers including covalent organic frameworks
-    year: 2023
-    doi: 10.1039/d3cs00302g
-    openalex: https://openalex.org/W4386438860
-  - researcher: A5014750400
-    title: Synthesis of Triazole and Tetrazole-Functionalized Zr-Based Metal-Organic Frameworks Through Post-Synthetic Ligand Exchange
-    year: 2023
-    doi: 10.3791/65619
-    openalex: https://openalex.org/W4381734620
-  - researcher: A5014750400
-    title: Macroscopic alignment of metal–organic framework crystals in specific crystallographic orientations
-    year: 2023
-    doi: 10.1039/d3qm00678f
-    openalex: https://openalex.org/W4386059236
-  - researcher: A5014750400
-    title: 'A hydrogen-bonded organic framework of rigidly branched fluorophore: guest-adaptive cavity and phase-dependent light emission'
-    year: 2023
-    doi: 10.1039/d3tc01826a
-    openalex: https://openalex.org/W4386303979
-  - researcher: A5014750400
-    title: Post-synthetic ligand cyclization in metal–organic frameworks through functional group connection with regioisomerism
-    year: 2022
-    doi: 10.1039/d2cc01031c
-    openalex: https://openalex.org/W4223589730
-  - researcher: A5014750400
-    title: Strong, Ductile MOF–Poly(urethane urea) Composites
-    year: 2021
-    doi: 10.1021/acs.chemmater.0c04874
-    openalex: https://openalex.org/W3155397444
-  - researcher: A5014750400
-    title: Elucidation of Diffusivity of Hydrogen Isotopes in Flexible MOFs by Quasi‐Elastic Neutron Scattering
-    year: 2021
-    doi: 10.1002/adma.202007412
-    openalex: https://openalex.org/W3140815840
-  - researcher: A5014750400
-    title: Controlled Two-Dimensional Alignment of Metal–Organic Frameworks in Polymer Films
-    year: 2021
-    doi: 10.1021/jacs.0c13459
-    openalex: https://openalex.org/W3133977031
-  - researcher: A5014750400
-    title: Specific Isotope-Responsive Breathing Transition in Flexible Metal–Organic Frameworks
-    year: 2020
-    doi: 10.1021/jacs.0c04277
-    openalex: https://openalex.org/W3041163746
-  - researcher: A5014750400
-    title: Computer-aided discovery of connected metal-organic frameworks
-    year: 2019
-    doi: 10.1038/s41467-019-11629-4
-    openalex: https://openalex.org/W2968489961
-  - researcher: A5014750400
-    title: Coordinated Molecule-Modulated Magnetic Phase with Metamagnetism in Metal–Organic Frameworks
-    year: 2019
-    doi: 10.1021/acs.inorgchem.9b00889
-    openalex: https://openalex.org/W2951079926
-  - researcher: A5014750400
-    title: Versatile Processing of Metal–Organic Framework–Fluoropolymer Composite Inks with Chemical Resistance and Sensor Applications
-    year: 2019
-    doi: 10.1021/acsami.8b19630
-    openalex: https://openalex.org/W2909789602
-  - researcher: A5014750400
-    title: 'Hydrogen Isotope Separation in Confined Nanospaces: Carbons, Zeolites, Metal–Organic Frameworks, and Covalent Organic Frameworks'
-    year: 2018
-    doi: 10.1002/adma.201805293
-    openalex: https://openalex.org/W2907819203
-  - researcher: A5014750400
-    title: Selective Hydrogen Isotope Separation via Breathing Transition in MIL-53(Al)
-    year: 2017
-    doi: 10.1021/jacs.7b10323
-    openalex: https://openalex.org/W2768650853
-  - researcher: A5014750400
-    title: Exploiting Diffusion Barrier and Chemical Affinity of Metal–Organic Frameworks for Efficient Hydrogen Isotope Separation
-    year: 2017
-    doi: 10.1021/jacs.7b07925
-    openalex: https://openalex.org/W2759076196
-  - researcher: A5014750400
-    title: 'Zn-MOFs containing flexible α,ω-alkane (or alkene)-dicarboxylates with 1,2-bis(4-pyridyl)ethylene: comparison with Zn-MOFs containing 1,2-bis(4-pyridyl)ethane ligands'
-    year: 2017
-    doi: 10.1039/c6ce02122k
-    openalex: https://openalex.org/W2550000184
-  - researcher: A5014750400
-    title: Electrochemical Preparation of Ru/Co Bi‐layered Catalysts on Ti Substrates for the Oxygen Evolution Reaction
-    year: 2016
-    doi: 10.1002/bkcs.10853
-    openalex: https://openalex.org/W2501247451
-  - researcher: A5014750400
-    title: Activity and stability of the oxygen evolution reaction on electrodeposited Ru and its thermal oxides
-    year: 2015
-    doi: 10.1016/j.apsusc.2015.10.082
-    openalex: https://openalex.org/W2193855652
-  - researcher: A5014750400
-    title: High-activity electrodeposited NiW catalysts for hydrogen evolution in alkaline water electrolysis
-    year: 2015
-    doi: 10.1016/j.apsusc.2015.05.040
-    openalex: https://openalex.org/W2285905998
-  - researcher: A5014750400
-    title: Amphiphilic coatings on cobalt boride nanocatalysts for stability in hydrogen generation applications
-    year: 2015
-    doi: 10.1007/s13233-015-3048-7
-    openalex: https://openalex.org/W2050630763
-  - researcher: A5014750400
-    title: Solution-based nanostructure to reduce waveguide and surface plasmon losses in organic light-emitting diodes
-    year: 2014
-    doi: 10.1016/j.orgel.2014.09.014
-    openalex: https://openalex.org/W2077097095
-  - researcher: A5014750400
-    title: 'Phosphorescent transparent organic light-emitting diodes with enhanced outcoupling efficiency: Reduction of surface plasmon losses'
-    year: 2014
-    doi: 10.1016/j.orgel.2014.03.010
-    openalex: https://openalex.org/W2027175544
-  - researcher: A5014750400
-    title: Analysis of Out-Coupling Mechanism in Organic Light-Emitting Diodes
-    year: 2014
-    doi: 10.1109/lpt.2014.2308253
-    openalex: https://openalex.org/W1753294021
-  - researcher: A5014750400
-    title: Investigation of voltage reduction in nanostructure-embedded organic light-emitting diodes
-    year: 2013
-    doi: 10.1016/j.orgel.2013.11.019
-    openalex: https://openalex.org/W2073161742
-  - researcher: A5014750400
-    title: Microfluidic Approach toward Continuous and Ultrafast Synthesis of Metal–Organic Framework Crystals and Hetero Structures in Confined Microdroplets
-    year: 2013
-    doi: 10.1021/ja4039642
-    openalex: https://openalex.org/W2005588386
-  - researcher: A5014750400
-    title: Soft fabric-based flexible organic light-emitting diodes
-    year: 2013
-    doi: 10.1016/j.orgel.2013.09.001
-    openalex: https://openalex.org/W2077423958
-  - researcher: A5014750400
-    title: Analysis and structure optimization of nanostructure-embedded organic light-emitting diodes
-    year: 2013
-    doi: 10.1080/15980316.2013.804461
-    openalex: https://openalex.org/W2013223568
-  - researcher: A5014750400
-    title: Extracting optical modes of organic light-emitting diodes using quasi-periodic WO_3 nanoislands
-    year: 2013
-    doi: 10.1364/oe.21.005424
-    openalex: https://openalex.org/W2061741223
-  - researcher: A5014750400
-    title: In situ- generated metal oxide catalyst during CO oxidation reaction transformed from redox-active metal-organic framework-supported palladium nanoparticles
-    year: 2012
-    doi: 10.1186/1556-276x-7-461
-    openalex: https://openalex.org/W2126491295
-  - researcher: A5014750400
-    title: Surface plasmon-waveguide hybrid polymer light-emitting devices using hexagonal Ag dots
-    year: 2012
-    doi: 10.1364/ol.37.000761
-    openalex: https://openalex.org/W2091430617
-  - researcher: A5014750400
-    title: Simulation of Surface Plasmon Coupled Conjugate Polymer for Polymer Light-Emitting Diodes
-    year: 2012
-    doi: 10.1109/jdt.2011.2165202
-    openalex: https://openalex.org/W2021501246
-  - researcher: A5014750400
-    title: Improvement in Outcoupling Efficiency and Image Blur of Organic Light-Emitting Diodes by Using Imprinted Microlens Arrays
-    year: 2011
-    doi: 10.1109/jdt.2011.2121053
-    openalex: https://openalex.org/W2112438444
-  - researcher: A5014750400
-    title: Sample Pretreatment and HRGC/HRMS Analysis for Determination of Dioxins in Environmental Samples
-    year: 1994
+    authors: 노태희, 전경문, 한인옥, 김창민
+    citations: 0
+    openalex: https://openalex.org/W2264110584
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: The Relationships Among Achievements in Algorithmic Problems, Achievements in Figure-Formatted and Textual-Formatted Conceptual Problems, and Cognitive Variables
+    year: 1996
+    venue: Journal of The Korean Association For Science Education, 16(3), 278–285
     doi: ''
-    openalex: https://openalex.org/W931579570
-  - researcher: A5018404564
-    title: 'Tuning MoS2 Interlayer Spacing for Mg2+ Insertion: Navigating the Capacity–Stability Trade-Off in Mg-Ion Batteries'
-    year: 2026
-    doi: 10.1021/acsaem.6c02466
-    openalex: https://openalex.org/W7225752588
-  - researcher: A5018404564
-    title: In Situ Electrosynthesis of Active Chlorine for Selective Aromatic Chlorination
-    year: 2026
-    doi: 10.1021/acscatal.6c01569
-    openalex: https://openalex.org/W7163689254
-  - researcher: A5018404564
-    title: Copper‐Catalyzed Synthesis of Indazole N‐Oxides and Catalyst‐Free C3‐Alkylation via [3+2] Cycloaddition
-    year: 2026
-    doi: 10.1002/asia.70735
-    openalex: https://openalex.org/W7154474310
-  - researcher: A5018404564
-    title: 'Hydro/Fluoro-phosphoro(di)thiolation of Allenamides: Toward S N 2-Selective Transition-Metal-Free Formal Hydrocarbonation'
-    year: 2026
-    doi: 10.1021/acs.orglett.5c05174
-    openalex: https://openalex.org/W7125679753
-  - researcher: A5018404564
-    title: Lewis acid‐activated ambiphilic reactivity on N‐furan‐2‐ethynylanilines toward the synthesis of cyclopenta[b]indoles
-    year: 2025
-    doi: 10.1002/bkcs.70095
-    openalex: https://openalex.org/W7117126744
-  - researcher: A5018404564
-    title: >-
-      Mechanistic Insights into Atom-Economical Bromoalkynylation of Ynamides: 1,3-Alkynyl Migration Explored through 13 C Kinetic Isotope Effects, X-ray Photoelectron Spectroscopy, and Density
-      Functional Theory Analysis
-    year: 2025
-    doi: 10.1021/acscatal.5c05612
-    openalex: https://openalex.org/W4417153768
-  - researcher: A5018404564
-    title: Stable Vinylogous Aminal Salt as a Reactive Synthon for the Synthesis of Homologated β-Fluoroenamides
-    year: 2025
-    doi: 10.1021/acs.orglett.5c02033
-    openalex: https://openalex.org/W4411695080
-  - researcher: A5018404564
-    title: Chemo- and Regioselectivity in Allenamide-Homoenolate Coupling
-    year: 2025
-    doi: 10.1021/acs.orglett.5c00124
-    openalex: https://openalex.org/W4407341300
-  - researcher: A5018404564
-    title: 'Intermediate Control: Unlocking Hitherto Unknown Reactivity and Selectivity in N-Conjugated Allenes and Alkynes'
-    year: 2025
-    doi: 10.1021/acs.accounts.4c00712
-    openalex: https://openalex.org/W4406048879
-  - researcher: A5018404564
-    title: 'Difluoroenoxysilane: Expanding Allenamide Hydrodifluoroalkylation for Diverse Carbon Frameworks'
-    year: 2024
-    doi: 10.1021/acs.orglett.4c01703
-    openalex: https://openalex.org/W4400041676
-  - researcher: A5018404564
-    title: 'Intermolecular Allene–Alkyne Coupling: A Significantly Useful Synthetic Transformation'
-    year: 2024
-    doi: 10.1021/acscatal.4c01333
-    openalex: https://openalex.org/W4396668677
-  - researcher: A5018404564
-    title: Synthesis and Utilization of 1H-Indazole N-Oxides in the Production of C3-Functionalized 1H-Indazoles
-    year: 2024
-    doi: 10.1055/a-2317-6730
-    openalex: https://openalex.org/W4396499054
-  - researcher: A5018404564
-    title: 'Acetate Assistance in Regioselective Hydroamination of Allenamides: A Combined Experimental and Density Functional Theory Study'
-    year: 2024
-    doi: 10.1021/acs.joc.3c02509
-    openalex: https://openalex.org/W4395038748
-  - researcher: A5018404564
-    title: 'General Hydroamination of Allenamides: Mechanistic Insights with an Acetate Adduct and 1,1,1,3,3,3-Hexafluoro-2-propanol'
-    year: 2023
-    doi: 10.1021/acs.orglett.3c01820
-    openalex: https://openalex.org/W4385230794
-  - researcher: A5018404564
-    title: Chemoselective Nitro Reduction Using Nitrogen‐Doped Carbon‐Encapsulated Ni Catalyst and Y‐Type Packed Bed Column for Continuous Flow Reaction
-    year: 2023
-    doi: 10.1002/adsc.202300357
-    openalex: https://openalex.org/W4381187361
-  - researcher: A5018404564
-    title: Electrochemically Activated Expanded Graphite with Tailor‐Made Pores for Magnesium–Organocation Hybrid Batteries
-    year: 2023
-    doi: 10.1002/cssc.202300691
-    openalex: https://openalex.org/W4379967389
-  - researcher: A5018404564
-    title: Electrochemically Activated Expanded Graphite with Tailor‐Made Pores for Magnesium–Organocation Hybrid Batteries
-    year: 2023
-    doi: 10.1002/cssc.202300035
-    openalex: https://openalex.org/W4364375830
-  - researcher: A5018404564
-    title: 'Exploring Synthetic Strategies for 1H‐Indazoles and Their N‐Oxides: Electrochemical Synthesis of 1H‐Indazole N‐Oxides and Their Divergent C−H Functionalizations'
-    year: 2023
-    doi: 10.1002/anie.202303460
-    openalex: https://openalex.org/W4366742793
-  - researcher: A5018404564
-    title: 'Exploring Synthetic Strategies for 1H‐Indazoles and Their N‐Oxides: Electrochemical Synthesis of 1H‐Indazole N‐Oxides and Their Divergent C−H Functionalizations'
-    year: 2023
-    doi: 10.1002/ange.202303460
-    openalex: https://openalex.org/W4366768480
-  - researcher: A5018404564
-    title: N-benzyl-N-methyldecan-1-amine and its derivative mitigate 2,4- dinitrobenzenesulfonic acid-induced colitis and collagen-induced rheumatoid arthritis
-    year: 2023
-    doi: 10.3389/fphar.2023.1095955
-    openalex: https://openalex.org/W4366588934
-  - researcher: A5018404564
-    title: Synthesis and Characterization of a Highly Reactive and Robust Chlorine‐Bound Ni Single‐Atom‐Catalyst for the Continuous Flow Ring‐Opening Reaction of Epoxides
-    year: 2023
-    doi: 10.1002/cctc.202201138
-    openalex: https://openalex.org/W4313533094
-  - researcher: A5018404564
-    title: Postpolymerization modification of sterically demanding poly(methacrylic acid) with allene sulfonamides
-    year: 2023
-    doi: 10.1039/d2py01363k
-    openalex: https://openalex.org/W4311355834
-  - researcher: A5018404564
-    title: Chemoselective Coupling of π‐Systems to Access Metallated 1,4‐ or 1,5‐Skipped Dienes in Multicomponent Reactions
-    year: 2022
-    doi: 10.1002/chem.202202120
-    openalex: https://openalex.org/W4295279235
-  - researcher: A5018404564
-    title: 'Unified Electrochemical Synthetic Strategy for [2 + 2 + 2] Cyclotrimerizations: Construction of 1,3,5- and 1,2,4-Trisubstituted Benzenes from Ni(I)-Mediated Reduction of Alkynes'
-    year: 2022
-    doi: 10.1021/acscatal.2c01404
-    openalex: https://openalex.org/W4281550734
-  - researcher: A5018404564
-    title: Photoexcitation dynamics of bromodiphenyl ethers in acetonitrile-d 3 studied by femtosecond time-resolved infrared spectroscopy
-    year: 2022
-    doi: 10.1039/d2cp00063f
-    openalex: https://openalex.org/W4220929015
-  - researcher: A5018404564
-    title: 'Silaborative Assembly of Allenamides and Alkynes: Highly Regio‐ and Stereocontrolled Access to Bi‐ or Trimetallic Skipped Dienes'
-    year: 2022
-    doi: 10.1002/anie.202116154
-    openalex: https://openalex.org/W4210969685
-  - researcher: A5018404564
-    title: 'Silaborative Assembly of Allenamides and Alkynes: Highly Regio‐ and Stereocontrolled Access to Bi‐ or Trimetallic Skipped Dienes'
-    year: 2022
-    doi: 10.1002/ange.202116154
-    openalex: https://openalex.org/W4211111692
-  - researcher: A5018404564
-    title: Wash-Free, Sandwich-Type Protein Detection Using Direct Electron Transfer and Catalytic Signal Amplification of Multiple Redox Labels
-    year: 2022
-    doi: 10.1021/acs.analchem.1c04615
-    openalex: https://openalex.org/W4205768018
-  - researcher: A5018404564
-    title: Rapid Continuous-Flow Water-Free Synthesis of Ultrapure Ionic Liquids Assisted by Microwaves
-    year: 2022
-    doi: 10.1021/acs.oprd.1c00412
-    openalex: https://openalex.org/W4206518352
-  - researcher: A5018404564
-    title: 'Characterization and Utilization of the Elusive α,β-Unsaturated N-Tosyliminium: the Synthesis of Highly Functionalizable Skipped Halo Enynes'
+    authors: 노태희, 임희준
+    citations: 0
+    openalex: https://openalex.org/W2265350448
+    affiliation: ''
+    confidence: check
+  - researcher: noh-taehee
+    name: 노태희
+    title: 학생의 인지발달 수준과 문제의 상황에 따른 화학 문제해결 행동 비교
+    year: 1996
+    venue: Journal of The Korean Association For Science Education, 16(4), 389–400
+    doi: ''
+    authors: 노태희, 전경문, 한인옥, 김창민
+    citations: 3
+    openalex: https://openalex.org/W2611987246
+    affiliation: ''
+    confidence: check
+  - researcher: park-kyungae
+    name: 박경애
+    title: Phenomenological study on the experience and adaptation process of secondary school teachers in the educational environment changed by Covid-19
     year: 2021
-    doi: 10.1021/acs.orglett.1c00103
-    openalex: https://openalex.org/W3127846914
-  - researcher: A5018404564
-    title: An Overview of Water‐Mediated Alkyne Functionalization by Neighboring Group Participation of Carbonyl Groups
+    venue: Korean Association For Learner-Centered Curriculum And Instruction, 21(20), 721–747
+    doi: 10.22251/jlcci.2021.21.20.721
+    authors: Ho Eun Lee, Seung Mi Choi, Kyung Ae Park, Seong Hee Lee, Hyun Jeung Kim
+    citations: 2
+    openalex: https://openalex.org/W3214152570
+    affiliation: ''
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: 'A Qualitative Study on the Experience and Growth Process of School Counselors: Focusing on Middle-aged Women'
+    year: 2021
+    venue: Korean Association For Learner-Centered Curriculum And Instruction, 21(19), 297–318
+    doi: 10.22251/jlcci.2021.21.19.297
+    authors: Hyun-Jeong Kim, Kyung-Ae Park, Hye-Eun Kim, Su-Yeon Lee
+    citations: 0
+    openalex: https://openalex.org/W3207578332
+    affiliation: ''
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: 'The relationship between negative parenting attitude and aggressiveness perceived by middle school students: Mediating effect of social withdrawal'
+    year: 2021
+    venue: The Association of Korea Counseling Psychology Education Welfare, 8(1), 25–40
+    doi: 10.20496/cpew.2021.8.1.25
+    authors: Jung-Suk CHO, Kyung-Ae PARK
+    citations: 4
+    openalex: https://openalex.org/W3133583808
+    affiliation: ''
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: '"The Collective Housing and Roji as Community of 21Century in the Context of Japanese Traditional City"'
     year: 2020
-    doi: 10.1002/adsc.202000826
-    openalex: https://openalex.org/W3087267292
-  - researcher: A5018404564
-    title: Metal Nanozyme with Ester Hydrolysis Activity in the Presence of Ammonia‐Borane and Its Use in a Sensitive Immunosensor
+    venue: Journal of Basic Design & Art, 21(5), 123–135
+    doi: 10.47294/ksbda.21.5.10
+    authors: Kyung Ae Park
+    citations: 0
+    openalex: https://openalex.org/W3113289180
+    affiliation: ''
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: 'Research trends on Non-Suicidal Self-Injury in Korea: from 2000 to 2019'
     year: 2020
-    doi: 10.1002/anie.202009737
-    openalex: https://openalex.org/W3082951874
-  - researcher: A5018404564
-    title: Metal Nanozyme with Ester Hydrolysis Activity in the Presence of Ammonia‐Borane and Its Use in a Sensitive Immunosensor
+    venue: Studies on Korean Youth, 31(3), 213–250
+    doi: 10.14816/sky.2020.31.3.213
+    authors: Kyungae Park, Jiyeon Kim, Nami Kang, Sookjin Kim, Heeog Yun
+    citations: 9
+    openalex: https://openalex.org/W3084948679
+    affiliation: 광운대학교
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: A Phenomenological Study on the Experience of Elementary School Teachers' Participation in the Educational Ability Improvement Study
     year: 2020
-    doi: 10.1002/ange.202009737
-    openalex: https://openalex.org/W4252547463
-  - researcher: A5018404564
-    title: 'Highly Chemoselective Esterification from O‐Aminoallylation of Carboxylic Acids: Metal‐ and Reagent‐Free Hydrocarboxylation of Allenamides'
+    venue: Korean Association For Learner-Centered Curriculum And Instruction, 20(15), 1153–1180
+    doi: 10.22251/jlcci.2020.20.15.1153
+    authors: Su Yeon Lee, Kyung Ae Park
+    citations: 0
+    openalex: https://openalex.org/W3074466583
+    affiliation: ''
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: The Effect of School Youth's Perception of Community Safety on Life Satisfaction
     year: 2020
-    doi: 10.1002/chem.202000778
-    openalex: https://openalex.org/W3080747604
-  - researcher: A5018404564
-    title: 'Simple reversible fixation of a magnetic catalyst in a continuous flow system: ultrafast reduction of nitroarenes and subsequent reductive amination using ammonia borane'
+    venue: Korean Association For Learner-Centered Curriculum And Instruction, 21(2), 195–212
+    doi: 10.22251/jlcci.2021.21.2.195
+    authors: Hyeon Mi Ham, Kyung Ae Park
+    citations: 1
+    openalex: https://openalex.org/W3026185964
+    affiliation: ''
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: 'The Effects of Domestic Child Abuse Experience on Middle School Students` Suicidal Ideation: The Sequential Mediating Effects of Depressionxiety and Internet Addiction.'
     year: 2020
-    doi: 10.1039/c9cy02021g
-    openalex: https://openalex.org/W2995106337
-  - researcher: A5018404564
-    title: Rapid Base‐ and Metal‐Free Oxidative C‐H Cyclization for the Synthesis of Benzo[4,5]imidazo[1,2‐a]pyridine Derivatives
+    venue: Korean Association For Learner-Centered Curriculum And Instruction, 21(2), 47–72
+    doi: 10.22251/jlcci.2021.21.2.47
+    authors: Soung Hee Lee, Kyung Ae Park
+    citations: 2
+    openalex: https://openalex.org/W3127540105
+    affiliation: ''
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: The Effect of Child care Center Director’s Coaching Capacity on the Psychological well-being of Child Care Teachers
     year: 2019
-    doi: 10.1002/ajoc.201900347
-    openalex: https://openalex.org/W2962206040
-  - researcher: A5018404564
-    title: Regiodivergent Trifluoromethanesulfonic Acid‐Promoted Cycloisomerizations of Ynenamines to Fused Indoles
+    venue: Korean Journal of Family Welfare, 24(4), 627–642
+    doi: 10.13049/kfwa.2019.24.4.9
+    authors: Kyung-Ae Park, Mi-Hyang Do
+    citations: 0
+    openalex: https://openalex.org/W2999937377
+    affiliation: ''
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: A Study on Japanese Traditional Urban Residence and‘Roji’as the Potential Space - Focused on‘Porosity’in Urban Space -
     year: 2019
-    doi: 10.1002/adsc.201801506
-    openalex: https://openalex.org/W2913615146
-  - researcher: A5018404564
-    title: N-Benzyl-N-methyl-dodecan-1-amine, a novel compound from garlic, exerts anti-cancer effects on human A549 lung cancer cells overexpressing cancer upregulated gene (CUG)2
-    year: 2018
-    doi: 10.1016/j.ejphar.2018.09.035
-    openalex: https://openalex.org/W2895691923
-  - researcher: A5018404564
-    title: Harnessing the Polarizability of Conjugated Alkynes toward [2 + 2] Cycloaddition, Alkenylation, and Ring Expansion of Indoles
-    year: 2018
-    doi: 10.1021/acs.orglett.8b02230
-    openalex: https://openalex.org/W2888561601
-  - researcher: A5018404564
-    title: Regiodivergent Synthesis of 1,3‐ and 1,4‐Enynes through Kinetically Favored Hydropalladation and Ligand‐Enforced Carbopalladation
-    year: 2018
-    doi: 10.1002/anie.201805408
-    openalex: https://openalex.org/W2843718077
-  - researcher: A5018404564
-    title: Regiodivergent Synthesis of 1,3‐ and 1,4‐Enynes through Kinetically Favored Hydropalladation and Ligand‐Enforced Carbopalladation
-    year: 2018
-    doi: 10.1002/ange.201805408
-    openalex: https://openalex.org/W4246145220
-  - researcher: A5018404564
-    title: 'Divergent C–H Annulation for Multifused N‐Heterocycles: Regio‐ and Stereospecific Cyclizations of N‐Alkynylindoles'
-    year: 2017
-    doi: 10.1002/anie.201705514
-    openalex: https://openalex.org/W2742959468
-  - researcher: A5018404564
-    title: 'Divergent C–H Annulation for Multifused N‐Heterocycles: Regio‐ and Stereospecific Cyclizations of N‐Alkynylindoles'
-    year: 2017
-    doi: 10.1002/ange.201705514
-    openalex: https://openalex.org/W4240981393
-  - researcher: A5018404564
-    title: A Modular Synthesis of 4-Aminoquinolines and [1,3] N-to-C Rearrangement to Quinolin-4-ylmethanesulfonamides
-    year: 2017
-    doi: 10.1021/acs.orglett.7b01701
-    openalex: https://openalex.org/W2738978509
-  - researcher: A5018404564
-    title: Rapid and Sensitive Electrochemical Detection of Carbaryl Based on Enzyme Inhibition and Thiocholine Oxidation Mediated by a Ruthenium(III) Complex
-    year: 2016
-    doi: 10.1002/elan.201600308
-    openalex: https://openalex.org/W2481787282
-  - researcher: A5018404564
-    title: Development of Structurally Diverse N‐Heterocyclic Carbene Ligands via Palladium‐Copper‐Catalyzed Decarboxylative Arylation of Pyrazolo[1,5‐a]pyridine‐3‐carboxylic Acid
-    year: 2016
-    doi: 10.1002/adsc.201600480
-    openalex: https://openalex.org/W2494121399
-  - researcher: A5018404564
-    title: An ultrasensitive and incubation-free electrochemical immunosensor using a gold-nanocatalyst label mediating outer-sphere-reaction-philic and inner-sphere-reaction-philic species
-    year: 2016
-    doi: 10.1039/c6cc00353b
-    openalex: https://openalex.org/W2331126633
-  - researcher: A5018404564
-    title: Base-Controlled Cu-Catalyzed Tandem Cyclization/Alkynylation for the Synthesis of Indolizines
-    year: 2016
-    doi: 10.1021/acs.orglett.6b00821
-    openalex: https://openalex.org/W2336666276
-  - researcher: A5018404564
-    title: A triple-function nanotube as a reactant reservoir, reaction platform, and byproduct scavenger for photo-cyclopropanation
-    year: 2016
-    doi: 10.1039/c5cc09967f
-    openalex: https://openalex.org/W2198264422
-  - researcher: A5018404564
-    title: Palladium‐Catalyzed Direct Arylations of 1,2‐Azolo[1,5‐a]pyridines using Copper(I) Chloride as a Lewis Acid Activator and the Synthesis of 2,6‐Disubstituted Pyridines
-    year: 2015
-    doi: 10.1002/adsc.201500726
-    openalex: https://openalex.org/W2195995811
-  - researcher: A5018404564
-    title: Synthesis of thiazolium salts and their screening for catalytic activity
-    year: 2015
-    doi: 10.1002/bkcs.10249
-    openalex: https://openalex.org/W1723734113
-  - researcher: A5018404564
-    title: Room-Temperature Transition-Metal-Free One-Pot Synthesis of 3-Aryl Imidazo[1,2- a]pyridines via Iodo-hemiaminal Intermediate
-    year: 2015
-    doi: 10.1021/acs.joc.5b00298
-    openalex: https://openalex.org/W1582028980
-  - researcher: A5018404564
-    title: 'Polyrotaxaned versus Interdigitated Super‐Arrays of Loop‐and‐Chain Strands: Role of the Anion in Formation of Silver(0) Particles'
-    year: 2014
-    doi: 10.1002/ejic.201402730
-    openalex: https://openalex.org/W1914817914
-  - researcher: A5018404564
-    title: A general and direct synthesis of imidazolium ionic liquids using orthoesters
-    year: 2014
-    doi: 10.1039/c4gc00684d
-    openalex: https://openalex.org/W1991946476
-  - researcher: A5018404564
-    title: Continuous Synthesis and Use of N -Heterocyclic Carbene Copper(I) Complexes from Insoluble Cu 2 O
-    year: 2013
-    doi: 10.1021/ol303442m
-    openalex: https://openalex.org/W2320872232
-  - researcher: A5018404564
-    title: Regioselective Catalytic Hydroboration of Propargylic Species Using Cu(I)-NHC Complexes
-    year: 2012
-    doi: 10.1021/ol302086v
-    openalex: https://openalex.org/W2314367239
-  - researcher: A5018404564
-    title: 'Iterative Asymmetric Allylic Substitutions: syn‐ and anti‐1,2‐Diols through Catalyst Control'
-    year: 2012
-    doi: 10.1002/anie.201107874
-    openalex: https://openalex.org/W2072583731
-  - researcher: A5018404564
-    title: 'Iterative Asymmetric Allylic Substitutions: syn‐ and anti‐1,2‐Diols through Catalyst Control'
-    year: 2012
-    doi: 10.1002/ange.201107874
-    openalex: https://openalex.org/W4232471565
-  - researcher: A5018404564
-    title: Stereoconvergent Synthesis of Chiral Allylboronates from an E/Z Mixture of Allylic Aryl Ethers Using a 6-NHC−Cu(I) Catalyst
-    year: 2011
-    doi: 10.1021/ja1112518
-    openalex: https://openalex.org/W2343237191
-  - researcher: A5018404564
-    title: A Chiral 6-Membered N-Heterocyclic Carbene Copper(I) Complex That Induces High Stereoselectivity
-    year: 2010
-    doi: 10.1021/ol1021756
-    openalex: https://openalex.org/W2322979717
-  - researcher: A5018404564
+    venue: Journal of Basic Design & Art, 20(3), 119–132
+    doi: 10.47294/ksbda.20.3.10
+    authors: Kyung Ae Park
+    citations: 0
+    openalex: https://openalex.org/W2973250231
+    affiliation: ''
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: Japanese Traditional Residence Space and Industrial Vernacular - Focused on the Pre-fab Concept of the Japanese Housing Architectural Spaces as a Traditional System
+    year: 2019
+    venue: 한국실내디자인학회 논문집, 28(2), 49–58
+    doi: 10.14774/jkiid.2019.28.2.049
+    authors: Kyung-Ae Park
+    citations: 0
+    openalex: https://openalex.org/W2944931307
+    affiliation: ''
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: An Analysis of Research Trends related to Science Core School
+    year: 2019
+    venue: Korean Association For Learner-Centered Curriculum And Instruction, 19(5), 629–649
+    doi: 10.22251/jlcci.2019.19.5.629
+    authors: You Kyoung Byun, kyung Ae Park
+    citations: 2
+    openalex: https://openalex.org/W2947471346
+    affiliation: ''
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: The Meaning of Parental Sex Discrimination Experienced by the Middle-aged Female Elementary School Teachers during Their Developmental Stage
+    year: 2019
+    venue: 질적연구, 20(2), 137–149
+    doi: 10.22284/qr.2019.20.2.137
+    authors: Mi Kyung Kim, Kyung‐Ae Park
+    citations: 0
+    openalex: https://openalex.org/W2996067909
+    affiliation: 광운대학교
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
     title: >-
-      Asymmetric Diethyl‐ and Diphenylzinc Additions to Aldehydes by Using a Fluorine‐Containing Chiral Amino Alcohol: A Striking Temperature Effect on the Enantioselectivity, a Minimal Amino Alcohol
-      Loading, and an Efficient Recycling of the Amino Alcohol
-    year: 2005
-    doi: 10.1002/chem.200400703
-    openalex: https://openalex.org/W2078872606
-  - researcher: A5018404564
-    title: 'Asymmetric Protonation of Ketone Enolates Using Chiralβ-Hydroxyethers: Acidity-Tuned Enantioselectivity'
+      The current status of and progressive operation measures for participation in professional learning communities by teachers of elementary, middle and high schools - With a focus on teachers
+      registered with the Seoul Metropolitan Education Office -
+    year: 2018
+    venue: Korean Association For Learner-Centered Curriculum And Instruction, 18(10), 415–443
+    doi: 10.22251/jlcci.2018.18.10.415
+    authors: Eun Jung Shin, Kyung Ae Park
+    citations: 10
+    openalex: https://openalex.org/W2807187926
+    affiliation: ''
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: 'Research Trends in Korean Journal of Counseling and Psychotherapy and Journal of Counseling Psychology (2012~2016) : A Comparison of Research'
+    year: 2017
+    venue: THE KOREAN JOURNAL OF COUNSELING AND PSYCHOTHERAPY, 29(4), 893–913
+    doi: 10.23844/kjcp.2017.11.29.4.893
+    authors: Kyungae Park, Jieun Baek
+    citations: 7
+    openalex: https://openalex.org/W2781956315
+    affiliation: ''
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: Desirable improvement direction of capital ratio regulation on the PPP Projects
+    year: 2016
+    venue: Korea Financial Law Association, 13(3), 239–272
+    doi: 10.15692/kjfl.13.3.8
+    authors: Sang-Hoon Lee, Kyung-Ae Park
+    citations: 3
+    openalex: https://openalex.org/W2803440513
+    affiliation: ''
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: 'Nutrient deficiencies and depression in older adults according to sex: A cross sectional study'
+    year: 2016
+    venue: Nursing and Health Sciences, 19(1), 88–94
+    doi: 10.1111/nhs.12315
+    authors: Yeon‐Hwan Park, Smi Choi‐Kwon, Kyung‐Ae Park, Minhee Suh, Young‐soon Jung
+    citations: 24
+    openalex: https://openalex.org/W2551661503
+    affiliation: Department of Hotel Culinary Arts and Nutrition, Kaya University, Gimhae, South Korea
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: Dietary Habits, Dietary Behaviors, Depression and Stress according to Self-Rated Health of University Students in Kyungnam Province
+    year: 2016
+    venue: Journal of the Korean Dietetic Association, 22(4), 272–291
+    doi: 10.14373/jkda.2016.22.4.272
+    authors: Kyung-Ae Park
+    citations: 0
+    openalex: https://openalex.org/W2559751351
+    affiliation: Dept of. Culinary Arts and Nutrition, Kaya University
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: Comparison of Two Commercial Antibody Enzyme-Linked Immunosorbent Assays for Detection of Porcine Reproductive Respiratory Syndrome Virus Infection
+    year: 2016
+    venue: Journal of Veterinary Clinics, 33(2), 102–106
+    doi: 10.17555/jvc.2016.04.33.2.102
+    authors: Son-Il Pak, Seung-Hwan Lee, Kyung-Ae Park
+    citations: 0
+    openalex: https://openalex.org/W2473924019
+    affiliation: Gyeonggi Province Northern Livestock & Veterinary Service, Namyangju 12035, Gyeonggi-do, Korea
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: Japanese Mythic Imaginaries and the Symbolic Structure of Traditional Space Designs
+    year: 2015
+    venue: 한국실내디자인학회 논문집, 24(3), 79–86
+    doi: 10.14774/jkiid.2015.24.3.079
+    authors: Kyung-Ae Park
+    citations: 0
+    openalex: https://openalex.org/W2499146801
+    affiliation: ''
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: The Study on Infringement condition of teachers' right and Coping Course of teachers' bullying by victimization experience of school violence on teachers
+    year: 2015
+    venue: 한국교원교육연구, 32(2), 93–122
+    doi: 10.24211/tjkte.2015.32.2.93
+    authors: Kyung Ae Park, 조현주
+    citations: 14
+    openalex: https://openalex.org/W2606238658
+    affiliation: 광운대학교
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: 'Engaging North Korea with Highculture Soft Power: Knowledge Sharing with Pyongyang'
+    year: 2014
+    venue: Pacific Affairs, 87(1), 29–41
+    doi: 10.5509/201487129
+    authors: Kyung-Ae Park, Mark Bennett
+    citations: 5
+    openalex: https://openalex.org/W2328216491
+    affiliation: The University of British Columbia, Vancouver, Canada, September 2013
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: A Study on 'Konomi' as the Self-Organizing System and Japanese Traditional Space Design
+    year: 2014
+    venue: 한국실내디자인학회 논문집, 23(1), 114–121
+    doi: 10.14774/jkiid.2014.23.1.114
+    authors: Kyung-Ae Park
+    citations: 0
+    openalex: https://openalex.org/W2049575659
+    affiliation: Wabi , Ki rei -Sabi
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: The differences of dietary and health-related habits, depression, eating disorder and nutrient intake according to the life stress in nursing college students
+    year: 2014
+    venue: Journal of the Korea Academia-Industrial cooperation Society, 15(1), 344–355
+    doi: 10.5762/kais.2014.15.1.344
+    authors: Myung-Sook Park, Kyung-Ae Park
+    citations: 23
+    openalex: https://openalex.org/W2069882967
+    affiliation: Department of Culinary Arts and Nutrition, Kaya University
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: >-
+      A Study on Daily Life Experiences of Adolescents Being Raised by Their Grandparents: Focusing on the Practical Experience of Learning and Emotional Support Services Provided by a Health Family
+      Support Center
+    year: 2012
+    venue: 한국가정관리학회지, 30(4), 59–75
+    doi: 10.7466/jkhma.2012.30.4.059
+    authors: Kyung-Ae Park, Moo-Young Lee, Ki-Jung Kang
+    citations: 2
+    openalex: https://openalex.org/W2073097920
+    affiliation: Dept. of Social Welfare, Sehan Univ
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: 'Perceptions of Visual Merchandising in the Department Stores: The Employee versus Consumer Perspectives'
+    year: 2012
+    venue: Fashion & Textile Research Journal, 14(2), 222–229
+    doi: 10.5805/ksci.2012.14.2.222
+    authors: Kyung-Ae Park, Bo-Mi-Na Jun
+    citations: 2
+    openalex: https://openalex.org/W1967888618
+    affiliation: Dept. of Clothing and Fashion, Yeungnam University | Dept. of Clothing and Fashion, Yeungnam University; Daegu, Korea
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: 'Flagship Store Trends in the Retail Market: Exploring the Characteristics'
+    year: 2011
+    venue: Fashion & Textile Research Journal, 13(6), 917–925
+    doi: 10.5805/ksci.2011.13.6.917
+    authors: Kyung-Ae Park
+    citations: 2
+    openalex: https://openalex.org/W1984520237
+    affiliation: School of Textiles, Yeungnam University | School of Textiles, Yeungnam University; Gyeongsan, Korea
+    confidence: likely
+  - researcher: park-kyungae
+    name: 박경애
+    title: Economic crisis, women's changing economic roles, and their implications for women's status in North Korea
+    year: 2011
+    venue: The Pacific Review, 24(2), 159–177
+    doi: 10.1080/09512748.2011.566349
+    authors: Kyung-Ae Park
+    citations: 41
+    openalex: https://openalex.org/W2032628649
+    affiliation: University of British Columbia
+    confidence: likely
+  - researcher: yu-junhua
+    name: 유준화
+    title: 2D MOFs nanosheets derived from 2D LDHs as a multifunctional sensitizer for sono-photodynamic therapy-mediated tumor treatment
+    year: 2025
+    venue: Chemical Engineering Journal, 505, 159771
+    doi: 10.1016/j.cej.2025.159771
+    authors: Tingting Hu, Tao Wang, Yu Yang, Chun Yu, Junhua Yu, Ruizheng Liang, Weiping Ji
+    citations: 32
+    openalex: https://openalex.org/W4406602297
+    affiliation: Department of Genaral Surgery, The Quzhou Affiliated Hospital of Wenzhou Medical University, Quzhou People’s Hospital, Quzhou, Zhejiang, 324002, PR China
+    confidence: likely
+  - researcher: yoo-junhee
+    name: 유준희
+    title: Physics Education in the Finnish National Curriculum
+    year: 2014
+    venue: Physics and High Technology, 23(7/8), 12
+    doi: 10.3938/phit.23.028
+    authors: Junehee YOO
+    citations: 0
+    openalex: https://openalex.org/W2319683096
+    affiliation: ''
+    confidence: check
+  - researcher: yoo-junhee
+    name: 유준희
+    title: 打楽器の音響研究の現状(抄訳:西口磯春)( 音楽音響における最近の話題)
     year: 2004
-    doi: 10.1021/jo0498258
-    openalex: https://openalex.org/W2950468554
-  - researcher: A5018404564
-    title: Bismuth Sulfonate Immobilized on Silica Gel for Allylation of Aldehydes and Synthesis of Homoallylic Amines
-    year: 2004
-    doi: 10.1023/b:catl.0000030121.59482.6d
-    openalex: https://openalex.org/W1981155437
-  - researcher: A5018404564
-    title: 'Recycling Chiral Imidazolidin‐4‐one Catalyst for Asymmetric Diels–Alder Reactions: Screening of Various Ionic Liquids'
-    year: 2004
-    doi: 10.1002/adsc.200303167
-    openalex: https://openalex.org/W1998439538
-  - researcher: A5018404564
-    title: Heterogeneous asymmetric Diels–Alder reactions using a copper–chiral bis(oxazoline) complex immobilized on mesoporous silica
+    venue: 日本音響学会誌, 60(11), 663–668
+    doi: 10.20697/jasj.60.11_663
+    authors: Thomas D. Rossing, Junehee Yoo, Andrew C. Morrison
+    citations: 0
+    openalex: https://openalex.org/W398800467
+    affiliation: Physics Department, Northern Illinois University
+    confidence: check
+  - researcher: yoo-junhee
+    name: 유준희
+    title: A Comparative Study on Science Teacher Education System.
     year: 2001
-    doi: 10.1016/s0957-4166(01)00529-8
-    openalex: https://openalex.org/W1979809501
-  - researcher: A5018404564
-    title: Dicobalt Octacarbonyl Catalyzed Carbonylated Cycloaddition of Triynes to Functionalized Tetracycles
+    venue: Journal of The Korean Association For Science Education, 21(5), 855–866
+    doi: ''
+    authors: Sungmin IM, Junehee Yoo, Sung-Jae Pak
+    citations: 2
+    openalex: https://openalex.org/W238938543
+    affiliation: ''
+    confidence: check
+  - researcher: yoo-junhee
+    name: 유준희
+    title: Analysing the Results of Physics-Related Areas in the Third International Mathematics and Science Study-Repeat (TIMSS-R) for the Implications in the Curriculum Research.
     year: 2001
-    doi: 10.1021/ol015635x
-    openalex: https://openalex.org/W2950121043
-  - researcher: A5018404564
-    title: A SHORT SYNTHESIS OF A CHIRAL ALCOHOL AS A NEW CHIRAL AUXILIARY FOR ASYMMETRIC REACTIONS
+    venue: Journal of The Korean Association For Science Education, 21(4), 757–772
+    doi: ''
+    authors: Junehee Yoo
+    citations: 2
+    openalex: https://openalex.org/W282985434
+    affiliation: ''
+    confidence: check
+  - researcher: yoo-junhee
+    name: 유준희
+    title: Influence of the Salience of the Formal Science Education on the Attitude toward Science Communication through the Mass Media
     year: 1999
+    venue: Journal of The Korean Association For Science Education, 19(2), 275–292
     doi: ''
-    openalex: https://openalex.org/W2952442704
-  - researcher: A5003153627
-    title: Bio‐Derived Phytic Acid‐Based Organic‐Inorganic Hybrid Coating for Flame‐Retardant and Thermally Stable Separators for Lithium‐Ion Batteries
-    year: 2026
-    doi: 10.1002/cssc.70960
-    openalex: https://openalex.org/W7202257070
-  - researcher: A5003153627
-    title: Covalently integrated organic-inorganic hybrid separators for enhanced safety and durability in lithium-ion batteries
-    year: 2026
-    doi: 10.1016/j.jpowsour.2026.241131
-    openalex: https://openalex.org/W7172403874
-  - researcher: A5003153627
-    title: A multifunctional organic-inorganic hybrid flame-retardant separator for high-safety lithium-ion batteries
-    year: 2026
-    doi: 10.1016/j.apsadv.2026.101026
-    openalex: https://openalex.org/W7167901696
-  - researcher: A5003153627
-    title: 'A multifunctional polymer brush network binder for high-nickel cathodes: architecture-driven elastic recovery, adhesion, and Li + transport'
-    year: 2026
-    doi: 10.1039/d5ta05133a
-    openalex: https://openalex.org/W4415599179
-  - researcher: A5003153627
-    title: Biodegradable polyurethane non-tackifier pressure-sensitive adhesive derived from cashew nut shells
-    year: 2026
-    doi: 10.1039/d5gc05627f
-    openalex: https://openalex.org/W7115940590
-  - researcher: A5003153627
-    title: Breath-figure-derived porous hybrid layers for safety-enhanced separators in lithium-ion batteries
-    year: 2026
-    doi: 10.1039/d6ta02169g
-    openalex: https://openalex.org/W7160312715
-  - researcher: A5003153627
-    title: Highly adhesive, fluorine-free binders enabled by chemical anchoring for durable high-nickel cathodes in lithium-ion batteries
-    year: 2026
-    doi: 10.1039/d6ta01734g
-    openalex: https://openalex.org/W7162294271
-  - researcher: A5003153627
-    title: 'Fluorine‐Free Binder Strategies for High‐Nickel Cathodes: Toward PFAS‐Free Lithium‐Ion Batteries'
-    year: 2025
-    doi: 10.1002/cssc.202501943
-    openalex: https://openalex.org/W4416887844
-  - researcher: A5003153627
-    title: Moisture‐Tolerant, Lithiophilic Artificial Solid Electrolyte Interphase Enables Ambient‐Processable Lithium Metal Anodes
-    year: 2025
-    doi: 10.1002/aenm.202505981
-    openalex: https://openalex.org/W4416732768
-  - researcher: A5003153627
-    title: A Tough, Adhesive, and Protective Binder Shield for Stabilizing High‐Nickel Cathodes in Lithium‐Ion Batteries
-    year: 2025
-    doi: 10.1002/aenm.202502765
-    openalex: https://openalex.org/W4413226247
-  - researcher: A5003153627
-    title: Architecture-Tunable Bottlebrush Polymers as Artificial Solid Electrolyte Interphases for Lithium Metal Batteries
-    year: 2025
-    doi: 10.1021/acs.nanolett.5c02913
-    openalex: https://openalex.org/W4412489155
-  - researcher: A5003153627
-    title: Discovery of Optimal Interplay between Grafting Ratio and Side-Chain Interval in Adhesive Polymer Binders for Lithium-Ion Batteries
-    year: 2025
-    doi: 10.1021/acsaem.5c01510
-    openalex: https://openalex.org/W4411426527
-  - researcher: A5003153627
-    title: Molecularly Engineered Artificial Solid Electrolyte Interphase with Tailored Lithiophilicity and Solvent‐Phobicity for Stable Lithium Metal Batteries
-    year: 2025
-    doi: 10.1002/smll.202411861
-    openalex: https://openalex.org/W4407610718
-  - researcher: A5003153627
-    title: Untangling the potential of non-entangled bottlebrush block copolymers as separator coating materials for high-rate and long-life sodium metal batteries
-    year: 2025
-    doi: 10.1039/d4ta07347a
-    openalex: https://openalex.org/W4405322129
-  - researcher: A5003153627
-    title: A Multiweek Experimental Project Bringing Real-World Lithium Batteries into a Third-Year Undergraduate Analytical Chemistry Laboratory
-    year: 2024
-    doi: 10.1021/acs.jchemed.4c00854
-    openalex: https://openalex.org/W4402032595
-  - researcher: A5003153627
-    title: 'Toward Sustainable Polymer Materials for Rechargeable Batteries: Utilizing Natural Feedstocks and Recycling/Upcycling of Polymer Waste'
-    year: 2024
-    doi: 10.1002/cssc.202401010
-    openalex: https://openalex.org/W4399390487
-  - researcher: A5003153627
-    title: Bilayer Interphase for Air‐Stable and Dendrite‐Free Lithium Metal Anode Cycling in Carbonate Electrolytes
-    year: 2024
-    doi: 10.1002/smll.202402213
-    openalex: https://openalex.org/W4399752625
-  - researcher: A5003153627
-    title: Tailoring composite gel polymer electrolytes with regularly arranged pores and silica particles for sodium metal batteries via breath-figure self-assembly
-    year: 2024
-    doi: 10.1039/d3ta06300c
-    openalex: https://openalex.org/W4389635527
-  - researcher: A5003153627
-    title: 'Striking a Balance: Exploring Optimal Functionalities and Composition of Highly Adhesive and Dispersing Binders for High‐Nickel Cathodes in Lithium‐Ion Batteries'
-    year: 2023
-    doi: 10.1002/aenm.202302845
-    openalex: https://openalex.org/W4387741154
-  - researcher: A5003153627
-    title: Interweaving Elastic and Hydrogen Bond‐Forming Polymers into Highly Tough and Stress‐Relaxable Binders for High‐Performance Silicon Anode in Lithium‐Ion Batteries
-    year: 2023
-    doi: 10.1002/advs.202302027
-    openalex: https://openalex.org/W4387033732
-  - researcher: A5003153627
-    title: Regulating Na Electrodeposition by Sodiophilic Grafting onto Porosity-Gradient Gel Polymer Electrolytes for Dendrite-Free Sodium Metal Batteries
-    year: 2022
-    doi: 10.1021/acsami.2c12287
-    openalex: https://openalex.org/W4306693890
-  - researcher: A5003153627
-    title: 'Dendrite‐Suppressing Polymer Materials for Safe Rechargeable Metal Battery Applications: From the Electro‐Chemo‐Mechanical Viewpoint of Macromolecular Design'
-    year: 2021
-    doi: 10.1002/marc.202100279
-    openalex: https://openalex.org/W3175591719
-  - researcher: A5003153627
-    title: Sustainable Triblock Copolymers as Tunable and Degradable Pressure Sensitive Adhesives
-    year: 2020
-    doi: 10.1021/acssuschemeng.0c03158
-    openalex: https://openalex.org/W3044755055
-  - researcher: A5003153627
-    title: Sustainable Lignin‐Derived Cross‐Linked Graft Polymers as Electrolyte and Binder Materials for Lithium Metal Batteries
-    year: 2020
-    doi: 10.1002/cssc.201903466
-    openalex: https://openalex.org/W3012718074
-  - researcher: A5003153627
-    title: Effect of Ion Concentration on the Formation of Bicontinuous Microemulsions in Partially Charged Ternary Polymer Blends
+    authors: Sung-Jae Pak, Junehee Yoo
+    citations: 1
+    openalex: https://openalex.org/W2404967363
+    affiliation: ''
+    confidence: check
+  - researcher: lee-joonkyu
+    name: 이준규
+    title: Deep Learning-Based Stroke Volume Estimation Outperforms Conventional Arterial Contour Method in Patients with Hemodynamic Instability
     year: 2019
-    doi: 10.1021/acs.macromol.9b02104
-    openalex: https://openalex.org/W2991200810
-  - researcher: A5003153627
-    title: Bicontinuous Microemulsions in Partially Charged Ternary Polymer Blends
-    year: 2019
-    doi: 10.1021/acsmacrolett.9b00554
-    openalex: https://openalex.org/W2969788177
-  - researcher: A5003153627
-    title: Superlattice by charged block copolymer self-assembly
-    year: 2019
-    doi: 10.1038/s41467-019-10141-z
-    openalex: https://openalex.org/W2944261830
-  - researcher: A5003153627
-    title: Quasi-Solid-State Rechargeable Li–O2 Batteries with High Safety and Long Cycle Life at Room Temperature
-    year: 2018
-    doi: 10.1021/acsami.8b00529
-    openalex: https://openalex.org/W2802714228
-  - researcher: A5003153627
-    title: Environmentally Sustainable Aluminum-Coordinated Poly(tetrahydroxybenzoquinone) as a Promising Cathode for Sodium Ion Batteries
-    year: 2018
-    doi: 10.1021/acsami.7b13911
-    openalex: https://openalex.org/W2782406858
-  - researcher: A5003153627
-    title: Enhanced Osteogenic Commitment of Human Mesenchymal Stem Cells on Polyethylene Glycol-Based Cryogel with Graphene Oxide Substrate
-    year: 2017
-    doi: 10.1021/acsbiomaterials.7b00299
-    openalex: https://openalex.org/W2463230058
-  - researcher: A5003153627
-    title: All-solid-state lithium metal battery with solid polymer electrolytes based on polysiloxane crosslinked by modified natural gallic acid
-    year: 2017
-    doi: 10.1016/j.polymer.2017.06.074
-    openalex: https://openalex.org/W2727011272
-  - researcher: A5003153627
-    title: Dendrite Suppression by Synergistic Combination of Solid Polymer Electrolyte Crosslinked with Natural Terpenes and Lithium‐Powder Anode for Lithium‐Metal Batteries
-    year: 2017
-    doi: 10.1002/cssc.201700408
-    openalex: https://openalex.org/W2604753590
-  - researcher: A5003153627
-    title: 2D boron nitride nanoflakes as a multifunctional additive in gel polymer electrolytes for safe, long cycle life and high rate lithium metal batteries
-    year: 2017
-    doi: 10.1039/c7ee01095h
-    openalex: https://openalex.org/W2619800384
-  - researcher: A5003153627
-    title: Gel Polymer Electrolytes Containing Anion-Trapping Boron Moieties for Lithium-Ion Battery Applications
-    year: 2016
-    doi: 10.1021/acsami.6b09601
-    openalex: https://openalex.org/W2529522174
-  - researcher: A5003153627
-    title: Solid polymer electrolytes containing poly(ethylene glycol) and renewable cardanol moieties for all-solid-state rechargeable lithium batteries
-    year: 2016
-    doi: 10.1016/j.polymer.2016.07.058
-    openalex: https://openalex.org/W2478225880
-  - researcher: A5003153627
-    title: Solid Polymer Electrolytes Based on Functionalized Tannic Acids from Natural Resources for All‐Solid‐State Lithium‐Ion Batteries
-    year: 2015
-    doi: 10.1002/cssc.201501110
-    openalex: https://openalex.org/W2278585777
-  - researcher: A5003153627
-    title: Polymer Composite Electrolytes Having Core–Shell Silica Fillers with Anion-Trapping Boron Moiety in the Shell Layer for All-Solid-State Lithium-Ion Batteries
-    year: 2015
-    doi: 10.1021/acsami.5b00618
-    openalex: https://openalex.org/W2022260209
-  - researcher: A5003153627
-    title: Liquid crystal alignment behaviours on poly(methyl methacrylate) having polyhedral oligomeric silsesquioxane groups
-    year: 2015
-    doi: 10.1080/02678292.2014.960487
-    openalex: https://openalex.org/W2071726297
-  - researcher: A5003153627
-    title: >-
-      Preparation of organic/inorganic hybrid semi-interpenetrating network polymer electrolytes based on poly(ethylene oxide-co-ethylene carbonate) for all-solid-state lithium batteries at elevated
-      temperatures
+    venue: Journal of Clinical Medicine, 8(9), 1419
+    doi: 10.3390/jcm8091419
+    authors: Young-Jin Moon, Hyun S. Moon, Dong-Sub Kim, Jae-Man Kim, Joon-Kyu Lee, Woo-Hyun Shim, Sung-Hoon Kim, Gyu-Sam Hwang, Jae-Soon Choi
+    citations: 27
+    openalex: https://openalex.org/W2972518285
+    affiliation: Health Innovation Bigdata Center, Asan Institute for Lifesciences, 88, Olympic-ro 43-gil, Songpa-gu, Seoul 05505, Korea
+    confidence: check
+  - researcher: lee-joonkyu
+    name: 이준규
+    title: Development of Analysis Method for Mat Foundations Considering Coupled Soil Springs
     year: 2014
-    doi: 10.1016/j.polymer.2014.04.051
-    openalex: https://openalex.org/W2034773701
-  - researcher: A5003153627
-    title: High-Performance Reverse Osmosis CNT/Polyamide Nanocomposite Membrane by Controlled Interfacial Interactions
-    year: 2014
-    doi: 10.1021/am405398f
-    openalex: https://openalex.org/W2053982361
-  - researcher: A5003153627
-    title: Novel composite polymer electrolytes containing poly(ethylene glycol)-grafted graphene oxide for all-solid-state lithium-ion battery applications
-    year: 2014
-    doi: 10.1039/c4ta02667e
-    openalex: https://openalex.org/W2041909090
-  - researcher: A5003153627
-    title: Synthesis and properties of organic/inorganic hybrid branched-graft copolymers and their application to solid-state electrolytes for high-temperature lithium-ion batteries
-    year: 2014
-    doi: 10.1039/c4py00123k
-    openalex: https://openalex.org/W2127324748
-  - researcher: A5003153627
-    title: Preparation of solid-state composite electrolytes based on organic/inorganic hybrid star-shaped polymer and PEG-functionalized POSS for all-solid-state lithium battery applications
-    year: 2013
-    doi: 10.1016/j.polymer.2013.08.049
-    openalex: https://openalex.org/W1997718030
-  - researcher: A5058579430
-    title: Flower‐Like SnSe@rGO Composite With Enhanced Reaction Kinetics for Stable Sodium‐Ion Batteries
-    year: 2026
-    doi: 10.1002/celc.70356
-    openalex: https://openalex.org/W7241635445
-  - researcher: A5058579430
-    title: Alkyne Cyclotrimerization Catalyzed by Bimetallic Fe(II) Complexes with Low-Basicity Urea-Derived Ligands
-    year: 2026
-    doi: 10.1021/acs.inorgchem.6c03436
-    openalex: https://openalex.org/W7225145060
-  - researcher: A5058579430
-    title: Interfacial Charge Regulation by Phosphate Adsorption on Indium Tin Oxide for Charge-Selective Electrochemical Sensing
-    year: 2026
-    doi: 10.1021/acs.analchem.6c02827
-    openalex: https://openalex.org/W7214323855
-  - researcher: A5058579430
-    title: Electrochemically Triggered Supramolecular Polymerization Under Kinetic Control
-    year: 2026
-    doi: 10.1002/ange.8733637
-    openalex: https://openalex.org/W7165858662
-  - researcher: A5058579430
-    title: Electrochemically Triggered Supramolecular Polymerization Under Kinetic Control
-    year: 2026
-    doi: 10.1002/anie.8733637
-    openalex: https://openalex.org/W7165751219
-  - researcher: A5058579430
-    title: Unraveling the High‐Rate Electrochemical Kinetics of CuSbS 2 for Sodium Storage
-    year: 2026
-    doi: 10.1002/eem2.70284
-    openalex: https://openalex.org/W7125673559
-  - researcher: A5058579430
-    title: 'Dual-function Pt/Ir-doped CdS catalysts: defect engineering for visible-light HMF photo-oxidation and hydrogen evolution reaction'
-    year: 2026
-    doi: 10.1039/d6ta02474b
-    openalex: https://openalex.org/W7161061346
-  - researcher: A5058579430
-    title: Enhanced electrochemical performance of FeSe2@rGO composites as anode materials for Lithium-ion batteries
-    year: 2025
-    doi: 10.1007/s42823-025-00989-1
-    openalex: https://openalex.org/W4416190211
-  - researcher: A5058579430
-    title: 'Spot the spark: CO formation unveils reaction hotspots'
-    year: 2025
-    doi: 10.1016/j.trechm.2025.08.009
-    openalex: https://openalex.org/W4413938082
-  - researcher: A5058579430
-    title: Miniaturized power-integrated and self-powered sensor systems for advanced biomedical applications
-    year: 2024
-    doi: 10.1016/j.snr.2024.100260
-    openalex: https://openalex.org/W4404516748
-  - researcher: A5058579430
-    title: Synthesis of Rod‐Like Sb2Se3@MWCNT as Conductive‐Additive Free Anode for Sodium‐Ion Batteries
-    year: 2024
-    doi: 10.1002/batt.202400378
-    openalex: https://openalex.org/W4401222480
-  - researcher: A5058579430
-    title: pH and potential-controlled multi-modal mass transport in block copolymer nanochannel membranes
-    year: 2024
-    doi: 10.1016/j.jelechem.2024.118564
-    openalex: https://openalex.org/W4401675460
-  - researcher: A5058579430
-    title: 'Enhanced reversible reaction of hexagonal SnS2@rGO as anode materials for lithium-ion batteries: Analysis of the morphological change mechanism'
-    year: 2024
-    doi: 10.1016/j.est.2024.112599
-    openalex: https://openalex.org/W4399913853
-  - researcher: A5058579430
-    title: 'Calix[4]pyrrole bis-crowns as ion pair receptors: cation selectivity modulated by counter anions'
-    year: 2024
-    doi: 10.1039/d4qo01401d
-    openalex: https://openalex.org/W4402122972
-  - researcher: A5058579430
-    title: Entropy-driven conformational transition of flexible Z-DNA to a novel non-B helix by double-methylated guanosine
-    year: 2023
-    doi: 10.1016/j.molliq.2023.122071
-    openalex: https://openalex.org/W4376130025
-  - researcher: A5058579430
-    title: Amino-Acid-Substituted Perylene Diimide as the Organic Cathode Materials for Lithium-Ion Batteries
-    year: 2023
-    doi: 10.3390/ma16020839
-    openalex: https://openalex.org/W4316664302
-  - researcher: A5058579430
-    title: Multifunctional nanopore electrode array method for characterizing and manipulating single entities in attoliter-volume enclosures
-    year: 2022
-    doi: 10.1063/5.0101693
-    openalex: https://openalex.org/W4307856621
-  - researcher: A5058579430
-    title: Potential-induced wetting and dewetting in pH-responsive block copolymer membranes for mass transport control
-    year: 2022
-    doi: 10.1039/d1fd00048a
-    openalex: https://openalex.org/W4200347174
-  - researcher: A5058579430
-    title: 'Advanced nanoelectrochemistry implementation: from concept to application: general discussion'
-    year: 2022
-    doi: 10.1039/d2fd90004a
-    openalex: https://openalex.org/W4220741139
-  - researcher: A5058579430
-    title: Potential-induced wetting and dewetting in hydrophobic nanochannels for mass transport control
-    year: 2022
-    doi: 10.1016/j.coelec.2022.100980
-    openalex: https://openalex.org/W4220717090
-  - researcher: A5058579430
-    title: Electrochemical Zero-Mode Waveguide Potential-Dependent Fluorescence of Glutathione Reductase at Single-Molecule Occupancy
-    year: 2022
-    doi: 10.1021/acs.analchem.1c05091
-    openalex: https://openalex.org/W4214657544
-  - researcher: A5058579430
-    title: Actively Controllable Solid-Phase Microextraction in a Hierarchically Organized Block Copolymer-Nanopore Electrode Array Sensor for Charge-Selective Detection of Bacterial Metabolites
-    year: 2021
-    doi: 10.1021/acs.analchem.1c02998
-    openalex: https://openalex.org/W3205652834
-  - researcher: A5058579430
-    title: Redox cycling-based detection of phenazine metabolites secreted from Pseudomonas aeruginosa in nanopore electrode arrays
-    year: 2021
-    doi: 10.1039/d0an02022b
-    openalex: https://openalex.org/W3111230476
-  - researcher: A5058579430
-    title: Ion Gating in Nanopore Electrode Arrays with Hierarchically Organized pH-Responsive Block Copolymer Membranes
-    year: 2020
-    doi: 10.1021/acsami.0c12926
-    openalex: https://openalex.org/W3109811951
-  - researcher: A5058579430
-    title: Electrowetting‐Mediated Transport to Produce Electrochemical Transistor Action in Nanopore Electrode Arrays
-    year: 2020
-    doi: 10.1002/smll.201907249
-    openalex: https://openalex.org/W3015214460
-  - researcher: A5058579430
-    title: 'Single Entity Electrochemistry in Nanopore Electrode Arrays: Ion Transport Meets Electron Transfer in Confined Geometries'
-    year: 2020
-    doi: 10.1021/acs.accounts.9b00543
-    openalex: https://openalex.org/W3003528154
-  - researcher: A5058579430
-    title: Electrochemical Surface-Enhanced Raman Spectroscopy of Pyocyanin Secreted by Pseudomonas aeruginosa Communities
-    year: 2019
-    doi: 10.1021/acs.langmuir.9b00184
-    openalex: https://openalex.org/W2942756253
-  - researcher: A5058579430
-    title: Capture of Single Silver Nanoparticles in Nanopore Arrays Detected by Simultaneous Amperometry and Surface-Enhanced Raman Scattering
-    year: 2019
-    doi: 10.1021/acs.analchem.8b05748
-    openalex: https://openalex.org/W2922193531
-  - researcher: A5058579430
-    title: Redox Cycling in Individually Encapsulated Attoliter-Volume Nanopores
+    venue: Journal of the Korean Geotechnical Society, 30(12), 41–49
+    doi: 10.7843/kgs.2014.30.12.41
+    authors: Jae-Hwan Lee, Sang-Seom Jeong, Joon-Kyu Lee
+    citations: 0
+    openalex: https://openalex.org/W1971164641
+    affiliation: Dept. of Civil Engrg., Yonsei Univ
+    confidence: check
+  - researcher: chae-seungchul
+    name: 채승철
+    title: Random circuit breaker network model for unipolar resistance switching (Advanced Materials (2008) 20 (1154))
     year: 2018
-    doi: 10.1021/acsnano.8b08693
-    openalex: https://openalex.org/W2904492745
-  - researcher: A5058579430
-    title: Asymmetric Nafion-Coated Nanopore Electrode Arrays as Redox-Cycling-Based Electrochemical Diodes
-    year: 2018
-    doi: 10.1021/acsnano.8b03751
-    openalex: https://openalex.org/W2886066723
-  - researcher: A5058579430
-    title: Miniaturized Reverse Electrodialysis-Powered Biosensor Using Electrochemiluminescence on Bipolar Electrode
-    year: 2018
-    doi: 10.1021/acs.analchem.7b05425
-    openalex: https://openalex.org/W2794070289
-  - researcher: A5058579430
-    title: Voltage‐Gated Nanoparticle Transport and Collisions in Attoliter‐Volume Nanopore Electrode Arrays
-    year: 2018
-    doi: 10.1002/smll.201703248
-    openalex: https://openalex.org/W2789801343
-  - researcher: A5058579430
-    title: Electrodeless Reverse Electrodialysis Patches as an Ionic Power Source for Active Transdermal Drug Delivery
-    year: 2018
-    doi: 10.1002/adfm.201705952
-    openalex: https://openalex.org/W2886610844
-  - researcher: A5058579430
-    title: Ionic Circuits Powered by Reverse Electrodialysis for an Ultimate Iontronic System
-    year: 2017
-    doi: 10.1038/s41598-017-14390-0
-    openalex: https://openalex.org/W2765729128
-  - researcher: A5058579430
-    title: Reverse Electrodialysis-Assisted Solar Water Splitting
-    year: 2017
-    doi: 10.1038/s41598-017-12476-3
-    openalex: https://openalex.org/W2754883107
-  - researcher: A5058579430
-    title: Densely charged polyelectrolyte-stuffed nanochannel arrays for power generation from salinity gradient
-    year: 2016
-    doi: 10.1038/srep26416
-    openalex: https://openalex.org/W2394985350
-  - researcher: A5058579430
-    title: REVERSE ELECTRODIALYSIS (RED) AS A NEW ELECTRICAL POWER SOURCE FOR UNIQUE APPLICATIONS
-    year: 2014
+    venue: Advanced Materials, 20(12)
     doi: ''
-    openalex: https://openalex.org/W2342713063
-  - researcher: A5058579430
-    title: Gold-plated magnetic polymers for highly specific enrichment and label-free detection of blood biomarkers under physiological conditions
-    year: 2014
-    doi: 10.1039/c4cc04281f
-    openalex: https://openalex.org/W2034043199
-  - researcher: A5058579430
-    title: Differential anodic oxidation of single organic linkage molecules enabling orthogonal bio-immobilization
+    authors: Seung Chul Chae, J S Lee, SeongBeom Kim, Shinbuhm Lee, Seo Hyoung Chang, Chia Hao Liu, B. Kahng, Hyung Soon Shin, Dong‐Wook Kim, Changhwa Jung, Sunae Seo, Lee M.-J., Tae Won Noh
+    citations: 0
+    openalex: https://openalex.org/W3026575874
+    affiliation: ''
+    confidence: likely
+  - researcher: chae-seungchul
+    name: 채승철
+    title: Fabrication of Self-Healable and Patternable Polypyrrole/Agarose Hybrid Hydrogels for Smart Bioelectrodes
+    year: 2015
+    venue: Journal of Nanoscience and Nanotechnology, 16(2), 1400–1404
+    doi: 10.1166/jnn.2016.11972
+    authors: Nokyoung Park, Seung Chul Chae, Il Tae Kim, Jaehyun Hur
+    citations: 14
+    openalex: https://openalex.org/W2477695563
+    affiliation: ''
+    confidence: likely
+  - researcher: chae-seungchul
+    name: 채승철
+    title: Sb/Cu2Sb–TiC–C Composite Anode for High-Performance Sodium-Ion Batteries
+    year: 2015
+    venue: Journal of Nanoscience and Nanotechnology, 16(2), 1890–1893
+    doi: 10.1166/jnn.2016.11932
+    authors: Seung Chul Chae, Jaehyun Hur, Il Tae Kim
+    citations: 5
+    openalex: https://openalex.org/W2500855236
+    affiliation: ''
+    confidence: likely
+  - researcher: choi-byeongak
+    name: 최변각
+    title: 'Oxygen Isotope Measurements of the Reduced CV3 Chondrite Thiel Mountains 07007 Using a NanoSIMS: Implication to the Nebula Oxygen Isotope'
     year: 2013
-    doi: 10.1016/j.elecom.2013.03.008
-    openalex: https://openalex.org/W2074534782
-  - researcher: A5058579430
-    title: Electrochemically active cyclic disulfide-ended organic silane linkage for preparation of multi-biofunctional electrode surfaces
-    year: 2012
-    doi: 10.1016/j.elecom.2012.03.042
-    openalex: https://openalex.org/W2056319771
-  - researcher: A5058579430
-    title: Use of 1,3-dithiane combined with aryldiazonium cation for immobilization of biomolecules based on electrochemical addressing
+    venue: Meteoritics and Planetary Science Supplement, 76, 5223
+    doi: ''
+    authors: Byeon‐Gak Choi, H. Kim, Tang Hong
+    citations: 0
+    openalex: https://openalex.org/W2985633270
+    affiliation: ''
+    confidence: likely
+  - researcher: choi-byeongak
+    name: 최변각
+    title: Northwest Africa 6693, a Near-Ultramafic Achondrite with Low (0.6 × Chondritic) Mg/Si, Na-Feldspar, Ni-Rich Fo50 Olivine and Low ∆17O
+    year: 2011
+    venue: M&PSA, 74, 5230
+    doi: ''
+    authors: P. H. Warren, Alan E. Rubin, J. Isa, Erin S. Thompson, I. Ahn, Byeon‐Gak Choi
+    citations: 1
+    openalex: https://openalex.org/W3044062434
+    affiliation: ''
+    confidence: likely
+  - researcher: choi-byeongak
+    name: 최변각
+    title: Oxygen Isotope Exchange of Chondrules with Absorbed Oxygen During Brief Melting
+    year: 2010
+    venue: Meteoritics and Planetary Science Supplement, 73, 5198
+    doi: ''
+    authors: Byeon‐Gak Choi, K. Ziegler, J. T. Wasson, Edward Young, Satoshi Itoh, Hisayoshi Yurimoto
+    citations: 0
+    openalex: https://openalex.org/W3089677376
+    affiliation: ''
+    confidence: likely
+  - researcher: choi-byeongak
+    name: 최변각
+    title: Bulk oxygen isotope compositions of equilibrated ordinary chondrite falls using CO2 laser-BrF5 fluorination technique
     year: 2009
-    doi: 10.1039/b909244g
-    openalex: https://openalex.org/W2035043452
-  - researcher: son-mi-hyun
-    title: 고교학점제를 위한 융합교육(STEAM) 프로그램 개발
-    year: 2022
-    doi: 10.21796/jse.2022.46.1.93
-    openalex: https://openalex.org/W7247560030
+    venue: M&PSA, 72, 5219
+    doi: ''
+    authors: In‐Young Ahn, Byeon‐Gak Choi, C. K. Park, J. I. Lee, J. T. Wasson
+    citations: 1
+    openalex: https://openalex.org/W2999688328
+    affiliation: ''
+    confidence: likely
+  - researcher: choi-byeongak
+    name: 최변각
+    title: Oxygen Isotopic Compositions and Degree of Alteration of CR Chondrites
+    year: 2009
+    venue: Meteoritics and Planetary Science Supplement, 72, 5339
+    doi: ''
+    authors: Byeon‐Gak Choi, I. Ahn, K. Ziegler, J. T. Wasson, Edward Young, Alan E. Rubin
+    citations: 10
+    openalex: https://openalex.org/W3195140681
+    affiliation: ''
+    confidence: likely
+  - researcher: choi-byeongak
+    name: 최변각
+    title: Oxygen-Isotopic Composition of Magnetite in the DOM 03238 CO3.1 Chondrite
+    year: 2008
+    venue: Meteoritics and Planetary Science Supplement, 43, 5272
+    doi: ''
+    authors: Byeon‐Gak Choi, Shoichi Itoh, Hisayoshi Yurimoto, Alan E. Rubin, J. T. Wasson, J. N. Grossman
+    citations: 9
+    openalex: https://openalex.org/W3117588510
+    affiliation: ''
+    confidence: likely
+  - researcher: choi-byeongak
+    name: 최변각
+    title: Macro-Chondrules in Ghubara L5 Chondrite
+    year: 2007
+    venue: M&PSA, 42, 5198
+    doi: ''
+    authors: A. Y. Lee, Byeon‐Gak Choi
+    citations: 1
+    openalex: https://openalex.org/W3013788667
+    affiliation: ''
+    confidence: likely
+  - researcher: choi-byeongak
+    name: 최변각
+    title: Antarctic Meteorites Recovered from Thiel Mountains, West Antarctica by the First Korea Expedition for Antarctic Meteorites
+    year: 2007
+    venue: M&PSA, 42, 5173
+    doi: ''
+    authors: Byeon‐Gak Choi, J. I. Lee, I. Ahn, Jeong-Hey Han, Minoru Kusakabe
+    citations: 4
+    openalex: https://openalex.org/W3041957874
+    affiliation: ''
+    confidence: likely
+  - researcher: choi-byeongak
+    name: 최변각
+    title: Experiments on oxygen isotope exchanges between silicate melt and O-2 gas during brief melting using Co-2 laser and their implications to oxygen isotopic heterogeneity
+    year: 2006
+    venue: Meteoritics and Planetary Science, 41(8), 5158
+    doi: ''
+    authors: Byeon‐Gak Choi, Minoru Kusakabe
+    citations: 0
+    openalex: https://openalex.org/W3161006734
+    affiliation: ''
+    confidence: likely
+  - researcher: choi-byeongak
+    name: 최변각
+    title: Extreme Oxygen Isotopic Heterogeneity in a Chondrule Olivine Phenocryst
+    year: 2003
+    venue: Meteoritics and Planetary Science Supplement, 38, 5085
+    doi: ''
+    authors: Byeon‐Gak Choi, S. Park, Hisayoshi Yurimoto
+    citations: 1
+    openalex: https://openalex.org/W3186305881
+    affiliation: ''
+    confidence: likely
+  - researcher: choi-byeongak
+    name: 최변각
+    title: Oxygen Isotopic Composition of Magnetite in the Ningqiang Carbonaceous Chondrite
+    year: 2002
+    venue: Meteoritics and Planetary Science Supplement, 37
+    doi: ''
+    authors: Byeon‐Gak Choi, J. T. Wasson
+    citations: 0
+    openalex: https://openalex.org/W2996597240
+    affiliation: ''
+    confidence: likely
+  - researcher: choi-byeongak
+    name: 최변각
+    title: 'Metasomatism and Metamorphism in the CV3 Asteroid: Formation of Pure Fayalite, Diopside-hedenbergite Pyroxenes, Andradite and Magnetite in Kaba and Mokoia'
+    year: 1997
+    venue: Meteoritics and Planetary Science Supplement, 32
+    doi: ''
+    authors: A. N. Krot, M. E. Zolensky, Byeon‐Gak Choi, M. I. Petaev, K. Keil, E. R. D. Scott, J. T. Wasson
+    citations: 1
+    openalex: https://openalex.org/W3134822152
+    affiliation: ''
+    confidence: likely
+  - researcher: choi-byeongak
+    name: 최변각
+    title: 'Episodic Accretion of Solar Nebula: Meteoritic Clues'
+    year: 1996
+    venue: Meteoritics and Planetary Science Supplement, 31
+    doi: ''
+    authors: Byeon‐Gak Choi, J. T. Wasson
+    citations: 0
+    openalex: https://openalex.org/W3114807312
+    affiliation: ''
+    confidence: likely
+  - researcher: choi-byeongak
+    name: 최변각
+    title: In Situ Measurement of Oxygen Isotope Compositions of Magnetite in the Allende CV3 Chondrite
+    year: 1995
+    venue: Metic, 30(5), 498
+    doi: ''
+    authors: Byeon‐Gak Choi, Christopher D. Coath, L. A. Leshin, J. Wang, K. D. McKeegan, J. T. Wasson
+    citations: 1
+    openalex: https://openalex.org/W3015276451
+    affiliation: ''
+    confidence: likely
+  - researcher: choi-byeongak
+    name: 최변각
+    title: Role of C During the Formation of IAB-IIICD Iron Meteorites
+    year: 1994
+    venue: Metic, 29(4), 456
+    doi: ''
+    authors: Byeon‐Gak Choi, J. T. Wasson
+    citations: 1
+    openalex: https://openalex.org/W3011376947
+    affiliation: ''
+    confidence: likely
+  - researcher: martin-sonya
+    name: Sonya Martin
+    title: Examining the Impact of an Experiential Learning Special Education Course on Pre-Service Science Teachers’ Perceptions About Inclusive Science Education
+    year: 2017
+    venue: '특수교육 저널 : 이론과 실천, 18(4), 327–356'
+    doi: 10.19049/jsped.2017.18.4.13
+    authors: Da Yeon Kang, Nichole Martin Sonya
+    citations: 2
+    openalex: https://openalex.org/W3150149557
+    affiliation: ''
+    confidence: likely
+  - researcher: kim-chanjong
+    name: 김찬종
+    title: LLM Generative AI in Design Research - Focused on In-Depth Interview and Its Simulation -
+    year: 2024
+    venue: 한국디자인문화학회지, 30(2), 65–75
+    doi: 10.18208/ksdc.2024.30.2.65
+    authors: Chanjong Kim, Ken Nah
+    citations: 1
+    openalex: https://openalex.org/W4400470230
+    affiliation: Hongik University
+    confidence: likely
+  - researcher: kim-chanjong
+    name: 김찬종
+    title: Exploring the Student Presenters' and Student Visitors' Perceptions of the Science Festival
+    year: 2010
+    venue: Journal of the Korean earth science society, 31(7), 772–784
+    doi: 10.5467/jkess.2010.31.7.772
+    authors: Eun-Ji Park, Sun-Kyung Lee, Ki-Sang Kim, Chan-Jong Kim
+    citations: 1
+    openalex: https://openalex.org/W1970619382
+    affiliation: Department of Earth Science Education, Seoul National University
+    confidence: likely
+  - researcher: kim-chanjong
+    name: 김찬종
+    title: 'Understanding of the Linguistic Features of Earth Science Treatises: Register Analysis Approach'
+    year: 2010
+    venue: Journal of the Korean earth science society, 31(7), 785–797
+    doi: 10.5467/jkess.2010.31.7.785
+    authors: Seung-Ho Maeng, Myung-Hwan Shin, Hyun-Jung Cha, Seok-Jin Ham, Hyeon-Jeong Shin, Chan-Jong Kim
+    citations: 6
+    openalex: https://openalex.org/W2081605116
+    affiliation: Department of Earth Science Education, Seoul National University | Seoul National Univ
+    confidence: likely
+  - researcher: kim-chanjong
+    name: 김찬종
+    title: Five Voices about Science Month Festival
+    year: 2007
+    venue: Journal of The Korean Association For Science Education, 27(7), 609–622
+    doi: ''
+    authors: Maeng Seungho, Sun‐Kyung Lee, Chan‐Jong Kim, Jeong–A Lee
+    citations: 0
+    openalex: https://openalex.org/W2384933159
+    affiliation: ''
+    confidence: likely
+  - researcher: kim-chanjong
+    name: 김찬종
+    title: Expression of Ga1ectin-3 and Its Diagnostic Utility as PreoperativeDiagnostic Marker for Thyroid Nodule
+    year: 2004
+    venue: Korean Journal of Otorhinolaryngology - Head and Neck Surgery, 47(3), 248–251
+    doi: ''
+    authors: Jin-Wook Kang, Chan‐Jong Kim, Soon-Yuhl Nam
+    citations: 1
+    openalex: https://openalex.org/W2394069474
+    affiliation: ''
+    confidence: likely
+  - researcher: kim-heuibaik
+    name: 김희백
+    title: The Influence of the Systematic Analogies Used at the Interpretation of Experimental Results on High School Students' Conceptual Change of Enzymes
+    year: 2007
+    venue: Journal of The Korean Association For Science Education, 27(7), 663–675
+    doi: ''
+    authors: Won-Kyung Lee, Heui‐Baik Kim
+    citations: 0
+    openalex: https://openalex.org/W2400957573
+    affiliation: ''
+    confidence: likely
+  - researcher: yu-jaehoon
+    name: 유재훈
+    title: Studies on interaction of cucurbit aphid-borne yellow virus proteins using yeast two-hybrid system and bimolecular fluorescence complementation
+    year: 2011
+    venue: Acta Virologica, 55(3), 235–241
+    doi: 10.4149/av_2011_03_235
+    authors: X. CHEN, H. XIANG, Z. WANG, Y. ZHANG, C. HAN, D. LI, J. YU, Y. CHENG
+    citations: 3
+    openalex: https://openalex.org/W2334564912
+    affiliation: State Key Laboratory for Agrobiotechnology , College of Biological Sciences , China Agricultural University , Beijing 100193 , P.R. China
+    confidence: likely
+  - researcher: yu-jaehoon
+    name: 유재훈
+    title: Auf dem Weg zu Antikörper‐Glycosidasen
+    year: 1994
+    venue: Angewandte Chemie, 106(3), 327–329
+    doi: 10.1002/ange.19941060313
+    authors: Jaehoon Yu, Linda C. Hsieh, Lynn Kochersperger, Shirlee Yonkovich, James C. Stephans, Mark A. Gallop, Peter G. Schultz
+    citations: 6
+    openalex: https://openalex.org/W2164528647
+    affiliation: 'Department of Chemistry, University of California und Lawrence, Berkeley Laboratory, Berkeley, CA 94720 (USA) Telefax: Int. + 510/642-8369'
+    confidence: likely
+snapshot_new:
+  - researcher: jeong-dae-hong
+    title: 'Real-Time Monitoring of Aspirin Synthesis Using Raman Spectroscopy: A Kinetics Experiment for Physical Chemistry Laboratory'
+    year: 2026
+    doi: 10.1021/acs.jchemed.5c00754
+    openalex: https://openalex.org/W7119552914
+  - researcher: jeong-dae-hong
+    title: Real‐Time Monitoring of Volatile Organic Compound‐Mediated Plant Intercommunication Using Surface‐Enhanced Raman Scattering Nanosensor
+    year: 2024
+    doi: 10.1002/advs.202412732
+    openalex: https://openalex.org/W4405762275
+  - researcher: jeong-dae-hong
+    title: Sensitive and selective detection of 4-aminophenol in the presence of acetaminophen using gold–silver core–shell nanoparticles embedded in silica nanostructures
+    year: 2019
+    doi: 10.1016/j.jiec.2019.11.030
+    openalex: https://openalex.org/W2991151615
+  - researcher: jeong-dae-hong
+    title: 4-Mercaptobenzoic Acid Labeled Gold-Silver-Alloy-Embedded Silica Nanoparticles as an Internal Standard Containing Nanostructures for Sensitive Quantitative Thiram Detection
+    year: 2019
+    doi: 10.3390/ijms20194841
+    openalex: https://openalex.org/W2976144931
+  - researcher: jeong-dae-hong
+    title: Control of Silver Coating on Raman Label Incorporated Gold Nanoparticles Assembled Silica Nanoparticles
+    year: 2019
+    doi: 10.3390/ijms20061258
+    openalex: https://openalex.org/W2922031901
+  - researcher: jeong-dae-hong
+    title: Manipulation of electrical properties in CVD-grown twisted bilayer graphene induced by dissociative hydrogen adsorption
+    year: 2016
+    doi: 10.1016/j.cap.2016.09.019
+    openalex: https://openalex.org/W2527799819
+  - researcher: jeong-dae-hong
+    title: Analysis and Optimization of Antibody Immobilization for Immunoassay Using Fiber-Optic Localized Surface Plasmon Resonance Biosensors
+    year: 2016
+    doi: 10.1166/nnl.2016.2117
+    openalex: https://openalex.org/W2383035727
+  - researcher: jeong-dae-hong
+    title: Photochemical Kinetics of Maleic to Fumaric Acid on Silver Nanoparticle Surfaces
+    year: 2005
+    doi: 10.5012/bkcs.2005.26.5.791
+    openalex: https://openalex.org/W326339174
+  - researcher: hyesun-you
+    title: 'Authors’ Response to “From Output Quality to Classroom Effectiveness: Evaluating Custom GPT for Science Lesson Planning” (2026)'
+    year: 2026
+    doi: 10.1080/0047231x.2026.2781147
+    openalex: https://openalex.org/W7255089674

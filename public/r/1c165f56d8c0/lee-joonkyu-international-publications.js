@@ -5,10 +5,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2024,
     "venue": "FEBS Open Bio, 15(1), 140–150",
     "doi": "10.1002/2211-5463.13917",
-    "citations": 0,
+    "citations": 1,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/2211-5463.13917",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4403802033",
     "published": "2025-01"
   },
@@ -18,10 +18,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2022,
     "venue": "Journal of Biological Chemistry, 299(1), 102752",
     "doi": "10.1016/j.jbc.2022.102752",
-    "citations": 12,
+    "citations": 13,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.jbc.2022.102752",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4309938638",
     "published": "2023-01"
   }

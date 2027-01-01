@@ -8,7 +8,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 6,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1126/science.adw4498",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7212172199"
   },
   {
@@ -17,10 +17,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2025,
     "venue": "Nature, 646(8083), 62–67",
     "doi": "10.1038/s41586-025-09483-0",
-    "citations": 24,
+    "citations": 25,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41586-025-09483-0",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4414090391"
   },
   {
@@ -29,10 +29,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2024,
     "venue": "Meteoritics and Planetary Science, 59(8), 2097–2116",
     "doi": "10.1111/maps.14163",
-    "citations": 23,
+    "citations": 24,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1111/maps.14163",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4393388178"
   },
   {
@@ -41,10 +41,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2024,
     "venue": "Meteoritics and Planetary Science, 59(8), 2058–2072",
     "doi": "10.1111/maps.14139",
-    "citations": 8,
+    "citations": 9,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1111/maps.14139",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4391280824"
   },
   {
@@ -53,10 +53,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2024,
     "venue": "Geochimica et Cosmochimica Acta, 379, 172–183",
     "doi": "10.1016/j.gca.2024.06.016",
-    "citations": 7,
+    "citations": 8,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.gca.2024.06.016",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4399929222"
   },
   {
@@ -68,7 +68,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 40,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1126/sciadv.adp2426",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4402903895"
   },
   {
@@ -80,7 +80,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 4,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1111/maps.14279",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4404700999"
   },
   {
@@ -92,7 +92,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 44,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1126/sciadv.adh1003",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4384296855"
   },
   {
@@ -104,7 +104,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1021/acs.analchem.3c03463",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4390411123"
   },
   {
@@ -113,10 +113,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "Nature Geoscience, 16(8), 675–682",
     "doi": "10.1038/s41561-023-01226-y",
-    "citations": 53,
+    "citations": 55,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41561-023-01226-y",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4383814733"
   },
   {
@@ -125,10 +125,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "The Astrophysical Journal Letters, 946(2), L43",
     "doi": "10.3847/2041-8213/acc393",
-    "citations": 14,
+    "citations": 15,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/acc393",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4362667516"
   },
   {
@@ -140,7 +140,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 11,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1111/maps.14109",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4389463645"
   },
   {
@@ -152,7 +152,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 10,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.7185/geochemlet.2341",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4389992702"
   },
   {
@@ -161,10 +161,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "Icarus, 409, 115884",
     "doi": "10.1016/j.icarus.2023.115884",
-    "citations": 21,
+    "citations": 22,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.icarus.2023.115884",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4388835424"
   },
   {
@@ -176,7 +176,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 15,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/ad09d9",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4388966107"
   },
   {
@@ -185,10 +185,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "The Planetary Science Journal, 4(8), 144",
     "doi": "10.3847/psj/acea62",
-    "citations": 11,
+    "citations": 12,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/psj/acea62",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4386034534"
   },
   {
@@ -200,7 +200,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 50,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1126/sciadv.adi7048",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4388507728"
   },
   {
@@ -212,7 +212,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 66,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41550-022-01846-1",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4311787645"
   },
   {
@@ -221,10 +221,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2022,
     "venue": "Science Advances, 8(50), eade2067",
     "doi": "10.1126/sciadv.ade2067",
-    "citations": 75,
+    "citations": 77,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1126/sciadv.ade2067",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4313279817"
   },
   {
@@ -236,7 +236,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 44,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3847/2041-8213/ac83bd",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4290829968"
   },
   {
@@ -245,10 +245,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2022,
     "venue": "Science Advances, 8(46), eadd8141",
     "doi": "10.1126/sciadv.add8141",
-    "citations": 115,
+    "citations": 116,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1126/sciadv.add8141",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4309136461"
   },
   {
@@ -257,10 +257,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2022,
     "venue": "Science, 379(6634), eabn7850",
     "doi": "10.1126/science.abn7850",
-    "citations": 450,
+    "citations": 452,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1126/science.abn7850",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4281709976"
   },
   {
@@ -272,7 +272,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 31,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.7185/geochemlet.2238",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4306803592"
   },
   {
@@ -284,7 +284,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 2,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.2343/geochemj.2.0418",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2475650476"
   },
   {
@@ -296,7 +296,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 54,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.gca.2014.06.008",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2020238915"
   },
   {
@@ -308,7 +308,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 157,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.gca.2014.04.048",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4247522030"
   },
   {
@@ -320,7 +320,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 59,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.gca.2012.12.025",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2051517828"
   },
   {
@@ -332,7 +332,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 43,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.2138/am.2012.3946",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2324291778"
   },
   {
@@ -344,7 +344,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 47,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1111/j.1945-5100.2009.tb00754.x",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2074772307"
   },
   {
@@ -356,7 +356,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 41,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s11038-009-9316-9",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2116586993"
   },
   {
@@ -368,7 +368,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 0,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.14770/jgsk.2009.45.6.591",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W7125628540",
     "isDomestic": true
   },
@@ -381,7 +381,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 173,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.2138/rmg.2008.68.8",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1985507142"
   },
   {
@@ -393,7 +393,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 38,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/bf02910275",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1973734764",
     "isDomestic": true
   },
@@ -403,10 +403,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2003,
     "venue": "Geochimica et Cosmochimica Acta, 67(16), 3079–3096",
     "doi": "10.1016/s0016-7037(03)00306-5",
-    "citations": 150,
+    "citations": 155,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/s0016-7037(03)00306-5",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1544548490"
   },
   {
@@ -418,7 +418,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 29,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/s0016-7037(03)00390-9",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2000003317"
   },
   {
@@ -430,7 +430,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 70,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1111/j.1945-5100.2000.tb01512.x",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2015357827"
   },
   {
@@ -442,7 +442,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 118,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1086/312239",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1999364714"
   },
   {
@@ -451,10 +451,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 1998,
     "venue": "Geochimica et Cosmochimica Acta, 62(4), 715–724",
     "doi": "10.1016/s0016-7037(97)00379-7",
-    "citations": 107,
+    "citations": 108,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/s0016-7037(97)00379-7",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2011337790"
   },
   {
@@ -466,7 +466,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 151,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/33356",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1747232704"
   },
   {
@@ -478,7 +478,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 56,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1111/j.1945-5100.1998.tb01627.x",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2090721385"
   },
   {
@@ -490,7 +490,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 177,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1126/science.282.5392.1284",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2024815711"
   },
   {
@@ -502,7 +502,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 349,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1111/j.1945-5100.1998.tb01713.x",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2044329741"
   },
   {
@@ -514,7 +514,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 81,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/s0012-821x(96)00229-4",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2065692046"
   },
   {
@@ -526,7 +526,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 168,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/0016-7037(94)00384-x",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2094550466"
   }
 ];

@@ -5,10 +5,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2020,
     "venue": "Asia-Pacific Science Education, 6(2), 480–513",
     "doi": "10.1163/23641177-bja10012",
-    "citations": 19,
+    "citations": 20,
     "citationDatabase": "OpenAlex",
     "url": "https://brill.com/view/journals/apse/6/2/article-p480_10.pdf",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3111937748"
   },
   {

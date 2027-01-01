@@ -9,7 +9,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "citationUrl": "https://openalex.org/W4284993326",
     "url": "https://brill.com/view/journals/apse/8/1/article-p188_7.pdf",
-    "citationCheckedAt": "2026-12-16"
+    "citationCheckedAt": "2027-01-01"
   },
   {
     "title": "Random Forest Analysis of Factors Predicting Science Achievement Groups: Focusing on Science Activities and Learning in School",
@@ -21,6 +21,6 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citationDatabase": "OpenAlex",
     "citationUrl": "https://openalex.org/W4312219097",
     "url": "https://brill.com/view/journals/apse/8/2/article-p424_6.pdf",
-    "citationCheckedAt": "2026-12-16"
+    "citationCheckedAt": "2027-01-01"
   }
 ];

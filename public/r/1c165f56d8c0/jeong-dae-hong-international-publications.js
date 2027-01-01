@@ -36,6 +36,18 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "published": "2026-09"
   },
   {
+    "title": "Real-Time Monitoring of Aspirin Synthesis Using Raman Spectroscopy: A Kinetics Experiment for Physical Chemistry Laboratory",
+    "authors": "Wonki Son, Doohyun Baik, Sung Gun Lee, Dae Hong Jeong",
+    "year": 2026,
+    "venue": "Journal of Chemical Education, 103(2), 967–975",
+    "doi": "10.1021/acs.jchemed.5c00754",
+    "citations": 2,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1021/acs.jchemed.5c00754",
+    "citationUrl": "https://openalex.org/W7119552914",
+    "published": "2026-02-10"
+  },
+  {
     "title": "Robust preprocessing and peak extraction method for machine learning-based classification of surface-enhanced Raman spectroscopy",
     "authors": "Juno Hwang, Sungjun Kwak, Mi Sook Cho, Jang-Jon Lee, Dae Hong Jeong, Junghyo Jo",
     "year": 2026,
@@ -144,6 +156,18 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "published": "2024-06-18"
   },
   {
+    "title": "Real‐Time Monitoring of Volatile Organic Compound‐Mediated Plant Intercommunication Using Surface‐Enhanced Raman Scattering Nanosensor",
+    "authors": "Yun Sik Choi, Won Ki Son, Hyuna Kwak, Jiyeun Park, Sumin Choi, Daeseob Sim, Min Gyeong Kim, Hyungsuk Kimm, Hokyoung Son, Dae Hong Jeong, Seon‐Yeong Kwak",
+    "year": 2024,
+    "venue": "Advanced Science, 12(7), e2412732",
+    "doi": "10.1002/advs.202412732",
+    "citations": 43,
+    "citationDatabase": "OpenAlex",
+    "url": "https://doi.org/10.1002/advs.202412732",
+    "citationUrl": "https://openalex.org/W4405762275",
+    "published": "2025-02"
+  },
+  {
     "title": "SERS detection of dopamine using metal-chelated Ag nanoshell",
     "authors": "Mingyeong Kim, Yun Sik Choi, Dae Hong Jeong",
     "year": 2024,
@@ -161,7 +185,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "Optics Express, 31(8), 12645",
     "doi": "10.1364/oe.485021",
-    "citations": 13,
+    "citations": 14,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1364/oe.485021",
     "citationUrl": "https://openalex.org/W4327983503",
@@ -209,7 +233,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2022,
     "venue": "Nature Nanotechnology, 18(2), 205–216",
     "doi": "10.1038/s41565-022-01274-2",
-    "citations": 188,
+    "citations": 191,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1038/s41565-022-01274-2",
     "citationUrl": "https://openalex.org/W4311675337",
@@ -221,7 +245,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2022,
     "venue": "Journal of Industrial and Engineering Chemistry, 108, 514–521",
     "doi": "10.1016/j.jiec.2022.01.033",
-    "citations": 33,
+    "citations": 34,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.jiec.2022.01.033",
     "citationUrl": "https://openalex.org/W4210464764",

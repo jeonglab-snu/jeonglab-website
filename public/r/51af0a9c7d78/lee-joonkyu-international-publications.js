@@ -5,10 +5,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2024,
     "venue": "FEBS Open Bio, 15(1), 140–150",
     "doi": "10.1002/2211-5463.13917",
-    "citations": 0,
+    "citations": 1,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/2211-5463.13917",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4403802033"
   },
   {
@@ -17,10 +17,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2022,
     "venue": "Journal of Biological Chemistry, 299(1), 102752",
     "doi": "10.1016/j.jbc.2022.102752",
-    "citations": 12,
+    "citations": 13,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.jbc.2022.102752",
-    "citationCheckedAt": "2026-12-17",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4309938638"
   },
   {
@@ -32,7 +32,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 10,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.jbc.2021.101148",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W3197688413"
   },
   {
@@ -44,7 +44,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 22,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1074/jbc.ra119.009996",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2972684396"
   },
   {
@@ -56,7 +56,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 14,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.bbrc.2018.12.151",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2905710409"
   },
   {
@@ -68,7 +68,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 53,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/15384101.2015.1007001",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1524677150"
   },
   {
@@ -80,7 +80,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 77,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1073/pnas.1222494110",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2006961239"
   },
   {
@@ -92,7 +92,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 26,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1039/c1pp05276d",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2056725910"
   },
   {
@@ -104,7 +104,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 41,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.4161/cc.11.4.19209",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2004848024"
   },
   {
@@ -116,7 +116,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 58,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.febslet.2010.11.003",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1994302961"
   },
   {
@@ -128,7 +128,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 238,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1073/pnas.0908039106",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2147161817"
   },
   {
@@ -140,7 +140,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 60,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1074/jbc.m802851200",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2016632539"
   },
   {
@@ -152,7 +152,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 116,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1073/pnas.0604990103",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W1974217591"
   },
   {
@@ -164,7 +164,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 51,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1016/j.bbrc.2006.05.142",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2016174853"
   },
   {
@@ -176,7 +176,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 45,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1073/pnas.0408369102",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2165012068"
   },
   {
@@ -185,10 +185,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2004,
     "venue": "Journal of Biological Chemistry, 279(16), 16144–16153",
     "doi": "10.1074/jbc.m400142200",
-    "citations": 91,
+    "citations": 92,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1074/jbc.m400142200",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2045437403"
   },
   {
@@ -197,10 +197,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2003,
     "venue": "Proceedings of the National Academy of Sciences, 100(5), 2334–2339",
     "doi": "10.1073/pnas.0237384100",
-    "citations": 120,
+    "citations": 121,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1073/pnas.0237384100",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2070538760"
   },
   {
@@ -212,7 +212,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 134,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1101/gad.997702",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2171380099"
   },
   {
@@ -224,7 +224,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 233,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1073/pnas.98.1.54",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2146830682"
   },
   {
@@ -236,7 +236,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 145,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1073/pnas.251530398",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2052770150"
   },
   {
@@ -245,10 +245,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2000,
     "venue": "Journal of Biological Chemistry, 275(25), 18871–18878",
     "doi": "10.1074/jbc.m001118200",
-    "citations": 221,
+    "citations": 222,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1074/jbc.m001118200",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2092506986"
   },
   {
@@ -260,7 +260,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 96,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1073/pnas.96.22.12367",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2041513811"
   },
   {
@@ -272,7 +272,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 254,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1073/pnas.96.26.14783",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2069607114"
   },
   {
@@ -284,7 +284,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 48,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1073/pnas.94.16.8427",
-    "citationCheckedAt": "2026-12-23",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W2133457210"
   }
 ];

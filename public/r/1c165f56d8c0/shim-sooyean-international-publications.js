@@ -8,7 +8,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 13,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/sce.21900",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4401792720",
     "published": "2025-01"
   },
@@ -21,7 +21,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 5,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.3102/01623737231162112",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4362737286",
     "published": "2024-03"
   },
@@ -31,10 +31,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2024,
     "venue": "Journal of Research in Science Teaching, 61(2), 255–288",
     "doi": "10.1002/tea.21908",
-    "citations": 34,
+    "citations": 38,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/tea.21908",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4387574968",
     "published": "2024-02"
   },
@@ -44,10 +44,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2023,
     "venue": "Journal of Science Teacher Education, 34(8), 799–819",
     "doi": "10.1080/1046560x.2022.2155355",
-    "citations": 37,
+    "citations": 40,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1080/1046560x.2022.2155355",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4321018002",
     "published": "2023-11-17"
   },
@@ -60,7 +60,7 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "citations": 3,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1007/s11422-022-10122-7",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4293120519",
     "published": "2022-09"
   },
@@ -70,10 +70,10 @@ window.INTERNATIONAL_PUBLICATIONS = [
     "year": 2022,
     "venue": "Science Education, 106(3), 674–705",
     "doi": "10.1002/sce.21704",
-    "citations": 33,
+    "citations": 38,
     "citationDatabase": "OpenAlex",
     "url": "https://doi.org/10.1002/sce.21704",
-    "citationCheckedAt": "2026-12-16",
+    "citationCheckedAt": "2027-01-01",
     "citationUrl": "https://openalex.org/W4210786684",
     "published": "2022-05"
   }

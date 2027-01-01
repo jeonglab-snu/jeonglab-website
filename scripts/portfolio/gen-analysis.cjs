@@ -124,7 +124,7 @@ const SCOPE_FROM = BUILD ? JSON.parse(fs.readFileSync(path.join(BUILD, 'data', '
 const DATE_FROM = BUILD ? JSON.parse(fs.readFileSync(path.join(BUILD, 'data', 'researchers.json'), 'utf8')).dateFrom ?? null : null;
 // 기간 문구: dateFrom(예 2022-03-01)이 있으면 '2022년 3월 1일 이후 발표', 없으면 '2022년 이후'
 const SINCE = DATE_FROM ? (([y, m, d]) => `${y}년 ${m}월 ${d}일 이후 발표`)(DATE_FROM.split('-').map(Number)) : `${SCOPE_FROM}년 이후`;
-const SCOPE = SCOPE_FROM ? `최근 ${Number(DATE.slice(0, 4)) - SCOPE_FROM + 1}년` : '';
+const SCOPE = SCOPE_FROM ? require('./categories.cjs').scopeLabel(SCOPE_FROM, DATE_FROM, DATE) : '';
 function render(slug, d, all, names, al, prefix = {}) {
   const P = d.papers, N = P.length;
   const ys = P.map(p => p.year).filter(Boolean);
@@ -265,7 +265,7 @@ function updateCategories(slugs, data, dir = OUT) {
     if (!m) { console.warn(`목록 카드 없음: ${s}`); continue; }
     // 예전 초록색 분야 태그(.fields)와 이전 키워드 줄을 지우고 새 키워드를 카드 끝에 넣음
     // 우상단: 예전 'KCI 논문 N건 확인'·'Google Scholar 공개 목록' 표기를 총 연구논문 수로 바꾸고 그 아래 국제학술지 수
-    const card = m[0].replace(/<div class="paper-counts">((?:<span[^>]*>[^<]*<\/span>)*)<\/div>/, '$1').replace(/<span class="paper-count (?:intl|fields)"[^>]*>[^<]*<\/span>/g, '').replace(/<span class="paper-count(?: total)?">[^<]*<\/span>/, `<div class="paper-counts">${totalHtml(r.total, y0)}${fieldsHtml(r.fields)}${intlHtml(r.international)}</div>`).replace(/<div class="(?:fields|paper-topics)[^"]*"[^>]*>[\s\S]*?<\/div>\n?/g, '').replace(/\n?<\/article>$/, `\n${cardHtml(r, y0)}\n</article>`);
+    const card = m[0].replace(/<div class="paper-counts">((?:<span[^>]*>[^<]*<\/span>)*)<\/div>/, '$1').replace(/<span class="paper-count (?:intl|fields)"[^>]*>[^<]*<\/span>/g, '').replace(/<span class="paper-count(?: total)?">[^<]*<\/span>/, `<div class="paper-counts">${totalHtml(r.total, y0, meta.dateFrom)}${fieldsHtml(r.fields)}${intlHtml(r.international)}</div>`).replace(/<div class="(?:fields|paper-topics)[^"]*"[^>]*>[\s\S]*?<\/div>\n?/g, '').replace(/\n?<\/article>$/, `\n${cardHtml(r, y0, meta.dateFrom)}\n</article>`);
     const withTrend = card.replace(/<div class="card-trend"[\s\S]*?<\/div>/, '').replace(/<div class="profile-updated">[\s\S]*?<\/div>/, x => x + trendHtml(r));
     html = html.replace(m[0], () => withTrend);
     for (const p of r.papers.filter(p => !p.categories.length)) console.log(`  기타(${s}): ${p.title}`);

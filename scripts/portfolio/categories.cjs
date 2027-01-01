@@ -35,11 +35,14 @@ function classify(rule, titles) {
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // 카드의 초록색 분야 태그(.fields) 자리에 들어감. 한 논문이 여러 키워드에 겹쳐 셀 수 있음.
 // y0: 별도 목록의 yearFrom. 있으면 숫자가 그 기간(최근 N년) 논문만 센 것임을 글자로 밝힙니다(정대홍 교수 요청, 2026-12-23).
-const scopeLabel = y0 => y0 ? `최근 ${new Date().getFullYear() - y0 + 1}년` : '';
-const cardHtml = (r, y0) => `<div class="fields paper-topics" aria-label="논문 키워드와 편수 (한 논문이 여러 키워드에 겹쳐 셀 수 있음)">` +
+// 기간 시작(dateFrom, 없으면 yearFrom-01-01)부터 기준일(asOf, 없으면 오늘)까지 햇수를 반올림합니다.
+// 해가 바뀐 것만으로 '최근 5년'이 '최근 6년'으로 바뀌지 않게 합니다(2027-01-01: 2022-03-01~ 은 4.8년 → 5년).
+const scopeYears = (y0, df, asOf) => { const a = new Date(df || `${y0}-01-01`), b = asOf ? new Date(asOf) : new Date(); return Math.max(1, Math.round((b - a) / (365.25 * 864e5))); };
+const scopeLabel = (y0, df, asOf) => y0 ? `최근 ${scopeYears(y0, df, asOf)}년` : '';
+const cardHtml = (r, y0, df) => `<div class="fields paper-topics" aria-label="논문 키워드와 편수 (한 논문이 여러 키워드에 겹쳐 셀 수 있음)">` +
   r.categories.map(c => `<span class="tag">${esc(c.label)} <b>${c.count}</b></span>`).join('') +
   (r.other ? `<span class="tag other">기타 <b>${r.other}</b></span>` : '') +
-  `<span class="topics-total" title="한 논문이 여러 키워드에 겹쳐 셀 수 있습니다">${y0 ? scopeLabel(y0) : '전체'} ${r.total}편 · 겹쳐 셈</span></div>`;
+  `<span class="topics-total" title="한 논문이 여러 키워드에 겹쳐 셀 수 있습니다">${y0 ? scopeLabel(y0, df) : '전체'} ${r.total}편 · 겹쳐 셈</span></div>`;
 
 // 카드의 국제학술지 논문 수: 화면 목록에서 '국제학술지' 배지(예전 '해외 학술논문')가 붙은 논문 수.
 // 기록 페이지가 해외 목록(*-international-publications.js·openalex-snapshot.js)을 싣지 않으면 조사하지 않은 것이므로 N.A.
@@ -48,7 +51,7 @@ const intlHtml = n => n === 'N.A.'
   : `<span class="paper-count intl">국제학술지 논문 ${n}건 확인</span>`;
 
 // 카드 우상단 총 연구논문 수: 화면 목록(기록 페이지 '전체' 탭, KCI·해외 중복 제거)의 학술연구논문 수.
-const totalHtml = (n, y0) => y0 ? `<span class="paper-count total">${scopeLabel(y0)} 연구논문 ${n}편</span>` : `<span class="paper-count total">연구논문 총 ${n}편</span>`;
+const totalHtml = (n, y0, df) => y0 ? `<span class="paper-count total">${scopeLabel(y0, df)} 연구논문 ${n}편</span>` : `<span class="paper-count total">연구논문 총 ${n}편</span>`;
 
 // 카드의 분야별 논문 수(정대홍 교수 결정, 2026-12-21): 화면 목록을 publication-fields.js 기준으로 나눈 과학·교육 분야 편수.
 const fieldsHtml = f => `<span class="paper-count fields">과학 분야 ${f.science}편 · 교육 분야 ${f.education}편</span>`;
@@ -151,4 +154,4 @@ const summaryHtml = (rows, data = {}, base = null) => { // rows: [{dept, slug, n
     `<tbody>${body}</tbody><tfoot>${foot}</tfoot></table></div></section>${SUMMARY_END}`;
 };
 
-module.exports = {trendOf, trendHtml, loadOrientation, legendHtml, LEGEND_START, LEGEND_END, TREND_ROWS, scopeLabel, loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, summaryHtml, SUMMARY_START, SUMMARY_END, loadBase, BASE_START, BASE_END, normTitle};
+module.exports = {trendOf, trendHtml, loadOrientation, legendHtml, LEGEND_START, LEGEND_END, TREND_ROWS, scopeLabel, scopeYears, loadRules, classify, cardHtml, intlHtml, totalHtml, fieldsHtml, summaryHtml, SUMMARY_START, SUMMARY_END, loadBase, BASE_START, BASE_END, normTitle};
